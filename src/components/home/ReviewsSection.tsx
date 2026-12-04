@@ -1,31 +1,61 @@
+"use client";
+
+import { useEffect, useState } from "react";
 import { Container } from "../common/Container";
 import { Star, Quote } from "lucide-react";
 import { siteConfig } from "@/src/config/site";
 
+const BASE = process.env.NEXT_PUBLIC_API_URL || "";
+
+type Review = {
+  name: string;
+  rating: number;
+  text: string;
+  date: string;
+  photoUrl: string;
+};
+
+const FALLBACK_REVIEWS: Review[] = [
+  {
+    name: "Rahul Sharma",
+    rating: 5,
+    text: "Good service by Go India Cab. The driver was polite and the car was clean. We travelled from Delhi to Jaipur and the journey was smooth. Would book again.",
+    date: "2 weeks ago",
+    photoUrl: "",
+  },
+  {
+    name: "Priya Singh",
+    rating: 5,
+    text: "We booked a Tempo Traveller for our family trip to Manali. The vehicle was in good condition and the driver was experienced on hilly roads. Comfortable ride overall.",
+    date: "1 month ago",
+    photoUrl: "",
+  },
+  {
+    name: "Amit Patel",
+    rating: 5,
+    text: "Used Go India Cab for airport transfers a few times. Fare was clear upfront and the driver arrived on time. No issues with the booking process.",
+    date: "3 months ago",
+    photoUrl: "",
+  },
+];
+
 export function ReviewsSection() {
-  const reviews = [
-    {
-      name: "Rahul Sharma",
-      location: "Delhi to Jaipur",
-      date: "2 weeks ago",
-      text: "Good service by Go India Cab. The driver was polite and the car was clean. We travelled from Delhi to Jaipur and the journey was smooth. Would book again.",
-      rating: 5,
-    },
-    {
-      name: "Priya Singh",
-      location: "Delhi to Manali",
-      date: "1 month ago",
-      text: "We booked a Tempo Traveller for our family trip to Manali. The vehicle was in good condition and the driver was experienced on hilly roads. Comfortable ride overall.",
-      rating: 5,
-    },
-    {
-      name: "Amit Patel",
-      location: "Airport Transfer, Delhi",
-      date: "3 months ago",
-      text: "Used Go India Cab for airport transfers a few times. Fare was clear upfront and the driver arrived on time. No issues with the booking process.",
-      rating: 5,
-    }
-  ];
+  const [reviews, setReviews] = useState<Review[]>(FALLBACK_REVIEWS);
+  const [rating, setRating] = useState<number>(siteConfig.googleRating);
+  const [totalReviews, setTotalReviews] = useState<number>(siteConfig.googleReviewCount);
+
+  useEffect(() => {
+    fetch(`${BASE}/api/google-reviews`)
+      .then((r) => r.json())
+      .then((data) => {
+        if (data.reviews?.length) {
+          setReviews(data.reviews);
+          if (data.rating) setRating(data.rating);
+          if (data.totalReviews) setTotalReviews(data.totalReviews);
+        }
+      })
+      .catch(() => {});
+  }, []);
 
   return (
     <section className="py-20 neo-bg">
@@ -40,7 +70,7 @@ export function ReviewsSection() {
               ))}
             </div>
             <p className="text-lg text-[#718096] font-medium">
-              Google Rating: <strong className="text-[#3f51b5]">{siteConfig.googleRating} ★</strong> based on {siteConfig.googleReviewCount} reviews
+              Google Rating: <strong className="text-[#3f51b5]">{rating} ★</strong> based on {totalReviews} reviews
             </p>
           </div>
         </div>
@@ -58,12 +88,16 @@ export function ReviewsSection() {
                 <p className="text-[#4a5568] italic relative z-10 leading-relaxed font-medium mt-4">&quot;{review.text}&quot;</p>
               </div>
               <div className="flex items-center mt-8">
-                <div className="w-12 h-12 neo-pressed rounded-full flex items-center justify-center text-[#3f51b5] font-extrabold text-xl mr-4">
-                  {review.name.charAt(0)}
-                </div>
+                {review.photoUrl ? (
+                  <img src={review.photoUrl} alt={review.name} className="w-12 h-12 rounded-full mr-4 object-cover" />
+                ) : (
+                  <div className="w-12 h-12 neo-pressed rounded-full flex items-center justify-center text-[#3f51b5] font-extrabold text-xl mr-4">
+                    {review.name.charAt(0)}
+                  </div>
+                )}
                 <div>
                   <p className="font-extrabold text-[#2d3748]">{review.name}</p>
-                  <p className="text-sm font-medium text-[#718096]">{review.location} &middot; {review.date}</p>
+                  <p className="text-sm font-medium text-[#718096]">{review.date}</p>
                 </div>
               </div>
             </div>

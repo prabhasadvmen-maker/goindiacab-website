@@ -28,5 +28,5 @@ export const siteConfig = {
   },
   fareStarting: "₹11/km",
   googleRating: "4.9",
-  googleReviewCount: "418+",
+  googleReviewCount: "521+",
 }
