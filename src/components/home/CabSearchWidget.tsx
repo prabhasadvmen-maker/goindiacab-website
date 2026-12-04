@@ -743,7 +743,7 @@ export function CabSearchWidget() {
                     </div>
 
                     {/* Swap FROM <-> TO (outstation only) */}
-                    <div className="relative z-10 flex justify-end md:justify-center py-0.5 md:py-0 md:pb-1 pr-1 md:pr-0">
+                    <div className="relative z-10 flex justify-end md:justify-center pt-3 pb-0 md:py-0 md:pb-1 pr-1 md:pr-0">
                       {tab === "outstation" ? (
                         <button
                           type="button"
