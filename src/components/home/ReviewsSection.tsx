@@ -41,8 +41,8 @@ const FALLBACK_REVIEWS: Review[] = [
 
 export function ReviewsSection() {
   const [reviews, setReviews] = useState<Review[]>(FALLBACK_REVIEWS);
-  const [rating, setRating] = useState<number>(siteConfig.googleRating);
-  const [totalReviews, setTotalReviews] = useState<number>(siteConfig.googleReviewCount);
+  const [rating, setRating] = useState<number>(Number(siteConfig.googleRating));
+  const [totalReviews, setTotalReviews] = useState<number>(parseInt(siteConfig.googleReviewCount));
 
   useEffect(() => {
     fetch(`${BASE}/api/google-reviews`)
@@ -50,8 +50,8 @@ export function ReviewsSection() {
       .then((data) => {
         if (data.reviews?.length) {
           setReviews(data.reviews);
-          if (data.rating) setRating(data.rating);
-          if (data.totalReviews) setTotalReviews(data.totalReviews);
+          if (data.rating) setRating(Number(data.rating));
+          if (data.totalReviews) setTotalReviews(Number(data.totalReviews));
         }
       })
       .catch(() => {});
