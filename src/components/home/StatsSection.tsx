@@ -31,8 +31,8 @@ export function StatsSection() {
   const stats = [
     { icon: Users, label: "Happy Customers", value: 99, suffix: "%" },
     { icon: ShieldCheck, label: "Experienced Drivers", value: 100, suffix: "%" },
-    { icon: Clock, label: "Years of Experience", value: 10, suffix: "+" },
-    { icon: Map, label: "Driving Completed", value: 700000, suffix: "+" },
+    { icon: Clock, label: "Years of Experience", value: 13, suffix: "+" },
+    { icon: Map, label: "Rides Completed", value: 70000, suffix: "+" },
   ];
 
   return (

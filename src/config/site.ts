@@ -23,8 +23,8 @@ export const siteConfig = {
   stats: {
     happyCustomers: "99%",
     experiencedDrivers: "100%",
-    yearsOfExperience: "10+",
-    drivingCompleted: "700,000+",
+    yearsOfExperience: "13+",
+    drivingCompleted: "70,000+",
   },
   fareStarting: "₹11/km",
   googleRating: "4.9",
