@@ -122,7 +122,66 @@
   animation: drawer-in 0.2s ease-out;
 }
 
-/* Blog rich-text content styles */
+/* react-phone-number-input custom styling to match FloatField design */
+.phone-input-field {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 0;
+}
+.phone-input-field .PhoneInputCountry {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding-right: 8px;
+  border-right: 1px solid #d1d5db;
+  margin-right: 4px;
+  flex-shrink: 0;
+}
+.phone-input-field .PhoneInputCountrySelect {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  z-index: 1;
+  border: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.phone-input-field .PhoneInputCountryIcon {
+  width: 20px;
+  height: 14px;
+  flex-shrink: 0;
+}
+.phone-input-field .PhoneInputCountrySelectArrow {
+  width: 6px;
+  height: 6px;
+  border-style: solid;
+  border-color: #6b7280;
+  border-top-width: 0;
+  border-right-width: 1.5px;
+  border-bottom-width: 1.5px;
+  border-left-width: 0;
+  transform: rotate(45deg);
+  margin-left: 2px;
+  opacity: 0.7;
+}
+.phone-input-field .PhoneInputInput {
+  flex: 1;
+  background: transparent;
+  outline: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #111827;
+  padding: 2px 0;
+  min-width: 0;
+}
+.phone-input-field .PhoneInputInput::placeholder {
+  color: #9ca3af;
+  font-weight: 400;
+}
+
 .blog-content {
   color: #374151;
   font-size: 1.125rem;

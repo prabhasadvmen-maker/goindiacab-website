@@ -4,6 +4,8 @@ import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import clsx from "clsx";
+import PhoneInput, { isValidPhoneNumber } from "react-phone-number-input";
+import "react-phone-number-input/style.css";
 import {
   Briefcase, Check, ChevronDown, ChevronUp, Clock, Crosshair, Fuel, Loader2,
   ShieldCheck, Snowflake, Sparkles, Star, Tag, Users, X,
@@ -26,7 +28,7 @@ type AppliedCoupon = { code: string; title: string; discount: number };
 
 const validators: Record<Key, (v: string) => string> = {
   name: (v) => (v.trim().length < 3 ? "Enter your full name (min 3 characters)" : ""),
-  mobile: (v) => (/^[6-9]\d{9}$/.test(v) ? "" : "Enter a valid 10-digit mobile number"),
+  mobile: (v) => (!v || !isValidPhoneNumber(v) ? "Enter a valid mobile number" : ""),
   email: (v) => (v.trim() === "" || /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()) ? "" : "Enter a valid email address"),
   pickupAddress: (v) => (v.trim().length < 10 ? "Enter your full pickup address" : ""),
   dropAddress: () => "",
@@ -37,7 +39,7 @@ const validators: Record<Key, (v: string) => string> = {
 const REQUIRED_KEYS = ["name", "mobile", "email", "pickupAddress"] as const;
 const FIELD_LABEL: Record<(typeof REQUIRED_KEYS)[number], { aria: string; text: string }> = {
   name: { aria: "Full Name", text: "your full name" },
-  mobile: { aria: "Mobile No.", text: "a valid 10-digit mobile number" },
+  mobile: { aria: "Mobile No.", text: "a valid mobile number" },
   email: { aria: "Email ID", text: "a valid email (or leave it empty)" },
   pickupAddress: { aria: "Pickup Location", text: "the full pickup address (house / street / area)" },
 };
@@ -180,7 +182,7 @@ export default function CheckoutPage() {
   const isLocal = booking.tripType === "local";
   const baseLabel = booking.airportDir ? AIRPORT_DIR_LABEL[booking.airportDir] : TRIP_LABEL[booking.tripType] ?? booking.tripType;
 
-  const set = (k: Key, v: string) => setForm((s) => ({ ...s, [k]: k === "mobile" ? v.replace(/\D/g, "").slice(0, 10) : v }));
+  const set = (k: Key, v: string) => setForm((s) => ({ ...s, [k]: v }));
   // "Use my current location": browser GPS -> address from the server. The customer can still type any address instead.
   const useCurrentLocation = () => {
     if (locating) return;
@@ -238,7 +240,7 @@ export default function CheckoutPage() {
         package: booking.pkg,
         days: booking.days,
         airportDir: booking.airportDir,
-        mobile: form.mobile.length === 10 ? form.mobile : undefined,
+        mobile: form.mobile && isValidPhoneNumber(form.mobile) ? form.mobile : undefined,
       });
       setCoupon({ code: r.code, title: r.title, discount: r.discount });
       setCouponInput("");
@@ -336,7 +338,7 @@ export default function CheckoutPage() {
         order_id: order.orderId,
         name: "GoIndiaCab",
         description: `${booking.from} → ${booking.to}`,
-        prefill: { name: form.name.trim(), contact: "+91" + form.mobile, email: form.email.trim() },
+        prefill: { name: form.name.trim(), contact: form.mobile, email: form.email.trim() },
         theme: { color: "#FF6600" },
         handler: async (response: { razorpay_order_id: string; razorpay_payment_id: string; razorpay_signature: string }) => {
           try {
@@ -491,10 +493,15 @@ export default function CheckoutPage() {
                   <input aria-label="Full Name" className={bareInput} placeholder="Full Name" value={form.name} onChange={(e) => set("name", e.target.value)} onBlur={() => blur("name")} />
                 </FloatField>
                 <FloatField label="Mobile No." error={fieldError("mobile")}>
-                  <div className="flex items-center gap-2">
-                    <span className="text-sm font-semibold text-gray-700 border-r border-gray-300 pr-2">+91</span>
-                    <input aria-label="Mobile No." type="tel" inputMode="numeric" className={bareInput} placeholder="10-digit mobile number" value={form.mobile} onChange={(e) => set("mobile", e.target.value)} onBlur={() => blur("mobile")} />
-                  </div>
+                  <PhoneInput
+                    aria-label="Mobile No."
+                    international
+                    defaultCountry="IN"
+                    value={form.mobile}
+                    onChange={(v) => setForm((s) => ({ ...s, mobile: v ?? "" }))}
+                    onBlur={() => blur("mobile")}
+                    className="phone-input-field"
+                  />
                 </FloatField>
               </div>
               <FloatField label="Email ID (optional)" error={fieldError("email")}>
