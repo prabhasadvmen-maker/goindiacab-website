@@ -122,11 +122,75 @@ export const cabServiceLocalities: Locality[] = [
   { slug: "malviya-nagar", area: "Malviya Nagar", city: "Delhi", title: "Cab Service in Malviya Nagar", metaTitle: "Cab Service in Malviya Nagar Delhi | GoIndiaCab", metaDescription: "Book cab service in Malviya Nagar Delhi.", description: "GoIndiaCab provides cab service in Malviya Nagar for local and outstation travel.", services: ["Local Cab", "Airport Transfer", "Outstation"], nearbyAreas: ["Saket", "Hauz Khas", "Green Park"], faqs: [] },
   { slug: "safdarjung-enclave", area: "Safdarjung Enclave", city: "Delhi", title: "Cab Service in Safdarjung Enclave", metaTitle: "Cab Service in Safdarjung Enclave Delhi | GoIndiaCab", metaDescription: "Book cab service in Safdarjung Enclave Delhi.", description: "GoIndiaCab offers cab service in Safdarjung Enclave for all travel needs.", services: ["Local Cab", "Airport Transfer"], nearbyAreas: ["Green Park", "Hauz Khas", "Vasant Vihar"], faqs: [] },
   { slug: "sarojini-nagar", area: "Sarojini Nagar", city: "Delhi", title: "Cab Service in Sarojini Nagar", metaTitle: "Cab Service in Sarojini Nagar Delhi | GoIndiaCab", metaDescription: "Book cab service in Sarojini Nagar Delhi.", description: "GoIndiaCab provides cab service in Sarojini Nagar for local and outstation travel.", services: ["Local Cab", "Airport Transfer"], nearbyAreas: ["Lajpat Nagar", "South Extension", "Dilli Haat"], faqs: [] },
-  { slug: "anand-niketan", area: "Anand Niketan", city: "Delhi", title: "Cab Service in Anand Niketan", metaTitle: "Cab Service in Anand Niketan Delhi | GoIndiaCab", metaDescription: "Book cab service in Anand Niketan Delhi.", description: "GoIndiaCab offers cab service in Anand Niketan for all travel needs.", services: ["Local Cab", "Airport Transfer"], nearbyAreas: ["Vasant Vihar", "Chanakyapuri", "Shanti Niketan"], faqs: [] },
+  {
+    slug: "anand-niketan",
+    area: "Anand Niketan",
+    city: "Delhi",
+    title: "Cab Service in Anand Niketan | Local Taxi Service in Anand Niketan",
+    metaTitle: "Cab Service in Anand Niketan | Local Taxi Service in Anand Niketan - Go India Cab",
+    metaDescription: "Book reliable and affordable cab service in Anand Niketan with Go India Cab. 24/7 local taxi service, transparent rates, professional drivers. Call 097920 00555.",
+    description: "Finding a reliable and economical cab service in Anand Niketan was never easier. Go India Cab is your one-stop shop for all travel needs — local taxi rides, airport transfers, and outstation trips. We offer 24/7 service, professional drivers, and transparent local taxi rates in Anand Niketan.",
+    services: ["Local Cab", "Airport Transfer", "Outstation Cab", "24 Hours Taxi", "Car Hire", "Corporate Cab", "Wedding & Event Taxi"],
+    nearbyAreas: ["Vasant Vihar", "Chanakyapuri", "Shanti Niketan", "Aerocity", "IGI Airport", "Sarojini Nagar", "RK Puram", "Dhaula Kuan"],
+    faqs: [
+      {
+        question: "How much are the local taxi rates in Anand Niketan?",
+        answer: "Local taxi rates start at ₹1,600 for 8 hours / 80 KM (Wagon-R/Santro). Rates vary by vehicle type. A Dzire/Etios starts at ₹2,000, Ertiga at ₹2,500, and Innova at ₹3,000 for the same package."
+      },
+      {
+        question: "Does a 24 hours taxi service operate in Anand Niketan?",
+        answer: "Yes, Go India Cab operates 24/7. You can always count on us for reliable assistance at any hour of the day."
+      },
+      {
+        question: "Is it possible to book a cab for outstation trips from Anand Niketan?",
+        answer: "Yes! We have local and outstation cab services from Anand Niketan at the most economical rates. Popular destinations include Agra, Jaipur, Haridwar, Rishikesh, and Shimla."
+      },
+      {
+        question: "What types of vehicles are available for hire in Anand Niketan?",
+        answer: "We have hatchbacks (Wagon-R/Santro), sedans (Dzire/Etios), SUVs (Ertiga, Innova, Innova Crysta, Innova Hycross), and tempo travellers (12, 16, and 20 seater) plus Urbania variants for every travel requirement."
+      },
+      {
+        question: "How do I book a local taxi service in Anand Niketan?",
+        answer: "Booking is very simple — visit our website goindiacab.com or call our customer support at 097920 00555 for a fast and easy booking."
+      }
+    ]
+  },
   { slug: "nehru-place", area: "Nehru Place", city: "Delhi", title: "Cab Service in Nehru Place", metaTitle: "Cab Service in Nehru Place Delhi | GoIndiaCab", metaDescription: "Book cab service in Nehru Place Delhi.", description: "GoIndiaCab provides cab service in Nehru Place for local and outstation travel.", services: ["Local Cab", "Airport Transfer", "Corporate"], nearbyAreas: ["Kalkaji", "Greater Kailash", "Okhla"], faqs: [] },
   { slug: "okhla", area: "Okhla", city: "Delhi", title: "Cab Service in Okhla", metaTitle: "Cab Service in Okhla Delhi | GoIndiaCab", metaDescription: "Book cab service in Okhla Delhi.", description: "GoIndiaCab offers cab service in Okhla for all travel needs.", services: ["Local Cab", "Airport Transfer", "Corporate"], nearbyAreas: ["Nehru Place", "Kalkaji", "Jasola"], faqs: [] },
   { slug: "kalkaji", area: "Kalkaji", city: "Delhi", title: "Cab Service in Kalkaji", metaTitle: "Cab Service in Kalkaji Delhi | GoIndiaCab", metaDescription: "Book cab service in Kalkaji Delhi.", description: "GoIndiaCab provides cab service in Kalkaji for local and outstation travel.", services: ["Local Cab", "Airport Transfer"], nearbyAreas: ["Nehru Place", "Greater Kailash", "Okhla"], faqs: [] },
-  { slug: "panchsheel-enclave", area: "Panchsheel Enclave", city: "Delhi", title: "Cab Service in Panchsheel Enclave", metaTitle: "Cab Service in Panchsheel Enclave Delhi | GoIndiaCab", metaDescription: "Book cab service in Panchsheel Enclave Delhi.", description: "GoIndiaCab offers cab service in Panchsheel Enclave for all travel needs.", services: ["Local Cab", "Airport Transfer"], nearbyAreas: ["Malviya Nagar", "Hauz Khas", "Green Park"], faqs: [] },
+  {
+    slug: "panchsheel-enclave",
+    area: "Panchsheel Enclave",
+    city: "Delhi",
+    title: "Cab Service in Panchsheel Enclave | Local Taxi Service in Panchsheel Enclave",
+    metaTitle: "Cab Service in Panchsheel Enclave | Local Taxi Service in Panchsheel Enclave - Go India Cab",
+    metaDescription: "Book reliable and affordable cab service in Panchsheel Enclave with Go India Cab. 24/7 local taxi service, transparent rates, professional drivers. Call 097920 00555.",
+    description: "Finding a reliable and economical cab service in Panchsheel Enclave was never easier. Go India Cab is your one-stop shop for all travel needs — local taxi rides, airport transfers, and outstation trips. We offer 24/7 service, professional drivers, and transparent local taxi rates in Panchsheel Enclave.",
+    services: ["Local Cab", "Airport Transfer", "Outstation Cab", "24 Hours Taxi", "Car Hire", "Corporate Cab", "Wedding & Event Taxi"],
+    nearbyAreas: ["Malviya Nagar", "Hauz Khas", "Green Park", "Safdarjung", "Vasant Kunj", "Saket", "South Extension", "Panchsheel Park"],
+    faqs: [
+      {
+        question: "How much are the local taxi rates in Panchsheel Enclave?",
+        answer: "Local taxi rates start at ₹1,600 for 8 hours / 80 KM (Wagon-R/Santro). Rates vary by vehicle type. A Dzire/Etios starts at ₹2,000, Ertiga at ₹2,500, and Innova at ₹3,000 for the same package."
+      },
+      {
+        question: "Do you have 24 hours taxi service in Panchsheel Enclave?",
+        answer: "Yes, Go India Cab provides 24/7 services, so you can be assured of reliable service at any time."
+      },
+      {
+        question: "Can I book a cab for outstation trips from Panchsheel Enclave?",
+        answer: "Yes! We have local and outstation cab services available from Panchsheel Enclave at the most economical rates. Popular destinations include Agra, Jaipur, Haridwar, Rishikesh, and Shimla."
+      },
+      {
+        question: "Which types of vehicles are available for hire in Panchsheel Enclave?",
+        answer: "We have hatchbacks (Wagon-R/Santro), sedans (Dzire/Etios), SUVs (Ertiga, Innova, Innova Crysta, Innova Hycross), and tempo travellers (12, 16, and 20 seater) plus Urbania variants for every travel requirement."
+      },
+      {
+        question: "How do I book a local taxi service in Panchsheel Enclave?",
+        answer: "Booking is very simple — visit our website goindiacab.com or call our customer support at 097920 00555 for a fast and easy booking."
+      }
+    ]
+  },
   { slug: "paschim-vihar", area: "Paschim Vihar", city: "Delhi", title: "Cab Service in Paschim Vihar", metaTitle: "Cab Service in Paschim Vihar Delhi | GoIndiaCab", metaDescription: "Book cab service in Paschim Vihar Delhi.", description: "GoIndiaCab provides cab service in Paschim Vihar for local and outstation travel.", services: ["Local Cab", "Airport Transfer"], nearbyAreas: ["Punjabi Bagh", "Rajouri Garden", "Janakpuri"], faqs: [] },
   { slug: "pitampura", area: "Pitampura", city: "Delhi", title: "Cab Service in Pitampura", metaTitle: "Cab Service in Pitampura Delhi | GoIndiaCab", metaDescription: "Book cab service in Pitampura Delhi.", description: "GoIndiaCab offers cab service in Pitampura for all travel needs.", services: ["Local Cab", "Airport Transfer"], nearbyAreas: ["Rohini", "Shalimar Bagh", "Model Town"], faqs: [] },
   { slug: "punjabi-bagh", area: "Punjabi Bagh", city: "Delhi", title: "Cab Service in Punjabi Bagh", metaTitle: "Cab Service in Punjabi Bagh Delhi | GoIndiaCab", metaDescription: "Book cab service in Punjabi Bagh Delhi.", description: "GoIndiaCab provides cab service in Punjabi Bagh for local and outstation travel.", services: ["Local Cab", "Airport Transfer"], nearbyAreas: ["Rajouri Garden", "Paschim Vihar", "Tilak Nagar"], faqs: [] },
@@ -194,8 +258,72 @@ export const cabServiceLocalities: Locality[] = [
   { slug: "civil-lines", area: "Civil Lines", city: "Delhi", title: "Cab Service in Civil Lines", metaTitle: "Cab Service in Civil Lines Delhi | GoIndiaCab", metaDescription: "Book cab service in Civil Lines Delhi.", description: "GoIndiaCab provides cab service in Civil Lines for local and outstation travel.", services: ["Local Cab", "Airport Transfer"], nearbyAreas: ["Model Town", "Ashok Vihar", "Rohini"], faqs: [] },
   { slug: "defence-colony", area: "Defence Colony", city: "Delhi", title: "Cab Service in Defence Colony", metaTitle: "Cab Service in Defence Colony Delhi | GoIndiaCab", metaDescription: "Book cab service in Defence Colony Delhi.", description: "GoIndiaCab offers cab service in Defence Colony for all travel needs.", services: ["Local Cab", "Airport Transfer"], nearbyAreas: ["Lajpat Nagar", "South Extension", "Nizamuddin"], faqs: [] },
   { slug: "model-town", area: "Model Town", city: "Delhi", title: "Cab Service in Model Town", metaTitle: "Cab Service in Model Town Delhi | GoIndiaCab", metaDescription: "Book cab service in Model Town Delhi.", description: "GoIndiaCab provides cab service in Model Town for local and outstation travel.", services: ["Local Cab", "Airport Transfer"], nearbyAreas: ["Civil Lines", "Ashok Vihar", "Pitampura"], faqs: [] },
-  { slug: "moti-bagh", area: "Moti Bagh", city: "Delhi", title: "Cab Service in Moti Bagh", metaTitle: "Cab Service in Moti Bagh Delhi | GoIndiaCab", metaDescription: "Book cab service in Moti Bagh Delhi.", description: "GoIndiaCab offers cab service in Moti Bagh for all travel needs.", services: ["Local Cab", "Airport Transfer"], nearbyAreas: ["Chanakyapuri", "Vasant Vihar", "Aerocity"], faqs: [] },
-  { slug: "shanti-niketan", area: "Shanti Niketan", city: "Delhi", title: "Cab Service in Shanti Niketan", metaTitle: "Cab Service in Shanti Niketan Delhi | GoIndiaCab", metaDescription: "Book cab service in Shanti Niketan Delhi.", description: "GoIndiaCab provides cab service in Shanti Niketan for local and outstation travel.", services: ["Local Cab", "Airport Transfer"], nearbyAreas: ["Anand Niketan", "Chanakyapuri", "Vasant Vihar"], faqs: [] },
+  {
+    slug: "moti-bagh",
+    area: "Moti Bagh",
+    city: "Delhi",
+    title: "Cab Service in Moti Bagh | Local Taxi Service in Moti Bagh",
+    metaTitle: "Cab Service in Moti Bagh | Local Taxi Service in Moti Bagh - Go India Cab",
+    metaDescription: "Book reliable and affordable cab service in Moti Bagh with Go India Cab. 24/7 local taxi service, transparent rates, professional drivers. Call 097920 00555.",
+    description: "Finding a reliable and economical cab service in Moti Bagh was never easier. Go India Cab is your one-stop shop for all travel needs — local taxi rides, airport transfers, and outstation trips. We offer 24/7 service, professional drivers, and transparent local taxi rates in Moti Bagh.",
+    services: ["Local Cab", "Airport Transfer", "Outstation Cab", "24 Hours Taxi", "Car Hire", "Corporate Cab", "Wedding & Event Taxi"],
+    nearbyAreas: ["Chanakyapuri", "Vasant Vihar", "Aerocity", "IGI Airport", "Sarojini Nagar", "RK Puram", "Dhaula Kuan", "Shanti Niketan"],
+    faqs: [
+      {
+        question: "How much are the local taxi rates in Moti Bagh?",
+        answer: "Local taxi rates start at ₹1,600 for 8 hours / 80 KM (Wagon-R/Santro). Rates vary by vehicle type. A Dzire/Etios starts at ₹2,000, Ertiga at ₹2,500, and Innova at ₹3,000 for the same package."
+      },
+      {
+        question: "Do you have 24 hours taxi service in Moti Bagh?",
+        answer: "Yes, Go India Cab provides 24/7 taxi service in Moti Bagh. You can book a ride at any hour — early morning airport drops or late-night pickups are all covered."
+      },
+      {
+        question: "Can I book a cab for outstation trips from Moti Bagh?",
+        answer: "Yes! We offer local and outstation cab services from Moti Bagh at economical rates. Popular destinations include Agra, Jaipur, Haridwar, Rishikesh, and Shimla."
+      },
+      {
+        question: "Which types of vehicles are available for hire in Moti Bagh?",
+        answer: "We have hatchbacks (Wagon-R/Santro), sedans (Dzire/Etios), SUVs (Ertiga, Innova, Innova Crysta, Innova Hycross), and tempo travellers (12, 16, and 20 seater) plus Urbania variants for every travel requirement."
+      },
+      {
+        question: "How do I book a local taxi service in Moti Bagh?",
+        answer: "You can book through our website at goindiacab.com or call our customer support at 097920 00555 for a fast and easy booking."
+      }
+    ]
+  },
+  {
+    slug: "shanti-niketan",
+    area: "Shanti Niketan",
+    city: "Delhi",
+    title: "Cab Service in Shanti Niketan | Local Taxi Service in Shanti Niketan",
+    metaTitle: "Cab Service in Shanti Niketan | Local Taxi Service in Shanti Niketan - Go India Cab",
+    metaDescription: "Book reliable and affordable cab service in Shanti Niketan with Go India Cab. 24/7 local taxi service, transparent rates, professional drivers. Call 097920 00555.",
+    description: "Finding a reliable and economical cab service in Shanti Niketan was never easier. Go India Cab is your one-stop shop for all travel needs — local taxi rides, airport transfers, and outstation trips. We offer 24/7 service, professional drivers, and transparent local taxi rates in Shanti Niketan.",
+    services: ["Local Cab", "Airport Transfer", "Outstation Cab", "24 Hours Taxi", "Car Hire", "Corporate Cab", "Wedding & Event Taxi"],
+    nearbyAreas: ["Anand Niketan", "Chanakyapuri", "Vasant Vihar", "Aerocity", "IGI Airport", "Sarojini Nagar", "RK Puram", "Dhaula Kuan"],
+    faqs: [
+      {
+        question: "How much are the local taxi rates in Shanti Niketan?",
+        answer: "Local taxi rates start at ₹1,600 for 8 hours / 80 KM (Wagon-R/Santro). Rates vary by vehicle type. A Dzire/Etios starts at ₹2,000, Ertiga at ₹2,500, and Innova at ₹3,000 for the same package."
+      },
+      {
+        question: "Does a 24 hours taxi service operate in Shanti Niketan?",
+        answer: "Yes, Go India Cab operates 24/7. You can always count on us for reliable assistance at any hour of the day."
+      },
+      {
+        question: "Is it possible to book a cab for outstation trips from Shanti Niketan?",
+        answer: "Yes! We have local and outstation cab services from Shanti Niketan at the most economical rates. Popular destinations include Agra, Jaipur, Haridwar, Rishikesh, and Shimla."
+      },
+      {
+        question: "What types of vehicles are available for hire in Shanti Niketan?",
+        answer: "We have hatchbacks (Wagon-R/Santro), sedans (Dzire/Etios), SUVs (Ertiga, Innova, Innova Crysta, Innova Hycross), and tempo travellers (12, 16, and 20 seater) plus Urbania variants for every travel requirement."
+      },
+      {
+        question: "How do I book a local taxi service in Shanti Niketan?",
+        answer: "Booking is very simple — visit our website goindiacab.com or call our customer support at 097920 00555 for a fast and easy booking."
+      }
+    ]
+  },
   { slug: "south-extension", area: "South Extension", city: "Delhi", title: "Cab Service in South Extension", metaTitle: "Cab Service in South Extension Delhi | GoIndiaCab", metaDescription: "Book cab service in South Extension Delhi.", description: "GoIndiaCab offers cab service in South Extension for all travel needs.", services: ["Local Cab", "Airport Transfer"], nearbyAreas: ["Lajpat Nagar", "Defence Colony", "Sarojini Nagar"], faqs: [] },
   { slug: "shalimar-bagh", area: "Shalimar Bagh", city: "Delhi", title: "Cab Service in Shalimar Bagh", metaTitle: "Cab Service in Shalimar Bagh Delhi | GoIndiaCab", metaDescription: "Book cab service in Shalimar Bagh Delhi.", description: "GoIndiaCab provides cab service in Shalimar Bagh for local and outstation travel.", services: ["Local Cab", "Airport Transfer"], nearbyAreas: ["Rohini", "Pitampura", "Ashok Vihar"], faqs: [] },
 ]
