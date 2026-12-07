@@ -25,13 +25,15 @@ export interface InternationalPage {
   secondaryKeywords: string[];
   sections: PageSection[];
   faqs: { question: string; answer: string }[];
+  dir?: "ltr" | "rtl";
+  lang?: string;
 }
 
 export const INTERNATIONAL_PATH = "private-car-with-driver-delhi-india";
 
 export const internationalPages: InternationalPage[] = [
   {
-    "locale": "en-us",
+    "locale": "en-US",
     "code": "us",
     "country": "USA",
     "short": "USA",
@@ -221,7 +223,7 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "en-gb",
+    "locale": "en-GB",
     "code": "gb",
     "country": "United Kingdom",
     "short": "UK",
@@ -418,7 +420,7 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "en-ca",
+    "locale": "en-CA",
     "code": "ca",
     "country": "Canada",
     "short": "Canada",
@@ -615,7 +617,7 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "en-au",
+    "locale": "en-AU",
     "code": "au",
     "country": "Australia",
     "short": "Australia",
@@ -779,7 +781,7 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "en-sg",
+    "locale": "en-SG",
     "code": "sg",
     "country": "Singapore",
     "short": "Singapore",
@@ -951,7 +953,8 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "de-de",
+    "locale": "de-DE",
+    "lang": "de",
     "code": "de",
     "country": "Germany",
     "short": "Germany",
@@ -1129,7 +1132,8 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "fr-fr",
+    "locale": "fr-FR",
+    "lang": "fr",
     "code": "fr",
     "country": "France",
     "short": "France",
@@ -1307,7 +1311,8 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "it-it",
+    "locale": "it-IT",
+    "lang": "it",
     "code": "it",
     "country": "Italy",
     "short": "Italy",
@@ -1484,7 +1489,8 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "es-es",
+    "locale": "es-ES",
+    "lang": "es",
     "code": "es",
     "country": "Spain",
     "short": "Spain",
@@ -1658,7 +1664,8 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "ja-jp",
+    "locale": "ja-JP",
+    "lang": "ja",
     "code": "jp",
     "country": "Japan",
     "short": "Japan",
@@ -1836,7 +1843,9 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "ar-ae",
+    "locale": "ar-AE",
+    "lang": "ar",
+    "dir": "rtl",
     "code": "ae",
     "country": "UAE (Dubai)",
     "short": "UAE",
@@ -2006,7 +2015,8 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "de-ch",
+    "locale": "de-CH",
+    "lang": "de",
     "code": "ch",
     "country": "Switzerland",
     "short": "Switzerland",
@@ -2184,7 +2194,8 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "nl-nl",
+    "locale": "nl-NL",
+    "lang": "nl",
     "code": "nl",
     "country": "Netherlands",
     "short": "Netherlands",
@@ -2362,7 +2373,7 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "en-nz",
+    "locale": "en-NZ",
     "code": "nz",
     "country": "New Zealand",
     "short": "New Zealand",
@@ -2536,7 +2547,8 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "fr-mu",
+    "locale": "fr-MU",
+    "lang": "fr",
     "code": "mu",
     "country": "Mauritius",
     "short": "Mauritius",
@@ -2714,7 +2726,8 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "pl-pl",
+    "locale": "pl-PL",
+    "lang": "pl",
     "code": "pl",
     "country": "Poland",
     "short": "Poland",
@@ -2892,7 +2905,7 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "en-fj",
+    "locale": "en-FJ",
     "code": "fj",
     "country": "Fiji",
     "short": "Fiji",
@@ -3066,7 +3079,8 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "de-at",
+    "locale": "de-AT",
+    "lang": "de",
     "code": "at",
     "country": "Austria",
     "short": "Austria",
@@ -3244,7 +3258,8 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "fr-be",
+    "locale": "fr-BE",
+    "lang": "fr",
     "code": "be",
     "country": "Belgium",
     "short": "Belgium",
@@ -3422,7 +3437,8 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "sv-se",
+    "locale": "sv-SE",
+    "lang": "sv",
     "code": "se",
     "country": "Sweden",
     "short": "Sweden",
@@ -3601,7 +3617,8 @@ export const internationalPages: InternationalPage[] = [
   }
   ,
   {
-    "locale": "fr-ch",
+    "locale": "fr-CH",
+    "lang": "fr",
     "code": "ch",
     "country": "Switzerland",
     "short": "Switzerland (FR)",
@@ -3668,7 +3685,8 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "it-ch",
+    "locale": "it-CH",
+    "lang": "it",
     "code": "ch",
     "country": "Switzerland",
     "short": "Switzerland (IT)",
@@ -3735,7 +3753,8 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "nl-be",
+    "locale": "nl-BE",
+    "lang": "nl",
     "code": "be",
     "country": "Belgium",
     "short": "Belgium (NL)",

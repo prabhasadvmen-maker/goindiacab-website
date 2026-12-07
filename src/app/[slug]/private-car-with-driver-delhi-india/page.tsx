@@ -54,6 +54,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       locale: page.locale.replace("-", "_"),
       type: "website",
     },
+    other: page.lang ? { "content-language": page.locale } : {},
   };
 }
 
@@ -237,7 +238,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
   };
 
   return (
-    <div className="bg-white">
+    <div className="bg-white" lang={page.lang || "en"} dir={page.dir || "ltr"}>
       <JsonLd data={serviceSchema} />
       <JsonLd data={breadcrumbSchema} />
       <JsonLd data={faqSchema} />

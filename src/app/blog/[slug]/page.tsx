@@ -4,7 +4,8 @@ import { siteConfig } from "@/src/config/site";
 import { Container } from "@/src/components/common/Container";
 import { Breadcrumb } from "@/src/components/common/Breadcrumb";
 
-export const revalidate = 300;
+export const revalidate = 3600;
+export const dynamicParams = true;
 
 interface BlogPost {
   _id: string;
@@ -24,7 +25,7 @@ const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
 async function fetchBlog(slug: string): Promise<BlogPost | null> {
   try {
     const res = await fetch(`${API_URL}/api/blogs/${slug}`, {
-      next: { revalidate: 300 },
+      next: { revalidate: 3600 },
     });
     if (!res.ok) return null;
     const json = await res.json();
@@ -34,22 +35,17 @@ async function fetchBlog(slug: string): Promise<BlogPost | null> {
   }
 }
 
-async function fetchAllSlugs(): Promise<string[]> {
+export async function generateStaticParams() {
   try {
     const res = await fetch(`${API_URL}/api/blogs?limit=100`, {
-      next: { revalidate: 300 },
+      next: { revalidate: 3600 },
     });
     if (!res.ok) return [];
     const json = await res.json();
-    return (json.data || []).map((b: BlogPost) => b.slug);
+    return (json.data || []).map((b: BlogPost) => ({ slug: b.slug }));
   } catch {
     return [];
   }
-}
-
-export async function generateStaticParams() {
-  const slugs = await fetchAllSlugs();
-  return slugs.map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({
