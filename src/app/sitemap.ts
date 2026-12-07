@@ -1,6 +1,5 @@
 import { MetadataRoute } from 'next';
 import { siteConfig } from '@/src/config/site';
-import { taxiPackages } from '@/src/data/packages';
 import { outstationRoutes, popularRoutes } from '@/src/data/routes';
 import { delhiRoutes } from '@/src/data/delhiRoutes';
 import { cabServiceLocalities, taxiServiceLocalities } from '@/src/data/localities';
@@ -15,7 +14,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/about-us',
     '/contact-us',
     '/taxi',
-    '/taxi-package',
     '/blogs',
     '/popular-routes',
     '/9-seater-tempo-traveller-in-delhi',
@@ -35,13 +33,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: new Date(),
     changeFrequency: 'weekly' as const,
     priority: route === '' ? 1 : 0.8,
-  }));
-
-  const packagePages = taxiPackages.map((pkg) => ({
-    url: `${baseUrl}/taxi-package/${pkg.slug}`,
-    lastModified: new Date(),
-    changeFrequency: 'weekly' as const,
-    priority: 0.7,
   }));
 
   const outstationPages = outstationRoutes.map((route) => ({
@@ -96,7 +87,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...staticPages,
     ...internationalCountryPages,
-    ...packagePages,
     ...outstationPages,
     ...popularRoutePages,
     ...cabLocalityPages,

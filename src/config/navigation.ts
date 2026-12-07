@@ -4,21 +4,6 @@ export const navItems: NavItem[] = [
   { label: "Home", href: "/" },
   { label: "About Us", href: "/about-us" },
   {
-    label: "Taxi Packages",
-    href: "/taxi-package",
-    children: [
-      { label: "Taxi Package From Delhi", href: "/taxi-package/delhi" },
-      { label: "Delhi Same Day Taxi Tour Packages", href: "/taxi-package/delhi-same-day" },
-      { label: "Golden Triangle Taxi Tour Packages", href: "/taxi-package/golden-triangle" },
-      { label: "Taxi Package From Punjab", href: "/taxi-package/punjab" },
-      { label: "Taxi Package From Uttar Pradesh", href: "/taxi-package/uttar-pradesh" },
-      { label: "Taxi Package From Uttarakhand", href: "/taxi-package/uttarakhand" },
-      { label: "Taxi Package From Rajasthan", href: "/taxi-package/rajasthan" },
-      { label: "Taxi Package From Jammu Kashmir", href: "/taxi-package/jammu-kashmir" },
-      { label: "Tour Package From Himachal", href: "/taxi-package/himachal" },
-    ],
-  },
-  {
     label: "Taxi Outstation Services",
     href: "/taxi",
     children: [
