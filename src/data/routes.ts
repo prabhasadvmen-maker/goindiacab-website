@@ -616,13 +616,13 @@ export const popularRoutes: Route[] = [
     to: "Agra",
     distance: "Local & Outstation",
     duration: "Flexible Hours",
-    fare: "Starting ₹2,800",
+    fare: "Request a Quote",
     image: "/popular-outstation/agra.jpg.webp",
-    metaTitle: "Cab Service in Agra | Local Taxi, Sightseeing & Outstation Cabs – Go India Cab",
+    metaTitle: "Cab Service in Agra | Local Taxi, Sightseeing & Outstation Cabs",
     metaDescription: "Need a cab in Agra? Book local taxis, Taj Mahal sightseeing, airport transfers and outstation cabs. Share your pickup, travel date and destination for a quote.",
     h1: "Cab Service in Agra for Local Travel, Sightseeing & Outstation Trips",
     breadcrumb: "Cab Service in Agra",
-    description: "Looking for a cab service in Agra for a local journey, sightseeing or an outstation trip? Go India Cab helps travellers request taxi services for city travel, monument visits, airport and railway station transfers, hourly rentals and journeys to nearby destinations. Share your pickup location, destination, travel date and passenger details to check vehicle availability and receive a fare quote.",
+    description: "Looking for a cab service in Agra for a local journey, sightseeing or an outstation trip? Go India Cab helps travellers request taxi services for city travel, monument visits, airport and railway station transfers, hourly rentals and journeys to nearby destinations. Share your pickup location, destination, travel date and passenger details to check vehicle availability and receive a fare quote.\n\nWhether you are a resident planning daily travel, a visitor exploring the Taj Mahal or a family travelling beyond Agra, choose a cab option according to your route, schedule, group size and luggage requirements.",
     contentSections: [
       {
         title: "Book a Local Taxi in Agra",
@@ -630,34 +630,35 @@ export const popularRoutes: Route[] = [
       },
       {
         title: "Cab Services Available in Agra",
+        content: "Go India Cab lists the following cab services for Agra. Confirm the exact service, vehicle and pickup availability for your travel date before booking.",
         subsections: [
           {
             title: "Local City Taxi Service",
             content: "Book a cab for local travel across Agra, including hotel transfers, shopping at Sadar Bazaar and Kinari Bazaar, appointments, family visits and business meetings. Share exact pickup and drop locations so the team can confirm availability and the applicable fare."
           },
           {
-            title: "Taj Mahal and Agra Sightseeing Cab",
-            content: "Explore Agra's major attractions with a cab planned around your schedule. Popular places include the Taj Mahal, Agra Fort, Itimad-ud-Daulah (Baby Taj), Mehtab Bagh and Akbar's Tomb at Sikandra. If you also want to visit Fatehpur Sikri, ask for it as a separate stop or extended itinerary and confirm additional travel time and fare. Monument tickets, guide services, parking and waiting charges should be confirmed separately unless expressly included in your written quote."
+            title: "Taj Mahal Sightseeing Cab",
+            content: "Explore Agra's major attractions with a cab planned around your schedule. Popular places include the Taj Mahal, Agra Fort, Itimad-ud-Daulah (Baby Taj), Mehtab Bagh and Akbar's Tomb at Sikandra. If you also want to visit Fatehpur Sikri, ask for it as a separate stop or extended itinerary and confirm additional travel time and fare. Monument tickets, guide services, parking and waiting charges should be confirmed separately unless expressly included in your written quote. A cab booking does not itself include monument admission or a licensed tour guide."
           },
           {
-            title: "Agra Airport Taxi Service",
+            title: "Agra Airport Transfers",
             content: "Need a cab to or from Agra Airport (Kheria)? Share flight details, arrival time, passenger count, luggage and destination when requesting a booking. Confirm airport pickup availability, meeting point, waiting-time allowance and flight-delay process before the trip."
           },
           {
-            title: "Agra Railway Station Pickup and Drop",
+            title: "Railway Station Pickup and Drop",
             content: "Arrange a cab for pickup or drop at Agra Cantt, Agra Fort Railway Station or another station in the city. Provide your train number, arrival or departure time, station name and reachable mobile number. Confirm the designated pickup point and waiting charges."
           },
           {
-            title: "Full-Day and Hourly Cab Rental in Agra",
+            title: "Full-Day and Hourly Cab Rental",
             content: "If you plan to visit several attractions, markets or business locations, ask about half-day, full-day or hourly packages. Compare included hours and kilometres, extra-hour rates, additional-kilometre charges and whether the cab remains assigned to you between stops."
           },
           {
             title: "One-Way Taxi from Agra",
-            content: "For travel from Agra to another city without a return journey in the same cab, request a one-way outstation quote. Common destinations include Delhi, Mathura, Vrindavan, Jaipur and Gwalior. Confirm route support and any minimum-kilometre or driver-allowance conditions."
+            content: "For travel from Agra to another city without a return journey in the same cab, request a one-way outstation quote. Common destination searches include Delhi, Mathura, Vrindavan, Jaipur and Gwalior. Confirm route support and any minimum-kilometre or driver-allowance conditions."
           },
           {
             title: "Outstation Taxi from Agra",
-            content: "Plan an outstation journey from Agra for family visits, business travel or a holiday. Share your destination, departure date, return date if applicable, passenger count and preferred vehicle. One-way, round-trip and multi-day availability and pricing must be confirmed for the exact itinerary."
+            content: "Plan an outstation journey from Agra for family visits, business travel or a holiday. Share your destination, departure date, return date if applicable, passenger count and preferred vehicle. One-way, round-trip and multi-day availability and pricing must be confirmed for the exact itinerary.\n\nFor Delhi-origin travel to Agra, see the dedicated Delhi to Agra route page."
           }
         ]
       },
@@ -670,15 +671,19 @@ export const popularRoutes: Route[] = [
         content: "1. Enter your pickup location in Agra and destination or list of stops.\n2. Select travel date, pickup time and trip type: local, hourly, sightseeing, one-way or round trip.\n3. Share passenger count and luggage details.\n4. Request the available vehicle category and a written fare breakup.\n5. Check included kilometres or hours, tolls, parking, driver allowance, taxes and waiting charges.\n6. Review cancellation and payment terms before confirming.\n7. Save the booking confirmation and support contact details."
       },
       {
-        title: "Choose a Vehicle for Your Journey",
-        content: "Select a vehicle according to passenger count, luggage and route. Confirm the actual vehicle model, seating and luggage capacity before booking. For families or groups, share the number and size of bags as well as passenger count.\n\n• Sedan (Dzire / Etios) – suitable for small groups of up to 4 passengers with standard luggage.\n• SUV (Ertiga / Innova Crysta) – better for families, larger groups or travellers with more luggage.\n• Tempo Traveller – for larger groups; confirm seating capacity and route suitability."
+        title: "Vehicle Options for Your Agra Journey",
+        content: "Select a vehicle according to passenger count, luggage and route. Confirm the actual vehicle model, seating and luggage capacity before booking. For families or groups, share the number and size of bags as well as passenger count.\n\n• Hatchback – may suit solo travellers or small groups with limited luggage for short city trips.\n• Sedan (Dzire / Etios) – suitable for small groups of up to 4 passengers with standard luggage.\n• SUV (Ertiga / Innova Crysta) – better for families, larger groups or travellers with more luggage.\n• Tempo Traveller – for larger groups; confirm seating capacity and route suitability."
+      },
+      {
+        title: "Fare Details and What Is Included",
+        content: "The fare for an Agra cab depends on vehicle category, trip type, distance or duration, travel date and applicable charges. Before confirming, request a written fare breakdown that covers:\n\n• Included kilometres or hours\n• Extra-kilometre and extra-hour charges\n• Tolls and parking\n• Driver allowance\n• State taxes and permits\n• Night charges\n• Waiting time charges\n• Cancellation terms\n• GST\n\nDo not assume any charge is included unless the written quote explicitly states so. For sightseeing trips, confirm monument tickets, guide fees and parking separately."
       },
       {
         title: "Why Book with Go India Cab?",
-        content: "Go India Cab lists local, airport and outstation cab services and provides online and phone-based booking options. Share your Agra travel plan and ask the team to confirm the vehicle, route, fare and booking terms before making a decision.\n\n• Local, sightseeing and outstation travel options listed on the website.\n• Different vehicle categories described for individual and group travel.\n• Phone and online enquiry options for booking assistance.\n• Fare details can be requested for the exact route and trip type."
+        content: "Go India Cab lists local, airport and outstation cab services and provides online and phone-based booking options. Share your Agra travel plan and ask the team to confirm the vehicle, route, fare and booking terms before making a decision.\n\n• Local, sightseeing and outstation travel options listed on the website.\n• Different vehicle categories described for individual and group travel.\n• Phone and online enquiry options for booking assistance.\n• Fare details can be requested for the exact route and trip type.\n\nClaims such as 24/7 support, verified drivers, flight tracking, no surge pricing or guaranteed on-time pickup should be confirmed with the booking team before relying on them."
       },
       {
-        title: "Book Your Agra Cab",
+        title: "Request a Cab Quote in Agra",
         content: "Need a local cab, sightseeing taxi, airport transfer or outstation ride from Agra? Share your pickup point, destination, travel date, passenger count and luggage details to request a suitable vehicle and fare.\n\nBooking: +91-9792-000-555 | +91-8433-381-888 | Support: +91-9557-479-080 | Email: info@goindiacab.com\n\nConfirm availability, inclusions, exclusions and cancellation terms before payment."
       }
     ],
@@ -692,7 +697,7 @@ export const popularRoutes: Route[] = [
         answer: "The Agra service page lists local city travel and hourly cab options. Confirm pickup locality, package terms and vehicle availability for your date."
       },
       {
-        question: "Can I book a cab for Taj Mahal sightseeing?",
+        question: "What is the best way to book a Taj Mahal sightseeing cab?",
         answer: "Request a sightseeing itinerary covering the Taj Mahal and other Agra attractions. Confirm stops, duration, parking and waiting charges. Monument tickets and guide services should be checked separately."
       },
       {
@@ -704,28 +709,28 @@ export const popularRoutes: Route[] = [
         answer: "The page lists transfers to and from Agra's Kheria Airport. Confirm current availability, pickup instructions, waiting time and flight-delay handling."
       },
       {
-        question: "Can I get a taxi from Agra Cantt Railway Station?",
-        answer: "Request a station pickup or drop. Share train details and confirm the pickup point and waiting policy."
+        question: "Can I get a cab from Agra railway station?",
+        answer: "Station pickup can be arranged at Agra Cantt, Agra Fort Railway Station or other stations. Share train details and confirm the pickup point and waiting policy."
       },
       {
         question: "Can I book a one-way taxi from Agra to Delhi?",
         answer: "The Agra page lists one-way outstation travel. Request a quote for exact pickup, destination, date and vehicle, and confirm minimum-kilometre conditions."
       },
       {
+        question: "Can I book a taxi from Agra to Fatehpur Sikri?",
+        answer: "Fatehpur Sikri is outside central Agra. Request it as an additional excursion and confirm the extra route, duration, waiting time and fare."
+      },
+      {
         question: "Can I book a cab from Agra to Mathura or Vrindavan?",
         answer: "These are listed as nearby outstation destinations. Confirm route availability, one-way or round-trip options and the full fare."
       },
       {
+        question: "Which cab is suitable for a family sightseeing trip in Agra?",
+        answer: "An SUV such as the Ertiga or Innova Crysta suits families with more luggage. Choose based on passenger count, luggage and trip duration. Confirm the actual vehicle model and seating capacity at booking."
+      },
+      {
         question: "Are tolls, parking and driver allowance included?",
         answer: "Do not assume they are included. Ask for a written quote listing tolls, parking, driver allowance, state taxes, GST, waiting time and additional charges."
-      },
-      {
-        question: "Which car should I choose for Agra sightseeing?",
-        answer: "Choose according to passenger count, luggage, trip duration and comfort needs. Ask the team to confirm the exact vehicle model and luggage space."
-      },
-      {
-        question: "Can I add Fatehpur Sikri to my Agra sightseeing trip?",
-        answer: "Request it as an additional excursion. It is outside central Agra, so confirm the extra route, duration and fare."
       },
       {
         question: "How do I contact Go India Cab?",
@@ -740,66 +745,57 @@ export const popularRoutes: Route[] = [
     to: "Ayodhya",
     distance: "Local & Outstation",
     duration: "Flexible Hours",
-    fare: "Starting ₹1,500",
+    fare: "Request a Quote",
     image: "/popular-outstation/ayodhya.jpg.webp",
-    metaTitle: "Cab Service in Ayodhya | Local Taxi, Ram Mandir & Sightseeing – Go India Cab",
+    metaTitle: "Cab Service in Ayodhya | Local Taxi, Ram Mandir & Sightseeing",
     metaDescription: "Book a cab service in Ayodhya for Ram Mandir darshan, local sightseeing, hotel pickups, airport transfers and railway station drops. Share your trip details to check cab availability and fare.",
     h1: "Cab Service in Ayodhya for Local Travel, Ram Mandir Darshan & Sightseeing",
     breadcrumb: "Cab Service in Ayodhya",
-    description: "Looking for a cab service in Ayodhya? Go India Cab helps you plan local travel for temple visits, sightseeing, hotel transfers and pickup or drop from major travel points. Share your pickup location, travel date, preferred time and passenger count to check vehicle availability and receive a fare quote before confirming your booking.",
+    description: "Looking for a cab service in Ayodhya? Go India Cab helps you plan local travel for temple visits, sightseeing, hotel transfers and pickup or drop from major travel points. Share your pickup location, travel date, preferred time and passenger count to check vehicle availability and receive a fare quote before confirming your booking.\n\nWhether you are visiting Shri Ram Janmabhoomi Mandir, exploring Ayodhya's important temples and ghats, or travelling between your hotel, railway station and airport, choose a cab option that suits your itinerary. The exact pickup point and vehicle access near busy temple areas should be confirmed at the time of booking.",
     contentSections: [
       {
         title: "Local Taxi Service in Ayodhya",
-        content: "Book a local taxi in Ayodhya for sightseeing, family visits, shopping, hotel transfers and travel between important places in the city. Share your pickup point, the places you plan to visit and how long you need the cab. The booking team will confirm the available vehicle, applicable package or trip fare, and any additional charges before the journey.\n\nWhether you are visiting Shri Ram Janmabhoomi Mandir, exploring Ayodhya's important temples and ghats, or travelling between your hotel, railway station and airport, choose a cab option that suits your itinerary. Confirm the exact pickup point and vehicle access near busy temple areas at the time of booking."
+        content: "Book a local taxi in Ayodhya for sightseeing, family visits, shopping, hotel transfers and travel between important places in the city. Tell our booking team where you want to be picked up, the places you plan to visit and how long you need the cab. We will confirm the available vehicle, applicable package or trip fare, and any additional charges before the journey."
       },
       {
-        title: "Cab Services Available in Ayodhya",
-        subsections: [
-          {
-            title: "Cab for Ram Mandir Darshan in Ayodhya",
-            content: "Plan your visit to Shri Ram Janmabhoomi Mandir with a cab for the road journey to the permitted drop-off or parking point. Vehicle access close to the temple may change due to security arrangements, traffic management, events or local restrictions. Confirm the authorised meeting or drop point before starting the trip. A cab booking does not include temple entry, darshan passes or priority access."
-          },
-          {
-            title: "Ayodhya Local Sightseeing Cab",
-            content: "Explore Ayodhya's prominent religious and cultural attractions by planning a local sightseeing trip. Depending on your available time and local access conditions, your itinerary may include Shri Ram Janmabhoomi Mandir, Hanuman Garhi, Kanak Bhawan, Dashrath Mahal, Ram Ki Paidi and the Saryu riverfront and ghat area. The final sequence and number of stops should be planned according to temple timings, traffic, walking requirements, parking availability and local restrictions. Confirm whether waiting time and additional stops are included in the quoted fare."
-          },
-          {
-            title: "Ayodhya Airport Taxi Service",
-            content: "Arrange a cab pickup or drop to Maharishi Valmiki International Airport, Ayodhya. When requesting an airport transfer, share your flight number, arrival or departure time, passenger count, luggage details and destination. Confirm the pickup meeting point, waiting-time allowance, parking charges and flight-delay policy before booking."
-          },
-          {
-            title: "Ayodhya Railway Station Taxi Service",
-            content: "Request a taxi for pickup or drop at Ayodhya Dham Junction or Ayodhya Cantt railway station. Share your train number, arrival time, coach or platform details if available, number of passengers and luggage. Confirm the station pickup point and waiting charges with the booking team."
-          },
-          {
-            title: "Half-Day and Full-Day Taxi in Ayodhya",
-            content: "If you plan to visit multiple places, ask about a time-based local cab package. Before confirming, check the package duration, included kilometres, extra-kilometre rate, extra-hour rate, driver allowance, parking, tolls and applicable taxes. Confirm actual package options and prices with the booking team before finalising."
-          },
-          {
-            title: "Outstation Taxi from Ayodhya",
-            content: "Need to continue your journey beyond Ayodhya? Enquire about outstation taxi options to destinations such as Lucknow, Varanasi, Prayagraj or Delhi, subject to route and vehicle availability. Share your destination, travel date, passenger count and preferred vehicle to request a quote. Confirm one-way or round-trip availability, fare basis, tolls, parking and driver allowance before booking."
-          }
-        ]
+        title: "Cab for Ram Mandir Darshan in Ayodhya",
+        content: "Plan your visit to Shri Ram Janmabhoomi Mandir with a cab for the road journey to the permitted drop-off or parking point. Vehicle access close to the temple may change due to security arrangements, traffic management, events or local restrictions. The driver and passenger should confirm the authorised meeting or drop point before starting the trip. A cab booking does not include temple entry, darshan passes or priority access."
       },
       {
-        title: "Popular Places to Visit in Ayodhya by Cab",
-        content: "A local sightseeing itinerary can include a selection of these attractions, depending on temple timings, local access conditions, traffic and available time:\n\n• Shri Ram Janmabhoomi Mandir – the primary pilgrimage destination; confirm the authorised vehicle drop-off point.\n• Hanuman Garhi – a prominent hilltop temple in the heart of Ayodhya.\n• Kanak Bhawan – a revered temple dedicated to Sita and Ram.\n• Dashrath Mahal – the palace associated with King Dashrath.\n• Ram Ki Paidi – the main ghat on the Saryu river, known for evening aarti.\n• Saryu Riverfront – a scenic area for walks and religious rituals.\n• Nageshwarnath Temple – one of the oldest temples in Ayodhya.\n• Mani Parvat – a hillock with religious significance and city views.\n\nConfirm monument and temple timings, parking arrangements and waiting charges before booking. Local traffic and security arrangements near the Ram Mandir area can affect the schedule."
+        title: "Ayodhya Local Sightseeing by Cab",
+        content: "Explore Ayodhya's prominent religious and cultural attractions by planning a local sightseeing trip. Depending on your available time and local access conditions, your itinerary may include:\n\n• Shri Ram Janmabhoomi Mandir\n• Hanuman Garhi\n• Kanak Bhawan\n• Dashrath Mahal\n• Ram Ki Paidi\n• Saryu riverfront and ghat area\n• Nageshwarnath Temple\n• Mani Parvat\n\nThe final sequence and number of stops should be planned according to temple timings, traffic, walking requirements, parking availability and local restrictions. Confirm whether waiting time and additional stops are included in the quoted fare."
       },
       {
-        title: "How to Book a Local Cab in Ayodhya",
-        content: "1. Enter your pickup point in Ayodhya and travel date with preferred pickup time.\n2. Share your destination or list of sightseeing places.\n3. Select the passenger count and preferred vehicle category.\n4. Ask for a fare breakup, including package limits and extra charges.\n5. Confirm the booking only after the vehicle, pickup point and fare terms are shared.\n6. Save the booking confirmation and support contact details."
+        title: "Ayodhya Airport Taxi Service",
+        content: "Arrange a cab pickup or drop to Maharishi Valmiki International Airport, Ayodhya. When requesting an airport transfer, share your flight number, arrival or departure time, passenger count, luggage details and destination. Confirm the pickup meeting point, waiting-time allowance, parking charges and flight-delay policy before booking."
+      },
+      {
+        title: "Ayodhya Railway Station Taxi Service",
+        content: "Request a taxi for pickup or drop at Ayodhya Dham Junction or Ayodhya Cantt railway station. Share your train number, arrival time, coach or platform details if available, number of passengers and luggage. Confirm the station pickup point and waiting charges with the booking team."
+      },
+      {
+        title: "Half-Day and Full-Day Taxi in Ayodhya",
+        content: "If you plan to visit multiple places, ask about a time-based local cab package. Before confirming, check the package duration, included kilometres, extra-kilometre rate, extra-hour rate, driver allowance, parking, tolls and applicable taxes. Add actual package options and prices here only after the operations team approves the current rate card."
       },
       {
         title: "Choose a Cab According to Your Group",
-        content: "Select a vehicle according to passenger count, luggage, mobility requirements and route conditions. Confirm seating capacity and luggage space before payment or booking confirmation.\n\n• Sedan (Dzire / Etios) – suitable for small groups of up to 4 passengers with standard luggage.\n• SUV (Ertiga / Innova Crysta) – better for families, larger groups or travellers with more luggage.\n• Tempo Traveller – for larger groups; confirm seating capacity and route suitability."
+        content: "The suitable vehicle depends on passenger count, luggage, mobility requirements and route conditions. Confirm seating capacity and luggage space before payment or booking confirmation.\n\n• Sedan (Dzire / Etios) – suitable for small groups of up to 4 passengers with standard luggage.\n• SUV (Ertiga / Innova Crysta) – better for families, larger groups or travellers with more luggage.\n• Tempo Traveller – for larger groups; confirm seating capacity and route suitability."
       },
       {
-        title: "Why Book with Go India Cab?",
-        content: "Go India Cab lists local, airport and outstation cab services and provides online and phone-based booking options. Share your Ayodhya travel plan and ask the team to confirm the vehicle, route, fare and booking terms before making a decision.\n\n• Local, sightseeing and outstation travel options listed on the website.\n• Different vehicle categories described for individual and group travel.\n• Phone and online enquiry options for booking assistance.\n• Fare details can be requested for the exact route and trip type.\n\nClaims such as 24/7 support, verified drivers, flight tracking or guaranteed on-time pickup should be confirmed with the booking team before relying on them."
+        title: "How to Book a Local Cab in Ayodhya",
+        content: "1. Enter your pickup point, travel date and preferred pickup time.\n2. Share your destination or list of sightseeing places.\n3. Select the passenger count and preferred vehicle category.\n4. Ask for a fare breakup, including package limits and extra charges.\n5. Confirm the booking only after the vehicle, pickup point and fare terms are shared.\n6. Save the booking confirmation and support contact details."
+      },
+      {
+        title: "Fare Details and Inclusions",
+        content: "The fare for a local Ayodhya cab depends on vehicle type, trip duration, kilometres covered, pickup point, waiting time and additional charges such as tolls, parking and driver allowance. Request a written fare breakup from the booking team for your specific trip. Do not assume any charge is included unless the written quote explicitly states so.\n\nFor temple-area trips, confirm the permitted drop or meeting point and any applicable parking charges in advance."
+      },
+      {
+        title: "Outstation Taxi from Ayodhya",
+        content: "Need to continue your journey beyond Ayodhya? You may enquire about outstation taxi options to destinations such as Lucknow, Varanasi or Prayagraj, subject to route and vehicle availability. Confirm one-way or round-trip availability, vehicle, fare basis, tolls, parking and driver allowance before booking.\n\nThis section remains secondary on this page. For Delhi-origin travel to Ayodhya, see the dedicated route page."
       },
       {
         title: "Book Your Ayodhya Cab",
-        content: "Share your pickup location, travel date, time, passenger count and itinerary with Go India Cab. The team can help you check the available cab option and understand the fare before you confirm. For temple-area trips, confirm the permitted drop or meeting point in advance.\n\nBooking: +91-9792-000-555 | +91-8433-381-888 | Support: +91-9557-479-080 | Email: info@goindiacab.com\n\nConfirm availability, inclusions, exclusions and cancellation terms before payment."
+        content: "Share your pickup location, travel date, time, passenger count and itinerary with Go India Cab. Our team can help you check the available cab option and understand the fare before you confirm. For temple-area trips, please confirm the permitted drop or meeting point in advance.\n\nBooking: +91-9792-000-555 | +91-8433-381-888 | Support: +91-9557-479-080 | Email: info@goindiacab.com\n\nConfirm availability, inclusions, exclusions and cancellation terms before payment."
       }
     ],
     faqs: [
@@ -825,7 +821,7 @@ export const popularRoutes: Route[] = [
       },
       {
         question: "Can a cab drop passengers directly at Ram Mandir?",
-        answer: "Do not assume a drop at the temple gate. Access depends on current security, traffic and local vehicle restrictions. Confirm the authorised drop-off or parking point with the booking team."
+        answer: "Vehicle access near the temple gate depends on current security, traffic and local restrictions. Confirm the authorised drop-off or parking point with the booking team before travel."
       },
       {
         question: "How much does a local taxi in Ayodhya cost?",
@@ -833,7 +829,7 @@ export const popularRoutes: Route[] = [
       },
       {
         question: "Can I book an outstation taxi from Ayodhya?",
-        answer: "You can enquire about outstation trips to destinations such as Lucknow, Varanasi, Prayagraj and Delhi. Confirm one-way or round-trip availability, vehicle, fare basis, tolls, parking and driver allowance before booking."
+        answer: "You can enquire about outstation trips to destinations such as Lucknow, Varanasi and Prayagraj. Confirm one-way or round-trip availability, vehicle, fare basis, tolls, parking and driver allowance before booking."
       },
       {
         question: "Which car should I choose for a family sightseeing trip in Ayodhya?",
@@ -849,7 +845,7 @@ export const popularRoutes: Route[] = [
       },
       {
         question: "How do I contact Go India Cab for an Ayodhya booking?",
-        answer: "Call +91-9792-000-555 or +91-8433-381-888 for bookings, +91-9557-479-080 for support, or email info@goindiacab.com. Verify details against the live contact page before publishing."
+        answer: "Call +91-9792-000-555 or +91-8433-381-888 for bookings, +91-9557-479-080 for support, or email info@goindiacab.com."
       }
     ],
   },
@@ -982,31 +978,31 @@ export const popularRoutes: Route[] = [
     duration: "Flexible Hours",
     fare: "Starting ₹1,500",
     image: "/popular-outstation/dehradun.jpg.webp",
-    metaTitle: "Cab Service in Dehradun | Local, Airport & Outstation Taxi – Go India Cab",
+    metaTitle: "Cab Service in Dehradun | Local, Airport & Outstation Taxi",
     metaDescription: "Book a cab service in Dehradun for local travel, sightseeing, Jolly Grant Airport transfers and outstation trips. Share your pickup, date and route to check cab availability and fare.",
     h1: "Cab Service in Dehradun for Local, Airport & Outstation Travel",
     breadcrumb: "Cab Service in Dehradun",
-    description: "Need a cab in Dehradun for city travel, sightseeing, an airport transfer or an outstation journey? Go India Cab helps travellers request a suitable vehicle based on their pickup location, destination, travel date and passenger count. Share your trip details to check availability and receive a fare breakup before confirming your booking. Whether you are travelling within Dehradun, arriving at Jolly Grant Airport or planning a trip to Mussoorie, Rishikesh or Haridwar, confirm the vehicle category, pickup point, trip duration and fare conditions in advance.",
+    description: "Need a cab in Dehradun for city travel, sightseeing, an airport transfer or an outstation journey? Go India Cab helps travellers request a suitable vehicle based on their pickup location, destination, travel date and passenger count. Share your trip details to check availability and receive a fare breakup before confirming your booking.\n\nWhether you are travelling within Dehradun, arriving at Jolly Grant Airport or planning a trip to Mussoorie, Rishikesh or Haridwar, confirm the vehicle category, pickup point, trip duration and fare conditions in advance.",
     contentSections: [
       {
-        title: "Local Taxi Service in Dehradun",
-        content: "Book a local taxi in Dehradun for meetings, shopping, hospital visits, hotel transfers and day-to-day city travel. If you need the cab for multiple stops, ask about an hourly or time-based rental package. Before confirming, check the package duration, kilometre limit, extra-hour rate, waiting charges and applicable taxes.\n\nShare your pickup point, the places you plan to visit and how long you need the cab. The booking team will confirm the available vehicle, applicable package or trip fare, and any additional charges before the journey."
+        title: "Local Taxi & Hourly Rental in Dehradun",
+        content: "Book a local taxi in Dehradun for meetings, shopping, hospital visits, hotel transfers and day-to-day city travel. If you need the cab for multiple stops, ask about an hourly or time-based rental. Before confirming, check the package duration, kilometre limit, extra-hour rate, waiting charges and applicable taxes."
       },
       {
         title: "Dehradun Sightseeing by Cab",
-        content: "A local cab can make it easier to visit Dehradun's attractions in a planned sequence. Depending on your available time and local access conditions, your itinerary may include:\n\n• Robber's Cave (Guchhupani) – Natural cave and stream attraction; check local access and water conditions.\n• Sahastradhara – Known for its sulphur springs and scenic surroundings; confirm current visitor facilities.\n• Forest Research Institute (FRI) – Recognised for its colonial architecture and campus; check visitor access and timings.\n• Mindrolling Monastery – Buddhist monastery complex and major local attraction; confirm visitor rules.\n• Tapkeshwar Temple – Shiva temple destination that can be added to a local itinerary.\n• Malsi Deer Park – Family-friendly stop; verify current opening and entry details.\n• Clock Tower and Paltan Bazaar – City-centre landmarks and shopping area; consider traffic and parking.\n\nConfirm opening hours, entry fees, parking, waiting time and the number of included stops independently. Nearby destinations such as Mussoorie, Rishikesh and Haridwar should be treated as separate outstation trips rather than ordinary city sightseeing stops."
+        content: "A local cab can make it easier to visit Dehradun's attractions in a planned sequence. Depending on your available time and local access, your itinerary may include:\n\n• Robber's Cave (Guchhupani)\n• Sahastradhara\n• Forest Research Institute (FRI)\n• Mindrolling Monastery\n• Malsi Deer Park\n\nConfirm opening hours, entry fees, parking, waiting time and the number of included stops independently. Nearby destinations such as Mussoorie, Rishikesh and Haridwar should be treated as outstation trips rather than ordinary city sightseeing stops."
       },
       {
-        title: "Jolly Grant Airport Taxi Service",
-        content: "Arrange a pickup or drop between Dehradun and Jolly Grant Airport. When requesting an airport cab, share your flight number, arrival or departure time, passenger count, luggage details and destination address. Confirm the airport meeting point, waiting-time allowance, parking charges and flight-delay policy before booking.\n\nAirport transfers are subject to vehicle and service availability. Do not assume 24/7 dispatch or flight monitoring without confirming with the booking team."
+        title: "Jolly Grant Airport Pickup & Drop",
+        content: "Arrange a pickup or drop between Dehradun and Jolly Grant Airport. When requesting an airport cab, share your flight number, arrival or departure time, passenger count, luggage details and destination. Confirm the airport meeting point, waiting-time allowance, parking charges and flight-delay policy before booking.\n\nAirport transfers are subject to vehicle and service availability. Do not assume 24/7 dispatch or flight monitoring without confirming with the booking team."
       },
       {
         title: "Railway Station and ISBT Transfers",
-        content: "If this service is available for your travel date, request a pickup or drop at Dehradun Railway Station or the Inter-State Bus Terminal (ISBT). Share your train or bus arrival time, pickup landmark, passenger count and luggage details. Confirm the meeting point and waiting policy with the booking team before travel."
+        content: "If this service is available for your travel date, request a pickup or drop at Dehradun Railway Station or the Inter-State Bus Terminal (ISBT). Share your train or bus arrival time, pickup landmark, passenger count and luggage details. Confirm the meeting point and waiting policy with the booking team."
       },
       {
         title: "Outstation Taxi from Dehradun",
-        content: "Planning to travel beyond the city? Enquire about one-way or round-trip cabs from Dehradun to nearby destinations. Common route-intent examples include:\n\n• Dehradun to Mussoorie – Hill-station day trip or overnight stay; check hill-road conditions and parking.\n• Dehradun to Rishikesh – Temple visits, riverside areas, yoga stays and activity transfers.\n• Dehradun to Haridwar – Pilgrimage travel and visits to ghats and temples.\n• Dehradun to Nainital or Almora – Longer Uttarakhand journeys; confirm route, duration and vehicle suitability.\n• Dehradun to Delhi – Intercity transfer; confirm one-way or round-trip availability and fare.\n• Dehradun to Chandigarh – Interstate business or personal travel, subject to availability.\n\nFor hill journeys, confirm the exact destination, route, vehicle suitability, road conditions, trip duration, night halt requirements and any local vehicle restrictions. Route availability, journey time and fare depend on exact pickup and drop addresses, road conditions, vehicle type, travel date and trip configuration."
+        content: "Planning to travel beyond the city? Enquire about one-way or round-trip cabs from Dehradun to nearby destinations. Common route-intent examples include:\n\n• Dehradun to Mussoorie – Hill-station day trip or overnight stay; check hill-road conditions and parking.\n• Dehradun to Rishikesh – Temple visits, riverside areas, yoga stays and activity transfers.\n• Dehradun to Haridwar – Pilgrimage travel and visits to ghats and temples.\n• Dehradun to Nainital or Almora – Longer Uttarakhand journeys; confirm route, duration and vehicle suitability.\n• Dehradun to Delhi – Intercity transfer; confirm one-way or round-trip availability and fare.\n• Dehradun to Chandigarh – Interstate business or personal travel, subject to availability.\n\nFor hill journeys, confirm the exact destination, route, vehicle suitability, road conditions, trip duration, night halt requirements and any local vehicle restrictions. Link each major route to a dedicated route page where available."
       },
       {
         title: "Corporate Cab Service in Dehradun",
@@ -1014,7 +1010,7 @@ export const popularRoutes: Route[] = [
       },
       {
         title: "Vehicle Options for Your Journey",
-        content: "Choose a vehicle according to passenger count, luggage and route conditions. Confirm exact seating capacity, luggage space and hill-route suitability before payment or confirmation.\n\n• Hatchback – May suit solo travellers or small groups with limited luggage for short city trips. Confirm the available model and passenger capacity.\n• Sedan (Dzire / Etios) – Suitable for couples, small families and business travellers with standard luggage. Confirm passenger and luggage capacity.\n• SUV (Ertiga / Innova Crysta) – A better fit for families, hill travel or travellers carrying more luggage. Confirm the actual seating configuration and route suitability.\n• Tempo Traveller – For larger groups; enquire about available seating configurations and luggage space. Confirm vehicle availability and whether the selected vehicle is suitable for the route."
+        content: "Choose a vehicle according to passenger count, luggage and route conditions. Display only the vehicle categories and models that can actually be assigned for Dehradun bookings. Confirm exact seating capacity, luggage space and hill-route suitability before payment or confirmation.\n\n• Hatchback – May suit solo travellers or small groups with limited luggage for short city trips.\n• Sedan (Dzire / Etios) – Suitable for couples, small families and business travellers with standard luggage.\n• SUV (Ertiga / Innova Crysta) – A better fit for families, hill travel or travellers carrying more luggage.\n• Tempo Traveller – For larger groups; confirm seating capacity and route suitability."
       },
       {
         title: "Taxi Fare in Dehradun",
@@ -1022,11 +1018,7 @@ export const popularRoutes: Route[] = [
       },
       {
         title: "How to Book a Cab in Dehradun",
-        content: "1. Enter your pickup point and destination or sightseeing itinerary.\n2. Select the travel date, pickup time and passenger count.\n3. Share luggage details and your preferred vehicle category.\n4. Ask for the fare breakup and confirm all inclusions and exclusions.\n5. Review payment and cancellation terms.\n6. Confirm the booking after receiving the vehicle and pickup details."
-      },
-      {
-        title: "Why Book with Go India Cab?",
-        content: "When choosing a taxi service in Dehradun, compare the vehicle, route coverage, booking support and fare conditions—not just the starting price. Go India Cab lists local, airport and outstation travel options for Dehradun.\n\n• Local, hourly and outstation booking enquiries for Dehradun.\n• One-way and round-trip enquiries, subject to route and vehicle availability.\n• Vehicle suggestions based on passenger count, luggage and journey requirements.\n• Fare details and trip conditions can be checked before confirming.\n• Booking support through the phone numbers and email published on the website.\n\nShare your itinerary in advance so the team can confirm the available trip type and suitable vehicle."
+        content: "1. Enter your pickup point and destination or sightseeing itinerary.\n2. Select the travel date, pickup time and passenger count.\n3. Share luggage details and your preferred vehicle category.\n4. Ask for the fare breakup and confirm all inclusions and exclusions.\n5. Confirm the booking after receiving the vehicle and pickup details."
       },
       {
         title: "Book Your Dehradun Taxi",
@@ -1036,11 +1028,11 @@ export const popularRoutes: Route[] = [
     faqs: [
       {
         question: "Can I book a local taxi in Dehradun for a few hours?",
-        answer: "Go India Cab lists local hourly rental options for Dehradun. Confirm the available package duration, kilometre limit, extra-hour rate and vehicle availability for your date before booking."
+        answer: "Go India Cab's page describes local hourly rentals. Confirm the available package duration, kilometre limit, extra-hour rate and vehicle availability for your date before booking."
       },
       {
         question: "Does Go India Cab provide sightseeing cabs in Dehradun?",
-        answer: "The page describes local taxi rentals for tourist spots in Dehradun. Confirm the current sightseeing coverage, included stops, waiting time and parking arrangements with the booking team."
+        answer: "The page describes local taxi rentals for tourist spots. Confirm the current sightseeing coverage, included stops, waiting time and parking arrangements with the booking team."
       },
       {
         question: "Which airport does Dehradun use for flight transfers?",
@@ -1048,23 +1040,27 @@ export const popularRoutes: Route[] = [
       },
       {
         question: "Can I book a taxi from Jolly Grant Airport to Dehradun?",
-        answer: "The page lists airport pickup and drop services at Jolly Grant Airport. Confirm vehicle availability, airport meeting point, waiting time and parking charges before booking."
+        answer: "The page lists airport pickup and drop services. Confirm vehicle availability, airport meeting point, waiting time and parking charges before booking."
       },
       {
         question: "Can I book a cab from Dehradun to Mussoorie?",
-        answer: "Dehradun to Mussoorie is listed as an outstation route. Confirm one-way or round-trip availability, vehicle suitability for hill roads, fare and any local access restrictions before booking."
+        answer: "The page lists Dehradun-to-Mussoorie as an outstation route. Confirm one-way or round-trip availability, vehicle suitability, fare and any local access restrictions."
       },
       {
         question: "Does Go India Cab offer Dehradun to Rishikesh and Haridwar trips?",
-        answer: "These routes are listed on the page as nearby outstation travel options. Confirm the exact pickup, drop, trip type and fare for your date with the booking team."
+        answer: "These routes are listed on the page as nearby outstation travel options. Confirm the exact pickup, drop, trip type and fare for your date."
       },
       {
         question: "How is the taxi fare calculated in Dehradun?",
-        answer: "Fares depend on vehicle category, distance, trip duration and route. Ask for a complete fare breakup including package limits and any toll, parking, waiting, driver allowance, state tax or night charges before confirming."
+        answer: "The page states that fares depend on distance, time and cab type. Ask for the complete fare breakup, including package limits and any toll, parking, waiting, driver or tax charges."
       },
       {
         question: "Can I book a corporate cab in Dehradun?",
-        answer: "The page lists corporate cab service for Dehradun. Businesses should confirm whether the required route, schedule, fleet size and contract billing are currently supported."
+        answer: "The page lists corporate cab service. Businesses should confirm whether the required route, schedule, fleet size and contract billing are currently supported."
+      },
+      {
+        question: "Is 24/7 cab booking available in Dehradun?",
+        answer: "The page claims 24/7 customer support and airport booking. Confirm actual vehicle dispatch availability for your pickup time and location."
       },
       {
         question: "Is cab booking available for Dehradun Railway Station and ISBT?",
@@ -1105,55 +1101,51 @@ export const popularRoutes: Route[] = [
     duration: "Flexible Hours",
     fare: "Starting ₹1,500",
     image: "/popular-outstation/Best-Cab-Services-in-Jaipur.png.webp",
-    metaTitle: "Cab Service in Jaipur | Local Taxi, Sightseeing & Airport Cabs – Go India Cab",
+    metaTitle: "Cab Service in Jaipur | Local Taxi, Sightseeing & Airport Cabs",
     metaDescription: "Book a cab service in Jaipur for local travel, sightseeing, airport transfers and outstation trips. Share your pickup, date and destination to check vehicle availability and get a fare quote.",
     h1: "Cab Service in Jaipur for Local Travel, Sightseeing & Airport Transfers",
     breadcrumb: "Cab Service in Jaipur",
-    description: "Looking for a cab service in Jaipur? Go India Cab helps travellers request a vehicle for local city travel, sightseeing, airport transfers and outstation journeys. Share your pickup location, destination or itinerary, travel date and passenger count to check availability and receive a fare quote before confirming your booking. Whether you are visiting Jaipur's forts and palaces, travelling to or from Jaipur International Airport, or planning an intercity trip, confirm the vehicle category, pickup point, fare inclusions and trip conditions before booking.",
+    description: "Looking for a cab service in Jaipur? Go India Cab helps travellers request a vehicle for local city travel, sightseeing, airport transfers and outstation journeys. Share your pickup location, destination or itinerary, travel date and passenger count to check availability and receive a fare quote before confirming your booking.\n\nWhether you are visiting Jaipur's forts and palaces, travelling to or from Jaipur International Airport, or planning an intercity trip, choose a vehicle based on your group size, luggage and journey requirements. Confirm the pickup point, fare inclusions and trip conditions before booking.",
     contentSections: [
       {
         title: "Local Taxi Service in Jaipur",
-        content: "Book a local taxi in Jaipur for hotel transfers, shopping, business meetings, family visits and travel around the city. If you need the cab for multiple stops, ask about an hourly or full-day rental package. Before confirming, check the package duration, included kilometres, extra-hour rate, waiting charges, parking and applicable taxes.\n\nShare your pickup point, the places you plan to visit and how long you need the cab. The booking team will confirm the available vehicle, applicable package or trip fare, and any additional charges before the journey."
+        content: "Book a local taxi in Jaipur for hotel transfers, shopping, business meetings, family visits and travel around the city. If you need the cab for multiple stops, ask about an hourly or full-day rental package. Before confirming, check the package duration, included kilometres, extra-hour rate, waiting charges, parking and applicable taxes."
       },
       {
         title: "Jaipur Sightseeing by Cab",
-        content: "Plan a Jaipur sightseeing trip around the places you want to visit. Depending on your schedule, traffic, opening hours and access arrangements, your itinerary may include:\n\n• Amber (Amer) Fort – a hilltop fort complex; confirm entry timings, elephant ride availability and parking.\n• City Palace – a royal palace complex in the heart of the old city; check museum timings and entry fees.\n• Hawa Mahal – the iconic five-storey palace of winds; best visited in the morning for photographs.\n• Jantar Mantar – UNESCO World Heritage astronomical observatory; confirm entry and guide availability.\n• Nahargarh Fort – hilltop fort with panoramic city views; confirm road access and opening hours.\n• Jaigarh Fort – adjacent to Amer Fort; confirm whether a combined ticket is available.\n• Jal Mahal – the water palace visible from the road; confirm current visitor access rules.\n• Albert Hall Museum – Rajasthan's oldest museum; check timings and entry fees.\n• Birla Mandir – a marble temple; confirm dress code and photography rules.\n• Patrika Gate – a decorative gateway popular for photography.\n• Galta Ji – a temple complex with natural springs; confirm access and dress requirements.\n\nSome attractions are spread across the city and surrounding hills. Confirm the route sequence, number of stops, waiting time, parking and any additional charges with the booking team. Entry tickets and guide services should not be assumed to be included in the cab fare."
+        content: "Plan a Jaipur sightseeing trip around the places you want to visit. Depending on your schedule, traffic, opening hours and access arrangements, your itinerary may include:\n\n• Amber (Amer) Fort\n• City Palace\n• Hawa Mahal\n• Jantar Mantar\n• Nahargarh Fort\n• Jaigarh Fort\n• Jal Mahal\n• Albert Hall Museum\n• Birla Mandir\n• Patrika Gate\n• Galta Ji\n\nSome attractions are spread across the city and surrounding hills. Confirm the route sequence, number of stops, waiting time, parking and any additional charges with the booking team. Entry tickets and guide services should not be assumed to be included in the cab fare."
       },
       {
         title: "Jaipur Airport Taxi Service",
-        content: "Request a cab for pickup or drop at Jaipur International Airport (Sanganer Airport). Share your flight number, arrival or departure time, terminal information if available, passenger count, luggage details and destination. Confirm the airport meeting point, waiting-time allowance, parking charges and flight-delay policy before booking.\n\nAirport transfers are subject to vehicle and service availability. Do not assume 24/7 dispatch or real-time flight monitoring without confirming with the booking team."
+        content: "Request a cab for pickup or drop at Jaipur International Airport. Share your flight number, arrival or departure time, terminal information if available, passenger count, luggage details and destination. Confirm the meeting point, waiting-time allowance, parking charges and flight-delay policy before booking."
       },
       {
         title: "Railway Station and Bus Stand Transfers",
-        content: "If supported for your date and location, request a cab to or from Jaipur Junction railway station or a major bus terminal. Share your train or bus arrival time, pickup landmark, passenger count and luggage details. Confirm the pickup point and waiting policy with the booking team in advance."
+        content: "If supported for your date and location, request a cab to or from Jaipur Junction railway station or a major bus terminal. Share your train or bus arrival time, pickup landmark, passenger count and luggage details. Confirm the pickup point and waiting policy in advance."
       },
       {
         title: "Outstation Taxi from Jaipur",
-        content: "Planning to travel beyond Jaipur? Enquire about a one-way or round-trip cab to destinations across Rajasthan and nearby regions. Common outstation routes from Jaipur include:\n\n• Jaipur to Ajmer – approximately 135 km; popular for the Dargah Sharif and Pushkar Lake nearby.\n• Jaipur to Pushkar – approximately 145 km; confirm the route via Ajmer and local access near the lake.\n• Jaipur to Udaipur – approximately 395 km; confirm vehicle suitability, trip duration and overnight arrangements.\n• Jaipur to Jodhpur – approximately 340 km; confirm route, travel time and fare basis.\n• Jaipur to Delhi – approximately 280 km; confirm one-way or round-trip availability and fare.\n• Jaipur to Agra – approximately 240 km; popular for Golden Triangle itineraries.\n\nFor each route, confirm approximate distance, journey time, vehicle availability, fare basis, tolls, state taxes and driver allowance before booking. Route availability, journey time and fare depend on exact pickup and drop addresses, road conditions, vehicle type, travel date and trip configuration."
+        content: "Planning to travel beyond Jaipur? Enquire about a one-way or round-trip cab to destinations across Rajasthan and nearby regions. The page currently references routes such as:\n\n• Jaipur to Ajmer – approximately 135 km; popular for the Dargah Sharif and Pushkar Lake nearby.\n• Jaipur to Pushkar – approximately 145 km; confirm the route via Ajmer and local access near the lake.\n• Jaipur to Udaipur – approximately 395 km; confirm vehicle suitability, trip duration and overnight arrangements.\n• Jaipur to Jodhpur – approximately 340 km; confirm route, travel time and fare basis.\n• Jaipur to Delhi – approximately 280 km; confirm one-way or round-trip availability and fare.\n• Jaipur to Agra – approximately 240 km; popular for Golden Triangle itineraries.\n\nFor each route, publish route-specific details only after verifying approximate distance, journey time, vehicle availability, fare basis, tolls, state taxes and driver allowance."
       },
       {
-        title: "One-Way Cab Service from Jaipur",
-        content: "If you do not need the same cab for a return journey, ask about one-way taxi availability from Jaipur to your destination. Confirm whether the route is eligible for a one-way fare, the exact drop location, included charges and any return or dead-kilometre conditions.\n\nCommon one-way routes include Jaipur to Delhi, Jaipur to Agra, Jaipur to Ajmer and Jaipur to Jodhpur. Confirm availability and fare for your specific date and destination."
+        title: "One-Way Taxi from Jaipur",
+        content: "If you do not need the same cab for a return journey, ask about one-way taxi availability from Jaipur to your destination. Confirm whether the route is eligible for a one-way fare, the exact drop location, included charges and any return or dead-kilometre conditions."
       },
       {
-        title: "Corporate and Wedding Cab Service in Jaipur",
-        content: "For business meetings, events or family functions, share the date, number of passengers, pickup locations, schedule and vehicle requirements. Confirm whether the required fleet, local coordination and booking terms are available before describing corporate or wedding transport as a standard service.\n\nFor weddings and group events, enquire about suitable vehicles, passenger capacity, reporting schedule and multiple pickup points. Confirm vehicle availability, seating capacity and event-day arrangements in advance."
+        title: "Corporate and Wedding Cab Requirements",
+        content: "For business meetings, events or family functions, share the date, number of passengers, pickup locations, schedule and vehicle requirements. Go India Cab should retain corporate and wedding transport claims only if it can confirm the required fleet, local coordination and booking terms."
       },
       {
-        title: "Vehicle Options for Your Jaipur Journey",
-        content: "Choose a vehicle according to passenger count, luggage and trip type. Confirm exact seating capacity, luggage space and route suitability before payment or confirmation.\n\n• Hatchback – May suit solo travellers or small groups with limited luggage for short city trips. Confirm the available model and passenger capacity.\n• Sedan (Dzire / Etios) – Suitable for couples, small families and business travellers with standard luggage. Confirm passenger and luggage capacity.\n• SUV (Ertiga / Innova Crysta) – A better fit for families, larger groups or travellers with more luggage. Confirm the actual seating configuration and route suitability.\n• Tempo Traveller – For larger groups; enquire about available seating configurations and luggage space. Confirm vehicle availability and route suitability."
+        title: "Choose a Vehicle for Your Group",
+        content: "Choose a vehicle according to passenger count, luggage and trip type. The page currently lists hatchbacks, sedans, SUVs and Tempo Travellers. Publish exact models, seating capacity and luggage information only after confirming the vehicles available for Jaipur bookings. Do not promise a specific model unless it is confirmed in the booking.\n\n• Hatchback – May suit solo travellers or small groups with limited luggage for short city trips.\n• Sedan (Dzire / Etios) – Suitable for couples, small families and business travellers with standard luggage.\n• SUV (Ertiga / Innova Crysta) – A better fit for families, larger groups or travellers with more luggage.\n• Tempo Traveller – For larger groups; confirm seating capacity and route suitability."
       },
       {
         title: "Jaipur Taxi Fare and What Is Included",
-        content: "The fare may depend on vehicle category, trip duration, distance, route and rental package. Before booking, request a written fare breakup covering:\n\n• Included kilometres or hours\n• Extra-kilometre and extra-hour charges\n• Tolls and parking\n• Driver allowance\n• State taxes and permits\n• Night charges\n• Waiting time charges\n• Cancellation terms\n• GST\n\nFor local hourly rentals, confirm included hours and kilometres and the extra-hour or extra-kilometre rate. For outstation trips, ask about minimum kilometre rules, one-way or round-trip calculations, driver allowance and overnight charges. Do not assume any charges are included unless the written quote explicitly states so."
+        content: "The fare may depend on vehicle category, trip duration, distance, route and rental package. Request a written fare breakup before confirming. It should clarify:\n\n• Included kilometres or hours\n• Extra-kilometre and extra-hour charges\n• Tolls and parking\n• Driver allowance\n• State taxes and permits\n• Night charges\n• Waiting time charges\n• Cancellation terms\n• GST\n\nDo not display a generic starting fare unless it is current, route-specific and supported by a clear pricing basis."
       },
       {
         title: "How to Book a Cab in Jaipur",
-        content: "1. Enter your pickup location and destination or sightseeing itinerary.\n2. Select your travel date, pickup time and passenger count.\n3. Share luggage details and preferred vehicle category.\n4. Review the fare breakup, package limits and additional charges.\n5. Confirm the booking after receiving the vehicle and pickup instructions.\n6. Save the booking confirmation and support contact details."
-      },
-      {
-        title: "Why Book with Go India Cab?",
-        content: "When choosing a taxi service in Jaipur, compare the vehicle, route coverage, booking support and fare conditions—not just the starting price. Go India Cab lists local, airport and outstation travel options for Jaipur.\n\n• Local, hourly and outstation booking enquiries for Jaipur.\n• One-way and round-trip enquiries, subject to route and vehicle availability.\n• Vehicle suggestions based on passenger count, luggage and journey requirements.\n• Fare details and trip conditions can be checked before confirming.\n• Booking support through the phone numbers and email published on the website.\n\nShare your itinerary in advance so the team can confirm the available trip type and suitable vehicle."
+        content: "1. Enter your pickup location and destination or sightseeing itinerary.\n2. Select your travel date, pickup time and passenger count.\n3. Share luggage details and preferred vehicle category.\n4. Review the fare breakup, package limits and additional charges.\n5. Confirm the booking after receiving the vehicle and pickup instructions."
       },
       {
         title: "Book Your Jaipur Cab",
@@ -1163,31 +1155,43 @@ export const popularRoutes: Route[] = [
     faqs: [
       {
         question: "How can I book a cab service in Jaipur?",
-        answer: "Submit your pickup location, destination, travel date, time and passenger count through the Go India Cab booking form or contact the booking team by phone. Confirm the vehicle and complete fare before booking."
+        answer: "You can submit your pickup location, destination, travel date, time and passenger count through the Go India Cab booking form or contact the booking team. Confirm the vehicle and complete fare before booking."
       },
       {
         question: "Does Go India Cab provide local taxi service in Jaipur?",
-        answer: "The Jaipur page lists local cab services for city travel, sightseeing, airport and railway station pickups. Confirm the exact local service and vehicle availability for your date."
+        answer: "The Jaipur page lists local cab services for sightseeing, airport and railway station pickups, family functions and weddings. Confirm the exact local service and vehicle availability for your date."
       },
       {
         question: "Can I book a taxi for Jaipur sightseeing?",
-        answer: "The page describes local sightseeing around Jaipur attractions such as Amber Fort, Hawa Mahal and City Palace. Confirm the itinerary, package duration, included kilometres, parking and waiting charges before booking."
+        answer: "The page describes local sightseeing around Jaipur attractions such as Amber Fort, Hawa Mahal and City Palace. Confirm the itinerary, package duration, included kilometres, parking and waiting charges."
       },
       {
         question: "Do you provide Jaipur airport pickup and drop?",
-        answer: "The page lists transfers to and from Jaipur International Airport. Share your flight details and destination, then confirm the pickup point, waiting allowance and parking charges before booking."
+        answer: "The page lists transfers to and from Jaipur International Airport. Share your flight details and destination, then confirm the pickup point, waiting allowance and parking charges."
       },
       {
         question: "Can I book a one-way taxi from Jaipur?",
-        answer: "The page lists one-way taxi service from Jaipur. Availability and fare conditions depend on the destination and date, so confirm whether your route qualifies for a one-way fare and what charges apply."
+        answer: "The page lists one-way taxi service. Availability and fare conditions depend on the destination and date, so confirm whether your route qualifies for a one-way fare."
       },
       {
         question: "Which outstation destinations can I travel to from Jaipur?",
-        answer: "The page names Ajmer, Pushkar, Udaipur, Jodhpur, Delhi and Agra among its outstation destinations. Confirm route availability, trip type and fare before booking."
+        answer: "The page names Ajmer, Pushkar, Udaipur and Jodhpur among its outstation destinations. Confirm route availability, trip type and fare before booking."
       },
       {
         question: "What types of cars are available in Jaipur?",
         answer: "The page lists hatchbacks, sedans, SUVs and Tempo Travellers. Confirm the exact model, seating capacity and luggage space before your booking is finalised."
+      },
+      {
+        question: "Are self-drive cars available in Jaipur?",
+        answer: "The page currently mentions chauffeur-driven and self-drive rental options. This claim should be confirmed with the operations team before customers are told that self-drive vehicles can be booked."
+      },
+      {
+        question: "Are Jaipur cabs available 24/7?",
+        answer: "The page claims 24/7 support and availability. Confirm actual vehicle dispatch for your pickup location and time; support availability does not necessarily mean instant cab availability."
+      },
+      {
+        question: "How much does a taxi in Jaipur cost?",
+        answer: "The page does not provide a clear local rate card. The fare may depend on vehicle, duration, distance and route. Request a written quote with all inclusions and exclusions."
       },
       {
         question: "Can I book a cab from Jaipur to Ajmer or Pushkar?",
@@ -1196,10 +1200,6 @@ export const popularRoutes: Route[] = [
       {
         question: "Can I book a cab from Jaipur to Delhi?",
         answer: "Jaipur to Delhi is listed as an outstation route. The approximate distance is 280 km. Confirm one-way or round-trip availability, fare basis, tolls and driver allowance for your travel date."
-      },
-      {
-        question: "How much does a taxi in Jaipur cost?",
-        answer: "The fare depends on vehicle category, duration, distance and route. Request a written quote with all inclusions and exclusions—including tolls, parking, driver allowance, state taxes and waiting charges—before confirming."
       },
       {
         question: "Are tolls, parking and driver allowance included in the Jaipur cab fare?",

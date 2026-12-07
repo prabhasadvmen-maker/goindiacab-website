@@ -38,8 +38,8 @@ export const internationalPages: InternationalPage[] = [
     "flag": "🇺🇸",
     "h1": "Private Car with Driver in Delhi, India",
     "h1Tagline": "Trusted Cab Service for USA Travellers",
-    "metaTitle": "Private Car with Driver in Delhi, India | GoIndiaCab",
-    "metaDescription": "Visiting India from the USA? Book a private car with a driver in Delhi through GoIndiaCab. Explore comfortable travel options for airport transfers, sightseeing and city journeys.",
+    "metaTitle": "Private Car with Driver in Delhi, India | Go India Cab",
+    "metaDescription": "Book a private car with driver in Delhi, India. Arrange airport pickup, city travel and private journeys to Agra, Jaipur and nearby destinations.",
     "metaDescriptionShort": "Private car with driver in Delhi for USA visitors",
     "primaryKeyword": "Private Car with Driver in Delhi India",
     "secondaryKeywords": ["Private Car Hire India", "Delhi Chauffeur Service", "Car Rental with Driver Delhi", "Delhi Airport Transfer", "India Private Driver Service"],
@@ -226,10 +226,10 @@ export const internationalPages: InternationalPage[] = [
     "country": "United Kingdom",
     "short": "UK",
     "flag": "🇬🇧",
-    "h1": "Private Car Hire with Driver in Delhi, India",
+    "h1": "Private Car with Driver in Delhi, India",
     "h1Tagline": "Trusted Cab Service for UK Travellers",
-    "metaTitle": "Private Car Hire with Driver in Delhi, India | GoIndiaCab",
-    "metaDescription": "Travelling to India from the UK? Discover private car hire with a driver in Delhi. Explore airport transfers, sightseeing and convenient travel options with GoIndiaCab.",
+    "metaTitle": "Private Car with Driver in Delhi, India | Go India Cab",
+    "metaDescription": "Book a private car with driver in Delhi, India. Plan airport transfers, sightseeing and private journeys to Agra, Jaipur and beyond.",
     "metaDescriptionShort": "Private car hire with driver in Delhi for UK visitors",
     "primaryKeyword": "Private Car Hire with Driver in Delhi",
     "secondaryKeywords": ["Chauffeur Driven Car Delhi", "Car Hire India with Driver", "Delhi Private Taxi Service", "Delhi Airport Car Service", "India Travel Car Rental"],
@@ -423,10 +423,10 @@ export const internationalPages: InternationalPage[] = [
     "country": "Canada",
     "short": "Canada",
     "flag": "🇨🇦",
-    "h1": "Delhi Private Car Rental with Driver",
+    "h1": "Private Car with Driver in Delhi, India",
     "h1Tagline": "Trusted Cab Service for Canadian Travellers",
-    "metaTitle": "Delhi Private Car Rental with Driver | GoIndiaCab",
-    "metaDescription": "Planning a trip to Delhi from Canada? Arrange a private car with driver for airport pickups, local sightseeing and comfortable travel across Delhi with GoIndiaCab.",
+    "metaTitle": "Private Car with Driver in Delhi, India | Go India Cab",
+    "metaDescription": "Plan your India trip with a private car and driver in Delhi. Request airport pickup, local travel or a private intercity journey.",
     "metaDescriptionShort": "Delhi private car rental with driver for Canadian visitors",
     "primaryKeyword": "Delhi Private Car Rental with Driver",
     "secondaryKeywords": ["Private Driver Delhi India", "Delhi Car Hire Service", "India Chauffeur Service", "Delhi Airport Pickup", "Private Taxi Delhi"],
@@ -620,10 +620,10 @@ export const internationalPages: InternationalPage[] = [
     "country": "Australia",
     "short": "Australia",
     "flag": "🇦🇺",
-    "h1": "Hire a Private Car with Driver in Delhi",
+    "h1": "Private Car with Driver in Delhi, India",
     "h1Tagline": "Trusted Cab Service for Australian Travellers",
-    "metaTitle": "Hire a Private Car with Driver in Delhi | GoIndiaCab",
-    "metaDescription": "Visiting Delhi from Australia? Explore private car hire with a driver for airport transfers, sightseeing and local travel. Plan your India journey with GoIndiaCab.",
+    "metaTitle": "Private Car with Driver in Delhi, India | Go India Cab",
+    "metaDescription": "Arrange a private car with driver in Delhi for your India visit. Explore airport transfers, sightseeing and outstation travel.",
     "metaDescriptionShort": "Hire private car with driver in Delhi for Australian visitors",
     "primaryKeyword": "Hire Private Car with Driver Delhi",
     "secondaryKeywords": ["Delhi Car Rental with Driver", "Private Chauffeur Delhi", "India Private Car Hire", "Delhi Airport Transfers", "Delhi Sightseeing Car"],
@@ -784,10 +784,10 @@ export const internationalPages: InternationalPage[] = [
     "country": "Singapore",
     "short": "Singapore",
     "flag": "🇸🇬",
-    "h1": "Private Car & Driver Service in Delhi, India",
+    "h1": "Private Car with Driver in Delhi, India",
     "h1Tagline": "Trusted Cab Service for Singapore Travellers",
-    "metaTitle": "Private Car & Driver Service in Delhi, India | GoIndiaCab",
-    "metaDescription": "Travelling from Singapore to Delhi? Book a private car with driver for airport transfers, business travel and sightseeing. Explore convenient travel options with GoIndiaCab.",
+    "metaTitle": "Private Car with Driver in Delhi, India | Go India Cab",
+    "metaDescription": "Arrange a private car and driver in Delhi, India. Request airport pickup, local sightseeing or private travel between destinations.",
     "metaDescriptionShort": "Private car and driver service in Delhi for Singapore visitors",
     "primaryKeyword": "Private Car and Driver Service Delhi",
     "secondaryKeywords": ["Delhi Private Car Service", "Chauffeur Service Delhi", "India Car Rental with Driver", "Delhi Business Travel Car", "Delhi Airport Pickup"],
@@ -951,16 +951,16 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "en-de",
+    "locale": "de-de",
     "code": "de",
     "country": "Germany",
     "short": "Germany",
     "flag": "🇩🇪",
-    "h1": "Private Car with Driver in Delhi, India",
-    "h1Tagline": "Trusted Cab Service for German Travellers",
-    "metaTitle": "Private Car with Driver in Delhi, India | GoIndiaCab",
-    "metaDescription": "Visiting Delhi from Germany? Arrange a private car with a driver for airport transfers, sightseeing and local journeys. Explore your travel options with GoIndiaCab.",
-    "metaDescriptionShort": "Private car with driver in Delhi for German visitors",
+    "h1": "Privater Wagen mit Fahrer in Delhi, Indien",
+    "h1Tagline": "Zuverlässiger Fahrdienst für Reisende aus Deutschland",
+    "metaTitle": "Privater Fahrer in Delhi, Indien | Go India Cab",
+    "metaDescription": "Buchen Sie einen privaten Wagen mit Fahrer in Delhi, Indien. Planen Sie Flughafentransfers, Stadtrundfahrten und Fahrten nach Agra oder Jaipur.",
+    "metaDescriptionShort": "Privater Wagen mit Fahrer in Delhi für Reisende aus Deutschland",
     "primaryKeyword": "Private Car with Driver Delhi India",
     "secondaryKeywords": ["Delhi Chauffeur Service", "Private Car Rental India", "Delhi Airport Transfer", "Car Hire with Driver Delhi", "India Private Transport"],
     "sections": [
@@ -1129,16 +1129,16 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "en-fr",
+    "locale": "fr-fr",
     "code": "fr",
     "country": "France",
     "short": "France",
     "flag": "🇫🇷",
-    "h1": "Delhi Private Car Hire with Driver",
-    "h1Tagline": "Trusted Cab Service for French Travellers",
-    "metaTitle": "Delhi Private Car Hire with Driver | GoIndiaCab",
-    "metaDescription": "Planning a visit to Delhi from France? Discover private car hire with a driver for airport transfers, city tours and local travel. Plan your journey with GoIndiaCab.",
-    "metaDescriptionShort": "Delhi private car hire with driver for French visitors",
+    "h1": "Voiture privée avec chauffeur à Delhi, en Inde",
+    "h1Tagline": "Service de taxi fiable pour les voyageurs français",
+    "metaTitle": "Voiture privée avec chauffeur à Delhi, Inde | Go India Cab",
+    "metaDescription": "Réservez une voiture privée avec chauffeur à Delhi, en Inde. Organisez un transfert aéroport, des visites de Delhi ou un trajet vers Agra et Jaipur.",
+    "metaDescriptionShort": "Voiture privée avec chauffeur à Delhi pour les voyageurs français",
     "primaryKeyword": "Delhi Private Car Hire with Driver",
     "secondaryKeywords": ["Private Chauffeur Delhi", "Car Rental India with Driver", "Delhi Sightseeing Car", "Delhi Airport Pickup Service", "Private Transport India"],
     "sections": [
@@ -1307,16 +1307,16 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "en-it",
+    "locale": "it-it",
     "code": "it",
     "country": "Italy",
     "short": "Italy",
     "flag": "🇮🇹",
-    "h1": "Private Driver & Car Rental in Delhi, India",
-    "h1Tagline": "Trusted Cab Service for Italian Travellers",
-    "metaTitle": "Private Driver & Car Rental in Delhi, India | GoIndiaCab",
-    "metaDescription": "Travelling from Italy to Delhi? Find private car rental with a driver for airport transfers, sightseeing and city travel. Explore convenient booking options with GoIndiaCab.",
-    "metaDescriptionShort": "Private driver and car rental in Delhi for Italian visitors",
+    "h1": "Auto privata con autista a Delhi, in India",
+    "h1Tagline": "Servizio taxi affidabile per i viaggiatori italiani",
+    "metaTitle": "Auto privata con autista a Delhi, India | Go India Cab",
+    "metaDescription": "Prenota un'auto privata con autista a Delhi, in India. Organizza un trasferimento aeroportuale, visite in città o viaggi verso Agra e Jaipur.",
+    "metaDescriptionShort": "Auto privata con autista a Delhi per i viaggiatori italiani",
     "primaryKeyword": "Private Driver and Car Rental Delhi",
     "secondaryKeywords": ["Private Car Hire Delhi", "Delhi Chauffeur Driven Car", "India Car Rental Service", "Delhi Airport Transfer", "Delhi City Tour Car"],
     "sections": [
@@ -1484,16 +1484,16 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "en-es",
+    "locale": "es-es",
     "code": "es",
     "country": "Spain",
     "short": "Spain",
     "flag": "🇪🇸",
-    "h1": "Private Car Rental with Driver in Delhi",
-    "h1Tagline": "Trusted Cab Service for Spanish Travellers",
-    "metaTitle": "Private Car Rental with Driver in Delhi | GoIndiaCab",
-    "metaDescription": "Visiting India from Spain? Arrange a private car with driver in Delhi for airport pickups, sightseeing and local travel. Explore comfortable travel options with GoIndiaCab.",
-    "metaDescriptionShort": "Private car rental with driver in Delhi for Spanish visitors",
+    "h1": "Coche privado con conductor en Delhi, India",
+    "h1Tagline": "Servicio de taxi de confianza para viajeros españoles",
+    "metaTitle": "Coche privado con conductor en Delhi, India | Go India Cab",
+    "metaDescription": "Reserva un coche privado con conductor en Delhi, India. Organiza traslados al aeropuerto, visitas por la ciudad y viajes a Agra o Jaipur.",
+    "metaDescriptionShort": "Coche privado con conductor en Delhi para viajeros españoles",
     "primaryKeyword": "Private Car Rental with Driver Delhi",
     "secondaryKeywords": ["Delhi Private Driver", "Chauffeur Service India", "Delhi Airport Car Hire", "Private Taxi Delhi", "India Car Rental with Driver"],
     "sections": [
@@ -1658,16 +1658,16 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "en-jp",
+    "locale": "ja-jp",
     "code": "jp",
     "country": "Japan",
     "short": "Japan",
     "flag": "🇯🇵",
-    "h1": "Delhi Private Chauffeur & Car Service",
-    "h1Tagline": "Trusted Cab Service for Japanese Travellers",
-    "metaTitle": "Delhi Private Chauffeur & Car Service | GoIndiaCab",
-    "metaDescription": "Planning a Delhi trip from Japan? Explore private chauffeur and car services for airport transfers, sightseeing and local journeys. Contact GoIndiaCab to plan your travel.",
-    "metaDescriptionShort": "Delhi private chauffeur and car service for Japanese visitors",
+    "h1": "インド・デリーの運転手付き専用車",
+    "h1Tagline": "日本人旅行者のための信頼できるタクシーサービス",
+    "metaTitle": "デリーの専用車・運転手付きサービス｜Go India Cab",
+    "metaDescription": "インド・デリーで運転手付き専用車を手配。空港送迎、市内観光、アグラやジャイプールへの移動をご相談ください。",
+    "metaDescriptionShort": "デリーの運転手付き専用車サービス（日本人旅行者向け）",
     "primaryKeyword": "Delhi Private Chauffeur Service",
     "secondaryKeywords": ["Private Car with Driver Delhi", "Delhi Airport Transfer", "India Chauffeur Car Rental", "Delhi Sightseeing Transport", "Private Driver India"],
     "sections": [
@@ -1836,16 +1836,16 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "en-ae",
+    "locale": "ar-ae",
     "code": "ae",
     "country": "UAE (Dubai)",
     "short": "UAE",
     "flag": "🇦🇪",
-    "h1": "Private Car with Driver in Delhi for UAE Travellers",
-    "h1Tagline": "Trusted Cab Service for UAE & Dubai Visitors",
-    "metaTitle": "Private Car with Driver in Delhi for UAE Travellers | GoIndiaCab",
-    "metaDescription": "Travelling from the UAE to Delhi? Book a private car with driver for airport transfers, family trips, sightseeing and local journeys with GoIndiaCab.",
-    "metaDescriptionShort": "Private car with driver in Delhi for UAE and Dubai visitors",
+    "h1": "سيارة خاصة مع سائق في دلهي، الهند",
+    "h1Tagline": "خدمة تاكسي موثوقة للمسافرين من الإمارات",
+    "metaTitle": "سيارة خاصة مع سائق في دلهي، الهند | Go India Cab",
+    "metaDescription": "احجز سيارة خاصة مع سائق في دلهي، الهند. رتّب خدمة الاستقبال من المطار أو التنقل داخل المدينة أو الرحلات إلى أغرا وجايبور.",
+    "metaDescriptionShort": "سيارة خاصة مع سائق في دلهي للمسافرين من الإمارات",
     "primaryKeyword": "Private Car with Driver Delhi",
     "secondaryKeywords": ["Delhi Chauffeur Service", "Private Car Hire India", "Delhi Airport Pickup", "Delhi Family Travel Car", "India Private Driver"],
     "sections": [
@@ -2006,16 +2006,16 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "en-ch",
+    "locale": "de-ch",
     "code": "ch",
     "country": "Switzerland",
     "short": "Switzerland",
     "flag": "🇨🇭",
-    "h1": "Private Car Hire with Driver in Delhi",
-    "h1Tagline": "Trusted Cab Service for Swiss Travellers",
-    "metaTitle": "Private Car Hire with Driver in Delhi | GoIndiaCab",
-    "metaDescription": "Visiting Delhi from Switzerland? Discover private car hire with a driver for airport transfers, sightseeing and convenient city travel with GoIndiaCab.",
-    "metaDescriptionShort": "Private car hire with driver in Delhi for Swiss visitors",
+    "h1": "Privatwagen mit Fahrer in Delhi, Indien",
+    "h1Tagline": "Zuverlässiger Fahrdienst für Schweizer Reisende",
+    "metaTitle": "Privatwagen mit Fahrer in Delhi, Indien | Go India Cab",
+    "metaDescription": "Buchen Sie einen Privatwagen mit Fahrer in Delhi. Organisieren Sie Flughafentransfers, Stadtrundfahrten und Fahrten nach Agra oder Jaipur.",
+    "metaDescriptionShort": "Privatwagen mit Fahrer in Delhi für Schweizer Reisende",
     "primaryKeyword": "Private Car Hire with Driver Delhi",
     "secondaryKeywords": ["Delhi Chauffeur Service", "India Private Car Rental", "Delhi Airport Transfer", "Private Driver India", "Delhi City Sightseeing Car"],
     "sections": [
@@ -2184,16 +2184,16 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "en-nl",
+    "locale": "nl-nl",
     "code": "nl",
     "country": "Netherlands",
     "short": "Netherlands",
     "flag": "🇳🇱",
-    "h1": "Delhi Private Car with Driver Service",
-    "h1Tagline": "Trusted Cab Service for Dutch Travellers",
-    "metaTitle": "Delhi Private Car with Driver Service | GoIndiaCab",
-    "metaDescription": "Planning a trip to Delhi from the Netherlands? Arrange private car travel with a driver for airport pickups, sightseeing and local journeys through GoIndiaCab.",
-    "metaDescriptionShort": "Delhi private car with driver service for Dutch visitors",
+    "h1": "Privéauto met chauffeur in Delhi, India",
+    "h1Tagline": "Betrouwbare taxiservice voor Nederlandse reizigers",
+    "metaTitle": "Privéauto met chauffeur in Delhi, India | Go India Cab",
+    "metaDescription": "Boek een privéauto met chauffeur in Delhi, India. Regel een luchthaventransfer, stadsritten of een reis naar Agra en Jaipur.",
+    "metaDescriptionShort": "Privéauto met chauffeur in Delhi voor Nederlandse reizigers",
     "primaryKeyword": "Delhi Private Car with Driver Service",
     "secondaryKeywords": ["Private Car Rental Delhi", "Chauffeur Service India", "Delhi Airport Car Service", "India Car Hire with Driver", "Delhi Sightseeing Transport"],
     "sections": [
@@ -2367,11 +2367,11 @@ export const internationalPages: InternationalPage[] = [
     "country": "New Zealand",
     "short": "New Zealand",
     "flag": "🇳🇿",
-    "h1": "Private Car Rental with Driver in Delhi, India",
+    "h1": "Private Car with Driver in Delhi, India",
     "h1Tagline": "Trusted Cab Service for New Zealand Travellers",
-    "metaTitle": "Private Car Rental with Driver in Delhi, India | GoIndiaCab",
-    "metaDescription": "Travelling from New Zealand to Delhi? Explore private car rental with a driver for airport transfers, sightseeing and local travel. Plan your trip with GoIndiaCab.",
-    "metaDescriptionShort": "Private car rental with driver in Delhi for New Zealand visitors",
+    "metaTitle": "Private Car with Driver in Delhi, India | Go India Cab",
+    "metaDescription": "Book a private car with driver in Delhi for your India trip. Arrange airport pickup, sightseeing and private journeys to nearby cities.",
+    "metaDescriptionShort": "Private car with driver in Delhi for New Zealand visitors",
     "primaryKeyword": "Private Car Rental with Driver Delhi India",
     "secondaryKeywords": ["Private Driver Delhi", "Delhi Chauffeur Service", "India Car Hire Delhi", "Delhi Airport Transfers", "Private Sightseeing Car Delhi"],
     "sections": [
@@ -2536,16 +2536,16 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "en-mu",
+    "locale": "fr-mu",
     "code": "mu",
     "country": "Mauritius",
     "short": "Mauritius",
     "flag": "🇲🇺",
-    "h1": "Private Driver & Car Hire in Delhi, India",
-    "h1Tagline": "Trusted Cab Service for Mauritius Travellers",
-    "metaTitle": "Private Driver & Car Hire in Delhi, India | GoIndiaCab",
-    "metaDescription": "Visiting Delhi from Mauritius? Book a private car with driver for airport transfers, sightseeing and local travel. Discover convenient travel options with GoIndiaCab.",
-    "metaDescriptionShort": "Private driver and car hire in Delhi for Mauritius visitors",
+    "h1": "Voiture privée avec chauffeur à Delhi, Inde",
+    "h1Tagline": "Service de taxi fiable pour les voyageurs mauriciens",
+    "metaTitle": "Voiture privée avec chauffeur à Delhi, Inde | Go India Cab",
+    "metaDescription": "Réservez une voiture privée avec chauffeur à Delhi, en Inde. Organisez votre transfert aéroport, vos visites et vos trajets interurbains.",
+    "metaDescriptionShort": "Voiture privée avec chauffeur à Delhi pour les voyageurs mauriciens",
     "primaryKeyword": "Private Driver and Car Hire Delhi",
     "secondaryKeywords": ["Delhi Private Car Rental India", "Chauffeur Service Delhi", "Delhi Airport Pickup", "Private Taxi Delhi", "Car Rental India with Driver"],
     "sections": [
@@ -2714,16 +2714,16 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "en-pl",
+    "locale": "pl-pl",
     "code": "pl",
     "country": "Poland",
     "short": "Poland",
     "flag": "🇵🇱",
-    "h1": "Delhi Private Car Rental with Chauffeur",
-    "h1Tagline": "Trusted Cab Service for Polish Travellers",
-    "metaTitle": "Delhi Private Car Rental with Chauffeur | GoIndiaCab",
-    "metaDescription": "Planning a visit to Delhi from Poland? Explore private car rental with a chauffeur for airport transfers, sightseeing and local journeys with GoIndiaCab.",
-    "metaDescriptionShort": "Delhi private car rental with chauffeur for Polish visitors",
+    "h1": "Prywatny samochód z kierowcą w Delhi w Indiach",
+    "h1Tagline": "Zaufana usługa taxi dla polskich podróżnych",
+    "metaTitle": "Prywatny samochód z kierowcą w Delhi, Indie | Go India Cab",
+    "metaDescription": "Zarezerwuj prywatny samochód z kierowcą w Delhi w Indiach. Zaplanuj transfer z lotniska, zwiedzanie i przejazdy do Agry lub Jaipur.",
+    "metaDescriptionShort": "Prywatny samochód z kierowcą w Delhi dla polskich podróżnych",
     "primaryKeyword": "Delhi Private Car Rental with Chauffeur",
     "secondaryKeywords": ["Private Car with Driver Delhi India", "Chauffeur Service Delhi", "Delhi Airport Transfer", "Car Hire Private Transport India", "Delhi Sightseeing Car"],
     "sections": [
@@ -2899,8 +2899,8 @@ export const internationalPages: InternationalPage[] = [
     "flag": "🇫🇯",
     "h1": "Private Car with Driver in Delhi, India",
     "h1Tagline": "Trusted Cab Service for Fiji Travellers",
-    "metaTitle": "Private Car with Driver in Delhi, India | GoIndiaCab",
-    "metaDescription": "Travelling from Fiji to Delhi? Discover private car services with a driver for airport transfers, sightseeing and city travel. Plan your journey with GoIndiaCab.",
+    "metaTitle": "Private Car with Driver in Delhi, India | Go India Cab",
+    "metaDescription": "Arrange a private car with driver in Delhi, India. Request airport transfers, city sightseeing and private trips to Agra or Jaipur.",
     "metaDescriptionShort": "Private car with driver in Delhi for Fiji visitors",
     "primaryKeyword": "Private Car with Driver Delhi",
     "secondaryKeywords": ["Delhi Car Rental Service India", "Private Driver Delhi", "Chauffeur Service Delhi", "Delhi Airport Pickup", "Private Car Hire India"],
@@ -3066,15 +3066,15 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "en-at",
+    "locale": "de-at",
     "code": "at",
     "country": "Austria",
     "short": "Austria",
     "flag": "🇦🇹",
-    "h1": "Private Chauffeur & Car Hire in Delhi",
-    "h1Tagline": "Trusted Cab Service for Austrian Travellers",
-    "metaTitle": "Private Chauffeur & Car Hire in Delhi | GoIndiaCab",
-    "metaDescription": "Visiting Delhi from Austria? Explore private chauffeur and car hire services for airport transfers, sightseeing and local travel. Contact GoIndiaCab to plan your trip.",
+    "h1": "Privater Mietwagen mit Fahrer in Delhi, Indien",
+    "h1Tagline": "Zuverlässiger Fahrdienst für Reisende aus Österreich",
+    "metaTitle": "Privater Mietwagen mit Fahrer in Delhi, Indien | Go India Cab",
+    "metaDescription": "Buchen Sie einen privaten Mietwagen mit Fahrer in Delhi. Planen Sie Flughafentransfers, Stadtrundfahrten und Fahrten nach Agra oder Jaipur.",
     "metaDescriptionShort": "Private chauffeur and car hire in Delhi for Austrian visitors",
     "primaryKeyword": "Private Chauffeur and Car Hire Delhi",
     "secondaryKeywords": ["Delhi Private Car Rental India", "Chauffeur Service", "Private Driver Delhi", "Delhi Airport Transfer", "Car Hire India"],
@@ -3244,15 +3244,15 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "en-be",
+    "locale": "fr-be",
     "code": "be",
     "country": "Belgium",
     "short": "Belgium",
     "flag": "🇧🇪",
-    "h1": "Private Car with Driver in Delhi, India",
-    "h1Tagline": "Trusted Cab Service for Belgian Travellers",
-    "metaTitle": "Private Car with Driver in Delhi, India | GoIndiaCab",
-    "metaDescription": "Planning a Delhi trip from Belgium? Arrange a private car with driver for airport pickups, sightseeing and convenient city travel with GoIndiaCab.",
+    "h1": "Voiture privée avec chauffeur à Delhi, Inde",
+    "h1Tagline": "Service de taxi fiable pour les voyageurs belges",
+    "metaTitle": "Voiture privée avec chauffeur à Delhi, Inde | Go India Cab",
+    "metaDescription": "Réservez une voiture privée avec chauffeur à Delhi. Organisez un transfert aéroport, des visites et des trajets vers Agra ou Jaipur.",
     "metaDescriptionShort": "Private car with driver in Delhi for Belgian visitors",
     "primaryKeyword": "Private Car with Driver Delhi India",
     "secondaryKeywords": ["Delhi Chauffeur Service", "Private Car Rental India", "Delhi Airport Pickup", "India Car Hire with Driver", "Delhi Sightseeing Car"],
@@ -3422,15 +3422,15 @@ export const internationalPages: InternationalPage[] = [
     ]
   },
   {
-    "locale": "en-se",
+    "locale": "sv-se",
     "code": "se",
     "country": "Sweden",
     "short": "Sweden",
     "flag": "🇸🇪",
-    "h1": "Delhi Private Car Hire & Driver Service",
-    "h1Tagline": "Trusted Cab Service for Swedish Travellers",
-    "metaTitle": "Delhi Private Car Hire & Driver Service | GoIndiaCab",
-    "metaDescription": "Travelling from Sweden to Delhi? Explore private car hire with a driver for airport transfers, sightseeing and local travel. Plan your India journey with GoIndiaCab.",
+    "h1": "Privatbil med chaufför i Delhi, Indien",
+    "h1Tagline": "Pålitlig taxitjänst för svenska resenärer",
+    "metaTitle": "Privatbil med chaufför i Delhi, Indien | Go India Cab",
+    "metaDescription": "Boka en privat bil med chaufför i Delhi, Indien. Ordna flygplatstransfer, sightseeing och resor till Agra eller Jaipur.",
     "metaDescriptionShort": "Delhi private car hire and driver service for Swedish visitors",
     "primaryKeyword": "Delhi Private Car Hire and Driver Service",
     "secondaryKeywords": ["Private Driver Delhi India", "Delhi Chauffeur Service India", "Private Car Rental Delhi", "Delhi Airport Transfer", "Delhi Sightseeing Transport"],
@@ -3597,6 +3597,208 @@ export const internationalPages: InternationalPage[] = [
         "question": "Do you have English-speaking drivers?",
         "answer": "We will offer professional English-speaking drivers to ensure easy communication and comfort."
       }
+    ]
+  }
+  ,
+  {
+    "locale": "fr-ch",
+    "code": "ch",
+    "country": "Switzerland",
+    "short": "Switzerland (FR)",
+    "flag": "🇨🇭",
+    "h1": "Voiture privée avec chauffeur à Delhi, Inde",
+    "h1Tagline": "Service de taxi fiable pour les voyageurs suisses",
+    "metaTitle": "Voiture privée avec chauffeur à Delhi, Inde | Go India Cab",
+    "metaDescription": "Réservez une voiture privée avec chauffeur à Delhi. Organisez un transfert depuis l'aéroport, des visites ou un trajet vers Agra et Jaipur.",
+    "metaDescriptionShort": "Voiture privée avec chauffeur à Delhi pour les voyageurs suisses francophones",
+    "primaryKeyword": "Voiture privée avec chauffeur Delhi",
+    "secondaryKeywords": ["Location voiture avec chauffeur Delhi", "Transfert aéroport Delhi", "Taxi privé Delhi", "Service chauffeur Inde", "Voyage privé Delhi"],
+    "sections": [
+      {
+        "kind": "intro",
+        "heading": "",
+        "blocks": [
+          { "t": "p", "text": "Visitez l'Inde depuis la Suisse avec un service de taxi professionnel, confortable et fiable. Que ce soit pour un transfert aéroport, une visite de la ville ou un voyage interurbain, nous assurons un trajet sans stress." }
+        ]
+      },
+      {
+        "kind": "why",
+        "heading": "Pourquoi choisir notre service de taxi en Inde pour les voyageurs suisses ?",
+        "blocks": [
+          { "t": "ul", "items": ["Chauffeurs vérifiés et expérimentés", "Véhicules propres et climatisés", "Assistance client 24h/24 et 7j/7", "Tarification transparente sans frais cachés", "Réservation en ligne facile", "Chauffeurs anglophones", "Suivi GPS en temps réel", "Paiement international sécurisé"] }
+        ]
+      },
+      {
+        "kind": "airport",
+        "heading": "Transfert aéroport en Inde pour les voyageurs suisses",
+        "blocks": [
+          { "t": "p", "text": "Nous assurons des transferts aéroportuaires professionnels dans tous les grands aéroports indiens, avec suivi de vol et service d'accueil." },
+          { "t": "ul", "items": ["Suivi des vols pour gérer les retards", "Service d'accueil à l'arrivée", "Prise en charge ponctuelle", "Véhicules spacieux pour les bagages"] }
+        ]
+      },
+      {
+        "kind": "city",
+        "heading": "Taxi en ville en Inde pour les voyageurs suisses",
+        "blocks": [
+          { "t": "p", "text": "Explorez les villes indiennes en toute sécurité et confort avec nos services de taxi urbain professionnels." },
+          { "t": "cities", "items": [{"name": "Delhi", "note": "Sites historiques et modernes"}, {"name": "Agra", "note": "Monuments du patrimoine mondial"}, {"name": "Jaipur", "note": "La ville rose"}, {"name": "Varanasi", "note": "Cœur spirituel de l'Inde"}] }
+        ]
+      },
+      {
+        "kind": "outstation",
+        "heading": "Service de taxi interurbain pour les voyageurs suisses",
+        "blocks": [
+          { "t": "p", "text": "Voyagez entre les villes indiennes en toute sécurité avec nos services de taxi longue distance." },
+          { "t": "ul", "items": ["Circuits multi-villes", "Pèlerinages spirituels et religieux", "Voyages culturels et patrimoniaux", "Excursions nature et stations de montagne"] }
+        ]
+      },
+      {
+        "kind": "book",
+        "heading": "Réservez votre taxi en Inde aujourd'hui",
+        "blocks": [
+          { "t": "p", "text": "Réservation facile, paiement sécurisé, chauffeurs anglophones certifiés et assistance 24h/24 pour un voyage serein en Inde." }
+        ]
+      }
+    ],
+    "faqs": [
+      { "question": "Comment réserver un taxi en Inde depuis la Suisse ?", "answer": "Réservez en ligne sur notre site avec une carte de débit ou de crédit internationale et recevez une confirmation immédiate." },
+      { "question": "Votre service de taxi en Inde est-il sûr pour les voyageurs suisses ?", "answer": "Oui, tous les chauffeurs sont vérifiés, les véhicules sont équipés GPS et l'assistance client est disponible 24h/24." },
+      { "question": "Proposez-vous des transferts aéroportuaires en Inde ?", "answer": "Oui, nous assurons des transferts dans tous les grands aéroports indiens avec suivi de vol." },
+      { "question": "Vos chauffeurs parlent-ils anglais ?", "answer": "Oui, nous proposons des chauffeurs anglophones professionnels pour faciliter la communication." }
+    ]
+  },
+  {
+    "locale": "it-ch",
+    "code": "ch",
+    "country": "Switzerland",
+    "short": "Switzerland (IT)",
+    "flag": "🇨🇭",
+    "h1": "Auto privata con autista a Delhi, India",
+    "h1Tagline": "Servizio taxi affidabile per i viaggiatori svizzeri",
+    "metaTitle": "Auto privata con autista a Delhi, India | Go India Cab",
+    "metaDescription": "Prenota un'auto privata con autista a Delhi. Organizza un trasferimento aeroportuale, visite in città o un viaggio verso Agra e Jaipur.",
+    "metaDescriptionShort": "Auto privata con autista a Delhi per i viaggiatori svizzeri italofoni",
+    "primaryKeyword": "Auto privata con autista Delhi",
+    "secondaryKeywords": ["Noleggio auto con autista Delhi", "Transfer aeroporto Delhi", "Taxi privato Delhi", "Servizio autista India", "Viaggio privato Delhi"],
+    "sections": [
+      {
+        "kind": "intro",
+        "heading": "",
+        "blocks": [
+          { "t": "p", "text": "Visita l'India dalla Svizzera con un servizio taxi professionale, confortevole e affidabile. Che si tratti di un trasferimento aeroportuale, di una visita in città o di un viaggio interurbano, garantiamo un viaggio senza stress." }
+        ]
+      },
+      {
+        "kind": "why",
+        "heading": "Perché scegliere il nostro servizio taxi in India per i viaggiatori svizzeri?",
+        "blocks": [
+          { "t": "ul", "items": ["Autisti verificati ed esperti", "Veicoli puliti e climatizzati", "Assistenza clienti 24/7", "Prezzi trasparenti senza costi nascosti", "Prenotazione online semplice", "Autisti di lingua inglese", "Tracciamento GPS in tempo reale", "Pagamento internazionale sicuro"] }
+        ]
+      },
+      {
+        "kind": "airport",
+        "heading": "Trasferimento aeroportuale in India per i viaggiatori svizzeri",
+        "blocks": [
+          { "t": "p", "text": "Offriamo trasferimenti aeroportuali professionali in tutti i principali aeroporti indiani, con monitoraggio del volo e servizio di accoglienza." },
+          { "t": "ul", "items": ["Monitoraggio voli per gestire i ritardi", "Servizio di accoglienza all'arrivo", "Puntualità garantita", "Veicoli spaziosi per i bagagli"] }
+        ]
+      },
+      {
+        "kind": "city",
+        "heading": "Taxi in città in India per i viaggiatori svizzeri",
+        "blocks": [
+          { "t": "p", "text": "Esplora le città indiane in sicurezza e comfort con i nostri servizi taxi urbani professionali." },
+          { "t": "cities", "items": [{"name": "Delhi", "note": "Siti storici e moderni"}, {"name": "Agra", "note": "Monumenti del patrimonio mondiale"}, {"name": "Jaipur", "note": "La città rosa"}, {"name": "Varanasi", "note": "Cuore spirituale dell'India"}] }
+        ]
+      },
+      {
+        "kind": "outstation",
+        "heading": "Servizio taxi interurbano per i viaggiatori svizzeri",
+        "blocks": [
+          { "t": "p", "text": "Viaggia tra le città indiane in sicurezza con i nostri servizi taxi a lunga distanza." },
+          { "t": "ul", "items": ["Tour multi-città", "Pellegrinaggi spirituali e religiosi", "Viaggi culturali e del patrimonio", "Escursioni naturalistiche e stazioni di montagna"] }
+        ]
+      },
+      {
+        "kind": "book",
+        "heading": "Prenota il tuo taxi in India oggi",
+        "blocks": [
+          { "t": "p", "text": "Prenotazione facile, pagamento sicuro, autisti certificati di lingua inglese e assistenza 24/7 per un viaggio sereno in India." }
+        ]
+      }
+    ],
+    "faqs": [
+      { "question": "Come prenotare un taxi in India dalla Svizzera?", "answer": "Prenota online sul nostro sito con una carta di debito o credito internazionale e ricevi una conferma immediata." },
+      { "question": "Il vostro servizio taxi in India è sicuro per i viaggiatori svizzeri?", "answer": "Sì, tutti gli autisti sono verificati, i veicoli sono dotati di GPS e l'assistenza clienti è disponibile 24/7." },
+      { "question": "Offrite trasferimenti aeroportuali in India?", "answer": "Sì, offriamo trasferimenti in tutti i principali aeroporti indiani con monitoraggio del volo." },
+      { "question": "I vostri autisti parlano inglese?", "answer": "Sì, offriamo autisti professionisti di lingua inglese per facilitare la comunicazione." }
+    ]
+  },
+  {
+    "locale": "nl-be",
+    "code": "be",
+    "country": "Belgium",
+    "short": "Belgium (NL)",
+    "flag": "🇧🇪",
+    "h1": "Privéauto met chauffeur in Delhi, India",
+    "h1Tagline": "Betrouwbare taxiservice voor Belgische reizigers",
+    "metaTitle": "Privéauto met chauffeur in Delhi, India | Go India Cab",
+    "metaDescription": "Boek een privéauto met chauffeur in Delhi. Regel een luchthaventransfer, stadsbezoek of een rit naar Agra en Jaipur.",
+    "metaDescriptionShort": "Privéauto met chauffeur in Delhi voor Nederlandstalige Belgische reizigers",
+    "primaryKeyword": "Privéauto met chauffeur Delhi",
+    "secondaryKeywords": ["Auto huren met chauffeur Delhi", "Luchthaventransfer Delhi", "Privétaxi Delhi", "Chauffeursdienst India", "Privévervoer Delhi"],
+    "sections": [
+      {
+        "kind": "intro",
+        "heading": "",
+        "blocks": [
+          { "t": "p", "text": "Bezoek India vanuit België met een professionele, comfortabele en betrouwbare taxiservice. Of het nu gaat om een luchthavenoverdracht, stadsbezoek of een reis tussen steden, wij zorgen voor een stressvrije rit." }
+        ]
+      },
+      {
+        "kind": "why",
+        "heading": "Waarom onze taxiservice in India kiezen voor Belgische reizigers?",
+        "blocks": [
+          { "t": "ul", "items": ["Geverifieerde en ervaren chauffeurs", "Schone en geklimatiseerde voertuigen", "24/7 klantenservice", "Transparante prijzen zonder verborgen kosten", "Eenvoudig online boeken", "Engelssprekende chauffeurs", "Realtime GPS-tracking", "Veilige internationale betaling"] }
+        ]
+      },
+      {
+        "kind": "airport",
+        "heading": "Luchthavenoverdracht in India voor Belgische reizigers",
+        "blocks": [
+          { "t": "p", "text": "Wij verzorgen professionele luchthavenoverdrachten op alle grote Indiase luchthavens, met vluchttracking en een welkomstservice." },
+          { "t": "ul", "items": ["Vluchttracking voor vertragingen", "Welkomstservice bij aankomst", "Stipte ophaalservice", "Ruime voertuigen voor bagage"] }
+        ]
+      },
+      {
+        "kind": "city",
+        "heading": "Stadstaxi in India voor Belgische reizigers",
+        "blocks": [
+          { "t": "p", "text": "Verken Indiase steden veilig en comfortabel met onze professionele stadstaxiservices." },
+          { "t": "cities", "items": [{"name": "Delhi", "note": "Historische en moderne bezienswaardigheden"}, {"name": "Agra", "note": "Werelderfgoedmonumenten"}, {"name": "Jaipur", "note": "De roze stad"}, {"name": "Varanasi", "note": "Spiritueel hart van India"}] }
+        ]
+      },
+      {
+        "kind": "outstation",
+        "heading": "Interstedelijke taxiservice voor Belgische reizigers",
+        "blocks": [
+          { "t": "p", "text": "Reis veilig tussen Indiase steden met onze langeafstandstaxiservices." },
+          { "t": "ul", "items": ["Meerdaagse stadsrondleidingen", "Spirituele en religieuze pelgrimstochten", "Culturele en erfgoedreizen", "Natuuruitstapjes en bergstations"] }
+        ]
+      },
+      {
+        "kind": "book",
+        "heading": "Boek vandaag uw taxi in India",
+        "blocks": [
+          { "t": "p", "text": "Eenvoudig boeken, veilige betaling, gecertificeerde Engelssprekende chauffeurs en 24/7 klantenservice voor een zorgeloze reis door India." }
+        ]
+      }
+    ],
+    "faqs": [
+      { "question": "Hoe boek ik een taxi in India vanuit België?", "answer": "Boek online op onze website met een internationale debet- of creditcard en ontvang directe bevestiging." },
+      { "question": "Is uw taxiservice in India veilig voor Belgische reizigers?", "answer": "Ja, alle chauffeurs zijn geverifieerd, voertuigen zijn uitgerust met GPS en klantenservice is 24/7 beschikbaar." },
+      { "question": "Biedt u luchthavenoverdrachten aan in India?", "answer": "Ja, wij verzorgen overdrachten op alle grote Indiase luchthavens met vluchttracking." },
+      { "question": "Spreken uw chauffeurs Engels?", "answer": "Ja, wij bieden professionele Engelssprekende chauffeurs voor duidelijke communicatie." }
     ]
   }
 ];

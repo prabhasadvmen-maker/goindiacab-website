@@ -77,12 +77,14 @@ export default function HomePage() {
         "isPartOf": { "@id": `${siteConfig.url}/#website` }
       },
       {
-        "@type": "TaxiService",
+        "@type": "LocalBusiness",
         "@id": `${siteConfig.url}/#service`,
         "name": siteConfig.fullName,
         "url": siteConfig.url,
         "telephone": siteConfig.phone.booking1,
         "email": siteConfig.email,
+        "image": `${siteConfig.url}/goindiacab-logo-wide.png`,
+        "priceRange": "₹₹",
         "areaServed": { "@type": "Country", "name": "India" },
         "address": {
           "@type": "PostalAddress",
@@ -96,7 +98,8 @@ export default function HomePage() {
           "@type": "AggregateRating",
           "ratingValue": siteConfig.googleRating,
           "reviewCount": siteConfig.googleReviewCount.replace('+', ''),
-          "bestRating": "5"
+          "bestRating": "5",
+          "worstRating": "1"
         },
         "hasOfferCatalog": {
           "@type": "OfferCatalog",

@@ -109,7 +109,118 @@ export const cabServiceLocalities: Locality[] = [
     ]
   },
   { slug: "connaught-place", area: "Connaught Place", city: "Delhi", title: "Cab Service in Connaught Place", metaTitle: "Cab Service in Connaught Place | GoIndiaCab", metaDescription: "Book cab service in Connaught Place Delhi. 24/7 taxi available.", description: "GoIndiaCab provides reliable cab service in Connaught Place for local and outstation travel.", services: ["Local Cab", "Airport Transfer", "Outstation"], nearbyAreas: ["Karol Bagh", "Paharganj", "Chandni Chowk"], faqs: [] },
-  { slug: "karol-bagh", area: "Karol Bagh", city: "Delhi", title: "Cab Service in Karol Bagh", metaTitle: "Cab Service in Karol Bagh Delhi | GoIndiaCab", metaDescription: "Book cab service in Karol Bagh Delhi. Affordable taxi available 24/7.", description: "GoIndiaCab offers affordable cab service in Karol Bagh for all your travel needs.", services: ["Local Cab", "Airport Transfer", "Outstation"], nearbyAreas: ["Patel Nagar", "Rajouri Garden", "Connaught Place"], faqs: [] },
+  {
+    slug: "karol-bagh",
+    area: "Karol Bagh",
+    city: "Delhi",
+    title: "Cab Service in Karol Bagh",
+    metaTitle: "Cab Service in Karol Bagh | Local & Outstation Taxi – Go India Cab",
+    metaDescription: "Book a cab in Karol Bagh for local travel, airport transfers and outstation trips. Compare vehicle options and local packages with Go India Cab.",
+    h1: "Cab Service in Karol Bagh",
+    description: "Need a cab in Karol Bagh, New Delhi? Go India Cab offers local taxi booking for shopping trips, office travel, airport transfers and outstation journeys. Share your pickup point, destination, travel time and passenger count to check the suitable vehicle and current fare.",
+    services: ["Local Cab", "Hourly Cab Rental", "Airport Pickup & Drop", "Railway Station Pickup & Drop", "Hotel Transfer", "Outstation Taxi", "One-Way Cab", "Full Day Taxi"],
+    nearbyAreas: ["Ajmal Khan Road", "Ghaffar Market", "Connaught Place", "India Gate", "Red Fort", "Patel Nagar", "Paharganj", "Rajouri Garden", "New Delhi Railway Station", "IGI Airport"],
+    fareTable: [
+      { vehicle: "Wagon-R / Santro", capacity: "3+1 Pax", pkg80km: "₹1,600", pkg100km: "₹2,000", extraKm: "₹10/km" },
+      { vehicle: "Dzire / Etios", capacity: "4+1 Pax", pkg80km: "₹2,000", pkg100km: "₹2,400", extraKm: "₹12/km" },
+      { vehicle: "Maruti Ertiga", capacity: "6+1 Pax", pkg80km: "₹2,500", pkg100km: "₹3,000", extraKm: "₹15/km" },
+      { vehicle: "Toyota Innova", capacity: "6+1 Pax", pkg80km: "₹3,000", pkg100km: "₹3,500", extraKm: "₹18/km" },
+      { vehicle: "Innova Crysta", capacity: "6+1 Pax", pkg80km: "₹3,500", pkg100km: "₹4,000", extraKm: "₹20/km" },
+      { vehicle: "Innova Hycross", capacity: "6+1 Pax", pkg80km: "₹3,800", pkg100km: "₹4,300", extraKm: "₹22/km" },
+      { vehicle: "Tempo Traveller", capacity: "12 Seater", pkg80km: "₹5,500", pkg100km: "₹6,000", extraKm: "₹25/km" },
+      { vehicle: "Tempo Traveller", capacity: "16 Seater", pkg80km: "₹6,000", pkg100km: "₹6,800", extraKm: "₹28/km" },
+      { vehicle: "Urbania", capacity: "12 Seater", pkg80km: "₹6,500", pkg100km: "₹7,200", extraKm: "₹30/km" },
+      { vehicle: "Urbania", capacity: "16 Seater", pkg80km: "₹7,200", pkg100km: "₹7,800", extraKm: "₹32/km" },
+      { vehicle: "Tempo Traveller", capacity: "20 Seater", pkg80km: "₹7,800", pkg100km: "₹8,500", extraKm: "₹40/km" },
+      { vehicle: "Urbania", capacity: "20 Seater", pkg80km: "₹8,500", pkg100km: "₹9,200", extraKm: "₹40/km" },
+    ],
+    contentSections: [
+      {
+        title: "Book a Local Taxi in Karol Bagh",
+        content: "Arrange a local cab for travel around Karol Bagh and other parts of Delhi. A pre-booked taxi can be useful for shopping along Ajmal Khan Road, visiting Ghaffar Market, attending meetings or travelling to nearby areas. For market pickups, agree on a convenient and accessible meeting point with the driver, as some streets may be congested or subject to traffic restrictions."
+      },
+      {
+        title: "Local Taxi Packages and Fare in Karol Bagh",
+        content: "The page lists two local rental options: 80 KM / 8 Hours and 100 KM / 10 Hours. Confirm the package price, included distance and duration, extra kilometre and extra hour charges, tolls, parking, driver allowance and applicable taxes before booking.\n\nRates shown are from the live page and have not been independently confirmed. Confirm whether GST, tolls, parking, fuel and driver allowance are included, and ask about extra-hour rates and minimum billing rules.",
+        subsections: [
+          {
+            title: "80 KM / 8 Hours Package",
+            content: "The 80 KM / 8 Hours package is suitable for a full day of local travel within Karol Bagh and nearby Delhi areas. Starting at ₹1,600 for a Wagon-R/Santro. If you exceed 80 km or 8 hours, extra kilometre and extra hour charges apply. Confirm the exact rates and billing rules before booking."
+          },
+          {
+            title: "100 KM / 10 Hours Package",
+            content: "The 100 KM / 10 Hours package provides more distance and time for longer city itineraries. Starting at ₹2,000 for a Wagon-R/Santro. Confirm the extra kilometre rate, extra hour rate and any other applicable charges before confirming your booking."
+          }
+        ]
+      },
+      {
+        title: "Cab Service for Karol Bagh Market and Nearby Attractions",
+        content: "Karol Bagh is a popular shopping and dining area in Delhi. Travellers may need a cab for Ajmal Khan Road, Ghaffar Market and nearby shopping streets, or for onward visits to Connaught Place, India Gate and the Red Fort. Share the exact destination and preferred drop point when booking. During busy periods, a nearby accessible pickup or drop point may be more practical than stopping directly on a crowded market road."
+      },
+      {
+        title: "Airport, Hotel and Railway Station Transfers",
+        content: "Book a cab for a hotel pickup, airport transfer or railway-station journey from Karol Bagh. Share the exact address, terminal or station, travel time, passenger count and luggage details. For airport pickups, provide flight details and confirm waiting time, parking charges and the meeting point before the journey."
+      },
+      {
+        title: "Outstation Taxi from Karol Bagh",
+        content: "Planning a trip outside Delhi? The page mentions outstation travel to destinations such as Agra, Jaipur and Chandigarh. Share your destination, travel dates, one-way or round-trip requirement and any planned stops to receive a route-specific quote. Outstation fare rules may differ from local hourly packages, so confirm minimum daily running, driver allowance, tolls, state taxes and parking separately."
+      },
+      {
+        title: "Vehicle Options for Families and Groups",
+        content: "The page lists hatchbacks, sedans, SUVs, Innova models, Tempo Travellers and Urbania vehicles. Choose according to passenger count and luggage. Confirm the exact vehicle model, seating configuration, luggage capacity and availability before booking.\n\n• Hatchback (Wagon-R / Santro) – up to 3+1 passengers; suitable for short local trips with limited luggage.\n• Sedan (Dzire / Etios) – up to 4+1 passengers; comfortable for city travel and short outstation trips.\n• SUV (Ertiga / Innova / Innova Crysta / Innova Hycross) – up to 6+1 passengers; better for families and longer journeys.\n• Tempo Traveller (12 / 16 / 20 Seater) – for groups; confirm seating configuration and route suitability.\n• Urbania (12 / 16 / 20 Seater) – for larger groups requiring more comfort; confirm availability and route suitability."
+      },
+      {
+        title: "Why Book Go India Cab in Karol Bagh?",
+        content: "• Local hourly package options for 80 KM / 8 Hours and 100 KM / 10 Hours.\n• Multiple vehicle categories for individuals, families and groups.\n• Booking assistance available through published phone numbers.\n• Local, airport-transfer and outstation trip quotes can be requested.\n• Ask for a fare breakup and confirm the vehicle details before travel."
+      },
+      {
+        title: "How to Book a Cab in Karol Bagh",
+        content: "1. Enter your pickup location in Karol Bagh and your destination.\n2. Select local hourly rental, airport/station transfer or outstation travel.\n3. Choose your travel date, pickup time and passenger count.\n4. Select a vehicle category and request the complete fare breakup.\n5. Confirm package limits, extra charges, vehicle details and booking information.\n\nFor booking assistance, call +91-9792-000-555 or +91-8433-381-888. Support contact: +91-9557-479-080."
+      }
+    ],
+    faqs: [
+      {
+        question: "How can I book a cab in Karol Bagh?",
+        answer: "Share your pickup and drop locations, date, time and vehicle preference through the website or call +91-9792-000-555 or +91-8433-381-888."
+      },
+      {
+        question: "What types of vehicles are available in Karol Bagh?",
+        answer: "The page lists hatchbacks, sedans, SUVs, Tempo Travellers and Urbania vehicles. Confirm the exact vehicle model, seating configuration and availability at booking."
+      },
+      {
+        question: "What are the local cab packages in Karol Bagh?",
+        answer: "The page lists 80 KM / 8 Hours and 100 KM / 10 Hours packages for several vehicle categories. Confirm current rates, extra-hour charges and package terms before booking."
+      },
+      {
+        question: "Are extra hours included in the local package?",
+        answer: "The fare table shows extra-kilometre rates. Extra-hour charges apply if you exceed the package duration. Ask the booking team for the exact extra-hour rate for your selected vehicle."
+      },
+      {
+        question: "Can I book an airport cab from Karol Bagh?",
+        answer: "You can request travel between Karol Bagh and Delhi Airport (IGI). Confirm the terminal, pickup time, waiting policy and fare before booking."
+      },
+      {
+        question: "Can I book an outstation taxi from Karol Bagh?",
+        answer: "The page mentions outstation destinations including Agra, Jaipur and Chandigarh. Confirm one-way or round-trip availability, route-specific fare and applicable charges."
+      },
+      {
+        question: "Is a wheelchair-accessible taxi available in Karol Bagh?",
+        answer: "Contact the booking team directly to verify whether a suitable accessible vehicle is available for your required date and pickup location before relying on this service."
+      },
+      {
+        question: "Which payment methods are accepted?",
+        answer: "The page mentions cash, card and UPI. Confirm currently supported payment modes with the booking team before travel."
+      },
+      {
+        question: "Is cab service available 24/7 in Karol Bagh?",
+        answer: "The page advertises 24/7 service. Confirm whether this covers both booking support and actual vehicle dispatch for your required pickup time."
+      },
+      {
+        question: "How can I contact Go India Cab?",
+        answer: "Bookings: +91-9792-000-555 or +91-8433-381-888. Support: +91-9557-479-080. Email: info@goindiacab.com."
+      }
+    ]
+  },
   { slug: "rohini", area: "Rohini", city: "Delhi", title: "Cab Service in Rohini", metaTitle: "Cab Service in Rohini Delhi | GoIndiaCab", metaDescription: "Book cab service in Rohini Delhi. Reliable taxi service available.", description: "GoIndiaCab provides reliable cab service in Rohini for local and outstation travel.", services: ["Local Cab", "Airport Transfer", "Outstation"], nearbyAreas: ["Pitampura", "Shalimar Bagh", "Model Town"], faqs: [] },
   { slug: "dwarka-sector-12", area: "Dwarka Sector 12", city: "Delhi", title: "Cab Service in Dwarka Sector 12", metaTitle: "Cab Service in Dwarka Sector 12 | GoIndiaCab", metaDescription: "Book cab service in Dwarka Sector 12 Delhi.", description: "GoIndiaCab offers cab service in Dwarka Sector 12 for airport and local travel.", services: ["Local Cab", "Airport Transfer"], nearbyAreas: ["Dwarka Sector 21", "Aerocity", "Uttam Nagar"], faqs: [] },
   { slug: "dwarka-sector-21", area: "Dwarka Sector 21", city: "Delhi", title: "Cab Service in Dwarka Sector 21", metaTitle: "Cab Service in Dwarka Sector 21 | GoIndiaCab", metaDescription: "Book cab service in Dwarka Sector 21 Delhi.", description: "GoIndiaCab offers cab service in Dwarka Sector 21 for airport and local travel.", services: ["Local Cab", "Airport Transfer"], nearbyAreas: ["Dwarka Sector 12", "Aerocity", "Uttam Nagar"], faqs: [] },
@@ -336,7 +447,114 @@ export const taxiServiceLocalities: Locality[] = [
   { slug: "maharani-bagh", area: "Maharani Bagh", city: "Delhi", title: "Taxi Service in Maharani Bagh", metaTitle: "Taxi Service in Maharani Bagh Delhi | GoIndiaCab", metaDescription: "Book taxi service in Maharani Bagh Delhi.", description: "GoIndiaCab provides taxi service in Maharani Bagh for local and outstation travel.", services: ["Local Taxi", "Airport Transfer"], nearbyAreas: ["Friends Colony", "Nizamuddin", "Okhla"], faqs: [] },
   { slug: "mehrauli", area: "Mehrauli", city: "Delhi", title: "Taxi Service in Mehrauli", metaTitle: "Taxi Service in Mehrauli Delhi | GoIndiaCab", metaDescription: "Book taxi service in Mehrauli Delhi.", description: "GoIndiaCab offers taxi service in Mehrauli for all travel needs.", services: ["Local Taxi", "Airport Transfer"], nearbyAreas: ["Chhatarpur", "Saket", "Vasant Kunj"], faqs: [] },
   { slug: "nizamuddin", area: "Nizamuddin", city: "Delhi", title: "Taxi Service in Nizamuddin", metaTitle: "Taxi Service in Nizamuddin Delhi | GoIndiaCab", metaDescription: "Book taxi service in Nizamuddin Delhi.", description: "GoIndiaCab provides taxi service in Nizamuddin for local and outstation travel.", services: ["Local Taxi", "Airport Transfer"], nearbyAreas: ["Lajpat Nagar", "Defence Colony", "Friends Colony"], faqs: [] },
-  { slug: "paharganj", area: "Paharganj", city: "Delhi", title: "Taxi Service in Paharganj", metaTitle: "Taxi Service in Paharganj Delhi | GoIndiaCab", metaDescription: "Book taxi service in Paharganj Delhi.", description: "GoIndiaCab offers taxi service in Paharganj for all travel needs.", services: ["Local Taxi", "Airport Transfer", "Outstation"], nearbyAreas: ["Connaught Place", "Karol Bagh", "Chandni Chowk"], faqs: [] },
+  {
+    slug: "paharganj",
+    area: "Paharganj",
+    city: "Delhi",
+    title: "Taxi Service in Paharganj, Delhi",
+    metaTitle: "Taxi Service in Paharganj, Delhi | Local & Outstation Cabs – Go India Cab",
+    metaDescription: "Book a taxi in Paharganj, Delhi for local travel, hourly packages, airport transfers and outstation trips. Compare vehicle options and confirm fares with Go India Cab.",
+    h1: "Taxi Service in Paharganj, Delhi",
+    description: "Need a cab in Paharganj, Delhi? Go India Cab offers taxi booking options for local travel, hourly rentals, airport transfers, hotel pickups and outstation journeys. Choose a vehicle based on passenger count, luggage and travel plan. Share your pickup point, destination and schedule with the booking team to check availability and receive the applicable fare before confirming.",
+    services: ["Local Taxi", "Hourly Cab Rental", "Airport Transfer", "Railway Station Pickup & Drop", "Hotel Transfer", "Outstation Taxi", "One-Way Cab"],
+    nearbyAreas: ["New Delhi Railway Station", "Connaught Place", "Karol Bagh", "Chandni Chowk", "Daryaganj", "IGI Airport"],
+    fareTable: [
+      { vehicle: "Wagon-R / Santro", capacity: "3+1 Pax", pkg80km: "₹1,600", pkg100km: "₹2,000", extraKm: "₹10/km" },
+      { vehicle: "Dzire / Etios", capacity: "4+1 Pax", pkg80km: "₹2,000", pkg100km: "₹2,400", extraKm: "₹12/km" },
+      { vehicle: "Maruti Ertiga", capacity: "6+1 Pax", pkg80km: "₹2,500", pkg100km: "₹3,000", extraKm: "₹15/km" },
+      { vehicle: "Toyota Innova", capacity: "6+1 Pax", pkg80km: "₹3,000", pkg100km: "₹3,500", extraKm: "₹18/km" },
+      { vehicle: "Innova Crysta", capacity: "6+1 Pax", pkg80km: "₹3,500", pkg100km: "₹4,000", extraKm: "₹20/km" },
+      { vehicle: "Innova Hycross", capacity: "6+1 Pax", pkg80km: "₹3,800", pkg100km: "₹4,300", extraKm: "₹22/km" },
+      { vehicle: "Tempo Traveller", capacity: "12 Seater", pkg80km: "₹5,500", pkg100km: "₹6,000", extraKm: "₹25/km" },
+      { vehicle: "Tempo Traveller", capacity: "16 Seater", pkg80km: "₹6,000", pkg100km: "₹6,800", extraKm: "₹28/km" },
+      { vehicle: "Urbania", capacity: "12 Seater", pkg80km: "₹6,500", pkg100km: "₹7,200", extraKm: "₹30/km" },
+      { vehicle: "Urbania", capacity: "16 Seater", pkg80km: "₹7,200", pkg100km: "₹7,800", extraKm: "₹32/km" },
+      { vehicle: "Tempo Traveller", capacity: "20 Seater", pkg80km: "₹7,800", pkg100km: "₹8,500", extraKm: "₹40/km" },
+      { vehicle: "Urbania", capacity: "20 Seater", pkg80km: "₹8,500", pkg100km: "₹9,200", extraKm: "₹40/km" },
+    ],
+    contentSections: [
+      {
+        title: "Book a Local Taxi in Paharganj",
+        content: "Arrange a local cab for shopping, office visits, meetings, appointments, sightseeing and other city journeys. If you need the vehicle for several hours, ask about the available 80 KM / 8 Hours and 100 KM / 10 Hours packages. Confirm the package limit, extra kilometre and extra hour charges before booking."
+      },
+      {
+        title: "Local Taxi Packages and Fare in Paharganj",
+        content: "The page lists two local rental packages: 80 KM / 8 Hours and 100 KM / 10 Hours. Vehicle-wise prices are shown in the fare table above. Confirm the package price, included distance and duration, extra kilometre and hour rates, taxes, parking and any other applicable charges with Go India Cab before travel.\n\nRates shown are transcribed from the live page and are not independently verified. Confirm whether GST, parking, tolls, driver allowance and other charges are included, and ask about unused kilometre or time policy.",
+        subsections: [
+          {
+            title: "80 KM / 8 Hours Package",
+            content: "The 80 KM / 8 Hours package is suitable for a full day of local travel within Paharganj and nearby Delhi areas. The package starts at ₹1,600 for a Wagon-R/Santro. If you exceed 80 km or 8 hours, extra kilometre and extra hour charges apply. Confirm the exact rates and billing rules before booking."
+          },
+          {
+            title: "100 KM / 10 Hours Package",
+            content: "The 100 KM / 10 Hours package provides more distance and time for longer city itineraries. It starts at ₹2,000 for a Wagon-R/Santro. Confirm the extra kilometre rate, extra hour rate and any other applicable charges before confirming your booking."
+          }
+        ]
+      },
+      {
+        title: "Airport, Railway Station and Hotel Transfers",
+        content: "If you are staying in Paharganj or arranging a pickup for a guest, request a cab for a hotel transfer, airport journey or railway-station transfer. Share exact pickup and drop addresses, pickup time and passenger and luggage details.\n\nFor airport pickups, provide flight details and confirm waiting time, parking and terminal pickup instructions in advance. New Delhi Railway Station is the closest major railway station to Paharganj — confirm the pickup gate or meeting point when booking a station transfer."
+      },
+      {
+        title: "Outstation Taxi from Paharganj",
+        content: "Go India Cab lists outstation taxi options from Paharganj for destinations such as Agra, Jaipur, Haridwar, Rishikesh, Shimla and Manali. Share your destination, travel dates, one-way or round-trip requirement and planned stops to receive a route-specific quote.\n\nOutstation fares follow different minimum-kilometre and driver-allowance rules from local hourly packages. Confirm the full fare breakup — tolls, parking, driver allowance, state taxes, night charges and GST — before booking."
+      },
+      {
+        title: "Vehicle Options for Local and Outstation Travel",
+        content: "Vehicle options include hatchbacks, sedans, SUVs, Innova models, Tempo Travellers and Urbania vehicles. Select according to passenger count and luggage. Confirm the exact assigned model, seating capacity and luggage space at booking; allocation is subject to availability.\n\n• Hatchback (Wagon-R / Santro) – up to 3+1 passengers; suitable for short local trips with limited luggage.\n• Sedan (Dzire / Etios) – up to 4+1 passengers; comfortable for city travel and short outstation trips.\n• SUV (Ertiga / Innova / Innova Crysta / Innova Hycross) – up to 6+1 passengers; better for families and longer journeys.\n• Tempo Traveller (12 / 16 / 20 Seater) – for groups; confirm seating configuration and route suitability.\n• Urbania (12 / 16 / 20 Seater) – for larger groups requiring more comfort; confirm availability and route suitability."
+      },
+      {
+        title: "Why Book Go India Cab in Paharganj?",
+        content: "• Local hourly package options for 80 KM / 8 Hours and 100 KM / 10 Hours.\n• Multiple vehicle categories for individual travellers, families and groups.\n• Booking assistance available through published phone numbers.\n• Local, transfer and outstation trip quotes available through the booking team.\n\nClaims such as 24×7 support, verified drivers, no surge pricing and GPS tracking should be confirmed with the booking team before relying on them."
+      },
+      {
+        title: "How to Book a Taxi in Paharganj",
+        content: "1. Enter your pickup location in Paharganj and your destination.\n2. Select local hourly rental, transfer or outstation travel.\n3. Choose travel date, pickup time and passenger count.\n4. Select a vehicle category and request the full fare breakup.\n5. Confirm package limits, extra charges, vehicle details and booking information.\n\nFor booking assistance, call +91-9792-000-555 or +91-8433-381-888. For support, contact +91-9557-479-080 or email info@goindiacab.com."
+      }
+    ],
+    faqs: [
+      {
+        question: "Do you provide taxi service in Paharganj, Delhi?",
+        answer: "The Paharganj page lists local taxi, hourly rental, airport and hotel transfers, and outstation cab options. Confirm vehicle availability for your pickup time and date."
+      },
+      {
+        question: "What are the local taxi packages in Paharganj?",
+        answer: "The page lists 80 KM / 8 Hours and 100 KM / 10 Hours packages. Prices vary by vehicle category, starting at ₹1,600 and ₹2,000 respectively for a Wagon-R/Santro."
+      },
+      {
+        question: "What is the starting local taxi fare in Paharganj?",
+        answer: "The lowest displayed package is ₹1,600 for a Wagon-R/Santro under the 80 KM / 8 Hours option. Confirm the current fare, inclusions and any applicable taxes before booking."
+      },
+      {
+        question: "What is the extra kilometre charge for Paharganj taxis?",
+        answer: "Extra kilometre rates range from ₹10/km for Wagon-R/Santro up to ₹40/km for 20-seater Tempo Traveller or Urbania. Confirm the exact vehicle rate and any extra-hour charges before booking."
+      },
+      {
+        question: "Can I book a cab from Paharganj to the airport?",
+        answer: "The page lists airport pickup and drop as a use case. Share flight details and exact pickup and drop points to confirm availability, fare and waiting and parking rules."
+      },
+      {
+        question: "Can I book a taxi for railway station pickup or drop in Paharganj?",
+        answer: "Railway-station transfers are listed as a common use case. New Delhi Railway Station is the closest major station. Provide the station, train timing and pickup instructions when requesting the cab."
+      },
+      {
+        question: "Do you offer outstation taxis from Paharganj?",
+        answer: "The page lists Agra, Jaipur, Haridwar, Rishikesh, Shimla and Manali as outstation destinations. Confirm route availability, trip type and the applicable outstation fare before booking."
+      },
+      {
+        question: "Which vehicles can I hire in Paharganj?",
+        answer: "The page lists hatchbacks (Wagon-R/Santro), sedans (Dzire/Etios), SUVs (Ertiga, Innova, Innova Crysta, Innova Hycross), Tempo Travellers (12, 16 and 20 seater) and Urbania (12, 16 and 20 seater). Confirm the exact model and seating configuration at booking."
+      },
+      {
+        question: "Are taxis available 24 hours in Paharganj?",
+        answer: "The page advertises 24×7 booking support and taxi service. Confirm vehicle and pickup availability for your specific requested time with the booking team."
+      },
+      {
+        question: "How can I book a taxi in Paharganj?",
+        answer: "Call +91-9792-000-555 or +91-8433-381-888, or use the website booking form. Confirm the final fare and trip conditions before booking."
+      }
+    ]
+  },
   { slug: "sadar-bazaar", area: "Sadar Bazaar", city: "Delhi", title: "Taxi Service in Sadar Bazaar", metaTitle: "Taxi Service in Sadar Bazaar Delhi | GoIndiaCab", metaDescription: "Book taxi service in Sadar Bazaar Delhi.", description: "GoIndiaCab provides taxi service in Sadar Bazaar for local and outstation travel.", services: ["Local Taxi", "Airport Transfer"], nearbyAreas: ["Chandni Chowk", "Paharganj", "Karol Bagh"], faqs: [] },
   { slug: "shalimar-bagh", area: "Shalimar Bagh", city: "Delhi", title: "Taxi Service in Shalimar Bagh", metaTitle: "Taxi Service in Shalimar Bagh Delhi | GoIndiaCab", metaDescription: "Book taxi service in Shalimar Bagh Delhi.", description: "GoIndiaCab offers taxi service in Shalimar Bagh for all travel needs.", services: ["Local Taxi", "Airport Transfer"], nearbyAreas: ["Rohini", "Pitampura", "Ashok Vihar"], faqs: [] },
   { slug: "rajiv-chowk", area: "Rajiv Chowk", city: "Delhi", title: "Taxi Service in Rajiv Chowk", metaTitle: "Taxi Service in Rajiv Chowk Delhi | GoIndiaCab", metaDescription: "Book taxi service in Rajiv Chowk Delhi.", description: "GoIndiaCab offers taxi service in Rajiv Chowk for all travel needs.", services: ["Local Taxi", "Airport Transfer"], nearbyAreas: ["Connaught Place", "Paharganj"], faqs: [] },

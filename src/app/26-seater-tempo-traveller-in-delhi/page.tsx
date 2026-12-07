@@ -10,9 +10,9 @@ import Link from "next/link";
 import { Check, Phone, MessageCircle, AlertCircle } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "26 Seater Tempo Traveller in Delhi on Rent | Go India Cab",
+  title: "26 Seater Tempo Traveller in Delhi – Large Group Travel Made Easy",
   description:
-    "Hire a 26 seater Tempo Traveller in Delhi for weddings, corporate events, school trips and outstation tours. Share your date, route and group details for a quote.",
+    "Book a 26 Seater Tempo Traveller on Rent in Delhi for weddings, corporate events, school trips and outstation tours. Comfortable pushback seats, AC, GPS tracking and experienced drivers.",
   alternates: {
     canonical: `${siteConfig.url}/26-seater-tempo-traveller-in-delhi/`,
   },
@@ -21,80 +21,69 @@ export const metadata: Metadata = {
 
 const faqs = [
   {
-    question: "How many passengers can travel in a 26 seater Tempo Traveller?",
-    answer:
-      "The vehicle is configured for 26 passengers plus a driver. Confirm the actual seating layout and luggage arrangement for the specific vehicle assigned to your booking.",
+    question: "How many people fit in the 26-seater tempo traveller?",
+    answer: "The tempo traveller accommodates 26 persons and the driver comfortably.",
   },
   {
-    question: "What is the price of a 26 seater Tempo Traveller in Delhi?",
-    answer:
-      "Fares depend on the trip type, route, date and vehicle variant. Contact Go India Cab for the current approved rate. Request a written quote that lists the local package, outstation rate per km, minimum daily running, extra-km/hour charges, driver allowance, toll, parking, state permits and GST.",
+    question: "Is the luxury variant available in the 26-seater tempo traveller in Delhi?",
+    answer: "Yes, the 26-seater tempo traveller in Delhi has a lavish touch with premium interiors.",
   },
   {
-    question: "Is the 26 seater Tempo Traveller air-conditioned?",
-    answer:
-      "The vehicle is described as fully air-conditioned with personal AC vents. Confirm the AC setup in the vehicle assigned to your booking.",
+    question: "Can it survive long outstation trips?",
+    answer: "Absolutely. It was first built with long-distance and multi-day itineraries in mind.",
   },
   {
-    question: "Does it have pushback seats?",
-    answer:
-      "The vehicle is listed with 2×2 pushback seats. Confirm the exact seating layout and seat configuration before booking.",
+    question: "Are tolls and state taxes included in fares?",
+    answer: "These are not included in the fare and would be charged based on actual usage.",
   },
   {
-    question: "Is luggage space available for 26 passengers?",
-    answer:
-      "Luggage space is available, but the exact capacity varies by vehicle variant. Share the number and size of bags with the booking team to confirm whether the vehicle can accommodate your group's luggage.",
-  },
-  {
-    question: "Can I hire a 26 seater Tempo Traveller for wedding guest transportation?",
-    answer:
-      "Yes. Wedding guest transfers are a common use case. Share the venue addresses, reporting times, number of trips and guest schedule when requesting a quote.",
-  },
-  {
-    question: "Can I book a 26 seater Tempo Traveller for outstation travel from Delhi?",
-    answer:
-      "Yes. Popular routes include Delhi to Jaipur, Agra, Rishikesh, Manali, Shimla and Nainital. Confirm date-specific availability, minimum daily running and any hill-route terms with the booking team.",
-  },
-  {
-    question: "What is the minimum daily running for outstation trips?",
-    answer:
-      "A minimum daily running of 250 km applies to outstation bookings. Confirm whether this policy applies to your specific route and booking date.",
-  },
-  {
-    question: "Are tolls, parking and state permits included in the fare?",
-    answer:
-      "Toll, parking and state permit charges are billed as per actuals and are not included in the base fare. Request an itemised written quote before confirming your booking.",
-  },
-  {
-    question: "How early should I book a 26 seater Tempo Traveller?",
-    answer:
-      "Book at least 5–7 days in advance during peak seasons, wedding dates and long weekends. For fixed event schedules or large group itineraries, enquire as early as possible.",
+    question: "How far in advance should I book?",
+    answer: "At least 5-7 days in advance for peak seasons, weddings, long weekends.",
   },
 ];
 
-const serviceSchema = {
+const localBusinessSchema = {
   "@context": "https://schema.org",
-  "@type": "Service",
-  name: "26 Seater Tempo Traveller on Rent in Delhi",
-  provider: {
-    "@type": "LocalBusiness",
-    name: "Go India Cab",
-    url: siteConfig.url,
-    telephone: siteConfig.phone.booking1,
-    email: siteConfig.email,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "WZ-69, First Floor Todapur Periphery Rd, Todapur",
-      addressLocality: "New Delhi",
-      addressRegion: "Delhi",
-      postalCode: "110012",
-      addressCountry: "IN",
+  "@type": "LocalBusiness",
+  name: "Go India Cab",
+  image: "https://www.goindiacab.com/wp-content/uploads/2025/07/Go-India-Logo.webp",
+  "@id": `${siteConfig.url}/`,
+  url: `${siteConfig.url}/26-seater-tempo-traveller-in-delhi`,
+  telephone: "+919792000555",
+  priceRange: "₹₹",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "First Floor, WZ-69, Todapur Periphery Rd, Todapur",
+    addressLocality: "New Delhi",
+    addressRegion: "DL",
+    postalCode: "110012",
+    addressCountry: "IN",
+  },
+  geo: {
+    "@type": "GeoCoordinates",
+    latitude: "28.6139",
+    longitude: "77.2090",
+  },
+  openingHoursSpecification: {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    opens: "00:00",
+    closes: "23:59",
+  },
+  sameAs: [
+    "https://www.facebook.com/goindiacab/",
+    "https://www.instagram.com/goindiacab",
+    "https://x.com/goindiacab",
+    "https://in.linkedin.com/company/goindiacab",
+  ],
+  makesOffer: {
+    "@type": "Offer",
+    itemOffered: {
+      "@type": "Service",
+      name: "26 Seater Tempo Traveller in Delhi",
+      description: "Luxury 26 seater tempo traveller on rent in Delhi for local travel, outstation trips, corporate tours, weddings and group travel.",
     },
   },
-  areaServed: { "@type": "City", name: "Delhi" },
-  description:
-    "Hire a 26 seater Tempo Traveller in Delhi for weddings, corporate events, school trips, religious tours and outstation journeys.",
-  url: `${siteConfig.url}/26-seater-tempo-traveller-in-delhi/`,
 };
 
 const breadcrumbSchema = {
@@ -120,54 +109,54 @@ const breadcrumbSchema = {
 const features = [
   "26 Passengers + 1 Driver",
   "2×2 Pushback Seats",
-  "Full Air Conditioning",
+  "Wide Centre Corridor",
+  "Strong Air Conditioning",
   "Personal AC Vents",
-  "Individual Reading Lights",
-  "Charging Points",
-  "Six-Speaker Sound System",
-  "LED TV (variant-dependent)",
-  "Sliding Curtains",
-  "Large Windows & High Roof",
-  "Luggage Space",
+  "Reading Lights & Charging Points",
+  "Large Windows for Scenic Views",
+  "High Roof Design",
+  "Powerful Engine for Highways & Hills",
+  "Smooth Suspension for Long Routes",
+  "GPS Tracking",
   "Professional Driver",
 ];
 
 const useCases = [
   {
-    title: "Wedding Guest Transfers and Events",
-    body: "A 26-seater vehicle can move guests between hotels, wedding venues and transport hubs according to your event schedule. Share the venue addresses, reporting times, number of trips and guest count when requesting a quote.",
+    title: "Wedding Guest Transportation",
+    body: "Get your guests efficiently to and from homes, hotels or venues. A 26-seater keeps everyone together and eliminates the coordination hassle of multiple cars.",
   },
   {
-    title: "Corporate Events and Conferences",
-    body: "Corporate teams use this vehicle for conferences, exhibitions, off-site meetings and employee outings across Delhi NCR. Provide the full itinerary and expected waiting time for an accurate quote.",
+    title: "Corporate & MICE Travel",
+    body: "Perfect for team outings, seminars, exhibitions and conferences. Professional, on-time service for corporate groups across Delhi NCR.",
   },
   {
     title: "School and College Trips",
-    body: "Schools and colleges can enquire about planned group outings, educational tours and sports events. Confirm the route, passenger count and luggage requirements before booking.",
+    body: "Safe, spacious and dependable for educational tours. Confirm the route, passenger count and luggage requirements before booking.",
   },
   {
-    title: "Religious Tours and Pilgrimages",
-    body: "Pilgrimage groups travelling to Haridwar, Rishikesh, Vrindavan or other religious destinations can use this vehicle. Confirm route suitability and minimum running terms for your itinerary.",
+    title: "Religious & Spiritual Tours",
+    body: "Ideal for yatras and temple visits for elders and families. Routes to Haridwar, Rishikesh, Vrindavan and other pilgrimage destinations.",
   },
   {
-    title: "Tour Operators and Airport Transfers",
-    body: "Tour operators can enquire about group itineraries. For airport or railway station transfers, share the flight or train details, passenger count and luggage to confirm vehicle suitability.",
+    title: "Tour Operators & Group Sightseeing",
+    body: "One of the best vehicles for group sightseeing and package tours. Airport and railway station transfers also available.",
   },
 ];
 
 const routes = [
   { from: "Delhi", to: "Jaipur", approxKm: "~280 km" },
-  { from: "Delhi", to: "Agra", approxKm: "~230 km" },
-  { from: "Delhi", to: "Rishikesh", approxKm: "~250 km" },
-  { from: "Delhi", to: "Manali", approxKm: "~540 km" },
-  { from: "Delhi", to: "Shimla", approxKm: "~350 km" },
-  { from: "Delhi", to: "Nainital", approxKm: "~310 km" },
+  { from: "Delhi", to: "Agra & Mathura", approxKm: "~230 km" },
+  { from: "Delhi", to: "Haridwar & Rishikesh", approxKm: "~250 km" },
+  { from: "Delhi", to: "Shimla & Manali", approxKm: "~350–540 km" },
+  { from: "Delhi", to: "Amritsar", approxKm: "~450 km" },
+  { from: "Delhi", to: "Nainital & Mussoorie", approxKm: "~310 km" },
 ];
 
 export default function Seater26Page() {
   return (
     <div className="bg-white min-h-screen">
-      <JsonLd data={serviceSchema} />
+      <JsonLd data={localBusinessSchema} />
       <JsonLd data={breadcrumbSchema} />
 
       {/* Hero / Search */}
@@ -181,13 +170,10 @@ export default function Seater26Page() {
           />
           <h1 className="text-4xl md:text-5xl font-bold text-dark mt-4">
             26 Seater Tempo Traveller in{" "}
-            <span className="text-primary">Delhi</span> on Rent
+            <span className="text-primary">Delhi</span> – Large Group Travel Made Easy
           </h1>
           <p className="text-gray-text text-lg mt-4 max-w-2xl">
-            Planning transport for a large group in Delhi? Hire a 26 seater
-            Tempo Traveller from Go India Cab for wedding guest transfers,
-            corporate events, school outings, religious tours, airport transfers
-            and outstation journeys.
+            Planning a trip for a large group? Go India Cab offers premium 26 Seater Tempo Traveller on Rent in Delhi, designed for big families, corporate teams, wedding guests, school trips and outstation tours. Comfort, safety and affordability — all in one vehicle.
           </p>
           {/* Above-the-fold CTAs */}
           <div className="flex flex-wrap gap-3 mt-6">
@@ -228,26 +214,33 @@ export default function Seater26Page() {
               />
             </div>
 
-            {/* Section: Hire for Large Groups */}
+            {/* Section: Who Should Book */}
             <section>
               <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">
-                Hire a 26 Seater Tempo Traveller in Delhi for Large Groups
+                Who Should Book a 26 Seater Tempo Traveller?
               </h2>
-              <p className="text-gray-text leading-relaxed">
-                A 26-seater vehicle may be suitable when your group needs more
-                capacity than a smaller{" "}
-                <Link
-                  href="/tempo-traveller-on-rent-in-delhi"
-                  className="text-primary underline underline-offset-2 hover:text-primary/80"
-                >
-                  Tempo Traveller on rent in Delhi
-                </Link>
-                . It can be considered for conferences, employee outings,
-                wedding functions, educational trips, pilgrimage groups and
-                tour-operator itineraries. If your group has substantial luggage
-                or is travelling on a hilly or narrow route, ask the booking
-                team to confirm vehicle dimensions, luggage arrangement and
-                route suitability before paying.
+              <p className="text-gray-text leading-relaxed mb-4">
+                Hiring a 26-seater traveller in Delhi is the best solution for a large group that cannot fit in two separate cars but does not require a full-sized bus. It is perfect for:
+              </p>
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                {[
+                  "Wedding guest transportation",
+                  "Corporate events and conferences",
+                  "School and college trips",
+                  "Religious Yatras and pilgrimages",
+                  "Groups and tour operators",
+                  "Airport and railway station transfers",
+                  "Outstation tours across northern India",
+                ].map((item, i) => (
+                  <li key={i} className="flex items-center gap-3 text-dark font-medium">
+                    <Check className="w-5 h-5 text-accent shrink-0" />
+                    {item}
+                  </li>
+                ))}
+              </ul>
+              <p className="text-gray-text leading-relaxed mt-4">
+                Travelling as a group increases coordination, reduces costs and enhances the overall travel experience. For a smaller group, consider a{" "}
+                <Link href="/22-seater-tempo-traveller-in-delhi" className="text-primary underline underline-offset-2 hover:text-primary/80">22 seater Tempo Traveller in Delhi</Link>.
               </p>
             </section>
 
@@ -294,54 +287,49 @@ export default function Seater26Page() {
             {/* Section: Pricing */}
             <section>
               <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">
-                26 Seater Tempo Traveller Price in Delhi
+                26 Seater Tempo Traveller on Rent Delhi – Pricing Overview
               </h2>
 
-              {/* Fare transparency notice */}
               <div className="flex gap-3 bg-amber-50 border border-amber-200 rounded-xl p-4 mb-6">
                 <AlertCircle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
                 <p className="text-amber-800 text-sm leading-relaxed">
-                  Fares are subject to change. Contact Go India Cab for the
-                  current approved rate before booking. Always request a written
-                  fare breakup.
+                  We follow a transparent pricing policy with no hidden surprises. Contact Go India Cab for the current approved rate and always request a written fare breakup.
                 </p>
               </div>
 
-              <h3 className="text-xl font-semibold text-dark mb-3">
-                Local Delhi Package
-              </h3>
-              <p className="text-gray-text leading-relaxed mb-5">
-                A local package covers a fixed number of kilometres and hours
-                within Delhi. Contact the team for the current local package
-                rate, included kilometres and hours, and extra-km/hour charges.
-              </p>
+              <div className="overflow-x-auto mb-6">
+                <table className="w-full text-sm border border-border rounded-xl overflow-hidden">
+                  <thead className="bg-gray-light">
+                    <tr>
+                      <th className="text-left px-4 py-3 font-semibold text-dark">Fare Component</th>
+                      <th className="text-left px-4 py-3 font-semibold text-dark">Details</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {[
+                      ["Outstation Charges", "Starting from ₹35.00 per km"],
+                      ["Driver Allowance", "₹500 per day"],
+                      ["Toll, Parking & State Permits", "As per actual (not included)"],
+                      ["Minimum Running", "250 km/day"],
+                    ].map(([label, value], i) => (
+                      <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-gray-light/50"}>
+                        <td className="px-4 py-3 text-dark font-medium">{label}</td>
+                        <td className="px-4 py-3 text-gray-text">{value}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
 
-              <h3 className="text-xl font-semibold text-dark mb-3">
-                Outstation Fare and Minimum Running
-              </h3>
-              <p className="text-gray-text leading-relaxed mb-5">
-                Outstation trips are charged per kilometre with a minimum daily
-                running of 250 km. The per-km rate and minimum running policy
-                must be confirmed with the booking team for your specific route
-                and date.
-              </p>
-
-              <h3 className="text-xl font-semibold text-dark mb-3">
-                Driver Allowance, Toll, Parking and State Permit Charges
-              </h3>
               <p className="text-gray-text leading-relaxed">
-                A driver allowance of ₹500/day applies on outstation trips.
-                Toll, parking and state permit charges are billed as per actuals
-                and are not included in the base fare. Ask for a written quote
-                that itemises all these charges, night/stay charges and GST
-                before confirming.
+                Contact us for the best quote for long-duration tours, corporate accounts, wedding bookings and school or institutional bookings.
               </p>
             </section>
 
             {/* Section: Use Cases */}
             <section>
               <h2 className="text-2xl md:text-3xl font-bold text-dark mb-6">
-                Where Can You Use a 26 Seater Tempo Traveller?
+                26 Seater Traveller Hire Delhi – Best for Special Occasions
               </h2>
               <div className="space-y-6">
                 {useCases.map((uc, i) => (
@@ -426,11 +414,11 @@ export default function Seater26Page() {
               </h2>
               <ol className="space-y-4">
                 {[
-                  "Contact Go India Cab by phone, WhatsApp or the enquiry form on this page.",
-                  "Share the travel date, pickup point, destination, passenger count and luggage requirements.",
-                  "Confirm the actual seating layout, vehicle amenities, route suitability and luggage arrangement.",
-                  "Request a written fare breakup including minimum running, extra-km/hour charges, driver allowance, toll, parking, state permits and GST.",
-                  "Confirm payment terms, cancellation policy, pickup time and driver contact details before travel.",
+                  "Contact Us — Call, WhatsApp, or submit an inquiry online.",
+                  "Share Travel Details — Pickup point, travel dates, destination & group size.",
+                  "Get Instant Quote — Clear pricing with no hidden charges.",
+                  "Confirm Booking — Multiple payment options available.",
+                  "Enjoy the Journey — Vehicle arrives on time with an experienced driver.",
                 ].map((step, i) => (
                   <li key={i} className="flex gap-4">
                     <span className="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-white font-bold flex items-center justify-center text-sm">
@@ -442,18 +430,18 @@ export default function Seater26Page() {
               </ol>
             </section>
 
-            {/* Section: Why Go India Cab */}
+            {/* Section: Safety */}
             <section>
               <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">
-                Why Consider Go India Cab?
+                Safety, Hygiene & Maintenance
               </h2>
               <ul className="space-y-3">
                 {[
-                  "Transparent fare quotes with itemised charges on request.",
-                  "GPS-tracked vehicles and verified, trained drivers.",
-                  "Regularly serviced and sanitised fleet.",
-                  "Emergency replacement support for confirmed bookings.",
-                  "Serving Delhi, NCR, IGI Airport, New Delhi Railway Station and outstation routes.",
+                  "All vehicles are serviced regularly.",
+                  "Interior sanitisation after every trip.",
+                  "Emergency kits and fire extinguishers on board.",
+                  "Seat belts provided in luxury models.",
+                  "GPS tracking fitted on all vehicles for better security.",
                 ].map((point, i) => (
                   <li key={i} className="flex items-start gap-3 text-gray-text">
                     <Check className="w-5 h-5 text-accent shrink-0 mt-0.5" />
@@ -461,22 +449,37 @@ export default function Seater26Page() {
                   </li>
                 ))}
               </ul>
-              <p className="text-gray-text text-sm mt-4">
-                Verify all operational claims — GPS, driver vetting, servicing
-                schedule, sanitisation and emergency support — with the booking
-                team before confirming.
-              </p>
+            </section>
+
+            {/* Section: Why Go India Cab */}
+            <section>
+              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">
+                Why Go India Cab for 26 Seater Tempo Traveller on Rent Delhi?
+              </h2>
+              <ul className="space-y-3">
+                {[
+                  "10+ years of industry experience.",
+                  "Large, well-maintained fleet with luxury & standard options.",
+                  "Competitive pricing with transparent fare quotes.",
+                  "24×7 customer support.",
+                  "Emergency replacement guarantee.",
+                  "Trusted by corporates, families & tour operators.",
+                ].map((point, i) => (
+                  <li key={i} className="flex items-start gap-3 text-gray-text">
+                    <Check className="w-5 h-5 text-accent shrink-0 mt-0.5" />
+                    {point}
+                  </li>
+                ))}
+              </ul>
             </section>
 
             {/* Mid-page CTA */}
             <div className="bg-primary/5 border border-primary/20 rounded-2xl p-6">
               <h2 className="text-xl font-bold text-dark mb-2">
-                Request a Quote for a 26 Seater Tempo Traveller
+                Book 26 Seater Tempo Traveller in Delhi Today
               </h2>
               <p className="text-gray-text text-sm mb-4">
-                Share your route, travel date, group size and trip plan with Go
-                India Cab to check vehicle availability and receive a written
-                quote.
+                Travel Together. Travel Comfortably. Travel Economically. Share your route, travel date and group size to check availability and get an instant quote.
               </p>
               <div className="flex flex-wrap gap-3">
                 <a

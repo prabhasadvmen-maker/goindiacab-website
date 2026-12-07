@@ -226,6 +226,43 @@ export default async function GenericCityServicePage({ params }: { params: Promi
               ))}
 
               {/* Internal Links — dynamic per city page */}
+              {cityPage.slug === "delhi-to-nainital-cab" && (
+                <div className="bg-blue-50 border border-blue-100 rounded-2xl p-6 space-y-3">
+                  <h3 className="font-black text-dark text-base">Related Routes &amp; Services</h3>
+                  <ul className="space-y-2 text-sm">
+                    <li>
+                      <Link href="/taxi/uttarakhand-taxi-service-from-delhi" className="text-[#00A5D9] hover:underline font-semibold">
+                        Delhi to Uttarakhand Taxi Service →
+                      </Link>
+                      <span className="text-gray-text ml-2">State-level route coverage: Haridwar, Rishikesh, Dehradun, Mussoorie, Jim Corbett</span>
+                    </li>
+                    <li>
+                      <Link href="/taxi" className="text-[#00A5D9] hover:underline font-semibold">
+                        Outstation Taxi Services →
+                      </Link>
+                      <span className="text-gray-text ml-2">Browse all outstation cab routes from Delhi</span>
+                    </li>
+                    <li>
+                      <Link href="/cab-service-in-delhi" className="text-[#00A5D9] hover:underline font-semibold">
+                        Cab Service in Delhi →
+                      </Link>
+                      <span className="text-gray-text ml-2">Local Delhi pickup and service coverage</span>
+                    </li>
+                    <li>
+                      <Link href="/20-seater-tempo-traveller-in-delhi" className="text-[#00A5D9] hover:underline font-semibold">
+                        20 Seater Tempo Traveller in Delhi →
+                      </Link>
+                      <span className="text-gray-text ml-2">For large group travel to Nainital</span>
+                    </li>
+                    <li>
+                      <Link href="/contact-us" className="text-[#00A5D9] hover:underline font-semibold">
+                        Contact Go India Cab →
+                      </Link>
+                      <span className="text-gray-text ml-2">Booking and support enquiries</span>
+                    </li>
+                  </ul>
+                </div>
+              )}
               {cityPage.slug === "delhi-to-agra-cab-service" && (
                 <div className="bg-blue-50 border border-blue-100 rounded-2xl p-6 space-y-3">
                   <h3 className="font-black text-dark text-base">Related Routes &amp; Services</h3>
@@ -265,13 +302,25 @@ export default async function GenericCityServicePage({ params }: { params: Promi
                       <Link href="/popular-routes/cab-service-in-varanasi" className="text-[#00A5D9] hover:underline font-semibold">
                         Delhi to Varanasi Cab Service →
                       </Link>
-                      <span className="text-gray-text ml-2">Intercity transfer from Delhi to Varanasi (~820 km)</span>
+                      <span className="text-gray-text ml-2">Intercity transfer from Delhi to Varanasi (~820 km, one-way &amp; round-trip)</span>
                     </li>
                     <li>
                       <Link href="/popular-routes/cab-service-in-ayodhya" className="text-[#00A5D9] hover:underline font-semibold">
-                        Varanasi to Ayodhya Cab →
+                        Varanasi to Ayodhya Taxi →
                       </Link>
-                      <span className="text-gray-text ml-2">Pilgrimage route to Ayodhya from Varanasi</span>
+                      <span className="text-gray-text ml-2">Outstation pilgrimage route from Varanasi to Ayodhya (~200 km)</span>
+                    </li>
+                    <li>
+                      <Link href="/taxi/uttar-pradesh-taxi-service-from-delhi" className="text-[#00A5D9] hover:underline font-semibold">
+                        Varanasi to Prayagraj Taxi →
+                      </Link>
+                      <span className="text-gray-text ml-2">Outstation intercity cab from Varanasi to Prayagraj (~120 km)</span>
+                    </li>
+                    <li>
+                      <Link href="/popular-routes/cab-service-in-agra" className="text-[#00A5D9] hover:underline font-semibold">
+                        Cab Service in Agra →
+                      </Link>
+                      <span className="text-gray-text ml-2">Local taxi and sightseeing in Agra</span>
                     </li>
                     <li>
                       <Link href="/popular-routes" className="text-[#00A5D9] hover:underline font-semibold">

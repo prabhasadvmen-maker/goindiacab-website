@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: locality.metaTitle,
     description: locality.metaDescription,
-    alternates: { canonical: `${siteConfig.url}/cab-service-in-${locality.slug}` },
+    alternates: { canonical: `${siteConfig.url}/cab-service-in-${locality.slug}/` },
   };
 }
 
@@ -2410,6 +2410,335 @@ function MotiBaghCabServicePage({ locality }: { locality: (typeof cabServiceLoca
   );
 }
 
+// Karol Bagh-specific rich content page
+function KarolBaghCabServicePage({ locality }: { locality: (typeof cabServiceLocalities)[0] }) {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TaxiService",
+        "@id": `${siteConfig.url}/cab-service-in-karol-bagh/#service`,
+        "name": "Go India Cab – Cab Service in Karol Bagh",
+        "url": `${siteConfig.url}/cab-service-in-karol-bagh/`,
+        "telephone": siteConfig.phone.booking1,
+        "email": siteConfig.email,
+        "areaServed": { "@type": "Place", "name": "Karol Bagh, New Delhi" },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "WZ-69, First Floor Todapur Periphery Rd, Todapur",
+          "addressLocality": "New Delhi",
+          "addressRegion": "Delhi",
+          "postalCode": "110012",
+          "addressCountry": "IN"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": siteConfig.url },
+          { "@type": "ListItem", "position": 2, "name": "Cab Service in Karol Bagh", "item": `${siteConfig.url}/cab-service-in-karol-bagh/` }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": locality.faqs?.map((faq) => ({
+          "@type": "Question",
+          "name": faq.question,
+          "acceptedAnswer": { "@type": "Answer", "text": faq.answer }
+        }))
+      }
+    ]
+  };
+
+  const fareTable = locality.fareTable ?? [];
+
+  const outstationRoutes = [
+    { title: "Cab Service in Delhi", href: "/cab-service-in-delhi", note: "Broader Delhi city cab service" },
+    { title: "Taxi Service in Paharganj", href: "/taxi-service-in-paharganj", note: "Nearby neighbourhood page" },
+    { title: "Popular Outstation Routes", href: "/popular-routes", note: "Explore all outstation cab routes" },
+    { title: "Contact Go India Cab", href: "/contact-us", note: "Booking and support enquiries" },
+  ];
+
+  return (
+    <div className="bg-white min-h-screen">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+
+      <CabSearchWidget />
+
+      {/* Hero */}
+      <div className="bg-gray-50 py-12 md:py-16 border-b border-gray-200">
+        <Container>
+          <Breadcrumb items={[{ label: "Cab Service in Karol Bagh" }]} />
+          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mt-4 leading-tight">
+            Cab Service in Karol Bagh
+          </h1>
+          <p className="text-gray-600 mt-4 max-w-3xl text-lg leading-relaxed">
+            {locality.description}
+          </p>
+          <div className="flex flex-wrap gap-3 mt-6">
+            <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center gap-2 bg-[#0B4A9C] hover:bg-[#083875] text-white font-bold px-6 py-3 rounded-xl transition-all">
+              Call {siteConfig.phone.booking1}
+            </a>
+            <a href={`tel:${siteConfig.phone.booking2}`} className="inline-flex items-center gap-2 border border-gray-300 text-gray-700 font-bold px-6 py-3 rounded-xl hover:border-[#0B4A9C] hover:text-[#0B4A9C] transition-all">
+              {siteConfig.phone.booking2}
+            </a>
+          </div>
+        </Container>
+      </div>
+
+      <Container className="py-16">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
+
+          {/* Main Content */}
+          <div className="lg:col-span-2 space-y-14">
+
+            {/* Services */}
+            <section>
+              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Cab Services Available in Karol Bagh</h2>
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
+                {locality.services.map((service, i) => (
+                  <li key={i} className="flex items-center gap-2 text-gray-600">
+                    <Check className="w-5 h-5 text-green-500 shrink-0" /> {service}
+                  </li>
+                ))}
+              </ul>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div className="bg-gray-50 p-5 rounded-2xl border border-gray-200 text-center">
+                  <ShieldCheck className="w-9 h-9 text-[#0B4A9C] mx-auto mb-2" />
+                  <p className="font-bold text-gray-900 text-sm">Verified Drivers</p>
+                </div>
+                <div className="bg-gray-50 p-5 rounded-2xl border border-gray-200 text-center">
+                  <CarFront className="w-9 h-9 text-[#0B4A9C] mx-auto mb-2" />
+                  <p className="font-bold text-gray-900 text-sm">Clean Vehicles</p>
+                </div>
+                <div className="bg-gray-50 p-5 rounded-2xl border border-gray-200 text-center">
+                  <MapPin className="w-9 h-9 text-[#0B4A9C] mx-auto mb-2" />
+                  <p className="font-bold text-gray-900 text-sm">GPS Tracking</p>
+                </div>
+              </div>
+            </section>
+
+            {/* Book Local Taxi */}
+            <section>
+              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Book a Local Taxi in Karol Bagh</h2>
+              <p className="text-gray-600 leading-relaxed mb-4">
+                Whether you are travelling from home, a hotel, office or nearby market, request a cab for a point-to-point ride or a planned hourly/day package. Confirm pickup time, waiting allowance, included kilometres and extra-hour or extra-kilometre charges before booking.
+              </p>
+              <h3 className="text-xl font-bold text-gray-900 mb-3">Explore Karol Bagh and Nearby Areas</h3>
+              <p className="text-gray-600 leading-relaxed">
+                Karol Bagh is a busy shopping and commercial neighbourhood in Delhi. Ajmal Khan Road and Ghaffar Market are key local destinations. You can also request trips to Connaught Place, India Gate and the Red Fort. For market pickups, agree on a convenient and accessible meeting point with the driver, as some streets may be congested or subject to traffic restrictions.
+              </p>
+            </section>
+
+            {/* Fare Table */}
+            {fareTable.length > 0 && (
+              <section>
+                <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-2">Local Taxi Packages and Fare in Karol Bagh</h2>
+                <p className="text-gray-600 mb-4 leading-relaxed">
+                  Two local rental options are listed: 80 KM / 8 Hours and 100 KM / 10 Hours. Confirm the package price, included distance and duration, extra kilometre and extra hour charges, tolls, parking, driver allowance and applicable taxes before booking.
+                </p>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+                  <div className="p-5 rounded-xl border border-gray-200 bg-gray-50">
+                    <h3 className="font-bold text-gray-900 mb-2">80 KM / 8 Hours Package</h3>
+                    <p className="text-sm text-gray-600 leading-relaxed">Suitable for a full day of local travel within Karol Bagh and nearby Delhi areas. Starts at ₹1,600 for a Wagon-R/Santro. Extra kilometre and extra hour charges apply if limits are exceeded.</p>
+                  </div>
+                  <div className="p-5 rounded-xl border border-gray-200 bg-gray-50">
+                    <h3 className="font-bold text-gray-900 mb-2">100 KM / 10 Hours Package</h3>
+                    <p className="text-sm text-gray-600 leading-relaxed">More distance and time for longer city itineraries. Starts at ₹2,000 for a Wagon-R/Santro. Confirm extra kilometre rate, extra hour rate and any other applicable charges before booking.</p>
+                  </div>
+                </div>
+                <h2 className="text-2xl font-bold text-gray-900 mb-4">Taxi Fare by Vehicle Type</h2>
+                <div className="overflow-x-auto rounded-xl border border-gray-200">
+                  <table className="w-full text-sm">
+                    <thead className="bg-[#0B4A9C] text-white">
+                      <tr>
+                        <th className="px-4 py-3 text-left font-semibold">Vehicle</th>
+                        <th className="px-4 py-3 text-left font-semibold">Capacity</th>
+                        <th className="px-4 py-3 text-left font-semibold">80 KM / 8 Hrs</th>
+                        <th className="px-4 py-3 text-left font-semibold">100 KM / 10 Hrs</th>
+                        <th className="px-4 py-3 text-left font-semibold">Extra KM</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {fareTable.map((row, i) => (
+                        <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-gray-50"}>
+                          <td className="px-4 py-3 font-medium text-gray-900">{row.vehicle}</td>
+                          <td className="px-4 py-3 text-gray-600">{row.capacity}</td>
+                          <td className="px-4 py-3 font-semibold text-[#0B4A9C]">{row.pkg80km}</td>
+                          <td className="px-4 py-3 font-semibold text-[#0B4A9C]">{row.pkg100km}</td>
+                          <td className="px-4 py-3 text-gray-600">{row.extraKm}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                  <p className="text-xs text-gray-500 px-4 py-3 bg-gray-50 border-t border-gray-200">
+                    Rates shown are from the live page. Confirm whether GST, tolls, parking, fuel and driver allowance are included. Ask about extra-hour rates and minimum billing rules before booking.
+                  </p>
+                </div>
+              </section>
+            )}
+
+            {/* Market & Attractions */}
+            <section>
+              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Cab Service for Karol Bagh Market and Nearby Attractions</h2>
+              <p className="text-gray-600 leading-relaxed">
+                Karol Bagh is a popular shopping and dining area in Delhi. Travellers may need a cab for Ajmal Khan Road, Ghaffar Market and nearby shopping streets, or for onward visits to Connaught Place, India Gate and the Red Fort. Share the exact destination and preferred drop point when booking. During busy periods, a nearby accessible pickup or drop point may be more practical than stopping directly on a crowded market road.
+              </p>
+            </section>
+
+            {/* Transfers */}
+            <section>
+              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Airport Pickup and Drop from Karol Bagh</h2>
+              <p className="text-gray-600 leading-relaxed">
+                Request a pickup or drop between Karol Bagh and Delhi Airport (IGI), or book a hotel or railway-station transfer. Share the exact address, terminal or station, travel time, passenger count and luggage details. For airport pickups, provide your flight number and confirm waiting time, parking charges and the meeting point before the journey.
+              </p>
+            </section>
+
+            {/* Outstation */}
+            <section>
+              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Outstation Taxi from Karol Bagh</h2>
+              <p className="text-gray-600 leading-relaxed mb-6">
+                Planning a trip outside Delhi? Request an outstation cab to Agra, Jaipur, Chandigarh or other destinations. Share your exact pickup and drop addresses and whether you need a one-way or return journey to receive the correct quote. Outstation fare rules differ from local hourly packages — confirm minimum daily running, driver allowance, tolls, state taxes and parking separately.
+              </p>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                {outstationRoutes.map((r) => (
+                  <Link key={r.href} href={r.href} className="flex flex-col p-4 rounded-xl border border-gray-200 bg-white hover:border-[#0B4A9C] hover:shadow-sm transition-all group">
+                    <span className="text-sm font-bold text-gray-800 group-hover:text-[#0B4A9C] mb-1">{r.title}</span>
+                    <span className="text-xs text-gray-500">{r.note}</span>
+                  </Link>
+                ))}
+              </div>
+            </section>
+
+            {/* Vehicle Options */}
+            <section>
+              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Vehicle Options for Families and Groups</h2>
+              <p className="text-gray-600 leading-relaxed mb-4">
+                The page lists hatchbacks, sedans, SUVs, Innova models, Tempo Travellers and Urbania vehicles. Choose according to passenger count and luggage. Confirm the exact vehicle model, seating configuration, luggage capacity and availability before booking.
+              </p>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                {[
+                  { name: "Hatchback", desc: "Wagon-R / Santro – up to 3+1 passengers; suitable for short local trips with limited luggage.", seats: "3+1 Pax" },
+                  { name: "Sedan", desc: "Dzire / Etios – up to 4+1 passengers; comfortable for city travel and short outstation trips.", seats: "4+1 Pax" },
+                  { name: "SUV", desc: "Ertiga / Innova / Innova Crysta / Innova Hycross – up to 6+1 passengers; better for families and longer journeys.", seats: "6+1 Pax" },
+                  { name: "Tempo Traveller", desc: "12, 16 or 20 seater options for groups. Confirm seating configuration and route suitability.", seats: "12–20 Seater" },
+                  { name: "Urbania", desc: "12, 16 or 20 seater options for larger groups requiring more comfort. Confirm availability and route suitability.", seats: "12–20 Seater" },
+                ].map((v) => (
+                  <div key={v.name} className="p-5 rounded-xl border border-gray-200 bg-gray-50 flex flex-col gap-2">
+                    <h3 className="font-bold text-gray-900">{v.name}</h3>
+                    <p className="text-sm text-gray-600 leading-relaxed flex-1">{v.desc}</p>
+                    <span className="text-xs font-semibold text-[#0B4A9C] bg-blue-50 px-3 py-1 rounded-full w-fit">{v.seats}</span>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            {/* Why Book */}
+            <section>
+              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Why Choose Go India Cab</h2>
+              <ul className="space-y-3">
+                {[
+                  "Local hourly packages for 80 KM / 8 Hours and 100 KM / 10 Hours.",
+                  "Multiple vehicle categories for individuals, families and groups.",
+                  "Booking assistance available through published phone numbers.",
+                  "Local, airport-transfer and outstation trip quotes can be requested.",
+                  "Ask for a fare breakup and confirm vehicle details before travel.",
+                ].map((point) => (
+                  <li key={point} className="flex items-start gap-3 text-gray-600">
+                    <Check className="w-5 h-5 text-green-500 shrink-0 mt-0.5" />
+                    <span className="text-sm">{point}</span>
+                  </li>
+                ))}
+              </ul>
+            </section>
+
+            {/* How to Book */}
+            <section>
+              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">How to Book a Cab in Karol Bagh</h2>
+              <ol className="space-y-3">
+                {[
+                  "Enter your pickup location in Karol Bagh and your destination.",
+                  "Select local hourly rental, airport/station transfer or outstation travel.",
+                  "Choose your travel date, pickup time and passenger count.",
+                  "Select a vehicle category and request the complete fare breakup.",
+                  "Confirm package limits, extra charges, vehicle details and booking information.",
+                ].map((step, i) => (
+                  <li key={i} className="flex items-start gap-3 text-gray-600">
+                    <span className="w-7 h-7 rounded-full bg-[#0B4A9C] text-white text-sm font-bold flex items-center justify-center shrink-0">{i + 1}</span>
+                    <span className="pt-0.5 text-sm">{step}</span>
+                  </li>
+                ))}
+              </ol>
+            </section>
+
+            {/* Nearby Areas */}
+            <section>
+              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Popular Places and Pickup Areas Near Karol Bagh</h2>
+              <div className="flex flex-wrap gap-2">
+                {locality.nearbyAreas.map((area, idx) => (
+                  <span key={idx} className="px-4 py-2 bg-gray-100 rounded-full text-sm font-medium text-gray-700 border border-gray-200">{area}</span>
+                ))}
+              </div>
+            </section>
+
+            {/* FAQs */}
+            {locality.faqs && locality.faqs.length > 0 && (
+              <div className="pt-4 border-t border-gray-200">
+                <FAQSection faqs={locality.faqs} title="Frequently Asked Questions About Cab Service in Karol Bagh" />
+              </div>
+            )}
+
+            {/* Final CTA */}
+            <section className="p-6 md:p-8 rounded-2xl bg-[#0B4A9C] text-white text-center">
+              <h2 className="text-xl md:text-2xl font-bold mb-3">Book a Cab in Karol Bagh</h2>
+              <p className="text-blue-100 mb-6 leading-relaxed">
+                Need a local taxi, airport transfer or outstation cab from Karol Bagh? Share your travel details and request an available vehicle and fare quote. Review the booking terms before confirming.
+              </p>
+              <div className="flex flex-wrap gap-3 justify-center">
+                <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center gap-2 bg-white text-[#0B4A9C] font-bold px-6 py-3 rounded-xl hover:bg-blue-50 transition-all">
+                  Call {siteConfig.phone.booking1}
+                </a>
+                <a href={`tel:${siteConfig.phone.booking2}`} className="inline-flex items-center gap-2 border border-white/40 text-white font-bold px-6 py-3 rounded-xl hover:bg-white/10 transition-all">
+                  {siteConfig.phone.booking2}
+                </a>
+                <Link href="/contact-us" className="inline-flex items-center gap-2 border border-white/40 text-white font-bold px-6 py-3 rounded-xl hover:bg-white/10 transition-all">
+                  Contact Us
+                </Link>
+              </div>
+            </section>
+
+          </div>
+
+          {/* Sidebar */}
+          <div className="lg:col-span-1">
+            <div className="sticky top-28 space-y-6">
+              <BookingForm variant="sidebar" />
+              <div className="bg-gray-50 p-6 rounded-2xl border border-gray-200 text-center">
+                <p className="text-sm text-gray-500 mb-2">Need a cab right now?</p>
+                <p className="text-gray-900 font-bold text-xl mb-4">Call our team</p>
+                <a href={`tel:${siteConfig.phone.booking1}`}>
+                  <Button className="w-full text-lg mb-3">{siteConfig.phone.booking1}</Button>
+                </a>
+                <a href={`tel:${siteConfig.phone.booking2}`}>
+                  <Button variant="outline" className="w-full">{siteConfig.phone.booking2}</Button>
+                </a>
+              </div>
+              <div className="bg-blue-50 p-5 rounded-2xl border border-blue-100">
+                <p className="text-sm font-bold text-[#0B4A9C] mb-2">Nearby Neighbourhood</p>
+                <p className="text-xs text-gray-600 mb-3">Looking for taxi service in Paharganj? Visit the dedicated page.</p>
+                <Link href="/taxi-service-in-paharganj" className="inline-flex items-center gap-1.5 text-sm font-bold text-[#0B4A9C] underline underline-offset-2 hover:text-[#083875]">
+                  Taxi Service in Paharganj →
+                </Link>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </Container>
+    </div>
+  );
+}
+
 // Generic locality page (all slugs except delhi)
 function GenericLocalityPage({ locality }: { locality: (typeof cabServiceLocalities)[0] }) {
   return (
@@ -2526,6 +2855,10 @@ export default async function CabServiceLocalityPage({ params }: { params: Promi
 
   if (slug === "moti-bagh") {
     return <MotiBaghCabServicePage locality={locality} />;
+  }
+
+  if (slug === "karol-bagh") {
+    return <KarolBaghCabServicePage locality={locality} />;
   }
 
   return <GenericLocalityPage locality={locality} />;

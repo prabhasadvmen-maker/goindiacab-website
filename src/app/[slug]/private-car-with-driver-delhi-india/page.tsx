@@ -42,7 +42,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       languages: {
         "x-default": HUB_URL,
         ...Object.fromEntries(
-          internationalPages.map((p) => [`en-${p.code.toUpperCase()}`, absolute(p.locale)])
+          internationalPages.map((p) => [p.locale, absolute(p.locale)])
         ),
       },
     },
@@ -51,7 +51,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       description,
       url,
       siteName: siteConfig.fullName,
-      locale: `en_${page.code.toUpperCase()}`,
+      locale: page.locale.replace("-", "_"),
       type: "website",
     },
   };

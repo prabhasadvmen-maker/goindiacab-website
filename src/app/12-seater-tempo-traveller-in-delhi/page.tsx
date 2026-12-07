@@ -10,9 +10,9 @@ import Link from "next/link";
 import { Check, Phone, MessageCircle, AlertCircle } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "12 Seater Tempo Traveller in Delhi on Rent | Go India Cab",
+  title: "12 Seater Tempo Traveller on Rent in Delhi | Luxury & Affordable Travellers – Go India Cab",
   description:
-    "Hire a 12 seater Tempo Traveller in Delhi for family trips, weddings, corporate travel and outstation journeys. Compare vehicle options and get a trip-specific quote.",
+    "Book a 12 Seater Tempo Traveller on Rent in Delhi for family tours, weddings, corporate travel, airport transfers and outstation trips. Standard, Luxury & Maharaja variants. Transparent pricing, GPS-enabled vehicles, 24×7 support.",
   alternates: {
     canonical: `${siteConfig.url}/12-seater-tempo-traveller-in-delhi/`,
   },
@@ -21,27 +21,46 @@ export const metadata: Metadata = {
 
 const serviceSchema = {
   "@context": "https://schema.org",
-  "@type": "Service",
-  name: "12 Seater Tempo Traveller on Rent in Delhi",
-  provider: {
-    "@type": "LocalBusiness",
-    name: "Go India Cab",
-    url: siteConfig.url,
-    telephone: siteConfig.phone.booking1,
-    email: siteConfig.email,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "WZ-69, First Floor Todapur Periphery Rd, Todapur",
-      addressLocality: "New Delhi",
-      addressRegion: "Delhi",
-      postalCode: "110012",
-      addressCountry: "IN",
+  "@type": "LocalBusiness",
+  name: "Go India Cab",
+  image: "https://www.goindiacab.com/wp-content/uploads/2025/07/Go-India-Logo.webp",
+  "@id": `${siteConfig.url}/`,
+  url: `${siteConfig.url}/12-seater-tempo-traveller-in-delhi`,
+  telephone: "+919792000555",
+  priceRange: "₹₹",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "First Floor, WZ-69, Todapur Periphery Rd, Todapur",
+    addressLocality: "New Delhi",
+    addressRegion: "DL",
+    postalCode: "110012",
+    addressCountry: "IN",
+  },
+  geo: {
+    "@type": "GeoCoordinates",
+    latitude: "28.6139",
+    longitude: "77.2090",
+  },
+  openingHoursSpecification: {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    opens: "00:00",
+    closes: "23:59",
+  },
+  sameAs: [
+    "https://www.facebook.com/goindiacab/",
+    "https://www.instagram.com/goindiacab",
+    "https://x.com/goindiacab",
+    "https://in.linkedin.com/company/goindiacab",
+  ],
+  makesOffer: {
+    "@type": "Offer",
+    itemOffered: {
+      "@type": "Service",
+      name: "12 Seater Tempo Traveller on Rent in Delhi",
+      description: "Luxury 12 seater tempo traveller on rent in Delhi for local travel, outstation trips, corporate tours, family outings and group travel.",
     },
   },
-  areaServed: { "@type": "City", name: "Delhi" },
-  description:
-    "Hire a 12 seater Tempo Traveller in Delhi for family trips, weddings, corporate travel, airport transfers and outstation journeys.",
-  url: `${siteConfig.url}/12-seater-tempo-traveller-in-delhi/`,
 };
 
 const breadcrumbSchema = {
@@ -138,48 +157,36 @@ const comparison = [
 
 const faqs = [
   {
-    question: "How many passengers can travel in a 12 seater Tempo Traveller?",
-    answer: "The vehicle is listed as 12 passengers plus 1 driver. Confirm the actual registered seating layout of the assigned vehicle before booking.",
+    question: "How much does a 12 Seater Tempo Traveller in Delhi be charged?",
+    answer: "It differs from ₹27/km for the outstation trip or ₹5,500–₹6,000 for the services of the vehicle in the city.",
   },
   {
-    question: "What is the price of a 12 seater Tempo Traveller in Delhi?",
-    answer: "Fares vary by trip type, variant, route and date. Contact Go India Cab for the current approved rate. Always request a written quote listing the local package, outstation rate per km, minimum daily running, extra-km/hour charges, driver allowance, toll, state taxes, parking and GST.",
+    question: "How many people are there in a 12 seater traveller?",
+    answer: "It can have 12 passengers and 1 driver together.",
   },
   {
-    question: "What variants are available for the 12 seater Tempo Traveller?",
-    answer: "The page lists Standard, Luxury and Maharaja variants. Confirm availability and specifications for your travel date before booking.",
+    question: "Do you have luxury 12 seater tempo travelers in Delhi?",
+    answer: "Yes, we provide 12 Seater Luxury Tempo Traveller Delhi with premium seats, AC, LED lights, music system & more.",
   },
   {
-    question: "Is an AC 12 seater Tempo Traveller available?",
-    answer: "The page lists AC and non-AC options under the Standard variant and AC features elsewhere. Confirm the exact vehicle configuration before booking.",
+    question: "Can I book a 12 seater traveler for outstation trips?",
+    answer: "Absolutely! 12 Seaters GPS-Tempo Travellers are available from Delhi to Shimla, Manali, Agra, Jaipur, Haridwar, Rishikesh, Amritsar and all other major outstations.",
   },
   {
-    question: "Can I hire a 12 seater Tempo Traveller for outstation travel from Delhi?",
-    answer: "Yes. The page lists outstation routes including Manali, Shimla, Jaipur, Agra, Rishikesh and Haridwar. Confirm route availability, vehicle suitability and minimum daily kilometre requirement with the booking team.",
+    question: "Is there a km minimum for outstation itinerary?",
+    answer: "Yes, minimum 250 km/day applies for outstation trips.",
   },
   {
-    question: "Does the fare include tolls, parking and state taxes?",
-    answer: "Toll, state tax and parking charges are billed as per actuals and are not included in the base fare. Request a written quote that clearly itemises all applicable charges.",
+    question: "Does the billing exclude the toll, parking & state tax?",
+    answer: "Yes, toll, parking and state taxes are charged separately as per actuals.",
   },
   {
-    question: "Is there a minimum kilometre requirement for outstation trips?",
-    answer: "A minimum daily running applies to outstation bookings. Ask Go India Cab to confirm the minimum daily kilometres and round-trip distance calculation for your specific route.",
+    question: "How long before I rent a 12 Seater Traveller in Delhi?",
+    answer: "For 3 to 5 days in advance, usually happening on weekends, weddings, or festivals.",
   },
   {
-    question: "Can I book a 12 seater Tempo Traveller for airport transfers?",
-    answer: "Airport transfers are a listed use case. Share the airport terminal, pickup time, passenger count and luggage quantity when requesting a quote.",
-  },
-  {
-    question: "Can I book a luxury or Maharaja 12 seater for a wedding?",
-    answer: "Yes. Luxury and Maharaja variants and wedding transport are listed use cases. Confirm the actual vehicle, availability, waiting time and event-specific pricing before booking.",
-  },
-  {
-    question: "How early should I book a 12 seater Tempo Traveller?",
-    answer: "Book at least 3–5 days in advance, particularly for weekends, weddings and festivals. Confirm availability as early as possible for peak dates.",
-  },
-  {
-    question: "How do I book a 12 seater Tempo Traveller in Delhi?",
-    answer: "Share your date, pickup point, destination, passenger count and preferred variant. Confirm the vehicle, fare breakup, payment terms and cancellation policy before finalising.",
+    question: "Do you provide airport pick-up & drop?",
+    answer: "Certainly! We have available comfortable airport transfer tempo traveller vehicles for groups with luggage.",
   },
 ];
 
@@ -335,30 +342,31 @@ export default function Seater12Page() {
                 </p>
               </div>
 
-              <h3 className="text-xl font-semibold text-dark mb-3">Local Delhi Rental Package</h3>
-              <p className="text-gray-text leading-relaxed mb-5">
-                A local package covers a fixed number of kilometres and hours
-                within Delhi. Contact the team for the current package rate,
-                included kilometres and hours, extra-kilometre and extra-hour
-                charges, waiting rules, parking, entry fees and any late-night
-                or event-related charges.
-              </p>
-
-              <h3 className="text-xl font-semibold text-dark mb-3">Outstation Rental Charges</h3>
-              <p className="text-gray-text leading-relaxed mb-5">
-                Outstation trips are charged per kilometre with a minimum daily
-                running. Confirm the applicable per-km rate, minimum daily
-                kilometres, round-trip distance calculation and driver
-                allowance. Tolls, state taxes, parking, permits and night
-                charges should be confirmed as included or payable extra.
-              </p>
-
-              <h3 className="text-xl font-semibold text-dark mb-3">Fare Inclusions and Additional Charges</h3>
-              <p className="text-gray-text leading-relaxed">
-                Ask for a written total estimate before booking. Confirm whether
-                GST, driver night allowance (₹500/day), hill-route surcharges
-                and state permits are included in the quoted fare or billed as
-                actuals.
+              <div className="overflow-x-auto mb-6">
+                <table className="w-full text-sm border border-border rounded-xl overflow-hidden">
+                  <thead className="bg-gray-light">
+                    <tr>
+                      <th className="text-left px-4 py-3 font-semibold text-dark">Trip Type</th>
+                      <th className="text-left px-4 py-3 font-semibold text-dark">Pricing</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {[
+                      ["Per Km Charges (Outstation)", "₹27/km – ₹33/km (vehicle type dependent)"],
+                      ["Local Delhi (8 hours / 80 km)", "Starting @ ₹5,500 – ₹6,000"],
+                      ["Driver Night Charge", "₹500/day"],
+                      ["Extra Charges", "Toll, State Tax, Parking (Actuals)"],
+                    ].map(([label, value], i) => (
+                      <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-gray-light/50"}>
+                        <td className="px-4 py-3 text-dark font-medium">{label}</td>
+                        <td className="px-4 py-3 text-gray-text">{value}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="text-gray-text text-sm leading-relaxed">
+                Minimum 250 km/day for outstation trips. AC may not operate in steep hilly areas. Parking & toll charged as per actuals. Call us for the best quote.
               </p>
             </section>
 

@@ -230,12 +230,17 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
                     </Link>{" "}– plan a Golden Triangle journey onward to Rajasthan.
                   </li>
                   <li>
+                    <Link href="/popular-routes/cab-service-in-ayodhya" className="text-primary hover:underline font-medium">
+                      Cab Service in Ayodhya
+                    </Link>{" "}– explore other popular pilgrimage destinations covered by Go India Cab.
+                  </li>
+                  <li>
                     <Link href="/popular-routes" className="text-primary hover:underline font-medium">
                       All popular routes
                     </Link>{" "}– browse other destinations covered by Go India Cab.
                   </li>
                   <li>
-                    <Link href="/contact" className="text-primary hover:underline font-medium">
+                    <Link href="/contact-us" className="text-primary hover:underline font-medium">
                       Contact Go India Cab
                     </Link>{" "}– get in touch for a custom quote or booking assistance.
                   </li>
@@ -382,7 +387,7 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
                     </Link>{" "}– browse other destinations covered by Go India Cab.
                   </li>
                   <li>
-                    <Link href="/contact" className="text-primary hover:underline font-medium">
+                    <Link href="/contact-us" className="text-primary hover:underline font-medium">
                       Book a Cab / Contact Go India Cab
                     </Link>{" "}– get in touch for a custom quote or booking assistance.
                   </li>

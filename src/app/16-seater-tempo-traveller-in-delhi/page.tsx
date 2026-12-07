@@ -10,9 +10,9 @@ import Link from "next/link";
 import { Check, Phone, MessageCircle, AlertCircle } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "16 Seater Tempo Traveller in Delhi on Rent | Go India Cab",
+  title: "16 Seater Tempo Traveller on Rent in Delhi | Luxury & Comfortable Group Travel – Go India Cab",
   description:
-    "Hire a 16 seater Tempo Traveller in Delhi for family tours, corporate outings, weddings and outstation trips. Check availability and get a clear fare quote.",
+    "Book a 16 Seater Tempo Traveller on Rent in Delhi for family tours, corporate outings, weddings and outstation trips. Standard, Luxury & Maharaja variants available. Transparent pricing, GPS-enabled vehicles.",
   alternates: {
     canonical: `${siteConfig.url}/16-seater-tempo-traveller-in-delhi/`,
   },
@@ -21,27 +21,46 @@ export const metadata: Metadata = {
 
 const serviceSchema = {
   "@context": "https://schema.org",
-  "@type": "Service",
-  name: "16 Seater Tempo Traveller on Rent in Delhi",
-  provider: {
-    "@type": "LocalBusiness",
-    name: "Go India Cab",
-    url: siteConfig.url,
-    telephone: siteConfig.phone.booking1,
-    email: siteConfig.email,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "WZ-69, First Floor Todapur Periphery Rd, Todapur",
-      addressLocality: "New Delhi",
-      addressRegion: "Delhi",
-      postalCode: "110012",
-      addressCountry: "IN",
+  "@type": "LocalBusiness",
+  name: "Go India Cab",
+  image: "https://www.goindiacab.com/wp-content/uploads/2025/07/Go-India-Logo.webp",
+  "@id": `${siteConfig.url}/`,
+  url: `${siteConfig.url}/16-seater-tempo-traveller-in-delhi`,
+  telephone: "+919792000555",
+  priceRange: "₹₹",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "First Floor, WZ-69, Todapur Periphery Rd, Todapur",
+    addressLocality: "New Delhi",
+    addressRegion: "DL",
+    postalCode: "110012",
+    addressCountry: "IN",
+  },
+  geo: {
+    "@type": "GeoCoordinates",
+    latitude: "28.6139",
+    longitude: "77.2090",
+  },
+  openingHoursSpecification: {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    opens: "00:00",
+    closes: "23:59",
+  },
+  sameAs: [
+    "https://www.facebook.com/goindiacab/",
+    "https://www.instagram.com/goindiacab",
+    "https://x.com/goindiacab",
+    "https://in.linkedin.com/company/goindiacab",
+  ],
+  makesOffer: {
+    "@type": "Offer",
+    itemOffered: {
+      "@type": "Service",
+      name: "16 Seater Tempo Traveller on Rent in Delhi",
+      description: "Luxury 16 seater tempo traveller on rent in Delhi for local travel, outstation trips, corporate tours, family functions and group travel.",
     },
   },
-  areaServed: { "@type": "City", name: "Delhi" },
-  description:
-    "Hire a 16 seater Tempo Traveller in Delhi for family tours, corporate outings, wedding guest transfers, airport transfers and outstation journeys.",
-  url: `${siteConfig.url}/16-seater-tempo-traveller-in-delhi/`,
 };
 
 const breadcrumbSchema = {
@@ -129,54 +148,28 @@ const comparison = [
 
 const faqs = [
   {
-    question: "How many passengers can travel in a 16 seater Tempo Traveller?",
-    answer:
-      "The vehicle is listed as 16+1 capacity: 16 passengers plus a driver. Confirm the actual registered seating configuration of the assigned vehicle before booking.",
+    question: "What is the cost of a 16 seater tempo traveller in Delhi?",
+    answer: "Fare starts from ₹30 per km for outstation travelling and ₹6,500–₹7,000 for localities in Delhi.",
   },
   {
-    question: "What is the price of a 16 seater Tempo Traveller in Delhi?",
-    answer:
-      "Fares vary by trip type, route, date and vehicle variant. Contact Go India Cab for the current approved rate. Always request a written quote listing the local package, outstation rate per km, minimum daily running, extra-km/hour charges, driver allowance, toll, state taxes, parking and GST.",
+    question: "How many people can travel in a 16 seater tempo traveller?",
+    answer: "The traveller can accommodate 16 people along with the driver.",
   },
   {
-    question: "Is the 16 seater Tempo Traveller air-conditioned?",
-    answer:
-      "The page describes fully air-conditioned interiors. Confirm the AC configuration in the specific vehicle assigned to your booking.",
+    question: "Is luxury 16 seater tempo traveller available in Delhi?",
+    answer: "Yes, we have 16 Seater Luxury Tempo Traveller Delhi with premium seating and modern amenities.",
   },
   {
-    question: "Does the vehicle have pushback seats and an LCD or music system?",
-    answer:
-      "These features are listed on the page. Confirm the exact amenities available in the vehicle assigned to your booking before paying.",
+    question: "Can I book a 16 seater tempo traveller for outstation trips?",
+    answer: "Yes, we cover all major destinations across North India.",
   },
   {
-    question: "Is there enough luggage space for 16 passengers?",
-    answer:
-      "The page describes ample luggage space, but usable capacity depends on the vehicle layout and bag sizes. Share your luggage count and approximate dimensions when requesting a quote.",
+    question: "Are tolls and parking included in the fare?",
+    answer: "Tolls, parking, and state taxes will be charged on the actual expenses.",
   },
   {
-    question: "Can I hire a 16 seater Tempo Traveller for outstation travel from Delhi?",
-    answer:
-      "Yes. The page is positioned for group and outstation travel. Confirm route availability, vehicle suitability and the minimum daily kilometre requirement with the booking team.",
-  },
-  {
-    question: "Are tolls, parking and state taxes included in the fare?",
-    answer:
-      "Do not assume they are included. Request a written fare breakup that clearly identifies tolls, parking, state taxes, permits and driver charges.",
-  },
-  {
-    question: "Can I book a 16 seater Tempo Traveller for weddings or corporate outings?",
-    answer:
-      "Yes. These are listed use cases. Confirm vehicle availability, schedule, waiting time, pickup points and any event-specific charges when requesting a quote.",
-  },
-  {
-    question: "How do I choose between a 12 seater and a 16 seater Tempo Traveller?",
-    answer:
-      "Compare passenger count, luggage space, seating layout and total fare. A 12-seater may suit a smaller group; a 16-seater can be considered for a medium-sized group. Confirm the legal passenger capacity of the specific vehicle before booking.",
-  },
-  {
-    question: "How do I book a 16 seater Tempo Traveller in Delhi?",
-    answer:
-      "Share your travel date, pickup point, destination, passenger count and luggage details. Confirm vehicle availability, amenities, complete fare breakup and payment terms before finalising.",
+    question: "How early should I book a 16 seater traveller in Delhi?",
+    answer: "We suggest booking a week ago in summer and festival season.",
   },
 ];
 
@@ -318,36 +311,31 @@ export default function Seater16Page() {
                 </p>
               </div>
 
-              <h3 className="text-xl font-semibold text-dark mb-3">
-                Local Delhi Rental Package
-              </h3>
-              <p className="text-gray-text leading-relaxed mb-5">
-                A local package covers a fixed number of kilometres and hours
-                within Delhi. Contact the team for the current local package
-                rate, included kilometres and hours, extra-kilometre and
-                extra-hour charges, waiting rules, parking and any late-night or
-                event-related charges.
-              </p>
-
-              <h3 className="text-xl font-semibold text-dark mb-3">
-                Outstation Rental Charges
-              </h3>
-              <p className="text-gray-text leading-relaxed mb-5">
-                Outstation trips are charged per kilometre with a minimum daily
-                running. Confirm the applicable per-km rate, minimum daily
-                kilometres, round-trip distance calculation and driver
-                allowance. Tolls, state taxes, parking, permits and night
-                charges should be confirmed as included or payable extra.
-              </p>
-
-              <h3 className="text-xl font-semibold text-dark mb-3">
-                Fare Inclusions and Additional Charges
-              </h3>
-              <p className="text-gray-text leading-relaxed">
-                Ask for a written total estimate before booking. Confirm
-                whether GST, driver night allowance, hill-route surcharges and
-                state permits are included in the quoted fare or billed as
-                actuals.
+              <div className="overflow-x-auto mb-6">
+                <table className="w-full text-sm border border-border rounded-xl overflow-hidden">
+                  <thead className="bg-gray-light">
+                    <tr>
+                      <th className="text-left px-4 py-3 font-semibold text-dark">Trip Type</th>
+                      <th className="text-left px-4 py-3 font-semibold text-dark">Fare</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {[
+                      ["Outstation Travel", "₹30/km – ₹35/km"],
+                      ["Local Delhi (8 hrs / 80 km)", "Starting @ ₹6,500 – ₹7,000"],
+                      ["Driver Night Charge", "₹500 per day"],
+                      ["Extra Charges", "Toll, Parking, State Tax (Actuals)"],
+                    ].map(([label, value], i) => (
+                      <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-gray-light/50"}>
+                        <td className="px-4 py-3 text-dark font-medium">{label}</td>
+                        <td className="px-4 py-3 text-gray-text">{value}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="text-gray-text text-sm leading-relaxed">
+                Minimum 250 km/day for outstation trips. AC may not operate in steep hilly areas. Call us for exact pricing based on your route and travel plan.
               </p>
             </section>
 

@@ -47,6 +47,14 @@ export interface Package {
   faqs?: FAQ[]
 }
 
+export interface LocalityFareRow {
+  vehicle: string
+  capacity: string
+  pkg80km: string
+  pkg100km: string
+  extraKm: string
+}
+
 export interface Locality {
   slug: string
   area: string
@@ -54,9 +62,12 @@ export interface Locality {
   title: string
   metaTitle: string
   metaDescription: string
+  h1?: string
   description: string
   services: string[]
   nearbyAreas: string[]
+  contentSections?: ContentSection[]
+  fareTable?: LocalityFareRow[]
   faqs?: FAQ[]
 }
 
