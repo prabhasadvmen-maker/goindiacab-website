@@ -1220,12 +1220,105 @@ export const popularRoutes: Route[] = [
     slug: "cab-service-in-noida",
     from: "Delhi",
     to: "Noida",
-    distance: "25 km",
-    duration: "45 mins",
+    distance: "~25 km (approx.)",
+    duration: "~45 mins (approx.)",
     fare: "Starting ₹500",
     image: "/popular-outstation/noida.jpg.webp",
-    description: "Book cab service in Noida. Reliable taxi service from Delhi to Noida with GoIndiaCab.",
-    faqs: [],
+    metaTitle: "Delhi to Noida Cab Service @ ₹500 | Go India Cab",
+    metaDescription: "Book a Delhi to Noida cab with sedan, SUV and Innova Crysta options. Check the approximate 25 km route, indicative fare and booking support.",
+    h1: "Delhi to Noida Cab Service",
+    breadcrumb: "Delhi to Noida Cab Service",
+    description: "Looking for a cab from Delhi to Noida? Go India Cab helps you request a convenient taxi for travel between Delhi and Noida. Whether you are travelling for an office meeting, a family visit, shopping, an appointment or a connecting journey, choose a vehicle category based on your passenger count and luggage. Share your exact pickup point, destination and travel time to check availability and confirm the complete fare before booking.",
+    contentSections: [
+      {
+        title: "Book a Cab from Delhi to Noida",
+        content: "Book a one-way transfer from Delhi to Noida or request a return journey if you need the cab for the trip back. Enter your pickup location in Delhi, your drop location in Noida, travel date and passenger details. The booking team can confirm the available vehicle and applicable fare for your journey."
+      },
+      {
+        title: "Delhi to Noida Distance and Travel Time",
+        content: "The route page displays an approximate distance of 25 km and an estimated travel time of 45 minutes. The actual distance and journey duration may vary depending on your Delhi pickup point, Noida destination, selected route, traffic and road conditions. Allow extra time during office rush hours and busy travel periods."
+      },
+      {
+        title: "Delhi to Noida Cab Fare and Vehicle Options",
+        content: "The current route page displays a starting fare of ₹500 and the following per-kilometre vehicle rates. Treat these as published indicative figures, not a guaranteed all-inclusive quote. Confirm the minimum fare or minimum kilometres, applicable trip type and final amount with the booking team.\n\nBefore confirming, ask whether the quote includes fuel, driver allowance, tolls, parking, waiting time, extra stops and applicable taxes. For a short city-to-city transfer, confirm how the minimum fare is calculated and whether the displayed per-kilometre rate is applicable.",
+        subsections: [
+          {
+            title: "Sedan Cab – Dzire / Etios",
+            content: "Suitable for up to 4 passengers with standard luggage. Published rate: ₹11/km. Confirm the minimum fare and applicable charges for this short Delhi–Noida route before booking."
+          },
+          {
+            title: "SUV Cab – Ertiga / Carens",
+            content: "Better for families or travellers with more luggage. Published rate: ₹16/km. Confirm seating capacity, luggage space and the minimum fare applicable to this route."
+          },
+          {
+            title: "Premium SUV – Innova Crysta",
+            content: "For groups requiring more space and comfort. Published rate: ₹20/km. Confirm availability, seating configuration and the complete fare for the Delhi–Noida journey."
+          }
+        ]
+      },
+      {
+        title: "One-Way and Return Cab Booking",
+        content: "A one-way cab is suitable when you only need to travel from Delhi to Noida. If you need the vehicle to wait or return to Delhi, request a return or round-trip quote. Compare the complete fare and inclusions for each option, including waiting time and any additional stops."
+      },
+      {
+        title: "Pickup and Drop Locations in Delhi and Noida",
+        content: "Share the exact pickup address or landmark in Delhi and the destination sector, office, residence, hotel or other drop point in Noida. Pickup and drop availability should be confirmed for the precise locations. If your journey begins or ends in Greater Noida or Noida Extension, mention this while requesting the quote."
+      },
+      {
+        title: "When to Book a Delhi to Noida Taxi",
+        content: "A pre-booked cab can be useful for business meetings, office travel, family visits, shopping trips, hospital appointments and onward airport connections. If you have a flight or train to catch, share the reporting time and allow sufficient buffer for traffic. Confirm the pickup time and any waiting policy before the trip."
+      },
+      {
+        title: "Why Choose Go India Cab for Delhi to Noida Travel?",
+        content: "• Sedan, SUV and premium SUV categories are displayed on the route page, subject to availability.\n• The route page lists professional drivers and air-conditioned vehicles.\n• Booking support is available through the published customer care number.\n• Request a fare breakup before confirming so the applicable charges are clear."
+      },
+      {
+        title: "How to Book Your Delhi to Noida Cab",
+        content: "1. Enter your Delhi pickup point and Noida drop location.\n2. Select the journey date and pickup time.\n3. Choose one-way or return travel and enter the passenger count.\n4. Select a vehicle category and request the final fare breakup.\n5. Confirm vehicle availability, fare conditions and booking details with the team.\n\nFor booking assistance, call Go India Cab at +91-9792-000-555. Confirm the vehicle and complete fare before starting your journey."
+      }
+    ],
+    faqs: [
+      {
+        question: "What is the distance from Delhi to Noida by cab?",
+        answer: "The current route page displays an approximate distance of 25 km. The actual distance depends on the pickup point in Delhi and destination in Noida."
+      },
+      {
+        question: "How much time does a cab take from Delhi to Noida?",
+        answer: "The page currently shows an estimated travel time of 45 minutes. Traffic, route choice and exact pickup and drop locations can change the journey time."
+      },
+      {
+        question: "What is the starting fare for a Delhi to Noida cab?",
+        answer: "The route page currently displays a starting fare of ₹500. Confirm the applicable vehicle, minimum fare and any additional charges before booking."
+      },
+      {
+        question: "What are the per-kilometre cab rates for Delhi to Noida?",
+        answer: "The page lists sedan at ₹11/km, SUV at ₹16/km and premium SUV at ₹20/km. Ask the booking team how the minimum fare is calculated for this short route."
+      },
+      {
+        question: "Can I book a one-way cab from Delhi to Noida?",
+        answer: "You can request a one-way cab for the Delhi-to-Noida journey. Share your pickup point, destination and travel date to confirm availability and fare."
+      },
+      {
+        question: "Can I book a return cab from Noida to Delhi?",
+        answer: "Request a return or round-trip quote and confirm the pickup time, waiting policy and complete fare with the booking team."
+      },
+      {
+        question: "Which car options are available for Delhi to Noida?",
+        answer: "The page lists Dzire/Etios sedans, Ertiga/Carens SUVs and Innova Crysta premium SUVs. Confirm the exact model and seating configuration before booking."
+      },
+      {
+        question: "Can I book a cab to Noida Extension or Greater Noida?",
+        answer: "Mention the exact destination in Noida Extension or Greater Noida when requesting the cab. Coverage and the applicable fare should be confirmed for that location."
+      },
+      {
+        question: "Can I book a cab from Noida to IGI Airport?",
+        answer: "Contact the booking team with your pickup location, flight time and terminal to check airport-transfer availability and fare conditions."
+      },
+      {
+        question: "What charges should I confirm before booking a Delhi to Noida cab?",
+        answer: "Confirm minimum fare or kilometres, tolls, parking, waiting time, extra stops, driver allowance and applicable taxes, wherever relevant."
+      }
+    ],
   },
   {
     id: "varanasi",
@@ -1337,14 +1430,98 @@ export const popularRoutes: Route[] = [
   {
     id: "best-noida",
     slug: "best-cab-service-in-noida",
-    from: "Delhi",
+    from: "Noida",
     to: "Noida",
-    distance: "25 km",
-    duration: "45 mins",
-    fare: "Starting ₹500",
+    distance: "Local & Outstation",
+    duration: "Flexible Hours",
+    fare: "Request a Quote",
     image: "/popular-outstation/noida.jpg.webp",
-    description: "Book the best cab service in Noida. Reliable taxi service from Delhi to Noida with GoIndiaCab.",
-    faqs: [],
+    metaTitle: "Best Cab Service in Noida | Local Taxi, Airport & Outstation – Go India Cab",
+    metaDescription: "Book the best cab service in Noida for local rides, airport transfers, outstation trips and corporate travel. Share your pickup, date and destination for a fare quote.",
+    h1: "Best Cab Service in Noida for Local, Airport & Outstation Travel",
+    breadcrumb: "Best Cab Service in Noida",
+    description: "Looking for a cab service in Noida for local travel, an airport transfer or an outstation journey? Go India Cab helps you request a suitable vehicle for rides within Noida, travel to Greater Noida and Noida Extension, airport pickups and intercity trips. Share your pickup location, destination, travel date and passenger count to check availability and receive a fare quote before confirming your booking.",
+    contentSections: [
+      {
+        title: "Local Taxi Service in Noida",
+        content: "Book a local cab in Noida for office commutes, shopping, hospital visits, hotel transfers and travel between sectors. If you need the cab for multiple stops or several hours, ask about an hourly or full-day package. Before confirming, check the package duration, kilometre limit, extra-hour rate, waiting charges and applicable taxes."
+      },
+      {
+        title: "Cab Services Available in Noida",
+        subsections: [
+          {
+            title: "Local City Taxi in Noida",
+            content: "Book a point-to-point cab for travel across Noida sectors, including Sector 18, Sector 62, Sector 137, Botanical Garden and Film City. Share your exact pickup and drop locations to confirm availability and the applicable fare."
+          },
+          {
+            title: "Noida to IGI Airport Cab",
+            content: "Arrange a pickup or drop between Noida and Indira Gandhi International Airport. Share your flight number, terminal, departure time, passenger count and luggage details. Confirm the meeting point, waiting-time allowance and flight-delay policy before booking."
+          },
+          {
+            title: "Greater Noida and Noida Extension Cab",
+            content: "Need a cab to Greater Noida or Noida Extension? Mention the exact sector or landmark when requesting the quote. Coverage and the applicable fare should be confirmed for the precise location."
+          },
+          {
+            title: "Outstation Taxi from Noida",
+            content: "Plan an intercity journey from Noida to Delhi, Agra, Mathura or other destinations. Confirm one-way or round-trip availability, vehicle category, fare basis, tolls and driver allowance before booking."
+          },
+          {
+            title: "Corporate Cab Service in Noida",
+            content: "For office travel, business meetings and employee commutes, share the reporting time, pickup sectors, passenger count and billing requirements. Confirm whether monthly billing or GST invoicing is available before describing it as a standard inclusion."
+          },
+          {
+            title: "One-Way Taxi from Noida",
+            content: "For travel from Noida to another city without a return journey, request a one-way outstation quote. Common destinations include Delhi, Agra, Jaipur and Mathura. Confirm route support and any minimum-kilometre or driver-allowance conditions."
+          }
+        ]
+      },
+      {
+        title: "Vehicle Options for Your Noida Journey",
+        content: "Choose a vehicle based on passenger count, luggage and trip type:\n\n• Sedan (Dzire / Etios) – suitable for small groups of up to 4 passengers with standard luggage.\n• SUV (Ertiga / Carens) – better for families, larger groups or travellers with more luggage.\n• Premium SUV (Innova Crysta) – for groups requiring more space and comfort.\n\nConfirm the actual vehicle model, seating capacity and luggage space before booking."
+      },
+      {
+        title: "Noida Taxi Fare and What Is Included",
+        content: "The fare depends on vehicle category, trip type, distance or duration, travel date and applicable charges. Before confirming, request a written fare breakdown covering minimum billing, tolls, parking, driver allowance, state taxes, waiting time, night charges and cancellation terms."
+      },
+      {
+        title: "How to Book a Cab in Noida",
+        content: "1. Enter your Noida pickup point and destination.\n2. Select the travel date, pickup time and trip type.\n3. Share passenger count, luggage details and preferred vehicle category.\n4. Request a written fare breakup and confirm all inclusions.\n5. Confirm the booking after receiving vehicle and pickup details.\n\nFor booking assistance, call Go India Cab at +91-9792-000-555."
+      }
+    ],
+    faqs: [
+      {
+        question: "How can I book a local cab in Noida?",
+        answer: "Share your pickup sector, destination, travel date, time and passenger count with Go India Cab. Confirm vehicle availability and the fare before booking."
+      },
+      {
+        question: "Does Go India Cab provide cab service in Noida sectors?",
+        answer: "The page lists local cab service across Noida sectors. Confirm the pickup locality, vehicle and fare for your travel date."
+      },
+      {
+        question: "Can I book a cab from Noida to IGI Airport?",
+        answer: "The page lists airport transfer service. Share your flight details, terminal, passenger count and luggage to request availability and fare."
+      },
+      {
+        question: "Is cab service available in Greater Noida and Noida Extension?",
+        answer: "Mention the exact sector or landmark in Greater Noida or Noida Extension when requesting the cab. Coverage and fare should be confirmed for the precise location."
+      },
+      {
+        question: "Can I book a one-way cab from Noida to Delhi?",
+        answer: "One-way outstation travel is available. Confirm route availability, fare calculation and any minimum-kilometre conditions before booking."
+      },
+      {
+        question: "What vehicles are available for cab service in Noida?",
+        answer: "The page lists sedans, SUVs and premium SUVs. Confirm the exact model, seating capacity and luggage space for your travel date."
+      },
+      {
+        question: "Are tolls and parking included in the Noida cab fare?",
+        answer: "Do not assume they are included. Ask for a written fare breakup listing tolls, parking, driver allowance, taxes and any additional charges before confirming."
+      },
+      {
+        question: "Does Go India Cab offer corporate cab service in Noida?",
+        answer: "Corporate travel is listed on the page. Confirm route frequency, billing terms and vehicle availability with the team."
+      }
+    ],
   },
   {
     id: "best-haridwar",

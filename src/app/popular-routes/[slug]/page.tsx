@@ -210,6 +210,62 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
               </div>
             )}
 
+            {slug === "cab-service-in-noida" && (
+              <div className="pt-8 border-t border-border">
+                <h2 className="text-3xl font-bold text-dark mb-6">Related Services & Routes</h2>
+                <ul className="space-y-3 text-gray-text">
+                  <li>
+                    <Link href="/popular-routes/best-cab-service-in-noida" className="text-primary hover:underline font-medium">
+                      Local cab service in Noida
+                    </Link>{" "}– already in Noida? Book a local taxi for sector travel, airport transfers and outstation trips.
+                  </li>
+                  <li>
+                    <Link href="/popular-routes/cab-service-in-delhi" className="text-primary hover:underline font-medium">
+                      Cab service in Delhi
+                    </Link>{" "}– explore local and outstation taxi options from Delhi.
+                  </li>
+                  <li>
+                    <Link href="/popular-routes" className="text-primary hover:underline font-medium">
+                      Explore popular cab routes
+                    </Link>{" "}– browse other destinations covered by Go India Cab.
+                  </li>
+                  <li>
+                    <Link href="/contact-us" className="text-primary hover:underline font-medium">
+                      Contact Go India Cab
+                    </Link>{" "}– get in touch for a custom quote or booking assistance.
+                  </li>
+                </ul>
+              </div>
+            )}
+
+            {slug === "best-cab-service-in-noida" && (
+              <div className="pt-8 border-t border-border">
+                <h2 className="text-3xl font-bold text-dark mb-6">Related Services & Routes</h2>
+                <ul className="space-y-3 text-gray-text">
+                  <li>
+                    <Link href="/popular-routes/cab-service-in-noida" className="text-primary hover:underline font-medium">
+                      Delhi to Noida cab service
+                    </Link>{" "}– travelling from Delhi to Noida? See the dedicated route page for fares and vehicle options.
+                  </li>
+                  <li>
+                    <Link href="/popular-routes/cab-service-in-delhi" className="text-primary hover:underline font-medium">
+                      Cab service in Delhi
+                    </Link>{" "}– explore local and outstation taxi options from Delhi.
+                  </li>
+                  <li>
+                    <Link href="/popular-routes" className="text-primary hover:underline font-medium">
+                      Explore popular cab routes
+                    </Link>{" "}– browse other destinations covered by Go India Cab.
+                  </li>
+                  <li>
+                    <Link href="/contact-us" className="text-primary hover:underline font-medium">
+                      Contact Go India Cab
+                    </Link>{" "}– get in touch for a custom quote or booking assistance.
+                  </li>
+                </ul>
+              </div>
+            )}
+
             {slug === "cab-service-in-agra" && (
               <div className="pt-8 border-t border-border">
                 <h2 className="text-3xl font-bold text-dark mb-6">Related Services & Routes</h2>
