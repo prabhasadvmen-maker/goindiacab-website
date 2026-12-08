@@ -59,14 +59,14 @@ const infoRows = [
     icon: Phone, label: "Phone",
     content: (
       <>
-        <a href={telHref(siteConfig.phone.booking1)} className="block text-[15px] font-semibold text-white hover:text-accent transition-colors">{siteConfig.phone.booking1}</a>
-        <a href={telHref(siteConfig.phone.booking2)} className="block text-[15px] font-semibold text-white hover:text-accent transition-colors">{siteConfig.phone.booking2}</a>
+        <a href={telHref(siteConfig.phone.booking1)} className="block text-[15px] font-semibold text-white hover:text-primary-100 hover:underline underline-offset-4 transition-colors">{siteConfig.phone.booking1}</a>
+        <a href={telHref(siteConfig.phone.booking2)} className="block text-[15px] font-semibold text-white hover:text-primary-100 hover:underline underline-offset-4 transition-colors">{siteConfig.phone.booking2}</a>
       </>
     ),
   },
   {
     icon: Mail, label: "Email",
-    content: <a href={`mailto:${siteConfig.email}`} className="block text-[15px] font-semibold text-white hover:text-accent transition-colors break-all">{siteConfig.email}</a>,
+    content: <a href={`mailto:${siteConfig.email}`} className="block text-[15px] font-semibold text-white hover:text-primary-100 hover:underline underline-offset-4 transition-colors break-all">{siteConfig.email}</a>,
   },
   { icon: Clock, label: "Business Hours", content: <p className="text-[15px] font-semibold text-white">Mon–Sun, 24/7</p> },
 ];
@@ -159,7 +159,7 @@ export function ContactFormSection() {
               </span>
             </a>
             <a href={`mailto:${siteConfig.email}`} className="group flex items-center gap-4 p-5 hover:bg-gray-50 transition-colors">
-              <span className="w-12 h-12 rounded-lg bg-accent text-dark flex items-center justify-center shrink-0"><Mail className="w-5 h-5" /></span>
+              <span className="w-12 h-12 rounded-lg bg-accent text-white flex items-center justify-center shrink-0"><Mail className="w-5 h-5" /></span>
               <span className="min-w-0">
                 <span className="block text-[11px] font-bold uppercase tracking-wider text-gray-500">Email</span>
                 <span className="block font-bold text-dark group-hover:text-primary transition-colors truncate">{siteConfig.email}</span>
@@ -170,14 +170,14 @@ export function ContactFormSection() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-0 rounded-2xl overflow-hidden border border-gray-200 shadow-xl bg-white">
             {/* Info panel */}
             <aside className="lg:col-span-5 order-2 lg:order-1 bg-dark text-white p-8 md:p-10 flex flex-col">
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-accent mb-2">Reach Us</p>
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-primary-200 mb-2">Reach Us</p>
               <h2 className="text-2xl md:text-[28px] font-extrabold leading-tight">Contact Information</h2>
               <p className="text-sm text-white/60 mt-2 mb-8">Our support team is available round the clock for bookings, queries and partnerships.</p>
 
               <ul className="divide-y divide-white/10 border-y border-white/10">
                 {infoRows.map((r) => (
                   <li key={r.label} className="flex items-start gap-4 py-5">
-                    <span className="w-10 h-10 rounded-lg border border-white/15 bg-white/5 flex items-center justify-center shrink-0"><r.icon className="w-[18px] h-[18px] text-accent" /></span>
+                    <span className="w-10 h-10 rounded-lg border border-white/15 bg-white/5 flex items-center justify-center shrink-0"><r.icon className="w-[18px] h-[18px] text-primary-200" /></span>
                     <div className="min-w-0">
                       <p className="text-[11px] font-bold uppercase tracking-wider text-white/50 mb-1">{r.label}</p>
                       {r.content}
@@ -195,7 +195,7 @@ export function ContactFormSection() {
                 <div className="flex gap-2.5">
                   {socials.map((s) => (
                     <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.label} title={s.label}
-                      className="w-10 h-10 rounded-lg border border-white/15 bg-white/5 hover:bg-accent hover:border-accent hover:text-dark flex items-center justify-center transition-colors">
+                      className="w-10 h-10 rounded-lg border border-white/15 bg-white/5 hover:bg-accent hover:border-accent hover:text-white flex items-center justify-center transition-colors">
                       {s.icon}
                     </a>
                   ))}
@@ -316,7 +316,7 @@ export function ContactFormSection() {
                     )}
 
                     <button type="submit" disabled={status === "submitting"}
-                      className="w-full inline-flex items-center justify-center gap-2 h-11 rounded-lg bg-primary text-white font-bold hover:bg-[#33419a] transition-colors disabled:opacity-60 disabled:cursor-not-allowed">
+                      className="w-full inline-flex items-center justify-center gap-2 h-11 rounded-lg bg-primary text-white font-bold hover:bg-primary-dark transition-colors disabled:opacity-60 disabled:cursor-not-allowed">
                       {status === "submitting" ? (<><Loader2 className="w-5 h-5 animate-spin" /> Sending Message...</>) : (<><Send className="w-4 h-4" /> Send Message</>)}
                     </button>
 

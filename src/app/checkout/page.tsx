@@ -339,7 +339,7 @@ export default function CheckoutPage() {
         name: "GoIndiaCab",
         description: `${booking.from} → ${booking.to}`,
         prefill: { name: form.name.trim(), contact: form.mobile, email: form.email.trim() },
-        theme: { color: "#F5A623" },
+        theme: { color: "#4054B8" },
         handler: async (response: { razorpay_order_id: string; razorpay_payment_id: string; razorpay_signature: string }) => {
           try {
             const verify = await verifyPayment({
@@ -545,7 +545,7 @@ export default function CheckoutPage() {
           {addonCatalog.length > 0 && (
             <div className={clsx(card, "p-5")}>
               <h2 className="text-lg font-extrabold text-primary flex items-center gap-2.5">
-                <span className="w-8 h-8 rounded-full bg-gradient-to-br from-primary to-[#7C3AED] flex items-center justify-center shrink-0"><Sparkles className="w-4 h-4 text-white" /></span>
+                <span className="w-8 h-8 rounded-full bg-gradient-to-br from-primary to-primary-dark flex items-center justify-center shrink-0"><Sparkles className="w-4 h-4 text-white" /></span>
                 Personalize Your Journey
               </h2>
               <p className="text-sm text-gray-500 mt-0.5 pb-3 mb-4 border-b border-gray-200">Enhance your travel experience with our premium add-ons</p>
@@ -572,7 +572,7 @@ export default function CheckoutPage() {
                           <span className="block text-sm font-bold text-gray-900">
                             {addonName(a)}
                             {a.badge && (
-                              <span className="ml-2 inline-block align-middle text-[10px] font-bold text-orange-700 bg-accent-100 rounded-full px-2.5 py-0.5">{a.badge}</span>
+                              <span className="ml-2 inline-block align-middle text-[10px] font-bold text-primary-dark bg-accent-100 rounded-full px-2.5 py-0.5">{a.badge}</span>
                             )}
                           </span>
                           {a.unit === "perKm" && billableKm > 0 && (
@@ -677,8 +677,8 @@ export default function CheckoutPage() {
         <aside className="w-full lg:w-[40%]">
           <div className="lg:sticky lg:top-4 space-y-4">
             {webConfig && webConfig.freeCancelMinutes > 0 && (
-              <div className="flex items-center gap-3 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-900">
-                <span className="w-7 h-7 rounded-full bg-amber-300 flex items-center justify-center shrink-0"><Clock className="w-4 h-4 text-amber-900" /></span>
+              <div className="flex items-center gap-3 rounded-xl border border-primary-200 bg-primary-50 px-4 py-3 text-sm text-primary-deep">
+                <span className="w-7 h-7 rounded-full bg-primary-200 flex items-center justify-center shrink-0"><Clock className="w-4 h-4 text-primary-deep" /></span>
                 <span>Free cancellation till <b>{formatCancelWindow(webConfig.freeCancelMinutes)}</b> of departure</span>
               </div>
             )}
@@ -795,7 +795,7 @@ export default function CheckoutPage() {
                     <button
                       type="submit"
                       disabled={!couponInput || couponBusy || locked}
-                      className="px-6 h-10 rounded-lg text-sm font-extrabold bg-primary hover:bg-[#0094c4] text-white disabled:bg-gray-200 disabled:text-gray-400 cursor-pointer disabled:cursor-not-allowed"
+                      className="px-6 h-10 rounded-lg text-sm font-extrabold bg-primary hover:bg-primary-dark text-white disabled:bg-gray-200 disabled:text-gray-400 cursor-pointer disabled:cursor-not-allowed"
                     >
                       {couponBusy ? <Loader2 className="w-4 h-4 animate-spin" /> : "APPLY"}
                     </button>
@@ -808,7 +808,7 @@ export default function CheckoutPage() {
 
 
               {pay === "cash" && (
-                <p className="mt-3 rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-xs text-amber-900">
+                <p className="mt-3 rounded-lg border border-primary-200 bg-primary-50 px-3 py-2 text-xs text-primary-deep">
                   No online payment now. Please pay <b>{inr(total)}</b> to the driver (cash or UPI) after the ride.
                 </p>
               )}
@@ -816,13 +816,13 @@ export default function CheckoutPage() {
               <button
                 onClick={submit}
                 disabled={processing}
-                className="mt-5 w-full py-4 rounded-xl bg-accent hover:bg-accent-dark disabled:bg-gray-300 disabled:cursor-not-allowed text-primary text-lg font-extrabold tracking-wide shadow-lg shadow-orange-500/25 hidden lg:flex items-center justify-center gap-2 cursor-pointer transition"
+                className="mt-5 w-full py-4 rounded-xl bg-accent hover:bg-accent-dark disabled:bg-gray-300 disabled:cursor-not-allowed text-white text-lg font-extrabold tracking-wide shadow-lg shadow-primary/25 hidden lg:flex items-center justify-center gap-2 cursor-pointer transition"
               >
                 {processing ? (<><Loader2 className="w-5 h-5 animate-spin" /> Processing...</>) : pay === "cash" ? "CONFIRM BOOKING" : `PROCEED & PAY ${inr(paidNow)}`}
               </button>
               {apiError && <p role="alert" className="text-sm text-red-600 text-center mt-3">{apiError}</p>}
               {!valid && (
-                <p className="text-xs text-amber-700 text-center mt-2">
+                <p className="text-xs text-accent-ink text-center mt-2">
                   To continue, please enter: {REQUIRED_KEYS.filter((k) => errors[k]).map((k) => FIELD_LABEL[k].text).join(", ")}
                 </p>
               )}
@@ -840,7 +840,7 @@ export default function CheckoutPage() {
         <button
           onClick={submit}
           disabled={processing}
-          className="flex-1 py-3 rounded-xl bg-accent disabled:bg-gray-300 disabled:cursor-not-allowed text-primary font-extrabold text-sm shadow-md cursor-pointer"
+          className="flex-1 py-3 rounded-xl bg-accent disabled:bg-gray-300 disabled:cursor-not-allowed text-white font-extrabold text-sm shadow-md cursor-pointer"
         >
           {processing ? "Processing..." : pay === "cash" ? "CONFIRM BOOKING" : `PAY ${inr(paidNow)}`}
         </button>

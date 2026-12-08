@@ -146,3 +146,42 @@ export interface CityPage {
   contentSections?: ContentSection[]
   faqs?: FAQ[]
 }
+
+export interface RouteFareRow {
+  carType: string
+  capacity: string
+  oneWay: string
+  roundTrip: string
+  extraKm: string
+}
+
+/** One "Delhi to <destination>" route from the route content doc. */
+export interface RouteDocContent {
+  destination: string
+  state: string
+  tagline: string
+  metaTitle?: string
+  metaDescription?: string
+  intro: string
+  distance: string
+  travelTime: string
+  /** Road routes, e.g. "Delhi → Panipat → … → Dalhousie" */
+  roads: string[]
+  /** level 2 = H2, level 3 = H3. Content: paragraphs split by blank lines,
+   *  "• " bullets, **bold** lead-ins and [text](/internal-path) links. */
+  sections: { title: string; level: number; content: string; fareTable?: boolean }[]
+  fareTable: RouteFareRow[]
+  faqs: FAQ[]
+}
+
+/** A "Cab Service in <City>" page outside Delhi, from the route content doc. */
+export interface CityDocContent {
+  city: string
+  seoTitle?: string
+  metaDescription?: string
+  h1: string
+  intro: string
+  /** Same format as RouteDocContent sections; a "chips: A | B" line is a tag list. */
+  sections: { title: string; level: number; content: string }[]
+  faqs: FAQ[]
+}

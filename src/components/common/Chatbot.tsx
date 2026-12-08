@@ -125,7 +125,7 @@ export function Chatbot() {
             <button 
               type="submit"
               disabled={!inputValue.trim()}
-              className="ml-2 w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center shrink-0 hover:bg-[#32408f] transition-colors disabled:opacity-50 disabled:hover:bg-primary"
+              className="ml-2 w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center shrink-0 hover:bg-primary-dark transition-colors disabled:opacity-50 disabled:hover:bg-primary"
             >
               <Send className="w-4 h-4 ml-1" />
             </button>

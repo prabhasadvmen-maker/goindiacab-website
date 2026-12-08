@@ -211,7 +211,7 @@ export default function LoginPage() {
                 <button
                   type="submit"
                   disabled={loading}
-                  className="w-full py-4 bg-accent hover:bg-accent-dark text-primary font-black text-sm uppercase tracking-wider rounded-2xl shadow-lg shadow-orange-500/20 transition flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60"
+                  className="w-full py-4 bg-accent hover:bg-accent-dark text-white font-black text-sm uppercase tracking-wider rounded-2xl shadow-lg shadow-primary/20 transition flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60"
                 >
                   {loading ? <span>Sending...</span> : <><span>Get OTP</span><ArrowRight className="w-4 h-4" /></>}
                 </button>

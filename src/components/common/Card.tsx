@@ -24,7 +24,7 @@ export function Card({ image, title, description, link, badge, className }: Card
           className="object-cover transition-transform duration-500 group-hover:scale-105"
         />
         {badge && (
-          <div className="absolute top-4 right-4 bg-accent text-dark text-xs font-bold px-3 py-1.5 rounded-full shadow-md z-10">
+          <div className="absolute top-4 right-4 bg-accent text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-md z-10">
             {badge}
           </div>
         )}

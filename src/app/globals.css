@@ -1,27 +1,29 @@
 @import "tailwindcss";
 
-/* GoIndiaCab brand: Blue + White, with a Yellow/Orange accent.
-   - primary (navy blue): headings, links, icons, secondary buttons, header/footer
-   - accent (orange): main call-to-action buttons, badges, stars, highlights
-     Text on an accent background is always navy (text-primary / text-dark):
-     white on #F5A623 is only ~2:1 contrast, navy on it is ~5.3:1.
-   - accent-ink: orange-family text on white (passes 4.5:1) */
+/* GoIndiaCab brand: Royal / Indigo Blue (#4054B8) + White.
+   Modern, minimal, premium and travel-focused; blue says trust and safety.
+   - primary: buttons, links, icons, header accents, highlighted text.
+     White text on primary is 6.6:1 (WCAG AA).
+   - primary-dark / primary-deep: hover states, footer, dark hero panels (white text).
+   - accent-*: kept as aliases of the blue scale so older class names stay on-brand;
+     there is no second brand colour. */
 @theme {
-  --color-primary: #0B3D91;
-  --color-primary-dark: #082D6C;
-  --color-primary-light: #1E56B8;
-  --color-primary-50: #EEF3FB;
-  --color-primary-100: #DCE6F7;
-  --color-primary-200: #B9CDEF;
-  --color-accent: #F5A623;
-  --color-accent-dark: #D98B0C;
-  --color-accent-50: #FFF7E8;
-  --color-accent-100: #FDEBC8;
-  --color-accent-ink: #8A5200;
-  --color-dark: #0F1E3D;
-  --color-gray-light: #F7F9FC;
-  --color-gray-text: #5B6577;
-  --color-border: #E3E8F0;
+  --color-primary: #4054B8;
+  --color-primary-dark: #2F3F96;
+  --color-primary-deep: #1F2A6B;
+  --color-primary-light: #6475CF;
+  --color-primary-50: #F0F2FB;
+  --color-primary-100: #E0E4F6;
+  --color-primary-200: #C2CAEE;
+  --color-accent: #4054B8;
+  --color-accent-dark: #2F3F96;
+  --color-accent-50: #F0F2FB;
+  --color-accent-100: #E0E4F6;
+  --color-accent-ink: #2F3F96;
+  --color-dark: #1B2147;
+  --color-gray-light: #F7F8FC;
+  --color-gray-text: #5A6178;
+  --color-border: #E4E7F2;
 }
 
 @layer base {
@@ -35,7 +37,7 @@
     overflow-x: clip;
   }
   body {
-    @apply text-[#3B4658] bg-white;
+    @apply text-[#3D4460] bg-white;
     max-width: 100%;
     overflow-x: hidden;
     overflow-x: clip;
@@ -44,11 +46,11 @@
     max-width: 100%;
   }
   ::selection {
-    background-color: #FDEBC8;
-    color: #0F1E3D;
+    background-color: #E0E4F6;
+    color: #1B2147;
   }
   :focus-visible {
-    outline: 2px solid #F5A623;
+    outline: 2px solid #4054B8;
     outline-offset: 2px;
   }
   a, button { -webkit-tap-highlight-color: transparent; }
@@ -62,7 +64,7 @@
 
 @layer utilities {
   .neo-bg {
-    background-color: #F5F8FD;
+    background-color: #F7F8FC;
   }
   .neo-flat {
     background-color: #ffffff;

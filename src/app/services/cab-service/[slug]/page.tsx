@@ -13,6 +13,7 @@ import { Check, MapPin, ShieldCheck, CarFront, Plane, Clock, Users, ArrowRight, 
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget";
 import { LocalityRichPage } from "@/src/components/locality/LocalityRichPage";
 import { hasDocContent, localityHref, localityMetadata } from "@/src/lib/localityPages";
+import { CityRichPage, cityMetadata, hasCityDoc } from "@/src/components/city/CityRichPage";
 import { locationDocContent } from "@/src/data/locationDocContent";
 
 export function generateStaticParams() {
@@ -29,7 +30,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     return { title: "Not Found" };
   }
 
-  const docMeta = localityMetadata(slug, "cab");
+  const docMeta = localityMetadata(slug, "cab") ?? cityMetadata(slug);
   if (docMeta) return docMeta;
 
   return {
@@ -1605,6 +1606,11 @@ export default async function CabServiceLocalityPage({ params }: { params: Promi
 
   if (slug === "karol-bagh") {
     return <KarolBaghCabServicePage locality={locality} />;
+  }
+
+  // Cities outside Delhi covered by the route content doc
+  if (hasCityDoc(slug)) {
+    return <CityRichPage slug={slug} />;
   }
 
   // Areas covered by the location content doc

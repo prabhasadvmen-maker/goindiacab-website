@@ -16,7 +16,7 @@ const getButtonStyles = (variant: ButtonVariant = 'primary', size: ButtonSize = 
   
   const variants = {
     primary: "bg-primary text-white hover:bg-primary-dark",
-    accent: "bg-accent text-primary font-bold hover:bg-accent-dark",
+    accent: "bg-accent text-white font-bold hover:bg-accent-dark",
     secondary: "bg-white text-primary border border-border hover:border-primary hover:bg-primary-50",
     outline: "bg-white border-2 border-primary text-primary hover:bg-primary-50",
     outlineLight: "bg-transparent border-2 border-white/70 text-white hover:bg-white/10",

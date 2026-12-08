@@ -54,7 +54,7 @@ export default function ContactPage() {
         <Container>
           <div className="max-w-6xl mx-auto">
             <div className="mb-8">
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#b07f00] mb-2">Our Location</p>
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-primary mb-2">Our Location</p>
               <h2 className="text-3xl md:text-4xl font-extrabold text-dark">Find Us <span className="text-primary">Here</span></h2>
             </div>
             <div className="relative rounded-2xl overflow-hidden border border-gray-200 shadow-xl h-[450px] bg-gray-200">
@@ -100,7 +100,7 @@ export default function ContactPage() {
               <p className="text-white/60 mt-1">Call or WhatsApp us — we will arrange your ride in minutes.</p>
             </div>
             <div className="flex flex-col sm:flex-row gap-3">
-              <a href={`tel:${siteConfig.phone.booking1.replace(/[^+\d]/g, "")}`} className="inline-flex items-center justify-center gap-2 h-12 px-7 rounded-lg bg-accent text-dark font-bold hover:brightness-95 transition">
+              <a href={`tel:${siteConfig.phone.booking1.replace(/[^+\d]/g, "")}`} className="inline-flex items-center justify-center gap-2 h-12 px-7 rounded-lg bg-accent text-white font-bold hover:brightness-95 transition">
                 <Phone className="w-5 h-5" /> {siteConfig.phone.booking1}
               </a>
               <a href="https://wa.me/919792000555" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 h-12 px-7 rounded-lg bg-[#25D366] text-white font-bold hover:brightness-95 transition">

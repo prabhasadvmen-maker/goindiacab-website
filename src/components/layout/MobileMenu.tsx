@@ -129,7 +129,7 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
         <div className="p-4 border-t border-gray-100 bg-white space-y-2.5">
           <a
             href={`tel:${siteConfig.phone.booking1}`}
-            className="flex items-center justify-center w-full py-3 bg-primary text-white rounded-xl font-bold text-sm hover:bg-[#093d82] transition shadow-md"
+            className="flex items-center justify-center w-full py-3 bg-primary text-white rounded-xl font-bold text-sm hover:bg-primary-dark transition shadow-md"
           >
             <Phone className="w-4 h-4 mr-2" />
             Call {siteConfig.phone.booking1}
@@ -137,7 +137,7 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
           <Link
             href="/paynow"
             onClick={onClose}
-            className="flex items-center justify-center w-full py-3 bg-accent hover:bg-accent-dark text-primary rounded-xl font-bold text-sm shadow-md hover:shadow-lg transition active:scale-[0.98]"
+            className="flex items-center justify-center w-full py-3 bg-accent hover:bg-accent-dark text-white rounded-xl font-bold text-sm shadow-md hover:shadow-lg transition active:scale-[0.98]"
           >
             <CreditCard className="w-4 h-4 mr-2" />
             Pay Now Online <ArrowRight className="w-4 h-4 ml-1" />

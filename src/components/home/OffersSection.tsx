@@ -24,7 +24,7 @@ export function OffersSection() {
     },
     {
       code: "AIRPORT10",
-      badgeBg: "bg-accent text-primary",
+      badgeBg: "bg-accent text-white",
       cardBg: "bg-gradient-to-br from-accent-100 via-accent-50 to-[#ffffff]",
       title: "Flat ₹250 OFF on Airport Transfers",
       desc: "Valid for IGI Airport cab bookings. Confirm terms at checkout.",
@@ -40,7 +40,7 @@ export function OffersSection() {
     },
     {
       code: "TEMPO2000",
-      badgeBg: "bg-accent-dark text-dark",
+      badgeBg: "bg-accent-dark text-white",
       cardBg: "bg-gradient-to-br from-accent-100 via-accent-50 to-[#ffffff]",
       title: "₹500 Discount on Tempo Travellers",
       desc: "Valid on 9 to 26 seater Tempo Traveller rentals. Confirm availability.",
@@ -125,7 +125,7 @@ export function OffersSection() {
           </div>
 
           <div className="flex items-center justify-center gap-3">
-            <div className="w-10 h-10 rounded-full bg-amber-100 text-amber-600 flex items-center justify-center flex-shrink-0">
+            <div className="w-10 h-10 rounded-full bg-primary-100 text-accent-ink flex items-center justify-center flex-shrink-0">
               <Star className="w-5 h-5 fill-current" />
             </div>
             <div className="text-left">

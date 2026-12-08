@@ -21,7 +21,7 @@ export function AboutSection() {
               <div className="absolute top-0 right-0 -mr-16 -mt-16 w-48 h-48 bg-white/10 rounded-full blur-2xl pointer-events-none" />
               
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/15 text-white font-semibold text-xs mb-6 backdrop-blur-md">
-                <Award className="w-3.5 h-3.5 text-accent" />
+                <Award className="w-3.5 h-3.5 text-white" />
                 Trusted Cab Service Across India
               </span>
 
@@ -31,7 +31,7 @@ export function AboutSection() {
 
               <div className="grid grid-cols-2 gap-4">
                 <div className="bg-white/10 backdrop-blur-md rounded-2xl p-4 border border-white/10">
-                  <div className="text-3xl font-extrabold text-accent">
+                  <div className="text-3xl font-extrabold text-white">
                     {siteConfig.stats.yearsOfExperience}
                   </div>
                   <div className="text-xs text-white/80 font-medium mt-1">Years Experience</div>
@@ -52,7 +52,7 @@ export function AboutSection() {
                 </div>
 
                 <div className="bg-white/10 backdrop-blur-md rounded-2xl p-4 border border-white/10">
-                  <div className="flex items-center text-accent gap-1 text-2xl font-extrabold">
+                  <div className="flex items-center text-white gap-1 text-2xl font-extrabold">
                     <span>4.9</span>
                     <Star className="w-5 h-5 fill-current" />
                   </div>

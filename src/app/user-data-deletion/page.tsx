@@ -45,7 +45,7 @@ export default function UserDataDeletionPage() {
           </div>
         ) : (
           <div>
-            <div className="bg-yellow-50 border border-yellow-200 rounded-xl p-4 mb-8 text-sm text-yellow-800">
+            <div className="bg-primary-50 border border-primary-200 rounded-xl p-4 mb-8 text-sm text-accent-ink">
               ⚠️ <strong>Please note:</strong> Deleting your data will permanently remove your account, booking history, and all associated information. This action cannot be undone.
             </div>
 

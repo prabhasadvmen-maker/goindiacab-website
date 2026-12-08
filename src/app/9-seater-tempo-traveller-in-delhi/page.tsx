@@ -282,9 +282,9 @@ export default function Seater9Page() {
               <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">
                 9 Seater Tempo Traveller Price in Delhi
               </h2>
-              <div className="flex gap-3 bg-amber-50 border border-amber-200 rounded-xl p-4 mb-6">
-                <AlertCircle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
-                <p className="text-amber-800 text-sm leading-relaxed">
+              <div className="flex gap-3 bg-primary-50 border border-primary-200 rounded-xl p-4 mb-6">
+                <AlertCircle className="w-5 h-5 text-accent-ink shrink-0 mt-0.5" />
+                <p className="text-accent-ink text-sm leading-relaxed">
                   Fares are subject to change. Contact Go India Cab for the
                   current approved rate before booking. Always request a written
                   itemised fare breakup.

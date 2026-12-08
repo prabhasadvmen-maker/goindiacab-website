@@ -373,7 +373,7 @@ function SearchInner() {
                 <select aria-label="Passengers" className={inputCls} value={draft.passengers} onChange={(e) => setDraft({ ...draft, passengers: e.target.value })}>
                   {[1, 2, 3, 4, 5, 6, 7, 8].map((n) => <option key={n}>{n}</option>)}
                 </select>
-                <button onClick={applyModify} className="px-4 rounded-xl bg-accent text-primary font-bold text-sm cursor-pointer">Search</button>
+                <button onClick={applyModify} className="px-4 rounded-xl bg-accent text-white font-bold text-sm cursor-pointer">Search</button>
               </div>
               {draftErr && <p className="text-xs text-red-600 sm:col-span-2 lg:col-span-6">{draftErr}</p>}
             </div>
@@ -427,7 +427,7 @@ function SearchInner() {
             <div className="bg-white rounded-xl shadow-sm border border-red-100 p-8 text-center">
               <Car className="w-10 h-10 mx-auto text-gray-300 mb-3" />
               <p className="font-bold text-gray-800">{loadError}</p>
-              <button onClick={() => setReloadKey((k) => k + 1)} className="mt-4 px-5 py-2.5 rounded-xl bg-accent text-primary font-bold text-sm cursor-pointer">Try again</button>
+              <button onClick={() => setReloadKey((k) => k + 1)} className="mt-4 px-5 py-2.5 rounded-xl bg-accent text-white font-bold text-sm cursor-pointer">Try again</button>
             </div>
           ) : loading ? (
             <div className="space-y-4">{[0, 1, 2, 3].map((i) => <SkeletonCard key={i} />)}</div>
@@ -464,7 +464,7 @@ function SearchInner() {
                 return (
                   <article key={cab.id} className="relative bg-white rounded-2xl border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition overflow-hidden">
                     {badge && (
-                      <span className={`absolute top-0 left-0 z-10 text-[10px] sm:text-[11px] font-extrabold tracking-wide px-3 py-1 rounded-br-xl ${badge === "LOWEST PRICE" ? "bg-amber-400 text-amber-950" : "bg-primary text-white"}`}>
+                      <span className={`absolute top-0 left-0 z-10 text-[10px] sm:text-[11px] font-extrabold tracking-wide px-3 py-1 rounded-br-xl ${badge === "LOWEST PRICE" ? "bg-accent text-white" : "bg-primary text-white"}`}>
                         {badge}
                       </span>
                     )}
@@ -491,8 +491,8 @@ function SearchInner() {
                         <div className="mt-0.5 flex items-center gap-2 min-w-0">
                           <p className="text-xs sm:text-sm text-gray-500 truncate">{cab.model || "or similar"}</p>
                           {cab.rating > 0 && (
-                            <span className="shrink-0 inline-flex items-center gap-0.5 rounded-md bg-amber-50 border border-amber-200 text-amber-800 text-[11px] font-bold px-1.5 py-0.5">
-                              <Star className="w-3 h-3 fill-amber-400 text-amber-400" /> {cab.rating}
+                            <span className="shrink-0 inline-flex items-center gap-0.5 rounded-md bg-primary-50 border border-primary-200 text-accent-ink text-[11px] font-bold px-1.5 py-0.5">
+                              <Star className="w-3 h-3 fill-accent text-accent" /> {cab.rating}
                             </span>
                           )}
                         </div>
@@ -542,7 +542,7 @@ function SearchInner() {
                       </p>
                       <button
                         onClick={() => selectCab(cab, fare, partPercent)}
-                        className="shrink-0 px-5 sm:px-7 py-2.5 rounded-xl bg-accent hover:bg-accent-dark active:scale-[0.98] text-primary font-bold text-sm shadow-md shadow-orange-500/25 cursor-pointer transition"
+                        className="shrink-0 px-5 sm:px-7 py-2.5 rounded-xl bg-accent hover:bg-accent-dark active:scale-[0.98] text-white font-bold text-sm shadow-md shadow-primary/25 cursor-pointer transition"
                       >
                         SELECT CAB
                       </button>
@@ -565,7 +565,7 @@ function SearchInner() {
               <button onClick={() => setSheet(false)} aria-label="Close" className="cursor-pointer"><X className="w-5 h-5" /></button>
             </div>
             {filters}
-            <button onClick={() => setSheet(false)} className="mt-6 w-full py-3 rounded-xl bg-accent text-primary font-bold cursor-pointer">
+            <button onClick={() => setSheet(false)} className="mt-6 w-full py-3 rounded-xl bg-accent text-white font-bold cursor-pointer">
               Apply
             </button>
           </div>

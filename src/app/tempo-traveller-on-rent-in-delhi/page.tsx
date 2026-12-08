@@ -174,7 +174,7 @@ export default function TempoTravellerPage() {
             ))}
           </div>
 
-          <div className="mt-6 bg-amber-50 border border-amber-200 rounded-xl p-4 text-sm text-amber-800">
+          <div className="mt-6 bg-primary-50 border border-primary-200 rounded-xl p-4 text-sm text-accent-ink">
             <strong>Note:</strong> Rates shown are indicative per-km figures displayed on the website. Confirm the current rate, minimum running kilometres, local package options and all additional charges with the booking team before making a payment.
           </div>
         </section>

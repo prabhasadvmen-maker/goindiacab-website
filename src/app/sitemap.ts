@@ -2,6 +2,7 @@ import { MetadataRoute } from 'next';
 import { siteConfig } from '@/src/config/site';
 import { outstationRoutes, popularRoutes } from '@/src/data/routes';
 import { delhiRoutes } from '@/src/data/delhiRoutes';
+import { ROUTE_ALIASES } from '@/src/lib/routePages';
 import { cabServiceLocalities, taxiServiceLocalities } from '@/src/data/localities';
 import { blogs } from '@/src/data/blogs';
 import { canonicalPath } from '@/src/lib/localityPages';
@@ -72,7 +73,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  const delhiRoutePages = delhiRoutes.map((route) => ({
+  // skip alias URLs whose canonical points at another route URL
+  const delhiRoutePages = delhiRoutes.filter((route) => !(route.slug in ROUTE_ALIASES)).map((route) => ({
     url: `${baseUrl}/delhi-to-${route.slug}`,
     lastModified: new Date(),
     changeFrequency: 'weekly' as const,

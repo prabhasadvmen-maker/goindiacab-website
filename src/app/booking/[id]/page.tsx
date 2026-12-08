@@ -93,7 +93,7 @@ export default function BookingPage({ params }: { params: Promise<{ id: string }
       <div className="min-h-[60vh] bg-gray-50 flex flex-col items-center justify-center px-4 text-center">
         <h1 className="text-2xl font-bold text-gray-900">Booking not found</h1>
         <p className="text-gray-500 mt-2">We couldn&apos;t find this booking on this device.</p>
-        <Link href="/" className="mt-5 px-6 py-3 rounded-xl bg-accent text-primary font-bold shadow-lg">Go to Home</Link>
+        <Link href="/" className="mt-5 px-6 py-3 rounded-xl bg-accent text-white font-bold shadow-lg">Go to Home</Link>
       </div>
     );
   }
@@ -142,10 +142,10 @@ export default function BookingPage({ params }: { params: Promise<{ id: string }
               {cancelled ? <XCircle className="w-4 h-4" /> : <CheckCircle2 className="w-4 h-4" />} {(HEADLINE[b.status] ?? b.status).replace("!", "").toUpperCase()}
             </p>
             {b.fare.paymentOption === "cash" ? (
-              <p className="mt-1 text-sm font-semibold text-amber-700">Pay {inr(b.fare.payLater ?? b.fare.total)} to the driver after the ride</p>
+              <p className="mt-1 text-sm font-semibold text-accent-ink">Pay {inr(b.fare.payLater ?? b.fare.total)} to the driver after the ride</p>
             ) : (
               b.paymentStatus && b.paymentStatus !== "paid" && (
-                <p className="mt-1 text-sm font-semibold text-amber-700">Payment {b.paymentStatus === "failed" ? "failed" : "pending"}</p>
+                <p className="mt-1 text-sm font-semibold text-accent-ink">Payment {b.paymentStatus === "failed" ? "failed" : "pending"}</p>
               )
             )}
             <p className="mt-2 text-gray-800">Booking ID: <b>{b.bookingId}</b></p>
@@ -270,7 +270,7 @@ export default function BookingPage({ params }: { params: Promise<{ id: string }
           >
             <MessageCircle className="w-5 h-5" /> Share Receipt on WhatsApp
           </a>
-          <Link href="/" className="py-3.5 rounded-xl bg-accent text-primary font-bold shadow-lg text-center">Book Another Cab</Link>
+          <Link href="/" className="py-3.5 rounded-xl bg-accent text-white font-bold shadow-lg text-center">Book Another Cab</Link>
         </div>
       </div>
     </div>

@@ -215,14 +215,14 @@ export default function BusRentalPage() {
                   {v.dayRate} &nbsp;|&nbsp; {v.fare}
                 </p>
                 <p className="text-xs text-gray-text mt-1">{v.luggage}</p>
-                <p className="text-xs text-amber-700 mt-3 bg-amber-50 border border-amber-200 rounded-lg px-3 py-2">
+                <p className="text-xs text-accent-ink mt-3 bg-primary-50 border border-primary-200 rounded-lg px-3 py-2">
                   {v.note}
                 </p>
               </div>
             ))}
           </div>
 
-          <div className="mt-6 bg-amber-50 border border-amber-200 rounded-xl p-4 text-sm text-amber-800">
+          <div className="mt-6 bg-primary-50 border border-primary-200 rounded-xl p-4 text-sm text-accent-ink">
             <strong>Note:</strong> Rates shown are indicative figures. The
             actual fare depends on vehicle category, route, total kilometres,
             trip duration and applicable charges. Request a written quotation

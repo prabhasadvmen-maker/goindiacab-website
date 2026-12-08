@@ -54,7 +54,7 @@ export default function Header() {
             href={`tel:${siteConfig.phone.booking1}`}
             className="inline-flex items-center rounded-lg border-2 border-accent bg-white text-primary overflow-hidden text-xs sm:text-sm font-black hover:opacity-90 transition-all shadow-sm"
           >
-            <span className="bg-accent text-primary px-3 py-1.5 flex items-center gap-1.5 font-bold">
+            <span className="bg-accent text-white px-3 py-1.5 flex items-center gap-1.5 font-bold">
               <Phone className="w-3.5 h-3.5 fill-current" />
               24x7
             </span>

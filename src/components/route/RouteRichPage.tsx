@@ -1,0 +1,340 @@
+import Link from "next/link"
+import { Clock, IndianRupee, MapPin, Navigation, Phone, Route as RouteIcon } from "lucide-react"
+import { siteConfig } from "@/src/config/site"
+import { Container } from "@/src/components/common/Container"
+import { Breadcrumb } from "@/src/components/common/Breadcrumb"
+import { BookingForm } from "@/src/components/booking/BookingForm"
+import { Button } from "@/src/components/common/Button"
+import { FAQSection } from "@/src/components/faq/FAQSection"
+import { CabSearchWidget } from "@/src/components/home/CabSearchWidget"
+import {
+  DESTINATION_CITY_PAGES,
+  STATE_HUBS,
+  lowFare,
+  relatedRoutes,
+  routeDoc,
+  routeFaqs,
+  routeHref,
+  startingFare,
+} from "@/src/lib/routePages"
+import { routeDocContent } from "@/src/data/routeDocContent"
+import { RichText, escapeRe, linkClass, type Linker } from "@/src/components/content/RichText"
+
+// Pages updated from the route content doc on this date.
+const LAST_UPDATED = "2026-12-08"
+
+const SERVICE_LINKS = [
+  { label: "Cab Service in Delhi", href: "/cab-service-in-delhi" },
+  { label: "Tempo Traveller on Rent in Delhi", href: "/tempo-traveller-on-rent-in-delhi" },
+  { label: "12 Seater Tempo Traveller", href: "/12-seater-tempo-traveller-in-delhi" },
+  { label: "Delhi to Agra Cab", href: "/delhi-to-agra-cab-service" },
+  { label: "Delhi to Shimla Cab", href: "/delhi-to-shimla-cab" },
+  { label: "Delhi to Manali Cab", href: "/delhi-to-manali-cab" },
+  { label: "All Popular Routes", href: "/popular-routes" },
+]
+
+function FareTable({ slug }: { slug: string }) {
+  const doc = routeDoc(slug)!
+  return (
+    <div className="overflow-x-auto rounded-xl border border-gray-200 my-4">
+      <table className="w-full text-sm">
+        <caption className="sr-only">Delhi to {doc.destination} cab fare by car type</caption>
+        <thead className="bg-primary text-white">
+          <tr>
+            {["Car Type", "Seats", "One Way Fare", "Round Trip Fare", "Extra KM"].map((h) => (
+              <th key={h} scope="col" className="px-4 py-3 text-left font-semibold whitespace-nowrap">{h}</th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {doc.fareTable.map((row, i) => (
+            <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-gray-50"}>
+              <th scope="row" className="px-4 py-3 text-left font-medium text-gray-900">{row.carType}</th>
+              <td className="px-4 py-3 text-gray-600 whitespace-nowrap">{row.capacity}</td>
+              <td className="px-4 py-3 font-semibold text-primary whitespace-nowrap">{row.oneWay}</td>
+              <td className="px-4 py-3 font-semibold text-primary whitespace-nowrap">{row.roundTrip}</td>
+              <td className="px-4 py-3 text-gray-600 whitespace-nowrap">{row.extraKm}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p className="text-xs text-gray-500 px-4 py-3 bg-gray-50 border-t border-gray-200">
+        Indicative fares, last updated {LAST_UPDATED}. Tolls, state entry tax, parking and night charges are extra; the exact fare is confirmed at booking.
+      </p>
+    </div>
+  )
+}
+
+export function RouteRichPage({ slug }: { slug: string }) {
+  const doc = routeDoc(slug)!
+  const dest = doc.destination
+  const path = routeHref(slug)
+  const pageUrl = `${siteConfig.url}${path}`
+  const fare = startingFare(doc)
+  const faqs = routeFaqs(doc)
+  const related = relatedRoutes(slug)
+  const hub = STATE_HUBS[doc.state]
+  const cityPage = DESTINATION_CITY_PAGES[dest]
+  const sedan = doc.fareTable.find((r) => /sedan/i.test(r.carType))
+  const suv = doc.fareTable.find((r) => /innova/i.test(r.carType)) ?? doc.fareTable.find((r) => /suv/i.test(r.carType))
+  const stops = doc.roads[0]?.split(/\s*→\s*/) ?? ["Delhi", dest]
+
+  // Contextual links: other doc destinations (any state), the state hub, group travel.
+  const linker: Linker = {
+    used: new Set(),
+    self: path,
+    phrases: [
+      ...Object.entries(routeDocContent)
+        .filter(([, d]) => d.destination !== dest)
+        .map(([s, d]) => ({ re: new RegExp(`\\b${escapeRe(d.destination)}\\b`), href: routeHref(s) })),
+      ...(hub ? [{ re: new RegExp(`\\b${escapeRe(doc.state)}\\b`), href: hub.href }] : []),
+      { re: /\btempo travell?ers?\b/i, href: "/tempo-traveller-on-rent-in-delhi" },
+      ...(cityPage ? [{ re: new RegExp(`\\blocal (sightseeing|travel|cab)\\b`, "i"), href: cityPage.href }] : []),
+    ],
+  }
+
+  const h1 = `Delhi to ${dest} Cab Service`
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": `${siteConfig.url}/#organization`,
+        name: siteConfig.fullName,
+        url: siteConfig.url,
+        logo: `${siteConfig.url}${siteConfig.logo}`,
+        telephone: siteConfig.phone.booking1,
+        email: siteConfig.email,
+        sameAs: Object.values(siteConfig.social),
+      },
+      {
+        "@type": "TaxiService",
+        "@id": `${pageUrl}#service`,
+        name: `${siteConfig.fullName} – Delhi to ${dest} Cab`,
+        serviceType: "Outstation taxi service",
+        url: pageUrl,
+        provider: { "@id": `${siteConfig.url}/#organization` },
+        telephone: siteConfig.phone.booking1,
+        areaServed: [
+          { "@type": "City", name: "Delhi" },
+          { "@type": "Place", name: `${dest}, ${doc.state}`, address: { "@type": "PostalAddress", addressLocality: dest, addressRegion: doc.state, addressCountry: "IN" } },
+        ],
+        hoursAvailable: {
+          "@type": "OpeningHoursSpecification",
+          dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          opens: "00:00",
+          closes: "23:59",
+        },
+        hasOfferCatalog: {
+          "@type": "OfferCatalog",
+          name: `Delhi to ${dest} taxi fares`,
+          itemListElement: doc.fareTable.flatMap((row) =>
+            [
+              ["One way", row.oneWay],
+              ["Round trip", row.roundTrip],
+            ].map(([trip, range]) => {
+              const [min, max] = range.split(/\s*[–-]\s*/).map((p) => p.replace(/[^\d]/g, ""))
+              return {
+                "@type": "Offer",
+                name: `${row.carType} – ${trip} Delhi to ${dest}`,
+                priceCurrency: "INR",
+                priceSpecification: { "@type": "PriceSpecification", priceCurrency: "INR", minPrice: min, ...(max ? { maxPrice: max } : {}) },
+              }
+            }),
+          ),
+        },
+      },
+      {
+        "@type": "TouristTrip",
+        "@id": `${pageUrl}#trip`,
+        name: `Delhi to ${dest} by road`,
+        description: `${doc.distance} road trip from Delhi to ${dest}, about ${doc.travelTime}.`,
+        provider: { "@id": `${siteConfig.url}/#organization` },
+        itinerary: {
+          "@type": "ItemList",
+          itemListElement: stops.map((name, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "Place", name } })),
+        },
+      },
+      {
+        "@type": "WebPage",
+        "@id": `${pageUrl}#webpage`,
+        url: pageUrl,
+        name: h1,
+        dateModified: LAST_UPDATED,
+        inLanguage: "en-IN",
+        about: { "@id": `${pageUrl}#service` },
+        speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", ".quick-answer"] },
+      },
+    ],
+  }
+
+  const facts = [
+    { icon: MapPin, k: "Distance", v: doc.distance },
+    { icon: Clock, k: "Travel time", v: doc.travelTime },
+    { icon: IndianRupee, k: "One-way fare", v: fare ? `From ${fare}` : "On request" },
+    { icon: Navigation, k: "Destination", v: `${dest}, ${doc.state}` },
+  ]
+
+  return (
+    <div className="bg-white min-h-screen">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+
+      <CabSearchWidget />
+
+      {/* Hero */}
+      <div className="bg-gray-50 py-12 md:py-16 border-b border-gray-200">
+        <Container>
+          <Breadcrumb
+            items={[
+              { label: "Popular Routes", href: "/popular-routes" },
+              ...(hub ? [{ label: hub.label, href: hub.href }] : []),
+              { label: `Delhi to ${dest} Cab` },
+            ]}
+          />
+          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mt-4 leading-tight">{h1}</h1>
+          <p className="text-lg font-semibold text-primary mt-2">
+            {doc.tagline}{fare ? ` – from ${fare}` : ""}
+          </p>
+          <dl className="grid grid-cols-2 md:grid-cols-4 gap-3 mt-6 max-w-4xl">
+            {facts.map(({ icon: Icon, k, v }) => (
+              <div key={k} className="flex gap-3 p-4 rounded-xl border border-gray-200 bg-white">
+                <Icon className="w-5 h-5 text-primary shrink-0 mt-0.5" aria-hidden />
+                <div>
+                  <dt className="text-xs font-semibold uppercase tracking-wide text-gray-500">{k}</dt>
+                  <dd className="text-sm font-semibold text-gray-900 mt-0.5">{v}</dd>
+                </div>
+              </div>
+            ))}
+          </dl>
+          <div className="flex flex-wrap gap-3 mt-6">
+            <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-bold px-6 py-3 rounded-xl transition-all">
+              <Phone className="w-4 h-4" aria-hidden /> Call {siteConfig.phone.booking1}
+            </a>
+            <a href={`tel:${siteConfig.phone.booking2}`} className="inline-flex items-center gap-2 border border-gray-300 text-gray-700 font-bold px-6 py-3 rounded-xl hover:border-primary hover:text-primary transition-all">
+              {siteConfig.phone.booking2}
+            </a>
+          </div>
+        </Container>
+      </div>
+
+      <Container className="py-16">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
+          <div className="lg:col-span-2 space-y-10 min-w-0">
+
+            {/* Quick answer (AEO): a direct, quotable summary */}
+            <section className="quick-answer p-6 rounded-2xl border border-primary-100 bg-primary-50">
+              <h2 className="text-xl font-bold text-gray-900 mb-3">Delhi to {dest} cab at a glance</h2>
+              <p className="text-gray-700 leading-relaxed">
+                Delhi to {dest} is about {doc.distance} by road and takes around {doc.travelTime} by cab
+                {doc.roads[0] ? `, usually via ${stops.slice(1, -1).join(", ")}` : ""}. A one-way Go India Cab taxi starts at {fare}
+                {sedan ? `; a ${sedan.carType} costs ${sedan.oneWay}` : ""}{suv ? ` and an ${suv.carType} ${suv.oneWay}` : ""}.
+                Round trips start at {lowFare(doc.fareTable[0]?.roundTrip)}. Tolls, state entry tax and parking are charged extra.
+                Book 24×7 on {siteConfig.phone.booking1}.
+              </p>
+            </section>
+
+            <section>
+              <RichText content={doc.intro} linker={linker} keyBase="intro" />
+            </section>
+
+            {/* Doc sections, with the fare table under its heading */}
+            {doc.sections.map((section, si) => {
+              const Heading = section.level === 2 ? "h2" : "h3"
+              return (
+                <section key={si} className={section.level === 3 ? "-mt-4" : undefined}>
+                  <Heading className={section.level === 2 ? "text-2xl md:text-3xl font-bold text-gray-900 mb-4" : "text-xl font-bold text-gray-900 mb-3"}>
+                    {section.title}
+                  </Heading>
+                  {section.content && <RichText content={section.content} linker={linker} keyBase={`s${si}`} />}
+                  {section.fareTable && <FareTable slug={slug} />}
+                </section>
+              )
+            })}
+
+            {/* Internal links: same-state routes */}
+            {related.length > 0 && (
+              <section>
+                <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">More Cabs from Delhi to {doc.state}</h2>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  {related.map((r) => (
+                    <Link key={r.href} href={r.href} className="p-4 rounded-xl border border-gray-200 bg-white hover:border-primary transition-all group">
+                      <span className="block text-sm font-bold text-gray-900 group-hover:text-primary">Delhi to {r.doc.destination} Cab</span>
+                      <span className="block text-xs text-gray-500 mt-1">{r.doc.distance} · {r.doc.travelTime} · from {startingFare(r.doc)}</span>
+                    </Link>
+                  ))}
+                </div>
+                {hub && (
+                  <p className="text-gray-600 mt-4">
+                    Planning a longer trip? See all destinations on our <Link href={hub.href} className={linkClass}>{hub.label}</Link> page.
+                  </p>
+                )}
+              </section>
+            )}
+
+            {/* FAQs: FAQSection emits the FAQPage schema */}
+            {faqs.length > 0 && (
+              <div className="pt-4 border-t border-gray-200">
+                <FAQSection faqs={faqs} title={`FAQs – Delhi to ${dest} Cab Service`} />
+              </div>
+            )}
+
+            {/* Final CTA */}
+            <section className="p-6 md:p-8 rounded-2xl bg-primary text-white text-center">
+              <h2 className="text-xl md:text-2xl font-bold mb-3">Book Your Delhi to {dest} Cab</h2>
+              <p className="text-primary-100 mb-6 leading-relaxed">
+                One-way and round-trip taxis{fare ? ` from ${fare}` : ""}, doorstep pickup anywhere in Delhi NCR, available 24×7.
+              </p>
+              <div className="flex flex-wrap gap-3 justify-center">
+                <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center gap-2 bg-white text-primary font-bold px-6 py-3 rounded-xl hover:bg-primary-50 transition-all">
+                  Call {siteConfig.phone.booking1}
+                </a>
+                <Link href="/contact-us" className="inline-flex items-center gap-2 border border-white/40 text-white font-bold px-6 py-3 rounded-xl hover:bg-white/10 transition-all">
+                  Contact Us
+                </Link>
+              </div>
+            </section>
+
+            <p className="text-xs text-gray-400">Last updated: {LAST_UPDATED}</p>
+          </div>
+
+          {/* Sidebar */}
+          <div className="lg:col-span-1">
+            <div className="sticky top-28 space-y-6">
+              <BookingForm variant="sidebar" />
+              <div className="bg-gray-50 p-6 rounded-2xl border border-gray-200 text-center">
+                <p className="text-sm text-gray-500 mb-2">Prefer to book on a call?</p>
+                <p className="text-gray-900 font-bold text-xl mb-4">Talk to our team</p>
+                <a href={`tel:${siteConfig.phone.booking1}`}>
+                  <Button className="w-full text-lg">{siteConfig.phone.booking1}</Button>
+                </a>
+              </div>
+              <nav aria-label={`${doc.state} routes`} className="bg-primary-50 p-5 rounded-2xl border border-primary-100">
+                <p className="text-sm font-bold text-primary mb-3 flex items-center gap-2"><RouteIcon className="w-4 h-4" aria-hidden /> {doc.state} from Delhi</p>
+                <ul className="space-y-2">
+                  {hub && (
+                    <li><Link href={hub.href} className="text-sm font-semibold text-gray-800 hover:text-primary hover:underline underline-offset-2">{hub.label}</Link></li>
+                  )}
+                  {cityPage && (
+                    <li><Link href={cityPage.href} className="text-sm text-gray-700 hover:text-primary hover:underline underline-offset-2">{cityPage.label}</Link></li>
+                  )}
+                  {related.slice(0, 6).map((r) => (
+                    <li key={r.href}><Link href={r.href} className="text-sm text-gray-700 hover:text-primary hover:underline underline-offset-2">Delhi to {r.doc.destination} Cab</Link></li>
+                  ))}
+                </ul>
+              </nav>
+              <nav aria-label="Related services" className="bg-gray-50 p-5 rounded-2xl border border-gray-200">
+                <p className="text-sm font-bold text-gray-900 mb-3">Related Services</p>
+                <ul className="space-y-2">
+                  {SERVICE_LINKS.map((s) => (
+                    <li key={s.href}><Link href={s.href} className="text-sm text-gray-700 hover:text-primary hover:underline underline-offset-2">{s.label}</Link></li>
+                  ))}
+                </ul>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </Container>
+    </div>
+  )
+}

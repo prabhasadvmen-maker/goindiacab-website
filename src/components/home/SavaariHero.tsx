@@ -212,7 +212,7 @@ export function SavaariHero() {
               <button
                 type="submit"
                 style={{ cursor: "pointer" }}
-                className="px-12 py-3.5 rounded-xl bg-accent hover:bg-accent-dark text-primary font-black text-base sm:text-lg tracking-wider uppercase shadow-xl hover:shadow-2xl transition-all cursor-pointer whitespace-nowrap active:scale-95"
+                className="px-12 py-3.5 rounded-xl bg-accent hover:bg-accent-dark text-white font-black text-base sm:text-lg tracking-wider uppercase shadow-xl hover:shadow-2xl transition-all cursor-pointer whitespace-nowrap active:scale-95"
               >
                 EXPLORE CABS
               </button>
@@ -224,9 +224,9 @@ export function SavaariHero() {
 
         {/* India's Top Rated Laurel Badge */}
         <div className="flex items-center gap-2 text-white/90 text-xs sm:text-sm font-extrabold mb-6 mt-4">
-          <span className="text-amber-400">🌿</span>
+          <span className="text-accent">🌿</span>
           <span>India&apos;s Top Rated Car Rental Service</span>
-          <span className="text-amber-400">🌿</span>
+          <span className="text-accent">🌿</span>
         </div>
 
         {/* Ratings Pill Bar (App Store, Google, Play Store) */}
@@ -242,7 +242,7 @@ export function SavaariHero() {
                 App Store
               </span>
               <div className="flex items-center gap-1 mt-0.5">
-                <div className="flex text-amber-400 text-[10px]">
+                <div className="flex text-accent text-[10px]">
                   {"★".repeat(5)}
                 </div>
                 <span className="text-[10px] font-bold text-gray-500">
@@ -264,7 +264,7 @@ export function SavaariHero() {
                 Google
               </span>
               <div className="flex items-center gap-1 mt-0.5">
-                <div className="flex text-amber-400 text-[10px]">
+                <div className="flex text-accent text-[10px]">
                   {"★".repeat(5)}
                 </div>
                 <span className="text-[10px] font-bold text-gray-500">
@@ -286,7 +286,7 @@ export function SavaariHero() {
                 Play Store
               </span>
               <div className="flex items-center gap-1 mt-0.5">
-                <div className="flex text-amber-400 text-[10px]">
+                <div className="flex text-accent text-[10px]">
                   {"★".repeat(5)}
                 </div>
                 <span className="text-[10px] font-bold text-gray-500">

@@ -50,12 +50,12 @@ export function HeroSection() {
       <div className="absolute inset-0 flex items-center">
         <div className="max-w-[1400px] w-full mx-auto px-6 sm:px-10 lg:px-12">
           <div className="max-w-2xl text-left text-white flex flex-col items-start">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/15 text-accent border border-white/20 font-semibold text-xs sm:text-sm mb-2 sm:mb-3 backdrop-blur-sm">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/15 text-white border border-white/20 font-semibold text-xs sm:text-sm mb-2 sm:mb-3 backdrop-blur-sm">
               #1 Taxi Service in India
             </span>
             
             <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold leading-tight mb-2 sm:mb-3 drop-shadow-md">
-              Book Cab & Taxi Services <span className="text-accent">Across India</span>
+              Book Cab & Taxi Services <span className="text-primary-100">Across India</span>
             </h1>
             
             <p className="text-xs sm:text-sm md:text-base text-gray-200 mb-4 sm:mb-6 max-w-xl leading-relaxed">
@@ -64,13 +64,13 @@ export function HeroSection() {
             
             <div className="flex flex-col sm:flex-row gap-3 justify-start w-full sm:w-auto">
               <Link href="/paynow">
-                <button className="w-full sm:w-auto px-6 py-3 rounded-xl font-bold bg-accent text-[#1e293b] hover:bg-[#eab308] transition-all text-xs sm:text-sm md:text-base shadow-md cursor-pointer">
+                <button className="w-full sm:w-auto px-6 py-3 rounded-xl font-bold bg-white text-primary hover:bg-primary-50 transition-all text-xs sm:text-sm md:text-base shadow-md cursor-pointer">
                   Book a Cab
                 </button>
               </Link>
               <a href={`tel:${siteConfig.phone.booking1}`}>
                 <button className="w-full sm:w-auto px-6 py-3 rounded-xl font-bold bg-white/15 text-white border border-white/30 hover:bg-white/25 transition-all text-xs sm:text-sm md:text-base flex items-center justify-center gap-2 backdrop-blur-sm cursor-pointer">
-                  <Phone className="w-4 h-4 text-accent" />
+                  <Phone className="w-4 h-4 text-white" />
                   <span>Call Now: {siteConfig.phone.booking1}</span>
                 </button>
               </a>
@@ -86,7 +86,7 @@ export function HeroSection() {
             key={i}
             onClick={() => setCurrent(i)}
             className={`h-2 rounded-full transition-all duration-300 ${
-              i === current ? "bg-accent w-6" : "bg-white/50 w-2"
+              i === current ? "bg-white w-6" : "bg-white/50 w-2"
             }`}
           />
         ))}

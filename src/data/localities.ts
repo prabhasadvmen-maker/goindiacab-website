@@ -449,6 +449,8 @@ export const cabServiceLocalities: Locality[] = [
   },
   { slug: "south-extension", area: "South Extension", city: "Delhi", title: "Cab Service in South Extension", metaTitle: "Cab Service in South Extension Delhi | GoIndiaCab", metaDescription: "Book cab service in South Extension Delhi.", description: "GoIndiaCab offers cab service in South Extension for all travel needs.", services: ["Local Cab", "Airport Transfer"], nearbyAreas: ["Lajpat Nagar", "Defence Colony", "Sarojini Nagar"], faqs: [] },
   { slug: "shalimar-bagh", area: "Shalimar Bagh", city: "Delhi", title: "Cab Service in Shalimar Bagh", metaTitle: "Cab Service in Shalimar Bagh Delhi | GoIndiaCab", metaDescription: "Book cab service in Shalimar Bagh Delhi.", description: "GoIndiaCab provides cab service in Shalimar Bagh for local and outstation travel.", services: ["Local Cab", "Airport Transfer"], nearbyAreas: ["Rohini", "Pitampura", "Ashok Vihar"], faqs: [] },
+  // Page copy comes from src/data/cityDocContent.ts (route content doc)
+  { slug: "ahmedabad", area: "Ahmedabad", city: "Ahmedabad", title: "Cab Service in Ahmedabad", metaTitle: "Cab Service in Ahmedabad | Local, Airport & Outstation Taxi", metaDescription: "Book cab service in Ahmedabad with Go India Cab for local, airport, one-way and outstation travel.", description: "Go India Cab provides cab service in Ahmedabad for local, airport and outstation travel.", services: ["Local Cab", "Airport Transfer", "Outstation Cab", "One-Way Cab", "Round-Trip Taxi", "Corporate Cab"], nearbyAreas: ["Gandhinagar", "SG Highway", "Satellite", "Bopal", "Prahlad Nagar", "Vastrapur"], faqs: [] },
 ]
 
 export const taxiServiceLocalities: Locality[] = [

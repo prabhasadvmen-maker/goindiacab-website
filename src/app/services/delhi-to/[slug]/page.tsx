@@ -10,15 +10,20 @@ import { delhiRoutes } from "@/src/data/delhiRoutes";
 import { CheckCircle, MapPin, Clock, CreditCard } from "lucide-react";
 import Image from "next/image";
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget";
+import { RouteRichPage } from "@/src/components/route/RouteRichPage";
+import { ROUTE_ALIASES, hasRouteDoc, routeMetadata } from "@/src/lib/routePages";
 
 export function generateStaticParams() {
-  return delhiRoutes.map((route) => ({
-    slug: route.slug,
-  }));
+  const slugs = new Set([...delhiRoutes.map((route) => route.slug), ...Object.keys(ROUTE_ALIASES)]);
+  return [...slugs].map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
+  // Routes from the route content doc get full SEO metadata.
+  const docMeta = routeMetadata(slug);
+  if (docMeta) return docMeta;
+
   const route = delhiRoutes.find((r) => r.slug === slug);
   
   if (!route) {
@@ -34,6 +39,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 export default async function DelhiToCityRoutePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
+  if (hasRouteDoc(slug)) {
+    return <RouteRichPage slug={slug} />;
+  }
+
   const route = delhiRoutes.find((r) => r.slug === slug);
   
   if (!route) {

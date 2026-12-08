@@ -68,7 +68,7 @@ export default function PayNowForm() {
         name: "GoIndiaCab",
         description: "Cab Booking Payment",
         prefill: { name, contact: "+91" + phone, email },
-        theme: { color: "#F5A623" },
+        theme: { color: "#4054B8" },
         handler: () => {
           setStatus("success");
         },

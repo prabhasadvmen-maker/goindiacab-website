@@ -31,7 +31,7 @@ export function BackToTop() {
     <button
       onClick={scrollToTop}
       className={clsx(
-        "floating-fab fixed right-24 z-50 p-3 rounded-full bg-accent text-primary shadow-lg hover:bg-accent-dark transition-all duration-300 transform",
+        "floating-fab fixed right-24 z-50 p-3 rounded-full bg-accent text-white shadow-lg hover:bg-accent-dark transition-all duration-300 transform",
         isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10 pointer-events-none",
         "bottom-6"
       )}

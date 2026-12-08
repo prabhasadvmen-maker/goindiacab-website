@@ -55,7 +55,7 @@ export default function DownloadAppPage() {
               {/* Badges */}
               <div className="flex flex-wrap gap-4 pt-2">
                 <div className="flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-xl border border-white/15">
-                  <Star className="w-5 h-5 text-amber-400 fill-amber-400" />
+                  <Star className="w-5 h-5 text-accent fill-accent" />
                   <div>
                     <div className="text-xs font-bold text-white">4.8 / 5 Rating</div>
                     <div className="text-[10px] text-gray-300">50K+ Active Users</div>
@@ -132,7 +132,7 @@ export default function DownloadAppPage() {
                     />
                     <button
                       type="submit"
-                      className="bg-accent hover:bg-accent-dark text-primary px-3 py-2 rounded-xl text-xs font-black flex items-center gap-1 flex-shrink-0 cursor-pointer"
+                      className="bg-accent hover:bg-accent-dark text-white px-3 py-2 rounded-xl text-xs font-black flex items-center gap-1 flex-shrink-0 cursor-pointer"
                     >
                       <Send className="w-3.5 h-3.5" />
                       Send

@@ -140,7 +140,7 @@ export function BookingForm({ variant = 'hero' }: BookingFormProps) {
         <button
           type="submit"
           disabled={status === 'submitting'}
-          className="w-full mt-4 bg-accent hover:bg-accent-dark text-primary font-bold py-3.5 px-6 rounded-xl shadow-md flex items-center justify-center gap-2 transition-all cursor-pointer active:scale-[0.99] disabled:opacity-75"
+          className="w-full mt-4 bg-accent hover:bg-accent-dark text-white font-bold py-3.5 px-6 rounded-xl shadow-md flex items-center justify-center gap-2 transition-all cursor-pointer active:scale-[0.99] disabled:opacity-75"
         >
           <span>{status === 'submitting' ? 'Getting Fare Quote...' : 'Get Best Price Now'}</span>
           <ArrowRight className="w-4 h-4" />

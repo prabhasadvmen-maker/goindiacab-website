@@ -126,7 +126,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
                 </p>
                 <div className="flex flex-wrap gap-3 pt-1">
                   <div className="flex items-center gap-2 bg-white/10 backdrop-blur-md px-3.5 py-2 rounded-xl border border-white/15">
-                    <Star className="w-4 h-4 text-amber-400 fill-amber-400" />
+                    <Star className="w-4 h-4 text-white fill-white" />
                     <span className="text-xs font-bold text-white">4.8 / 5 Rated</span>
                   </div>
                   <div className="flex items-center gap-2 bg-white/10 backdrop-blur-md px-3.5 py-2 rounded-xl border border-white/15">
@@ -168,7 +168,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
             <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
               {[
                 { badge: "Economy / Executive", badgeColor: "bg-primary-100 text-primary", btnColor: "bg-primary hover:bg-primary-dark text-white", title: "Sedan Cab", sub: "Dzire, Etios or equivalent", specs: ["4 Passengers", "2 Luggage Bags", "Full AC"] },
-                { badge: "Family / Spacious", badgeColor: "bg-accent-100 text-accent-ink", btnColor: "bg-accent hover:bg-accent-dark text-primary", title: "SUV / Ertiga", sub: "Ertiga, Carens or equivalent", specs: ["6 Passengers", "4 Luggage Bags", "Dual AC"] },
+                { badge: "Family / Spacious", badgeColor: "bg-accent-100 text-accent-ink", btnColor: "bg-accent hover:bg-accent-dark text-white", title: "SUV / Ertiga", sub: "Ertiga, Carens or equivalent", specs: ["6 Passengers", "4 Luggage Bags", "Dual AC"] },
                 { badge: "Premium / Group", badgeColor: "bg-primary-100 text-primary-dark", btnColor: "bg-primary-dark hover:bg-primary text-white", title: "Innova Crysta / Tempo", sub: "Innova Crysta, 12–26 Seater Tempo", specs: ["7–26 Passengers", "Extra Luggage", "Luxury Seats"] },
               ].map((car, i) => (
                 <div key={i} className="bg-white rounded-2xl border border-border p-5 shadow-sm space-y-3 flex flex-col justify-between">
@@ -429,7 +429,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
 
                 <div className="flex flex-wrap items-center gap-4 pt-2">
                   <div className="flex items-center gap-2 bg-white/10 backdrop-blur-md px-3.5 py-2 rounded-xl border border-white/15">
-                    <Star className="w-4 h-4 text-amber-400 fill-amber-400" />
+                    <Star className="w-4 h-4 text-white fill-white" />
                     <span className="text-xs font-bold text-white">4.8 / 5 Rated Service</span>
                   </div>
                   <div className="flex items-center gap-2 bg-white/10 backdrop-blur-md px-3.5 py-2 rounded-xl border border-white/15">
@@ -489,7 +489,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                 {[
                   { badge: "Economy / Executive", badgeColor: "bg-primary-100 text-primary", btnColor: "bg-primary hover:bg-primary-dark text-white", title: "Sedan Cab", sub: "Dzire, Etios or equivalent", specs: ["4 Passengers", "2 Luggage Bags", "Full AC Comfort"] },
-                  { badge: "Family / Spacious", badgeColor: "bg-accent-100 text-accent-ink", btnColor: "bg-accent hover:bg-accent-dark text-primary", title: "SUV / Ertiga", sub: "Ertiga, Carens or equivalent", specs: ["6 Passengers", "4 Luggage Bags", "Dual AC Comfort"] },
+                  { badge: "Family / Spacious", badgeColor: "bg-accent-100 text-accent-ink", btnColor: "bg-accent hover:bg-accent-dark text-white", title: "SUV / Ertiga", sub: "Ertiga, Carens or equivalent", specs: ["6 Passengers", "4 Luggage Bags", "Dual AC Comfort"] },
                   { badge: "Premium / Group", badgeColor: "bg-primary-100 text-primary-dark", btnColor: "bg-primary-dark hover:bg-primary text-white", title: "Innova Crysta / Tempo", sub: "Innova Crysta, 12–26 Seater Tempo", specs: ["7–26 Passengers", "Extra Luggage Space", "Luxury Seats"] },
                 ].map((car, i) => (
                   <div key={i} className="bg-white rounded-2xl border border-gray-200 p-5 shadow-sm space-y-3 flex flex-col justify-between">

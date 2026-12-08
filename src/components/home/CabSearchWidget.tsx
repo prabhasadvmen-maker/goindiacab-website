@@ -811,7 +811,7 @@ export function CabSearchWidget() {
                       <button
                         type="button"
                         onClick={() => setHasStop(true)}
-                        className="inline-flex items-center gap-1.5 rounded-full border border-dashed border-primary/60 bg-primary-50 px-3.5 py-1.5 text-xs font-extrabold text-[#0B7AA8] hover:bg-primary-100 hover:border-primary cursor-pointer transition-colors"
+                        className="inline-flex items-center gap-1.5 rounded-full border border-dashed border-primary/60 bg-primary-50 px-3.5 py-1.5 text-xs font-extrabold text-primary hover:bg-primary-100 hover:border-primary cursor-pointer transition-colors"
                       >
                         <Plus className="w-3.5 h-3.5" /> Add a stop on the way
                       </button>
@@ -900,7 +900,7 @@ export function CabSearchWidget() {
                 {/* 6. CTA Button */}
                 <button
                   type="submit"
-                  className="w-full py-2 px-8 rounded-xl bg-accent hover:bg-accent-dark text-primary font-black text-base tracking-wider uppercase shadow-lg shadow-orange-500/25 transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer active:scale-[0.99]"
+                  className="w-full py-2 px-8 rounded-xl bg-accent hover:bg-accent-dark text-white font-black text-base tracking-wider uppercase shadow-lg shadow-primary/25 transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer active:scale-[0.99]"
                 >
                   <Search className="w-4 h-4 stroke-[3]" />
                   <span>SEARCH CABS</span>

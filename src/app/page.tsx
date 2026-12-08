@@ -193,7 +193,7 @@ export default function HomePage() {
           <div className="flex flex-wrap gap-4 justify-center">
             <a
               href="#search"
-              className="inline-flex items-center gap-2 bg-accent hover:bg-accent-dark text-primary font-bold px-8 py-3.5 rounded-xl shadow-lg transition-all"
+              className="inline-flex items-center gap-2 bg-accent hover:bg-accent-dark text-white font-bold px-8 py-3.5 rounded-xl shadow-lg transition-all"
             >
               Search Cabs
             </a>
