@@ -103,7 +103,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
         <CabSearchWidget />
 
         {/* Hero */}
-        <div className="bg-gradient-to-r from-slate-900 via-primary-dark to-slate-900 py-12 md:py-16 text-white border-b border-gray-800">
+        <div className="bg-white py-12 md:py-16 text-gray-900 border-b border-gray-200">
           <Container>
             <Breadcrumb
               items={[
@@ -114,35 +114,35 @@ export default async function GenericCityServicePage({ params }: { params: Promi
             />
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mt-6">
               <div className="lg:col-span-7 space-y-5">
-                <span className="inline-flex items-center gap-2 bg-primary/20 border border-primary/40 text-primary-light text-xs font-black uppercase tracking-wider px-3.5 py-1.5 rounded-full">
+                <span className="inline-flex items-center gap-2 bg-primary-50 border border-primary-100 text-primary text-xs font-black uppercase tracking-wider px-3.5 py-1.5 rounded-full">
                   <Car className="w-4 h-4" />
                   Go India Cab – {cityPage.city}
                 </span>
-                <h1 className="text-3xl sm:text-5xl font-black text-white leading-tight">
+                <h1 className="text-3xl sm:text-5xl font-black text-gray-900 leading-tight">
                   {cityPage.h1}
                 </h1>
-                <p className="text-gray-300 text-sm sm:text-base leading-relaxed max-w-2xl">
+                <p className="text-gray-600 text-sm sm:text-base leading-relaxed max-w-2xl">
                   {cityPage.description}
                 </p>
                 <div className="flex flex-wrap gap-3 pt-1">
-                  <div className="flex items-center gap-2 bg-white/10 backdrop-blur-md px-3.5 py-2 rounded-xl border border-white/15">
-                    <Star className="w-4 h-4 text-white fill-white" />
-                    <span className="text-xs font-bold text-white">4.8 / 5 Rated</span>
+                  <div className="flex items-center gap-2 bg-primary-50 px-3.5 py-2 rounded-xl border border-primary-100">
+                    <Star className="w-4 h-4 text-primary fill-primary" />
+                    <span className="text-xs font-bold text-gray-800">4.8 / 5 Rated</span>
                   </div>
-                  <div className="flex items-center gap-2 bg-white/10 backdrop-blur-md px-3.5 py-2 rounded-xl border border-white/15">
-                    <ShieldCheck className="w-4 h-4 text-emerald-400" />
-                    <span className="text-xs font-bold text-white">Transparent Fares</span>
+                  <div className="flex items-center gap-2 bg-primary-50 px-3.5 py-2 rounded-xl border border-primary-100">
+                    <ShieldCheck className="w-4 h-4 text-emerald-600" />
+                    <span className="text-xs font-bold text-gray-800">Transparent Fares</span>
                   </div>
-                  <div className="flex items-center gap-2 bg-white/10 backdrop-blur-md px-3.5 py-2 rounded-xl border border-white/15">
-                    <Headphones className="w-4 h-4 text-primary-light" />
-                    <span className="text-xs font-bold text-white">24/7 Support</span>
+                  <div className="flex items-center gap-2 bg-primary-50 px-3.5 py-2 rounded-xl border border-primary-100">
+                    <Headphones className="w-4 h-4 text-primary" />
+                    <span className="text-xs font-bold text-gray-800">24/7 Support</span>
                   </div>
                 </div>
                 <div className="flex flex-wrap gap-3 pt-1">
                   <Link href="#book">
                     <Button size="lg" variant="accent">Get {cityPage.city} Cab Fare</Button>
                   </Link>
-                  <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center gap-2 bg-white/10 border border-white/20 text-white font-bold text-sm px-5 py-3 rounded-xl hover:bg-white/20 transition">
+                  <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center gap-2 bg-white border border-primary text-primary font-bold text-sm px-5 py-3 rounded-xl hover:bg-primary hover:text-white transition">
                     <Phone className="w-4 h-4" /> {siteConfig.phone.booking1}
                   </a>
                 </div>
@@ -402,7 +402,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
     <div className="bg-white min-h-screen">
       <CabSearchWidget />
 
-      <div className="bg-gradient-to-r from-slate-900 via-primary-dark to-slate-900 py-12 md:py-16 text-white border-b border-gray-800 relative overflow-hidden">
+      <div className="bg-white py-12 md:py-16 text-gray-900 border-b border-gray-200 relative overflow-hidden">
         <Container>
           <div className="relative z-10">
             <Breadcrumb
@@ -414,31 +414,31 @@ export default async function GenericCityServicePage({ params }: { params: Promi
 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mt-6">
               <div className="lg:col-span-7 space-y-4">
-                <span className="inline-flex items-center gap-2 bg-primary/20 border border-primary/40 text-primary-light text-xs font-black uppercase tracking-wider px-3.5 py-1.5 rounded-full">
+                <span className="inline-flex items-center gap-2 bg-primary-50 border border-primary-100 text-primary text-xs font-black uppercase tracking-wider px-3.5 py-1.5 rounded-full">
                   <Car className="w-4 h-4" />
                   Go India Cab Premier Service
                 </span>
 
-                <h1 className="text-3xl sm:text-5xl font-black text-white leading-tight">
+                <h1 className="text-3xl sm:text-5xl font-black text-gray-900 leading-tight">
                   {formattedTitle}
                 </h1>
 
-                <p className="text-gray-300 text-sm sm:text-base font-medium leading-relaxed max-w-2xl">
+                <p className="text-gray-600 text-sm sm:text-base font-medium leading-relaxed max-w-2xl">
                   Looking for reliable, comfortable cab booking? Go India Cab provides top-rated local, outstation, airport transfer and rental taxi services with verified professional drivers.
                 </p>
 
                 <div className="flex flex-wrap items-center gap-4 pt-2">
-                  <div className="flex items-center gap-2 bg-white/10 backdrop-blur-md px-3.5 py-2 rounded-xl border border-white/15">
-                    <Star className="w-4 h-4 text-white fill-white" />
-                    <span className="text-xs font-bold text-white">4.8 / 5 Rated Service</span>
+                  <div className="flex items-center gap-2 bg-primary-50 px-3.5 py-2 rounded-xl border border-primary-100">
+                    <Star className="w-4 h-4 text-primary fill-primary" />
+                    <span className="text-xs font-bold text-gray-800">4.8 / 5 Rated Service</span>
                   </div>
-                  <div className="flex items-center gap-2 bg-white/10 backdrop-blur-md px-3.5 py-2 rounded-xl border border-white/15">
-                    <ShieldCheck className="w-4 h-4 text-emerald-400" />
-                    <span className="text-xs font-bold text-white">Transparent Fares</span>
+                  <div className="flex items-center gap-2 bg-primary-50 px-3.5 py-2 rounded-xl border border-primary-100">
+                    <ShieldCheck className="w-4 h-4 text-emerald-600" />
+                    <span className="text-xs font-bold text-gray-800">Transparent Fares</span>
                   </div>
-                  <div className="flex items-center gap-2 bg-white/10 backdrop-blur-md px-3.5 py-2 rounded-xl border border-white/15">
-                    <Headphones className="w-4 h-4 text-primary-light" />
-                    <span className="text-xs font-bold text-white">24/7 Support</span>
+                  <div className="flex items-center gap-2 bg-primary-50 px-3.5 py-2 rounded-xl border border-primary-100">
+                    <Headphones className="w-4 h-4 text-primary" />
+                    <span className="text-xs font-bold text-gray-800">24/7 Support</span>
                   </div>
                 </div>
               </div>

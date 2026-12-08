@@ -480,11 +480,11 @@ export default function BusRentalPage() {
         </section>
 
         {/* CTA */}
-        <section className="bg-dark rounded-2xl p-8 md:p-12 text-center text-white">
+        <section className="bg-primary-50 border border-primary-100 rounded-2xl p-8 md:p-12 text-center text-gray-900">
           <h2 className="text-3xl font-bold mb-3">
             Request a Bus Rental Quote in Delhi
           </h2>
-          <p className="text-white/80 text-lg mb-6 max-w-2xl mx-auto">
+          <p className="text-gray-600 text-lg mb-6 max-w-2xl mx-auto">
             Tell Go India Cab your group size, travel date, route and trip
             requirements to check the suitable bus category and receive a
             quotation.
@@ -499,7 +499,7 @@ export default function BusRentalPage() {
             <a href={`tel:${siteConfig.phone.booking2}`}>
               <Button
                 size="lg"
-                variant="outlineLight"
+                variant="outline"
               >
                 {siteConfig.phone.booking2}
               </Button>

@@ -300,9 +300,9 @@ export default function TempoTravellerPage() {
         </section>
 
         {/* CTA */}
-        <section className="bg-dark rounded-2xl p-8 md:p-12 text-center text-white">
+        <section className="bg-primary-50 border border-primary-100 rounded-2xl p-8 md:p-12 text-center text-gray-900">
           <h2 className="text-3xl font-bold mb-3">Book a Tempo Traveller on Rent in Delhi</h2>
-          <p className="text-white/80 text-lg mb-6 max-w-2xl mx-auto">
+          <p className="text-gray-600 text-lg mb-6 max-w-2xl mx-auto">
             Need a vehicle for your next group journey? Contact Go India Cab with your travel date, pickup point, destination, passenger count and luggage requirements.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
@@ -313,7 +313,7 @@ export default function TempoTravellerPage() {
               </Button>
             </a>
             <a href={`tel:${siteConfig.phone.booking2}`}>
-              <Button size="lg" variant="outlineLight">
+              <Button size="lg" variant="outline">
                 {siteConfig.phone.booking2}
               </Button>
             </a>

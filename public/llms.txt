@@ -109,6 +109,18 @@ Booking channels:
 
 ## 6. KEY PAGES — LOCAL CITY INTENT (people already in the city)
 
+### Best Cab Service in Delhi
+URL: https://www.goindiacab.com/best-cab-service-in-delhi
+Primary keyword: Best Cab Service in Delhi
+Intent: LOCAL + COMMERCIAL — people comparing cab operators in Delhi
+Local packages (8 hrs / 80 km): Wagon-R ₹1,600, Dzire ₹2,000, Ertiga ₹2,500,
+  Innova ₹3,000, Innova Crysta ₹3,500, Innova Hycross ₹3,800, 12-seater Tempo ₹5,500
+Outstation: from ₹11/km (sedan), ₹14/km (SUV), ₹16/km (Innova Crysta)
+Services: local hourly rental, IGI Airport T1/T2/T3 transfers, New Delhi / Old Delhi /
+  Hazrat Nizamuddin / Anand Vihar station transfers, one-way and round-trip outstation,
+  corporate and wedding travel
+Tolls, parking, state entry tax, night charges and GST are extra unless stated in the quote.
+
 ### Agra Local Cab
 URL: https://www.goindiacab.com/popular-routes/cab-service-in-agra
 Also indexed at: https://www.goindiacab.com/cab-service-in-agra/

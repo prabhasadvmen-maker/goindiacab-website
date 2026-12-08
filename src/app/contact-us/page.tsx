@@ -92,12 +92,12 @@ export default function ContactPage() {
       </section>
 
       {/* CTA band */}
-      <section className="bg-dark">
+      <section className="bg-white border-t border-gray-200">
         <Container>
           <div className="py-10 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
             <div>
-              <h2 className="text-2xl md:text-3xl font-extrabold text-white">Need a cab right now?</h2>
-              <p className="text-white/60 mt-1">Call or WhatsApp us — we will arrange your ride in minutes.</p>
+              <h2 className="text-2xl md:text-3xl font-extrabold text-gray-900">Need a cab right now?</h2>
+              <p className="text-gray-600 mt-1">Call or WhatsApp us — we will arrange your ride in minutes.</p>
             </div>
             <div className="flex flex-col sm:flex-row gap-3">
               <a href={`tel:${siteConfig.phone.booking1.replace(/[^+\d]/g, "")}`} className="inline-flex items-center justify-center gap-2 h-12 px-7 rounded-lg bg-accent text-white font-bold hover:brightness-95 transition">

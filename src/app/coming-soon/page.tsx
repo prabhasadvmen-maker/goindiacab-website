@@ -34,11 +34,11 @@ export default function ComingSoonPage() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#0f172a] flex flex-col items-center justify-center px-4 py-16 relative overflow-hidden">
+    <div className="min-h-screen bg-white flex flex-col items-center justify-center px-4 py-16 relative overflow-hidden">
 
       {/* Background glow */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-primary/10 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-0 right-0 w-[400px] h-[400px] bg-accent/10 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-primary-50 rounded-full pointer-events-none" />
+      <div className="absolute bottom-0 right-0 w-[400px] h-[400px] bg-primary-50 rounded-full pointer-events-none" />
 
       {/* Logo */}
       <div className="mb-8 relative z-10">
@@ -61,11 +61,11 @@ export default function ComingSoonPage() {
           Something Exciting is Coming
         </span>
 
-        <h1 className="text-4xl sm:text-5xl md:text-6xl font-black text-white mb-4 leading-tight">
+        <h1 className="text-4xl sm:text-5xl md:text-6xl font-black text-gray-900 mb-4 leading-tight">
           Coming <span className="text-primary-200">Soon</span>
         </h1>
 
-        <p className="text-gray-400 text-sm sm:text-base mb-10 max-w-md mx-auto leading-relaxed">
+        <p className="text-gray-600 text-sm sm:text-base mb-10 max-w-md mx-auto leading-relaxed">
           We're working hard to bring you something amazing. Stay tuned for updates!
         </p>
 
@@ -77,11 +77,11 @@ export default function ComingSoonPage() {
             { label: "Minutes", value: timeLeft.minutes },
             { label: "Seconds", value: timeLeft.seconds },
           ].map(({ label, value }) => (
-            <div key={label} className="bg-white/5 border border-white/10 rounded-2xl p-3 sm:p-4 backdrop-blur-sm">
-              <div className="text-3xl sm:text-4xl font-black text-white tabular-nums">
+            <div key={label} className="bg-primary-50 border border-primary-100 rounded-2xl p-3 sm:p-4">
+              <div className="text-3xl sm:text-4xl font-black text-primary tabular-nums">
                 {String(value).padStart(2, "0")}
               </div>
-              <div className="text-[10px] sm:text-xs text-gray-400 font-semibold mt-1 uppercase tracking-wider">
+              <div className="text-[10px] sm:text-xs text-gray-500 font-semibold mt-1 uppercase tracking-wider">
                 {label}
               </div>
             </div>
@@ -92,18 +92,18 @@ export default function ComingSoonPage() {
         <div className="w-16 h-1 bg-accent rounded-full mx-auto mb-8" />
 
         {/* Contact Info */}
-        <p className="text-gray-400 text-sm mb-4">Need a cab right now? Contact us:</p>
+        <p className="text-gray-600 text-sm mb-4">Need a cab right now? Contact us:</p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3 mb-8">
           <a
             href={`tel:${siteConfig.phone.booking1}`}
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-primary text-white font-bold text-sm hover:bg-[#0090c0] transition-all"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-primary text-white font-bold text-sm hover:bg-primary-dark transition-all"
           >
             <Phone className="w-4 h-4" />
             {siteConfig.phone.booking1}
           </a>
           <a
             href={`mailto:${siteConfig.email}`}
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white/10 text-white font-bold text-sm hover:bg-white/20 transition-all border border-white/10"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white text-primary font-bold text-sm hover:bg-primary-50 transition-all border border-primary"
           >
             <Mail className="w-4 h-4" />
             {siteConfig.email}
@@ -113,7 +113,7 @@ export default function ComingSoonPage() {
         {/* Back to Home */}
         <Link
           href="/"
-          className="inline-flex items-center gap-2 text-gray-400 hover:text-white text-sm font-medium transition-colors"
+          className="inline-flex items-center gap-2 text-gray-500 hover:text-primary text-sm font-medium transition-colors"
         >
           ← Back to Home
         </Link>

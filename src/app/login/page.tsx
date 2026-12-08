@@ -97,7 +97,7 @@ export default function LoginPage() {
         <div className="bg-white rounded-3xl border border-gray-200 shadow-xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 min-h-[520px]">
           
           {/* Left Hero Graphic */}
-          <div className="lg:col-span-5 bg-gradient-to-br from-slate-900 via-primary-dark to-slate-900 p-8 sm:p-12 text-white flex flex-col justify-between relative overflow-hidden">
+          <div className="lg:col-span-5 bg-primary-50 border-r border-primary-100 p-8 sm:p-12 text-gray-900 flex flex-col justify-between relative overflow-hidden">
             <div className="relative z-10 space-y-4">
               <Link href="/">
                 <Image
@@ -111,23 +111,23 @@ export default function LoginPage() {
               <h2 className="text-2xl sm:text-3xl font-black leading-tight pt-4">
                 Welcome to <span className="text-primary">GoIndiaCab</span>
               </h2>
-              <p className="text-gray-300 text-xs sm:text-sm font-medium leading-relaxed">
+              <p className="text-gray-600 text-xs sm:text-sm font-medium leading-relaxed">
                 Log in to manage your cab bookings, view digital trip invoices, access exclusive ride discounts, and enjoy 24/7 priority support.
               </p>
             </div>
 
             <div className="relative z-10 space-y-3 pt-8">
-              <div className="flex items-center gap-2.5 text-xs font-bold text-gray-200">
-                <ShieldCheck className="w-4 h-4 text-emerald-400" />
+              <div className="flex items-center gap-2.5 text-xs font-bold text-gray-700">
+                <ShieldCheck className="w-4 h-4 text-emerald-600" />
                 <span>100% Safe & Secure Passwordless Login</span>
               </div>
-              <div className="flex items-center gap-2.5 text-xs font-bold text-gray-200">
+              <div className="flex items-center gap-2.5 text-xs font-bold text-gray-700">
                 <Car className="w-4 h-4 text-primary" />
                 <span>Pan-India Outstation & Local Rides</span>
               </div>
             </div>
 
-            <div className="absolute -bottom-10 -right-10 w-48 h-48 bg-primary/20 rounded-full blur-2xl"></div>
+            <div className="absolute -bottom-10 -right-10 w-48 h-48 bg-primary-100 rounded-full"></div>
           </div>
 
           {/* Right Form Area */}

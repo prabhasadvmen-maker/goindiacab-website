@@ -25,6 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/22-seater-tempo-traveller-in-delhi',
     '/26-seater-tempo-traveller-in-delhi',
     '/bus-rental-in-delhi',
+    '/best-cab-service-in-delhi',
     '/tempo-traveller-on-rent-in-delhi',
     '/privacy-policy',
     '/terms-conditions',

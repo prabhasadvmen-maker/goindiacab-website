@@ -306,19 +306,19 @@ export default async function InternationalCountryPage({ params }: { params: Pro
 
       <FAQSection faqs={page.faqs.map((f) => ({ question: f.question, answer: f.answer }))} title={`FAQs – ${page.h1}`} />
 
-      <section className="bg-slate-900 py-12 md:py-16">
+      <section className="bg-white border-t border-gray-200 py-12 md:py-16">
         <Container>
           <div className="max-w-3xl mx-auto text-center">
             <Sparkles className="w-10 h-10 text-primary mx-auto mb-4" />
-            <h2 className="text-2xl md:text-3xl font-bold text-white">{bookSection?.heading || "Book Your Cab in India Today"}</h2>
-            <p className="text-gray-300 mt-3">
+            <h2 className="text-2xl md:text-3xl font-bold text-gray-900">{bookSection?.heading || "Book Your Cab in India Today"}</h2>
+            <p className="text-gray-600 mt-3">
               {bookText && bookText.t === "p"
                 ? bookText.text
                 : "Book your private car with driver online, or talk to our team any time of day or night."}
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center mt-6">
               <a href="#top" className="rounded-xl bg-accent hover:bg-accent-dark text-white font-bold px-6 py-3 transition">Search &amp; Book a Cab</a>
-              <a href={`tel:${siteConfig.phone.booking1}`} className="rounded-xl border border-white/30 text-white font-bold px-6 py-3 hover:bg-white/10 transition inline-flex items-center justify-center gap-2">
+              <a href={`tel:${siteConfig.phone.booking1}`} className="rounded-xl border border-primary text-primary font-bold px-6 py-3 hover:bg-primary hover:text-white transition inline-flex items-center justify-center gap-2">
                 <Phone className="w-4 h-4" /> {siteConfig.phone.booking1}
               </a>
             </div>
