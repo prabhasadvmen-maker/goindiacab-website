@@ -59,13 +59,13 @@ export default function Footer() {
           <div>
             <h3 className="text-xl font-bold mb-8">Taxi Tour Packages</h3>
             <ul className="space-y-4 text-sm font-medium text-gray-200">
-              <li><Link href="/taxi-package/delhi" className="hover:text-white transition">Taxi Package in Delhi</Link></li>
-              <li><Link href="/taxi-package/punjab" className="hover:text-white transition">Taxi Package From Punjab</Link></li>
-              <li><Link href="/taxi-package/uttar-pradesh" className="hover:text-white transition">Taxi Package From Uttar Pradesh</Link></li>
-              <li><Link href="/taxi-package/uttarakhand" className="hover:text-white transition">Taxi Package From Uttarakhand</Link></li>
-              <li><Link href="/taxi-package/rajasthan" className="hover:text-white transition">Taxi Package From Rajasthan</Link></li>
-              <li><Link href="/taxi-package/jammu-kashmir" className="hover:text-white transition">Taxi Package From Jammu Kashmir</Link></li>
-              <li><Link href="/taxi-package/himachal" className="hover:text-white transition">Tour Package From Himachal</Link></li>
+              <li><Link href="/cab-service-in-delhi" className="hover:text-white transition">Taxi Package in Delhi</Link></li>
+              <li><Link href="/popular-routes/punjab-taxi-service-from-delhi" className="hover:text-white transition">Punjab Taxi Package from Delhi</Link></li>
+              <li><Link href="/popular-routes/uttar-pradesh-taxi-service-from-delhi" className="hover:text-white transition">Uttar Pradesh Taxi Package from Delhi</Link></li>
+              <li><Link href="/popular-routes/uttarakhand-taxi-service-from-delhi" className="hover:text-white transition">Uttarakhand Taxi Package from Delhi</Link></li>
+              <li><Link href="/popular-routes/rajasthan-taxi-service-from-delhi" className="hover:text-white transition">Rajasthan Taxi Package from Delhi</Link></li>
+              <li><Link href="/popular-routes/jammu-kashmir-taxi-service-from-delhi" className="hover:text-white transition">Jammu & Kashmir Taxi Package from Delhi</Link></li>
+              <li><Link href="/popular-routes/delhi-to-himachal-taxi-service" className="hover:text-white transition">Himachal Tour Package from Delhi</Link></li>
             </ul>
           </div>
 

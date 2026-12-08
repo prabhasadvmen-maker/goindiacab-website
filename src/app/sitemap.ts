@@ -4,6 +4,7 @@ import { outstationRoutes, popularRoutes } from '@/src/data/routes';
 import { delhiRoutes } from '@/src/data/delhiRoutes';
 import { cabServiceLocalities, taxiServiceLocalities } from '@/src/data/localities';
 import { blogs } from '@/src/data/blogs';
+import { canonicalPath } from '@/src/lib/localityPages';
 import { internationalPages, internationalHref } from '@/src/data/internationalPages';
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -56,7 +57,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  const taxiLocalityPages = taxiServiceLocalities.map((loc) => ({
+  // skip taxi URLs whose canonical points at the cab-service page
+  const taxiLocalityPages = taxiServiceLocalities.filter((loc) => canonicalPath(loc.slug, 'taxi') === `/taxi-service-in-${loc.slug}`).map((loc) => ({
     url: `${baseUrl}/taxi-service-in-${loc.slug}`,
     lastModified: new Date(),
     changeFrequency: 'monthly' as const,

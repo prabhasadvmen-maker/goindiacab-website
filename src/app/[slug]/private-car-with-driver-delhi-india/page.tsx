@@ -292,7 +292,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
                 { label: "Bus Rental in Delhi", href: "/bus-rental-in-delhi" },
                 { label: "Delhi to Agra Cab", href: "/delhi-to-agra-cab-service" },
                 { label: "Delhi–Jaipur Same Day Tour", href: "/delhi-jaipur-same-day-tour" },
-                { label: "Golden Triangle Package", href: "/taxi-package/golden-triangle" },
+                { label: "Golden Triangle Package", href: "/popular-routes/rajasthan-taxi-service-from-delhi" },
                 { label: "Contact Us", href: "/contact-us" },
               ].map((l) => (
                 <Link key={l.href} href={l.href} className="rounded-full bg-white border border-border px-4 py-2 text-sm font-semibold text-dark hover:border-primary hover:text-primary transition">

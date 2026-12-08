@@ -11,6 +11,8 @@ import { taxiServiceLocalities } from "@/src/data/localities";
 import { Check, MapPin, ShieldCheck, CarFront, Phone } from "lucide-react";
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget";
 import { ContentSection, LocalityFareRow } from "@/src/types";
+import { LocalityRichPage } from "@/src/components/locality/LocalityRichPage";
+import { hasDocContent, localityMetadata } from "@/src/lib/localityPages";
 
 export function generateStaticParams() {
   return taxiServiceLocalities.map((locality) => ({
@@ -25,6 +27,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!locality) {
     return { title: "Not Found" };
   }
+
+  const docMeta = localityMetadata(slug, "taxi");
+  if (docMeta) return docMeta;
 
   return {
     title: locality.metaTitle,
@@ -103,6 +108,11 @@ export default async function TaxiServiceLocalityPage({ params }: { params: Prom
 
   if (!locality) {
     notFound();
+  }
+
+  // Areas covered by the location content doc
+  if (hasDocContent(slug)) {
+    return <LocalityRichPage slug={slug} kind="taxi" />;
   }
 
   const pageUrl = `${siteConfig.url}/taxi-service-in-${locality.slug}`;

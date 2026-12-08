@@ -55,6 +55,19 @@ export interface LocalityFareRow {
   extraKm: string
 }
 
+/** One locality's copy, generated from the location content Google Doc. */
+export interface LocationDocContent {
+  area: string
+  h1: string
+  intro: string
+  /** level 2 = H2, level 3 = H3. Content: paragraphs split by blank lines,
+   *  "• " bullets, and [text](/internal-path) links. */
+  sections: { title: string; level: number; content: string }[]
+  fareTable: LocalityFareRow[]
+  faqs: FAQ[]
+  closing: string
+}
+
 export interface Locality {
   slug: string
   area: string
