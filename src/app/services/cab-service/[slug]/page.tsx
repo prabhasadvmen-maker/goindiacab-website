@@ -1158,11 +1158,20 @@ function PanchsheelEnclaveCabServicePage({ locality }: { locality: (typeof cabSe
         "url": `${siteConfig.url}/cab-service-in-panchsheel-enclave/`,
         "telephone": siteConfig.phone.booking1,
         "email": siteConfig.email,
-        "areaServed": { "@type": "City", "name": "Delhi" },
+        "areaServed": {
+          "@type": "Place",
+          "name": "Panchsheel Enclave, New Delhi",
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "28.5355",
+            "longitude": "77.2090"
+          }
+        },
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Panchsheel Enclave",
           "addressRegion": "Delhi",
+          "postalCode": "110017",
           "addressCountry": "IN"
         }
       },
@@ -1170,7 +1179,8 @@ function PanchsheelEnclaveCabServicePage({ locality }: { locality: (typeof cabSe
         "@type": "BreadcrumbList",
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Home", "item": siteConfig.url },
-          { "@type": "ListItem", "position": 2, "name": "Cab Service in Panchsheel Enclave", "item": `${siteConfig.url}/cab-service-in-panchsheel-enclave/` }
+          { "@type": "ListItem", "position": 2, "name": "Cab Service in Delhi", "item": `${siteConfig.url}/cab-service-in-delhi/` },
+          { "@type": "ListItem", "position": 3, "name": "Cab Service in Panchsheel Enclave", "item": `${siteConfig.url}/cab-service-in-panchsheel-enclave/` }
         ]
       },
       {
@@ -1183,6 +1193,26 @@ function PanchsheelEnclaveCabServicePage({ locality }: { locality: (typeof cabSe
       }
     ]
   };
+
+  const nearbyLocalityLinks = [
+    { label: "Cab Service in Hauz Khas", href: "/cab-service-in-hauz-khas" },
+    { label: "Cab Service in Green Park", href: "/cab-service-in-green-park" },
+    { label: "Cab Service in Malviya Nagar", href: "/cab-service-in-malviya-nagar" },
+    { label: "Cab Service in Saket", href: "/cab-service-in-saket" },
+    { label: "Cab Service in South Extension", href: "/cab-service-in-south-extension" },
+    { label: "Cab Service in Safdarjung Enclave", href: "/cab-service-in-safdarjung-enclave" },
+    { label: "Cab Service in Anand Niketan", href: "/cab-service-in-anand-niketan" },
+    { label: "Cab Service in Shanti Niketan", href: "/cab-service-in-shanti-niketan" },
+  ];
+
+  const outstationRouteLinks = [
+    { label: "Delhi to Agra Cab Service", href: "/delhi-to-agra-cab-service", note: "~200 km · Taj Mahal & Agra Fort" },
+    { label: "Cab Service in Jaipur", href: "/cab-service-in-jaipur", note: "~270 km · Pink City" },
+    { label: "Uttarakhand Taxi from Delhi", href: "/taxi/uttarakhand-taxi-service-from-delhi", note: "Haridwar, Rishikesh, Dehradun" },
+    { label: "Himachal Taxi from Delhi", href: "/taxi/delhi-to-himachal-taxi-service", note: "Shimla, Manali, Dharamshala" },
+    { label: "Rajasthan Taxi from Delhi", href: "/taxi/rajasthan-taxi-service-from-delhi", note: "Jaipur, Udaipur, Jodhpur" },
+    { label: "All Outstation Routes", href: "/taxi", note: "Browse all routes from Delhi" },
+  ];
 
   const fareTable = [
     { vehicle: "Wagon-R / Santro (3+1 Pax)", pkg8h: "₹1,600", pkg10h: "₹2,000", extraKm: "₹10 / KM" },
@@ -1220,12 +1250,18 @@ function PanchsheelEnclaveCabServicePage({ locality }: { locality: (typeof cabSe
       {/* Hero */}
       <div className="bg-gray-50 py-12 md:py-16 border-b border-gray-200">
         <Container>
-          <Breadcrumb items={[{ label: "Cab Service in Panchsheel Enclave" }]} />
+          <Breadcrumb items={[
+            { label: "Cab Service in Delhi", href: "/cab-service-in-delhi" },
+            { label: "Cab Service in Panchsheel Enclave" }
+          ]} />
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mt-4 leading-tight">
             Cab Service in Panchsheel Enclave | Local Taxi Service in Panchsheel Enclave
           </h1>
           <p className="text-gray-600 mt-4 max-w-3xl text-lg leading-relaxed">
             Finding a reliable and economical cab service in Panchsheel Enclave was never easier. Go India Cab is your one-stop shop for all travel needs — local taxi rides, airport transfers, and outstation trips. We offer 24/7 service, professional drivers, and transparent local taxi rates in Panchsheel Enclave.
+          </p>
+          <p className="text-gray-500 mt-2 max-w-3xl text-sm">
+            Panchsheel Enclave is a premium residential locality in South Delhi (PIN: 110017), close to Hauz Khas, Green Park, and Malviya Nagar. IGI Airport is approximately 18 km away.
           </p>
           <div className="flex flex-wrap gap-3 mt-6">
             <a
@@ -1381,16 +1417,45 @@ function PanchsheelEnclaveCabServicePage({ locality }: { locality: (typeof cabSe
               <p className="text-gray-600 mt-4 text-sm">With Go India Cab, every ride becomes smooth, safe, and hassle-free.</p>
             </section>
 
-            {/* Section 6: Nearby Areas */}
+            {/* Section 6: Nearby Areas with Internal Links */}
             <section>
               <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
                 Areas We Serve Near Panchsheel Enclave
               </h2>
-              <div className="flex flex-wrap gap-2">
-                {locality.nearbyAreas.map((area) => (
-                  <span key={area} className="px-4 py-2 bg-gray-100 rounded-full text-sm font-medium text-gray-700 border border-gray-200">
-                    {area}
-                  </span>
+              <p className="text-gray-600 leading-relaxed mb-4">
+                Go India Cab serves pickup and drop requests across Panchsheel Enclave and the surrounding South Delhi neighbourhoods. We cover Malviya Nagar, Hauz Khas, Green Park, Safdarjung, Vasant Kunj, Saket, South Extension, and Panchsheel Park. Contact us to confirm availability for your exact pickup address.
+              </p>
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                {nearbyLocalityLinks.map((link) => (
+                  <Link
+                    key={link.href}
+                    href={link.href}
+                    className="flex items-center justify-center text-center p-3 rounded-xl border border-gray-200 bg-white hover:border-[#0B4A9C] hover:text-[#0B4A9C] hover:shadow-sm transition-all text-sm font-medium text-gray-700"
+                  >
+                    {link.label}
+                  </Link>
+                ))}
+              </div>
+            </section>
+
+            {/* Section 7: Outstation Routes */}
+            <section>
+              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+                Outstation Cab from Panchsheel Enclave – Popular Routes
+              </h2>
+              <p className="text-gray-600 leading-relaxed mb-6">
+                Panchsheel Enclave is located in South Delhi, making it a convenient starting point for outstation trips to Agra, Jaipur, Haridwar, Rishikesh, Shimla, and other popular destinations. Go India Cab offers one-way and round-trip outstation cabs from Panchsheel Enclave at transparent rates. Confirm the route, vehicle, fare breakup, and trip conditions before booking.
+              </p>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                {outstationRouteLinks.map((r) => (
+                  <Link
+                    key={r.href}
+                    href={r.href}
+                    className="flex flex-col p-4 rounded-xl border border-gray-200 bg-white hover:border-[#0B4A9C] hover:shadow-sm transition-all group"
+                  >
+                    <span className="text-sm font-bold text-gray-800 group-hover:text-[#0B4A9C] mb-1">{r.label}</span>
+                    <span className="text-xs text-gray-500">{r.note}</span>
+                  </Link>
                 ))}
               </div>
             </section>
@@ -1445,12 +1510,22 @@ function PanchsheelEnclaveCabServicePage({ locality }: { locality: (typeof cabSe
               </div>
               <div className="bg-blue-50 p-5 rounded-2xl border border-blue-100">
                 <p className="text-sm font-bold text-[#0B4A9C] mb-2">Travelling to/from Airport?</p>
-                <p className="text-xs text-gray-600 mb-3">Panchsheel Enclave is well connected to IGI Airport. Book your transfer now.</p>
+                <p className="text-xs text-gray-600 mb-3">Panchsheel Enclave is well connected to IGI Airport (~18 km). Book your transfer now.</p>
                 <Link
                   href="/cab-service-in-delhi"
                   className="inline-flex items-center gap-1.5 text-sm font-bold text-[#0B4A9C] underline underline-offset-2 hover:text-[#083875]"
                 >
                   Cab Service in Delhi →
+                </Link>
+              </div>
+              <div className="bg-green-50 p-5 rounded-2xl border border-green-100">
+                <p className="text-sm font-bold text-gray-800 mb-2">Planning an Outstation Trip?</p>
+                <p className="text-xs text-gray-600 mb-3">Book a cab from Panchsheel Enclave to Agra, Jaipur, Haridwar, or Shimla.</p>
+                <Link
+                  href="/taxi"
+                  className="inline-flex items-center gap-1.5 text-sm font-bold text-[#0B4A9C] underline underline-offset-2 hover:text-[#083875]"
+                >
+                  View All Outstation Routes →
                 </Link>
               </div>
             </div>

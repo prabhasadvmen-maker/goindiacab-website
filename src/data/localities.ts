@@ -1,4 +1,4 @@
-import { Locality } from "@/src/types"
+﻿import { Locality } from "@/src/types"
 
 export const cabServiceLocalities: Locality[] = [
   {
@@ -273,32 +273,44 @@ export const cabServiceLocalities: Locality[] = [
     slug: "panchsheel-enclave",
     area: "Panchsheel Enclave",
     city: "Delhi",
-    title: "Cab Service in Panchsheel Enclave | Local Taxi Service in Panchsheel Enclave",
+    title: "Cab Service in Panchsheel Enclave | Local Taxi Service in Panchsheel Enclave - Go India Cab",
     metaTitle: "Cab Service in Panchsheel Enclave | Local Taxi Service in Panchsheel Enclave - Go India Cab",
-    metaDescription: "Book reliable and affordable cab service in Panchsheel Enclave with Go India Cab. 24/7 local taxi service, transparent rates, professional drivers. Call 097920 00555.",
-    description: "Finding a reliable and economical cab service in Panchsheel Enclave was never easier. Go India Cab is your one-stop shop for all travel needs — local taxi rides, airport transfers, and outstation trips. We offer 24/7 service, professional drivers, and transparent local taxi rates in Panchsheel Enclave.",
+    metaDescription: "Book cab service in Panchsheel Enclave, South Delhi (PIN 110017). Go India Cab offers 24/7 local taxi, airport transfers & outstation cabs. Local taxi rates from ₹1,600. Call 097920 00555.",
+    description: "Finding a reliable and economical cab service in Panchsheel Enclave, South Delhi (PIN: 110017) was never easier. Go India Cab is your one-stop shop for all travel needs — local taxi rides, airport transfers, and outstation trips. We offer 24/7 service, professional drivers, and transparent local taxi rates in Panchsheel Enclave.",
     services: ["Local Cab", "Airport Transfer", "Outstation Cab", "24 Hours Taxi", "Car Hire", "Corporate Cab", "Wedding & Event Taxi"],
     nearbyAreas: ["Malviya Nagar", "Hauz Khas", "Green Park", "Safdarjung", "Vasant Kunj", "Saket", "South Extension", "Panchsheel Park"],
     faqs: [
       {
         question: "How much are the local taxi rates in Panchsheel Enclave?",
-        answer: "Local taxi rates start at ₹1,600 for 8 hours / 80 KM (Wagon-R/Santro). Rates vary by vehicle type. A Dzire/Etios starts at ₹2,000, Ertiga at ₹2,500, and Innova at ₹3,000 for the same package."
+        answer: "Local taxi rates in Panchsheel Enclave start at ₹1,600 for 8 hours / 80 KM (Wagon-R/Santro). Rates vary by vehicle type — a Dzire/Etios starts at ₹2,000, Ertiga at ₹2,500, Innova at ₹3,000, Innova Crysta at ₹3,500, and Innova Hycross at ₹3,800 for the same package. Tempo Travellers and Urbania are also available for group travel."
       },
       {
         question: "Do you have 24 hours taxi service in Panchsheel Enclave?",
-        answer: "Yes, Go India Cab provides 24/7 services, so you can be assured of reliable service at any time."
+        answer: "Yes, Go India Cab provides 24/7 taxi service in Panchsheel Enclave. You can book a ride at any hour of any day — early morning airport drops or late-night pickups are all covered. Call 097920 00555 anytime."
       },
       {
         question: "Can I book a cab for outstation trips from Panchsheel Enclave?",
-        answer: "Yes! We have local and outstation cab services available from Panchsheel Enclave at the most economical rates. Popular destinations include Agra, Jaipur, Haridwar, Rishikesh, and Shimla."
+        answer: "Yes! We have local and outstation cab services available from Panchsheel Enclave at the most economical rates. Popular outstation destinations include Agra (~200 km), Jaipur (~270 km), Haridwar, Rishikesh, and Shimla. Both one-way and round-trip options are available."
       },
       {
         question: "Which types of vehicles are available for hire in Panchsheel Enclave?",
-        answer: "We have hatchbacks (Wagon-R/Santro), sedans (Dzire/Etios), SUVs (Ertiga, Innova, Innova Crysta, Innova Hycross), and tempo travellers (12, 16, and 20 seater) plus Urbania variants for every travel requirement."
+        answer: "We have hatchbacks (Wagon-R/Santro for 3+1 pax), sedans (Dzire/Etios for 4+1 pax), SUVs (Ertiga, Innova, Innova Crysta, Innova Hycross for 6+1 pax), and tempo travellers (12, 16, and 20 seater) plus Urbania variants for group travel requirements."
       },
       {
         question: "How do I book a local taxi service in Panchsheel Enclave?",
-        answer: "Booking is very simple — visit our website goindiacab.com or call our customer support at 097920 00555 for a fast and easy booking."
+        answer: "Booking is very simple — visit our website goindiacab.com or call our customer support at 097920 00555 anytime for a fast and easy booking. Our 24/7 customer service team will help you book a cab, get taxi fares, or answer any queries about your route."
+      },
+      {
+        question: "How far is Panchsheel Enclave from IGI Airport?",
+        answer: "Panchsheel Enclave is approximately 18 km from Indira Gandhi International Airport (IGI), Delhi. The drive typically takes 30-45 minutes depending on traffic. Go India Cab provides 24/7 airport transfer service from Panchsheel Enclave to IGI Airport."
+      },
+      {
+        question: "What is the cab fare from Panchsheel Enclave to Connaught Place?",
+        answer: "The distance from Panchsheel Enclave to Connaught Place is approximately 12-14 km. For a point-to-point drop, contact Go India Cab at 097920 00555 for the current fare. For a full-day local package, rates start at ₹1,600 for 80 KM / 8 Hours."
+      },
+      {
+        question: "Is there a cab service from Panchsheel Enclave to Agra?",
+        answer: "Yes, Go India Cab offers outstation cab service from Panchsheel Enclave to Agra. The distance is approximately 200 km (3.5-4 hours drive). Both one-way and round-trip options are available. Call 097920 00555 for the current outstation fare."
       }
     ]
   },
