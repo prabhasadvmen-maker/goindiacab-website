@@ -581,7 +581,7 @@ export function CabSearchWidget() {
   };
 
   return (
-    <section className="w-full relative pt-8 pb-16 bg-slate-900">
+    <section id="search" className="w-full relative pt-8 pb-16 bg-slate-900 scroll-mt-20">
 
       {/* Background Image */}
       <div className="absolute inset-0 z-0 pointer-events-none">

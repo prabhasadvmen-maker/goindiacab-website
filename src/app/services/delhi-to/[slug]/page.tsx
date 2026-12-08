@@ -12,6 +12,7 @@ import Image from "next/image";
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget";
 import { RouteRichPage } from "@/src/components/route/RouteRichPage";
 import Link from "next/link";
+import { AgraClusterLinks } from "@/src/components/agra/AgraClusterPage";
 import { ROUTE_ALIASES, canonicalRouteSlug, hasRouteDoc, hubDestinations, hubForRoute, routeMetadata } from "@/src/lib/routePages";
 
 export function generateStaticParams() {
@@ -126,6 +127,8 @@ export default async function DelhiToCityRoutePage({ params }: { params: Promise
                 <li className="flex items-start"><CheckCircle className="w-6 h-6 text-green-500 mr-3 flex-shrink-0 mt-0.5" /><span className="text-gray-text text-lg">24/7 customer support and easy online booking.</span></li>
               </ul>
             </section>
+
+            {canonicalRouteSlug(slug) === "agra-cab-service" && <AgraClusterLinks />}
 
             {hub && (
               <section>
