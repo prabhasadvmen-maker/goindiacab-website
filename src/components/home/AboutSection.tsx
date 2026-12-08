@@ -17,57 +17,57 @@ export function AboutSection() {
           
           {/* Left Column: Visual Stats Grid */}
           <div className="lg:col-span-5 relative">
-            <div className="bg-gradient-to-br from-primary to-primary-dark rounded-3xl p-8 text-white shadow-2xl relative z-10 overflow-hidden">
-              <div className="absolute top-0 right-0 -mr-16 -mt-16 w-48 h-48 bg-white/10 rounded-full blur-2xl pointer-events-none" />
+            <div className="bg-white rounded-3xl p-8 text-gray-900 border border-primary-100 relative z-10 overflow-hidden">
+              <div className="absolute top-0 right-0 -mr-16 -mt-16 w-48 h-48 bg-primary-50 rounded-full pointer-events-none" />
               
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/15 text-white font-semibold text-xs mb-6 backdrop-blur-md">
-                <Award className="w-3.5 h-3.5 text-white" />
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-50 text-primary font-semibold text-xs mb-6 relative">
+                <Award className="w-3.5 h-3.5 text-primary" />
                 Trusted Cab Service Across India
               </span>
 
-              <h3 className="text-2xl font-bold mb-6 text-white leading-snug">
+              <h3 className="text-2xl font-bold mb-6 text-gray-900 leading-snug relative">
                 Serving Travellers Across India
               </h3>
 
               <div className="grid grid-cols-2 gap-4">
-                <div className="bg-white/10 backdrop-blur-md rounded-2xl p-4 border border-white/10">
-                  <div className="text-3xl font-extrabold text-white">
+                <div className="bg-primary-50 rounded-2xl p-4 border border-primary-100">
+                  <div className="text-3xl font-extrabold text-primary">
                     {siteConfig.stats.yearsOfExperience}
                   </div>
-                  <div className="text-xs text-white/80 font-medium mt-1">Years Experience</div>
+                  <div className="text-xs text-gray-600 font-medium mt-1">Years Experience</div>
                 </div>
 
-                <div className="bg-white/10 backdrop-blur-md rounded-2xl p-4 border border-white/10">
-                  <div className="text-3xl font-extrabold text-white">
+                <div className="bg-primary-50 rounded-2xl p-4 border border-primary-100">
+                  <div className="text-3xl font-extrabold text-primary">
                     {siteConfig.stats.happyCustomers}
                   </div>
-                  <div className="text-xs text-white/80 font-medium mt-1">Happy Customers</div>
+                  <div className="text-xs text-gray-600 font-medium mt-1">Happy Customers</div>
                 </div>
 
-                <div className="bg-white/10 backdrop-blur-md rounded-2xl p-4 border border-white/10">
-                  <div className="text-3xl font-extrabold text-white">
+                <div className="bg-primary-50 rounded-2xl p-4 border border-primary-100">
+                  <div className="text-3xl font-extrabold text-primary">
                     700K+
                   </div>
-                  <div className="text-xs text-white/80 font-medium mt-1">Rides Completed</div>
+                  <div className="text-xs text-gray-600 font-medium mt-1">Rides Completed</div>
                 </div>
 
-                <div className="bg-white/10 backdrop-blur-md rounded-2xl p-4 border border-white/10">
-                  <div className="flex items-center text-white gap-1 text-2xl font-extrabold">
+                <div className="bg-primary-50 rounded-2xl p-4 border border-primary-100">
+                  <div className="flex items-center text-primary gap-1 text-2xl font-extrabold">
                     <span>4.9</span>
                     <Star className="w-5 h-5 fill-current" />
                   </div>
-                  <div className="text-xs text-white/80 font-medium mt-1">Google Rating</div>
+                  <div className="text-xs text-gray-600 font-medium mt-1">Google Rating</div>
                 </div>
               </div>
 
-              <div className="mt-8 pt-6 border-t border-white/15 flex items-center justify-between text-xs text-white/90 font-medium">
+              <div className="mt-8 pt-6 border-t border-gray-100 flex items-center justify-between text-xs text-gray-700 font-medium">
                 <span>Verified Clean Vehicles</span>
                 <span>Licensed Driver Fleet</span>
               </div>
             </div>
 
             {/* Background Decorative Accent */}
-            <div className="absolute -bottom-6 -right-6 w-full h-full bg-accent/10 rounded-3xl -z-0 hidden sm:block" />
+            <div className="absolute -bottom-6 -right-6 w-full h-full bg-primary-50 rounded-3xl -z-0 hidden sm:block" />
           </div>
 
           {/* Right Column: Information & Guarantees */}
