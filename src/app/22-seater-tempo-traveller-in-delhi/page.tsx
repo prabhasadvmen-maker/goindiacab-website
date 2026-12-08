@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   description:
     "Hire a 22 seater Tempo Traveller in Delhi for group tours, weddings, corporate trips and outstation travel. Share your date, route and passenger details for a quote.",
   alternates: {
-    canonical: `${siteConfig.url}/22-seater-tempo-traveller-in-delhi/`,
+    canonical: `${siteConfig.url}/22-seater-tempo-traveller-in-delhi`,
   },
   robots: { index: true, follow: true },
 };

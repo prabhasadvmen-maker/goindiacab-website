@@ -1,15 +1,11 @@
-"use client";
-
-import { useState } from "react";
 import { Container } from "../common/Container";
-import Link from "next/link";
-import clsx from "clsx";
 import { cabServiceLocalities, taxiServiceLocalities } from '@/src/data/localities';
-import { Car } from "lucide-react";
+import { TrustedTabs } from "./TrustedTabs";
+
+// Server component: builds the small list of area links here, so the full
+// localities data never ships to the browser. TrustedTabs only switches tabs.
 
 export function TrustedSection() {
-  const [activeTab, setActiveTab] = useState(0);
-
   const allLocalities = [...cabServiceLocalities, ...taxiServiceLocalities];
 
   // Helper to get a locality by slug
@@ -27,7 +23,6 @@ export function TrustedSection() {
   const tabs = [
     {
       name: "Central & North Delhi",
-      color: "bg-primary",
       areas: [
         "connaught-place", "chandni-chowk", "karol-bagh", "paharganj",
         "sadar-bazaar", "daryaganj", "civil-lines", "model-town",
@@ -36,7 +31,6 @@ export function TrustedSection() {
     },
     {
       name: "South Delhi",
-      color: "bg-primary-light",
       areas: [
         "green-park", "saket", "greater-kailash", "defence-colony",
         "lajpat-nagar", "south-extension", "hauz-khas", "vasant-kunj",
@@ -47,7 +41,6 @@ export function TrustedSection() {
     },
     {
       name: "West Delhi & Other Areas",
-      color: "bg-primary-light",
       areas: [
         "punjabi-bagh", "rajouri-garden", "tilak-nagar", "patel-nagar",
         "janakpuri", "vikaspuri", "paschim-vihar", "uttam-nagar",
@@ -67,49 +60,8 @@ export function TrustedSection() {
           </h2>
           <div className="w-24 h-1 bg-primary opacity-50 mx-auto mt-6 rounded-full"></div>
         </div>
-
-        {/* Tabs */}
-        <div className="flex justify-center mb-12">
-          <div className="inline-flex flex-wrap sm:flex-nowrap neo-pressed p-2 rounded-2xl gap-1">
-            {tabs.map((tab, index) => (
-              <button
-                key={tab.name}
-                onClick={() => setActiveTab(index)}
-                type="button"
-                style={{ cursor: "pointer" }}
-                className={clsx(
-                  "px-6 py-3 font-bold text-sm md:text-base transition-all whitespace-nowrap rounded-xl cursor-pointer select-none",
-                  activeTab === index 
-                    ? "neo-flat text-primary" 
-                    : "text-[#718096] hover:text-[#4a5568]"
-                )}
-              >
-                {tab.name}
-              </button>
-            ))}
-          </div>
-        </div>
-
-        {/* Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 max-w-7xl mx-auto">
-          {tabs[activeTab].areas.map((area, idx) => (
-            <Link 
-              key={`${area.slug}-${idx}`} 
-              href={area.href}
-              className="flex items-center px-4 py-4 rounded-3xl neo-flat group transition-all duration-300 hover:-translate-y-1 border-4 border-[#e0e5ec] cursor-pointer"
-            >
-              <div className="flex-shrink-0 w-12 h-12 rounded-2xl flex items-center justify-center neo-pressed mr-4">
-                <Car className="w-6 h-6 text-primary" />
-              </div>
-              <span className="text-[13px] md:text-[14px] font-extrabold text-[#4a5568] leading-snug group-hover:text-primary transition-colors">
-                {area.titlePrefix}<br/>{area.name}
-              </span>
-            </Link>
-          ))}
-        </div>
+        <TrustedTabs tabs={tabs} />
       </Container>
     </section>
   );
 }
-
-

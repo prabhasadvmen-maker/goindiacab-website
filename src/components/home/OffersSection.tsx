@@ -20,7 +20,7 @@ export function OffersSection() {
       cardBg: "bg-gradient-to-br from-primary-100 via-primary-50 to-[#ffffff]",
       title: "Flat 15% OFF on Outstation Cabs",
       desc: "Use code GOINDIA15 on first booking. Check terms before applying.",
-      img: "/hero_white_sedan.png"
+      img: "/hero_white_sedan.webp"
     },
     {
       code: "AIRPORT10",
@@ -28,7 +28,7 @@ export function OffersSection() {
       cardBg: "bg-gradient-to-br from-accent-100 via-accent-50 to-[#ffffff]",
       title: "Flat ₹250 OFF on Airport Transfers",
       desc: "Valid for IGI Airport cab bookings. Confirm terms at checkout.",
-      img: "/offer_airplane.png"
+      img: "/offer_airplane.webp"
     },
     {
       code: "ROUNDTRIP",
@@ -36,7 +36,7 @@ export function OffersSection() {
       cardBg: "bg-gradient-to-br from-primary-100 via-primary-50 to-[#ffffff]",
       title: "Save Extra 20% on Round Trips",
       desc: "Book a round-trip outstation cab. Check included km and terms.",
-      img: "/offer_scenic_road.png"
+      img: "/offer_scenic_road.webp"
     },
     {
       code: "TEMPO2000",
@@ -44,7 +44,7 @@ export function OffersSection() {
       cardBg: "bg-gradient-to-br from-accent-100 via-accent-50 to-[#ffffff]",
       title: "₹500 Discount on Tempo Travellers",
       desc: "Valid on 9 to 26 seater Tempo Traveller rentals. Confirm availability.",
-      img: "/hero_white_sedan.png"
+      img: "/hero_white_sedan.webp"
     },
   ];
 

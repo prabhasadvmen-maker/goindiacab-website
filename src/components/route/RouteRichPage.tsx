@@ -11,7 +11,9 @@ import {
   DESTINATION_CITY_PAGES,
   STATE_HUBS,
   lowFare,
-  relatedRoutes,
+  canonicalRouteSlug,
+  hubDestinations,
+  hubForRoute,
   routeDoc,
   routeFaqs,
   routeHref,
@@ -72,7 +74,9 @@ export function RouteRichPage({ slug }: { slug: string }) {
   const pageUrl = `${siteConfig.url}${path}`
   const fare = startingFare(doc)
   const faqs = routeFaqs(doc)
-  const related = relatedRoutes(slug)
+  // every other destination under the same state hub (doc pages and older route pages)
+  const hubInfo = hubForRoute(slug)
+  const related = hubInfo ? hubDestinations(hubInfo.hubSlug).filter((d) => d.slug !== canonicalRouteSlug(slug)) : []
   const hub = STATE_HUBS[doc.state]
   const cityPage = DESTINATION_CITY_PAGES[dest]
   const sedan = doc.fareTable.find((r) => /sedan/i.test(r.carType))
@@ -259,8 +263,8 @@ export function RouteRichPage({ slug }: { slug: string }) {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {related.map((r) => (
                     <Link key={r.href} href={r.href} className="p-4 rounded-xl border border-gray-200 bg-white hover:border-primary transition-all group">
-                      <span className="block text-sm font-bold text-gray-900 group-hover:text-primary">Delhi to {r.doc.destination} Cab</span>
-                      <span className="block text-xs text-gray-500 mt-1">{r.doc.distance} · {r.doc.travelTime} · from {startingFare(r.doc)}</span>
+                      <span className="block text-sm font-bold text-gray-900 group-hover:text-primary">Delhi to {r.name} Cab</span>
+                      <span className="block text-xs text-gray-500 mt-1">{[r.distance, r.duration, r.fare && `from ${r.fare}`].filter(Boolean).join(" · ")}</span>
                     </Link>
                   ))}
                 </div>
@@ -319,7 +323,7 @@ export function RouteRichPage({ slug }: { slug: string }) {
                     <li><Link href={cityPage.href} className="text-sm text-gray-700 hover:text-primary hover:underline underline-offset-2">{cityPage.label}</Link></li>
                   )}
                   {related.slice(0, 6).map((r) => (
-                    <li key={r.href}><Link href={r.href} className="text-sm text-gray-700 hover:text-primary hover:underline underline-offset-2">Delhi to {r.doc.destination} Cab</Link></li>
+                    <li key={r.href}><Link href={r.href} className="text-sm text-gray-700 hover:text-primary hover:underline underline-offset-2">Delhi to {r.name} Cab</Link></li>
                   ))}
                 </ul>
               </nav>

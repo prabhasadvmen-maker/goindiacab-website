@@ -4,6 +4,12 @@ import { BookingForm } from "@/src/components/booking/BookingForm";
 import { Breadcrumb } from "@/src/components/common/Breadcrumb";
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget";
 
+// No pages are built ahead of time; each one is rendered on its first visit
+// and then served from the cache instead of being re-rendered on every request.
+export async function generateStaticParams() {
+  return [];
+}
+
 export default async function GenericServicePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const formattedSlug = slug.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
@@ -27,7 +33,7 @@ export default async function GenericServicePage({ params }: { params: Promise<{
         
             </div>
             <div className="w-full md:w-1/2 lg:w-2/5 flex justify-end">
-              <Image src="/premium-cab.png" alt="Premium Cab Service" width={600} height={400} className="object-cover rounded-xl shadow-2xl hover:scale-105 transition-transform duration-500" priority />
+              <Image src="/hero_white_sedan.webp" alt="Premium Cab Service" width={600} height={400} className="object-cover rounded-xl shadow-2xl hover:scale-105 transition-transform duration-500" priority />
             </div>
           </div>
         </Container>

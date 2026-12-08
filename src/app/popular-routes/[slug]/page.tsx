@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
   const title = route.metaTitle ?? `Cab Service in ${route.to} from ${route.from} | Best Taxi @ ${route.fare.split(" ")[1]}`;
   const description = route.metaDescription ?? route.description;
-  const canonical = `${siteConfig.url}/popular-routes/${route.slug}/`;
+  const canonical = `${siteConfig.url}/popular-routes/${route.slug}`;
 
   return {
     title,

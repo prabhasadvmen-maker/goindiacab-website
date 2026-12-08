@@ -67,7 +67,7 @@ const STATE = {
 
 const LINK_MAP = {
   "/": "/",
-  "/taxi/delhi-to-himachal-taxi-service/": "/popular-routes/delhi-to-himachal-taxi-service",
+  "/taxi/delhi-to-himachal-taxi-service/": "/taxi/delhi-to-himachal-taxi-service",
 };
 
 const unescape = (s) => s.replace(/\\([\\`*_{}[\]()#+\-.!|<>~=:'"])/g, "$1");

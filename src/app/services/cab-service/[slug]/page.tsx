@@ -1513,7 +1513,7 @@ function GenericLocalityPage({ locality }: { locality: (typeof cabServiceLocalit
               <p className="text-gray-600 mt-4 max-w-2xl text-lg">{locality.description}</p>
             </div>
             <div className="w-full md:w-1/2 lg:w-2/5 flex justify-end">
-              <Image src="/premium-cab.png" alt={`Cab Service in ${locality.area}`} width={600} height={400} className="object-cover rounded-xl shadow-2xl hover:scale-105 transition-transform duration-500" priority />
+              <Image src="/hero_white_sedan.webp" alt={`Cab Service in ${locality.area}`} width={600} height={400} className="object-cover rounded-xl shadow-2xl hover:scale-105 transition-transform duration-500" priority />
             </div>
           </div>
         </Container>

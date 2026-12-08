@@ -11,7 +11,8 @@ import { CheckCircle, MapPin, Clock, CreditCard } from "lucide-react";
 import Image from "next/image";
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget";
 import { RouteRichPage } from "@/src/components/route/RouteRichPage";
-import { ROUTE_ALIASES, hasRouteDoc, routeMetadata } from "@/src/lib/routePages";
+import Link from "next/link";
+import { ROUTE_ALIASES, canonicalRouteSlug, hasRouteDoc, hubDestinations, hubForRoute, routeMetadata } from "@/src/lib/routePages";
 
 export function generateStaticParams() {
   const slugs = new Set([...delhiRoutes.map((route) => route.slug), ...Object.keys(ROUTE_ALIASES)]);
@@ -33,7 +34,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: route.title,
     description: route.description,
-    alternates: { canonical: `${siteConfig.url}/delhi-to-${route.slug}` },
+    alternates: { canonical: `${siteConfig.url}/delhi-to-${canonicalRouteSlug(route.slug)}` },
   };
 }
 
@@ -48,6 +49,9 @@ export default async function DelhiToCityRoutePage({ params }: { params: Promise
   if (!route) {
     notFound();
   }
+
+  const hub = hubForRoute(slug);
+  const siblings = hub ? hubDestinations(hub.hubSlug).filter((d) => d.slug !== canonicalRouteSlug(slug)) : [];
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -77,7 +81,7 @@ export default async function DelhiToCityRoutePage({ params }: { params: Promise
       <div className="bg-gray-light py-12 md:py-16 border-b border-border relative overflow-hidden">
         <div className="absolute inset-0 opacity-10 bg-cover bg-center" style={{ backgroundImage: `url('${route.image}')` }}></div>
         <Container className="relative z-10">
-          <Breadcrumb items={[{ label: route.title }]} />
+          <Breadcrumb items={[...(hub ? [{ label: hub.label, href: hub.href }] : []), { label: route.title }]} />
           <h1 className="text-4xl md:text-5xl font-bold text-dark mt-4">
             {route.title}
           </h1>
@@ -122,6 +126,25 @@ export default async function DelhiToCityRoutePage({ params }: { params: Promise
                 <li className="flex items-start"><CheckCircle className="w-6 h-6 text-green-500 mr-3 flex-shrink-0 mt-0.5" /><span className="text-gray-text text-lg">24/7 customer support and easy online booking.</span></li>
               </ul>
             </section>
+
+            {hub && (
+              <section>
+                <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">More Cabs from Delhi to {hub.state}</h2>
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  {siblings.map((d) => (
+                    <li key={d.href}>
+                      <Link href={d.href} className="block p-4 rounded-xl border border-border bg-white hover:border-primary transition-colors text-sm font-bold text-dark hover:text-primary">
+                        Delhi to {d.name} Cab
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+                <p className="text-gray-text mt-4">
+                  See every destination on our{" "}
+                  <Link href={hub.href} className="text-primary font-semibold underline underline-offset-2">{hub.label}</Link> page.
+                </p>
+              </section>
+            )}
           </div>
 
           <div className="lg:col-span-1">

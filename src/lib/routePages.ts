@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import { siteConfig } from "@/src/config/site"
 import { routeDocContent } from "@/src/data/routeDocContent"
+import { delhiRoutes } from "@/src/data/delhiRoutes"
 import type { FAQ, RouteDocContent } from "@/src/types"
 
 /**
@@ -16,13 +17,86 @@ export const ROUTE_ALIASES: Record<string, string> = {
   "nainital-cab": "nainital-cab-service",
   "jaipur-cab-service": "jaipur-cab",
   "rishikesh-cab-service": "rishikesh-cab",
+  // destinations without doc copy that also have two URLs
+  "shimla-cab-service": "shimla-cab",
+  "manali-cab-service": "manali-cab",
+  "chandigarh-cab-service": "chandigarh-cab",
+  "dharamshala-cab": "dharamshala-cab-service",
 }
 
-/** Hub page for each state, under /popular-routes. */
+/** Hub page for each state, under /taxi. */
 export const STATE_HUBS: Record<string, { label: string; href: string }> = {
-  "Himachal Pradesh": { label: "Delhi to Himachal Taxi Service", href: "/popular-routes/delhi-to-himachal-taxi-service" },
-  Uttarakhand: { label: "Uttarakhand Taxi Service from Delhi", href: "/popular-routes/uttarakhand-taxi-service-from-delhi" },
-  Rajasthan: { label: "Rajasthan Taxi Service from Delhi", href: "/popular-routes/rajasthan-taxi-service-from-delhi" },
+  "Himachal Pradesh": { label: "Delhi to Himachal Taxi Service", href: "/taxi/delhi-to-himachal-taxi-service" },
+  Uttarakhand: { label: "Uttarakhand Taxi Service from Delhi", href: "/taxi/uttarakhand-taxi-service-from-delhi" },
+  Rajasthan: { label: "Rajasthan Taxi Service from Delhi", href: "/taxi/rajasthan-taxi-service-from-delhi" },
+  "Uttar Pradesh": { label: "Uttar Pradesh Taxi Service from Delhi", href: "/taxi/uttar-pradesh-taxi-service-from-delhi" },
+  Punjab: { label: "Punjab Taxi Service from Delhi", href: "/taxi/punjab-taxi-service-from-delhi" },
+  "Jammu & Kashmir": { label: "Jammu & Kashmir Taxi Service from Delhi", href: "/taxi/jammu-kashmir-taxi-service-from-delhi" },
+}
+
+/**
+ * Every /delhi-to-<slug> destination page (main URL only), grouped by the
+ * state hub (/taxi/<hub>) it belongs to. Hubs list these as spokes and each
+ * destination page links back to its hub.
+ */
+export const HUB_DESTINATIONS: Record<string, { state: string; slugs: string[] }> = {
+  "delhi-to-himachal-taxi-service": {
+    state: "Himachal Pradesh",
+    slugs: ["shimla-cab", "manali-cab", "dharamshala-cab-service", "mcleodganj-cab", "dalhousie-cab-service", "kullu-cab", "kasol-cab-service", "chamba-cab-service", "palampur-cab-service", "spiti-valley-cab-service"],
+  },
+  "uttarakhand-taxi-service-from-delhi": {
+    state: "Uttarakhand",
+    slugs: ["haridwar-cab-service", "rishikesh-cab", "dehradun-cab-service", "mussoorie-cab-service", "nainital-cab-service", "jim-corbett-cab-service", "lansdowne-cab-service", "ranikhet-cab-service", "kausani-cab-service", "auli-cab-service", "kedarnath-cab-service", "badrinath-cab-service", "gangotri-cab-service", "yamunotri-cab-service"],
+  },
+  "rajasthan-taxi-service-from-delhi": {
+    state: "Rajasthan",
+    slugs: ["jaipur-cab", "khatu-shyam-cab-service", "ajmer-cab-service", "pushkar-cab-service", "bikaner-cab-service", "jodhpur-cab-service", "udaipur-cab-service", "chittorgarh-cab-service", "mount-abu-cab-service", "jaisalmer-cab-service"],
+  },
+  "uttar-pradesh-taxi-service-from-delhi": {
+    state: "Uttar Pradesh",
+    slugs: ["agra-cab-service", "mathura-cab-service", "vrindavan-cab-service", "lucknow-cab-service", "ayodhya-cab-service", "prayagraj-cab-service", "varanasi-cab-service"],
+  },
+  "punjab-taxi-service-from-delhi": {
+    state: "Punjab",
+    slugs: ["chandigarh-cab", "ludhiana-cab-service", "jalandhar-cab-service", "amritsar-cab-service"],
+  },
+  "jammu-kashmir-taxi-service-from-delhi": {
+    state: "Jammu & Kashmir",
+    slugs: ["jammu-cab-service", "katra-cab-service", "srinagar-cab-service"],
+  },
+}
+
+export type DestinationLink = { slug: string; href: string; name: string; distance: string; duration: string; fare: string }
+
+/** Card data for a destination: doc facts first, then the route list (skipping "..." placeholders). */
+export function destinationLink(slug: string): DestinationLink | null {
+  const main = canonicalRouteSlug(slug)
+  const doc = routeDocContent[main]
+  const entries = delhiRoutes.filter((r) => canonicalRouteSlug(r.slug) === main)
+  if (!doc && !entries.length) return null
+  const real = entries.find((r) => r.distance !== "...") ?? entries[0]
+  const fare = doc ? startingFare(doc) : real?.fare && real.fare !== "..." ? real.fare.replace(/\s+/g, "") : ""
+  return {
+    slug: main,
+    href: routeHref(main),
+    name: doc?.destination ?? real.to,
+    distance: doc?.distance ?? (real.distance !== "..." ? real.distance : ""),
+    duration: doc?.travelTime ?? (real.duration !== "..." ? real.duration : ""),
+    fare,
+  }
+}
+
+export function hubDestinations(hubSlug: string): DestinationLink[] {
+  return (HUB_DESTINATIONS[hubSlug]?.slugs ?? []).map(destinationLink).filter((d): d is DestinationLink => Boolean(d))
+}
+
+/** The hub a destination page belongs to, if any. */
+export function hubForRoute(slug: string): { hubSlug: string; state: string; label: string; href: string } | null {
+  const main = canonicalRouteSlug(slug)
+  for (const [hubSlug, { state, slugs }] of Object.entries(HUB_DESTINATIONS)) {
+    if (slugs.includes(main)) return { hubSlug, state, ...STATE_HUBS[state] }
+  }
+  return null
 }
 
 /** Local cab pages that exist for a destination city. */
@@ -51,17 +125,6 @@ export function startingFare(doc: RouteDocContent): string {
   const nums = doc.fareTable.map((r) => Number(lowFare(r.oneWay).replace(/[^\d]/g, ""))).filter((n) => n > 0)
   if (!nums.length) return ""
   return `₹${Math.min(...nums).toLocaleString("en-IN")}`
-}
-
-/** Other doc routes in the same state, nearest first by distance. */
-export function relatedRoutes(slug: string): { slug: string; href: string; doc: RouteDocContent }[] {
-  const self = canonicalRouteSlug(slug)
-  const doc = routeDocContent[self]
-  const km = (d: RouteDocContent) => Number(d.distance.match(/\d+/)?.[0] ?? 0)
-  return Object.entries(routeDocContent)
-    .filter(([s, d]) => s !== self && d.state === doc?.state)
-    .sort(([, a], [, b]) => Math.abs(km(a) - km(doc)) - Math.abs(km(b) - km(doc)))
-    .map(([s, d]) => ({ slug: s, href: routeHref(s), doc: d }))
 }
 
 /** Doc FAQs, plus a route question when the doc has none (AEO). */

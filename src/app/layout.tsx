@@ -1,23 +1,17 @@
 import type { Metadata, Viewport } from "next";
-import { Poppins } from "next/font/google";
 import "./globals.css";
 import Header from "@/src/components/layout/Header";
 import Footer from "@/src/components/layout/Footer";
 import { FloatingContact } from "@/src/components/common/FloatingContact";
 import { BackToTop } from "@/src/components/common/BackToTop";
 import { Chatbot } from "@/src/components/common/Chatbot";
-
-const poppins = Poppins({
-  variable: "--font-poppins",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
-  preload: false,
-});
+import { NavProgress } from "@/src/components/common/NavProgress";
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
+  // brand colour for the mobile browser bar
+  themeColor: "#4054B8",
 };
 
 export const metadata: Metadata = {
@@ -52,7 +46,8 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${poppins.variable} font-sans antialiased min-h-screen flex flex-col`}>
+      <body className="font-sans antialiased min-h-screen flex flex-col">
+        <NavProgress />
         <Header />
         <main className="flex-grow">
           {children}

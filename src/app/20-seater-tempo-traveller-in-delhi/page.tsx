@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   description:
     "Hire a 20 seater AC Tempo Traveller in Delhi for weddings, corporate trips, airport transfers and outstation tours. Share your route and date for a confirmed quote.",
   alternates: {
-    canonical: `${siteConfig.url}/20-seater-tempo-traveller-in-delhi/`,
+    canonical: `${siteConfig.url}/20-seater-tempo-traveller-in-delhi`,
   },
   robots: { index: true, follow: true },
 };

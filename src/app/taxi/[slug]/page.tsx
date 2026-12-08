@@ -11,6 +11,7 @@ import { Check, Clock, MapPin } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget";
+import { HUB_DESTINATIONS, hubDestinations } from "@/src/lib/routePages";
 
 export function generateStaticParams() {
   return outstationRoutes.map((route) => ({
@@ -28,7 +29,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
   const title = route.metaTitle ?? `Delhi to ${route.to} Taxi Service | Cab Booking – Go India Cab`;
   const description = route.metaDescription ?? route.description;
-  const canonical = `${siteConfig.url}/taxi/${route.slug}/`;
+  const canonical = `${siteConfig.url}/taxi/${route.slug}`;
 
   return {
     title,
@@ -116,6 +117,38 @@ export default async function OutstationRoutePage({ params }: { params: Promise<
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
 
           <div className="lg:col-span-2 space-y-12">
+
+            {/* Hub → destination pages (each destination links back here) */}
+            {hubDestinations(route.slug).length > 0 && (
+              <section aria-labelledby="hub-destinations">
+                <h2 id="hub-destinations" className="text-3xl font-bold text-dark mb-3">
+                  Delhi to {HUB_DESTINATIONS[route.slug].state} Cab Routes
+                </h2>
+                <p className="text-gray-text mb-6">
+                  Pick your destination for route details, distance, travel time and one-way / round-trip fares from Delhi.
+                </p>
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  {hubDestinations(route.slug).map((d) => (
+                    <li key={d.href}>
+                      <Link
+                        href={d.href}
+                        className="flex items-start gap-3 p-4 rounded-xl border border-border bg-white hover:border-primary transition-colors group h-full"
+                      >
+                        <MapPin className="w-5 h-5 text-primary shrink-0 mt-0.5" aria-hidden />
+                        <span>
+                          <span className="block font-bold text-dark group-hover:text-primary">Delhi to {d.name} Cab</span>
+                          {(d.distance || d.duration || d.fare) && (
+                            <span className="block text-xs text-gray-text mt-1">
+                              {[d.distance, d.duration, d.fare && `from ${d.fare}`].filter(Boolean).join(" · ")}
+                            </span>
+                          )}
+                        </span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
 
             {route.contentSections ? (
               <div className="space-y-12">

@@ -2,8 +2,15 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   devIndicators: false,
+  // Smaller HTML/JS responses
+  compress: true,
+  poweredByHeader: false,
   images: {
     qualities: [75, 90],
+    // AVIF first (smallest), WebP fallback
+    formats: ['image/avif', 'image/webp'],
+    // Optimised images are cached for 30 days instead of re-generated every minute
+    minimumCacheTTL: 60 * 60 * 24 * 30,
     remotePatterns: [
       {
         protocol: 'https',

@@ -195,7 +195,7 @@ export default async function TaxiServiceLocalityPage({ params }: { params: Prom
             </div>
             <div className="w-full md:w-1/2 lg:w-2/5 flex justify-end">
               <Image
-                src="/premium-cab.png"
+                src="/hero_white_sedan.webp"
                 alt={`Taxi Service in ${locality.area}, ${locality.city}`}
                 width={600}
                 height={400}

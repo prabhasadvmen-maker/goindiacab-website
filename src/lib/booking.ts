@@ -89,7 +89,7 @@ export function useStoredString(key: string): string | null | undefined {
 
 export const nowMs = () => Date.now();
 
-export const FALLBACK_IMG = "/hero_white_sedan.png";
+export const FALLBACK_IMG = "/hero_white_sedan.webp";
 
 export function formatDate(date: string): string {
   const d = new Date(date + "T00:00:00");

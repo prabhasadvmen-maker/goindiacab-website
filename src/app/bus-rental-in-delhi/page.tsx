@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   description:
     "Book a bus on rent in Delhi for weddings, corporate events, school trips, airport transfers and outstation tours. Choose a suitable seating capacity and request a quote.",
   alternates: {
-    canonical: `${siteConfig.url}/bus-rental-in-delhi/`,
+    canonical: `${siteConfig.url}/bus-rental-in-delhi`,
   },
 };
 

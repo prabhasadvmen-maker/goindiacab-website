@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   description:
     "Book a 26 Seater Tempo Traveller on Rent in Delhi for weddings, corporate events, school trips and outstation tours. Comfortable pushback seats, AC, GPS tracking and experienced drivers.",
   alternates: {
-    canonical: `${siteConfig.url}/26-seater-tempo-traveller-in-delhi/`,
+    canonical: `${siteConfig.url}/26-seater-tempo-traveller-in-delhi`,
   },
   robots: { index: true, follow: true },
 };

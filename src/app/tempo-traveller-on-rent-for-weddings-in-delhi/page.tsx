@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   description:
     "Book a Tempo Traveller on Rent for Weddings in Delhi with Go India Cab. Luxury 9 to 20 seater travellers & buses for baraat, guest transfers, airport pickups and outstation weddings. Transparent pricing, professional drivers, 24×7 support.",
   alternates: {
-    canonical: `${siteConfig.url}/tempo-traveller-on-rent-for-weddings-in-delhi/`,
+    canonical: `${siteConfig.url}/tempo-traveller-on-rent-for-weddings-in-delhi`,
   },
   robots: { index: true, follow: true },
 };

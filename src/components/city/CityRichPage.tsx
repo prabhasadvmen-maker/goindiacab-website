@@ -31,7 +31,7 @@ const OTHER_CITY_LINKS = [
   { label: "Cab Service in Jaipur", href: "/cab-service-in-jaipur" },
   { label: "Cab Service in Agra", href: "/cab-service-in-agra" },
   { label: "Cab Service in Varanasi", href: "/cab-service-in-varanasi" },
-  { label: "Rajasthan Taxi Service from Delhi", href: "/popular-routes/rajasthan-taxi-service-from-delhi" },
+  { label: "Rajasthan Taxi Service from Delhi", href: "/taxi/rajasthan-taxi-service-from-delhi" },
   { label: "All Popular Routes", href: "/popular-routes" },
 ]
 
@@ -90,7 +90,7 @@ export function CityRichPage({ slug }: { slug: string }) {
   const linker: Linker = {
     used: new Set(),
     self: `/cab-service-in-${slug}`,
-    phrases: [{ re: /\bRajasthan\b/, href: "/popular-routes/rajasthan-taxi-service-from-delhi" }],
+    phrases: [{ re: /\bRajasthan\b/, href: "/taxi/rajasthan-taxi-service-from-delhi" }],
   }
 
   // Per the doc's schema note: no ratings, review counts, office address or prices.

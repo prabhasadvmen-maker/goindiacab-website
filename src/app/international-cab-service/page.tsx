@@ -237,7 +237,7 @@ export default function InternationalHubPage() {
               { label: "Delhi Airport Taxi", href: "/airport-taxi-in-delhi" },
               { label: "Cab Service in Delhi", href: "/cab-service-in-delhi" },
               { label: "Outstation Taxi Routes", href: "/taxi" },
-              { label: "Golden Triangle Tour Package", href: "/popular-routes/rajasthan-taxi-service-from-delhi" },
+              { label: "Golden Triangle Tour Package", href: "/taxi/rajasthan-taxi-service-from-delhi" },
               { label: "Delhi to Agra Cab", href: "/delhi-to-agra-cab-service" },
               { label: "Tempo Traveller on Rent", href: "/tempo-traveller-on-rent-in-delhi" },
               { label: "Bus Rental in Delhi", href: "/bus-rental-in-delhi" },

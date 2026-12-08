@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   description:
     "Hire a 9 seater Tempo Traveller in Delhi for family trips, airport transfers, weddings and outstation travel. Check availability and get a clear trip quote.",
   alternates: {
-    canonical: `${siteConfig.url}/9-seater-tempo-traveller-in-delhi/`,
+    canonical: `${siteConfig.url}/9-seater-tempo-traveller-in-delhi`,
   },
   robots: { index: true, follow: true },
 };

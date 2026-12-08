@@ -75,7 +75,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     return {
       title: cityPage.metaTitle,
       description: cityPage.metaDescription,
-      alternates: { canonical: `${siteConfig.url}/${slug}/` },
+      alternates: { canonical: `${siteConfig.url}/${slug}` },
       openGraph: {
         title: cityPage.metaTitle,
         description: cityPage.metaDescription,

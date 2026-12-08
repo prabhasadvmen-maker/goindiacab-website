@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   description:
     "Book a Tempo Traveller on rent in Delhi for family trips, corporate travel, weddings and outstation tours. Compare 9 to 26 seater options and request a fare quote.",
   alternates: {
-    canonical: `${siteConfig.url}/tempo-traveller-on-rent-in-delhi/`,
+    canonical: `${siteConfig.url}/tempo-traveller-on-rent-in-delhi`,
   },
 };
 

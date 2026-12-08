@@ -11,7 +11,8 @@ export const metadata: Metadata = {
 };
 
 // No cache — presigned R2 URLs must be fresh on every request
-export const dynamic = "force-dynamic";
+// Serve a cached copy and refresh it in the background every 5 minutes.
+export const revalidate = 300;
 
 interface BlogPost {
   _id: string;
@@ -29,7 +30,7 @@ async function fetchBlogs(): Promise<BlogPost[]> {
   try {
     const apiUrl = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
     const res = await fetch(`${apiUrl}/api/blogs?limit=24`, {
-      cache: "no-store",
+      next: { revalidate: 300 },
     });
     if (!res.ok) return [];
     const json = await res.json();

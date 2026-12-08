@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   description:
     "Book a 12 Seater Tempo Traveller on Rent in Delhi for family tours, weddings, corporate travel, airport transfers and outstation trips. Standard, Luxury & Maharaja variants. Transparent pricing, GPS-enabled vehicles, 24×7 support.",
   alternates: {
-    canonical: `${siteConfig.url}/12-seater-tempo-traveller-in-delhi/`,
+    canonical: `${siteConfig.url}/12-seater-tempo-traveller-in-delhi`,
   },
   robots: { index: true, follow: true },
 };
