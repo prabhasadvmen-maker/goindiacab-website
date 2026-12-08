@@ -54,12 +54,12 @@ function FloatField({ label, error, hint, action, children }: { label: string; e
     <div>
       <div
         className={clsx(
-          "rounded-lg border bg-gray-50 px-3 pt-1.5 pb-1 transition focus-within:bg-white focus-within:border-[#00A5D9] focus-within:ring-2 focus-within:ring-[#00A5D9]/15",
+          "rounded-lg border bg-gray-50 px-3 pt-1.5 pb-1 transition focus-within:bg-white focus-within:border-primary focus-within:ring-2 focus-within:ring-primary/15",
           error ? "border-red-500" : "border-gray-300 hover:border-gray-400"
         )}
       >
         <div className="flex items-center justify-between gap-2">
-          <span className="block text-[11px] font-semibold text-[#00A5D9]">{label}</span>
+          <span className="block text-[11px] font-semibold text-primary">{label}</span>
           {action}
         </div>
         {children}
@@ -339,7 +339,7 @@ export default function CheckoutPage() {
         name: "GoIndiaCab",
         description: `${booking.from} → ${booking.to}`,
         prefill: { name: form.name.trim(), contact: form.mobile, email: form.email.trim() },
-        theme: { color: "#FF6600" },
+        theme: { color: "#F5A623" },
         handler: async (response: { razorpay_order_id: string; razorpay_payment_id: string; razorpay_signature: string }) => {
           try {
             const verify = await verifyPayment({
@@ -427,7 +427,7 @@ export default function CheckoutPage() {
         <p className="text-[11px] text-gray-500 mb-3">
           Home &gt; Select Car &gt; <span className="text-gray-800 font-medium">Booking</span>
         </p>
-        <h1 className="rounded-xl bg-gradient-to-r from-[#0B4A9C] to-[#00A5D9] px-5 py-3.5 text-white font-bold text-base sm:text-lg shadow-sm">
+        <h1 className="rounded-xl bg-gradient-to-r from-primary to-primary px-5 py-3.5 text-white font-bold text-base sm:text-lg shadow-sm">
           Review Your Booking
         </h1>
       </div>
@@ -447,7 +447,7 @@ export default function CheckoutPage() {
                     Car Type: <b className="text-gray-900">{vehicle.name}</b>
                     {vehicle.model && <span className="text-gray-500"> ({vehicle.model})</span>}
                     {!!vehicle.rating && vehicle.rating > 0 && (
-                      <span className="ml-2 inline-flex items-center gap-1 bg-[#0B4A9C] text-white text-[11px] font-bold px-1.5 py-0.5 rounded align-middle">
+                      <span className="ml-2 inline-flex items-center gap-1 bg-primary text-white text-[11px] font-bold px-1.5 py-0.5 rounded align-middle">
                         {vehicle.rating}<Star className="w-3 h-3 fill-white" />
                       </span>
                     )}
@@ -466,10 +466,10 @@ export default function CheckoutPage() {
                   {!isLocal && booking.to !== cityOf(booking.to) && <div className="truncate" title={booking.to}>To: <span className="text-gray-900">{booking.to}</span></div>}
                 </dl>
                 <p className="mt-3 flex flex-wrap items-center gap-2 text-xs font-semibold text-gray-700">
-                  <span className="inline-flex items-center gap-1 rounded-md border border-gray-200 bg-gray-50 px-2 py-1"><Snowflake className="w-3.5 h-3.5 text-[#0B4A9C]" /> AC</span>
-                  <span className="inline-flex items-center gap-1 rounded-md border border-gray-200 bg-gray-50 px-2 py-1"><Users className="w-3.5 h-3.5 text-[#0B4A9C]" /> {vehicle.seats} Seats</span>
-                  {!!vehicle.bags && <span className="inline-flex items-center gap-1 rounded-md border border-gray-200 bg-gray-50 px-2 py-1"><Briefcase className="w-3.5 h-3.5 text-[#0B4A9C]" /> {vehicle.bags} Bags</span>}
-                  {vehicle.fuelType && <span className="inline-flex items-center gap-1 rounded-md border border-gray-200 bg-gray-50 px-2 py-1"><Fuel className="w-3.5 h-3.5 text-[#0B4A9C]" /> {vehicle.fuelType}</span>}
+                  <span className="inline-flex items-center gap-1 rounded-md border border-gray-200 bg-gray-50 px-2 py-1"><Snowflake className="w-3.5 h-3.5 text-primary" /> AC</span>
+                  <span className="inline-flex items-center gap-1 rounded-md border border-gray-200 bg-gray-50 px-2 py-1"><Users className="w-3.5 h-3.5 text-primary" /> {vehicle.seats} Seats</span>
+                  {!!vehicle.bags && <span className="inline-flex items-center gap-1 rounded-md border border-gray-200 bg-gray-50 px-2 py-1"><Briefcase className="w-3.5 h-3.5 text-primary" /> {vehicle.bags} Bags</span>}
+                  {vehicle.fuelType && <span className="inline-flex items-center gap-1 rounded-md border border-gray-200 bg-gray-50 px-2 py-1"><Fuel className="w-3.5 h-3.5 text-primary" /> {vehicle.fuelType}</span>}
                 </p>
               </div>
               <div className="hidden sm:block w-36 shrink-0 rounded-xl overflow-hidden bg-gray-50 border border-gray-200">
@@ -516,7 +516,7 @@ export default function CheckoutPage() {
                     type="button"
                     onClick={useCurrentLocation}
                     disabled={locating || locked}
-                    className="inline-flex items-center gap-1 text-[11px] font-bold text-[#0B4A9C] hover:underline disabled:text-gray-400 cursor-pointer disabled:cursor-not-allowed"
+                    className="inline-flex items-center gap-1 text-[11px] font-bold text-primary hover:underline disabled:text-gray-400 cursor-pointer disabled:cursor-not-allowed"
                   >
                     {locating ? <Loader2 className="w-3 h-3 animate-spin" /> : <Crosshair className="w-3 h-3" />}
                     {locating ? "Detecting..." : "Use my current location"}
@@ -534,7 +534,7 @@ export default function CheckoutPage() {
                   <textarea aria-label="Special Instructions" rows={2} className={clsx(bareInput, "resize-none")} placeholder="Anything the driver should know" value={form.instructions} onChange={(e) => set("instructions", e.target.value)} />
                 </FloatField>
               ) : (
-                <button type="button" onClick={() => setShowInstr(true)} className="text-sm font-semibold text-[#0B4A9C] bg-blue-50 hover:bg-blue-100 border border-blue-200 rounded-lg px-4 py-2.5 cursor-pointer">
+                <button type="button" onClick={() => setShowInstr(true)} className="text-sm font-semibold text-primary bg-primary-50 hover:bg-primary-100 border border-primary-200 rounded-lg px-4 py-2.5 cursor-pointer">
                   + Add special instructions
                 </button>
               )}
@@ -544,8 +544,8 @@ export default function CheckoutPage() {
           {/* Personalize your journey (optional add-ons, priced again by the server) */}
           {addonCatalog.length > 0 && (
             <div className={clsx(card, "p-5")}>
-              <h2 className="text-lg font-extrabold text-[#00A5D9] flex items-center gap-2.5">
-                <span className="w-8 h-8 rounded-full bg-gradient-to-br from-[#0B4A9C] to-[#7C3AED] flex items-center justify-center shrink-0"><Sparkles className="w-4 h-4 text-white" /></span>
+              <h2 className="text-lg font-extrabold text-primary flex items-center gap-2.5">
+                <span className="w-8 h-8 rounded-full bg-gradient-to-br from-primary to-[#7C3AED] flex items-center justify-center shrink-0"><Sparkles className="w-4 h-4 text-white" /></span>
                 Personalize Your Journey
               </h2>
               <p className="text-sm text-gray-500 mt-0.5 pb-3 mb-4 border-b border-gray-200">Enhance your travel experience with our premium add-ons</p>
@@ -558,7 +558,7 @@ export default function CheckoutPage() {
                         className={clsx(
                           "flex items-start gap-3 rounded-xl border px-4 py-3 transition-colors",
                           locked ? "cursor-not-allowed opacity-70" : "cursor-pointer",
-                          on ? "border-[#0B4A9C] bg-blue-50 ring-1 ring-[#0B4A9C]" : "border-gray-300 hover:border-gray-400"
+                          on ? "border-primary bg-primary-50 ring-1 ring-primary" : "border-gray-300 hover:border-gray-400"
                         )}
                       >
                         <input
@@ -566,13 +566,13 @@ export default function CheckoutPage() {
                           checked={on}
                           disabled={locked}
                           onChange={() => setAddonCodes((c) => (c.includes(a.code) ? c.filter((x) => x !== a.code) : [...c, a.code]))}
-                          className="mt-0.5 w-5 h-5 accent-[#0B4A9C] shrink-0"
+                          className="mt-0.5 w-5 h-5 accent-primary shrink-0"
                         />
                         <span className="flex-1 min-w-0">
                           <span className="block text-sm font-bold text-gray-900">
                             {addonName(a)}
                             {a.badge && (
-                              <span className="ml-2 inline-block align-middle text-[10px] font-bold text-orange-700 bg-orange-100 rounded-full px-2.5 py-0.5">{a.badge}</span>
+                              <span className="ml-2 inline-block align-middle text-[10px] font-bold text-orange-700 bg-accent-100 rounded-full px-2.5 py-0.5">{a.badge}</span>
                             )}
                           </span>
                           {a.unit === "perKm" && billableKm > 0 && (
@@ -643,7 +643,7 @@ export default function CheckoutPage() {
                 <li>Add-ons, if selected, are charged on top of the fare shown.</li>
                 <li>
                   See the full{" "}
-                  <Link href="/terms-conditions" target="_blank" className="font-semibold text-[#0B4A9C] underline">Terms &amp; Conditions</Link>.
+                  <Link href="/terms-conditions" target="_blank" className="font-semibold text-primary underline">Terms &amp; Conditions</Link>.
                 </li>
               </ul>
             </details>
@@ -653,12 +653,12 @@ export default function CheckoutPage() {
           {webConfig && (
             <div className={clsx(card, "p-5")}>
               <h2 className={cardTitle}>Cancellation Policy</h2>
-              <div className="rounded-lg border border-teal-100 bg-teal-50/50 px-4 py-3">
+              <div className="rounded-lg border border-primary-100 bg-primary-50/50 px-4 py-3">
                 {webConfig.freeCancelMinutes > 0 && deadline && !deadline.passed ? (
                   <p className="flex items-center gap-2 text-sm">
-                    <ShieldCheck className="w-4 h-4 text-teal-600 shrink-0" />
+                    <ShieldCheck className="w-4 h-4 text-primary shrink-0" />
                     <span>
-                      <b className="text-teal-700">Free cancellation until {deadline.text}</b>{" "}
+                      <b className="text-primary-dark">Free cancellation until {deadline.text}</b>{" "}
                       <span className="text-gray-500">{formatCancelWindow(webConfig.freeCancelMinutes)} before pick up time</span>
                     </span>
                   </p>
@@ -728,8 +728,8 @@ export default function CheckoutPage() {
 
               <div className="mt-4 space-y-3">
                 {payOptions.map((o) => (
-                  <label key={o.id} className={clsx("flex items-center gap-3 border rounded-xl px-4 py-3.5", locked ? "cursor-not-allowed" : "cursor-pointer", pay === o.id ? "border-[#0B4A9C] bg-blue-50 ring-1 ring-[#0B4A9C]" : "border-gray-300 hover:border-gray-400")}>
-                    <input type="radio" name="pay" disabled={locked} className="w-5 h-5 accent-[#0B4A9C]" checked={pay === o.id} onChange={() => setPay(o.id)} />
+                  <label key={o.id} className={clsx("flex items-center gap-3 border rounded-xl px-4 py-3.5", locked ? "cursor-not-allowed" : "cursor-pointer", pay === o.id ? "border-primary bg-primary-50 ring-1 ring-primary" : "border-gray-300 hover:border-gray-400")}>
+                    <input type="radio" name="pay" disabled={locked} className="w-5 h-5 accent-primary" checked={pay === o.id} onChange={() => setPay(o.id)} />
                     <span className="flex-1 min-w-0">
                       <span className="block font-bold text-gray-900">{o.title}</span>
                       <span className="block text-xs text-gray-500">{o.sub}</span>
@@ -761,18 +761,18 @@ export default function CheckoutPage() {
                             type="button"
                             disabled={!o.eligible || couponBusy || locked}
                             onClick={() => applyCode(o.code)}
-                            className={clsx("w-full flex items-start gap-3 px-4 py-3 text-left rounded-xl border", o.eligible ? "cursor-pointer border-gray-300 hover:border-[#0B4A9C] hover:bg-blue-50/40" : "opacity-60 cursor-not-allowed border-gray-200 bg-gray-50")}
+                            className={clsx("w-full flex items-start gap-3 px-4 py-3 text-left rounded-xl border", o.eligible ? "cursor-pointer border-gray-300 hover:border-primary hover:bg-primary-50/40" : "opacity-60 cursor-not-allowed border-gray-200 bg-gray-50")}
                           >
                             <span className="mt-1 w-4 h-4 rounded-full border-2 border-gray-300 shrink-0" />
                             <span className="flex-1 min-w-0">
-                              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded border border-dashed border-teal-500 bg-teal-50 text-teal-700 font-mono font-bold text-xs">
+                              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded border border-dashed border-primary bg-primary-50 text-primary-dark font-mono font-bold text-xs">
                                 <Tag className="w-3 h-3" /> {o.code}
                               </span>
                               <span className="block text-sm text-gray-800 mt-1">{o.title}</span>
                               {o.description && <span className="block text-xs text-gray-500">{o.description}</span>}
                               {o.eligible
                                 ? <span className="block text-xs font-semibold text-green-600 mt-0.5">Save {inr(o.discount)}</span>
-                                : <span className="block text-xs text-orange-600 mt-0.5">{o.reason}</span>}
+                                : <span className="block text-xs text-accent-ink mt-0.5">{o.reason}</span>}
                             </span>
                           </button>
                         </li>
@@ -781,7 +781,7 @@ export default function CheckoutPage() {
                   )}
                   <form
                     onSubmit={(e) => { e.preventDefault(); applyCode(couponInput); }}
-                    className="flex items-center gap-2 border border-gray-300 hover:border-gray-400 rounded-xl pl-4 pr-1 h-12 bg-white focus-within:border-[#0B4A9C] focus-within:ring-2 focus-within:ring-[#0B4A9C]/15"
+                    className="flex items-center gap-2 border border-gray-300 hover:border-gray-400 rounded-xl pl-4 pr-1 h-12 bg-white focus-within:border-primary focus-within:ring-2 focus-within:ring-primary/15"
                   >
                     <input
                       aria-label="Coupon code"
@@ -795,7 +795,7 @@ export default function CheckoutPage() {
                     <button
                       type="submit"
                       disabled={!couponInput || couponBusy || locked}
-                      className="px-6 h-10 rounded-lg text-sm font-extrabold bg-[#00A5D9] hover:bg-[#0094c4] text-white disabled:bg-gray-200 disabled:text-gray-400 cursor-pointer disabled:cursor-not-allowed"
+                      className="px-6 h-10 rounded-lg text-sm font-extrabold bg-primary hover:bg-[#0094c4] text-white disabled:bg-gray-200 disabled:text-gray-400 cursor-pointer disabled:cursor-not-allowed"
                     >
                       {couponBusy ? <Loader2 className="w-4 h-4 animate-spin" /> : "APPLY"}
                     </button>
@@ -816,7 +816,7 @@ export default function CheckoutPage() {
               <button
                 onClick={submit}
                 disabled={processing}
-                className="mt-5 w-full py-4 rounded-xl bg-[#F26A21] hover:bg-[#d95d1a] disabled:bg-gray-300 disabled:cursor-not-allowed text-white text-lg font-extrabold tracking-wide shadow-lg shadow-orange-500/25 hidden lg:flex items-center justify-center gap-2 cursor-pointer transition"
+                className="mt-5 w-full py-4 rounded-xl bg-accent hover:bg-accent-dark disabled:bg-gray-300 disabled:cursor-not-allowed text-primary text-lg font-extrabold tracking-wide shadow-lg shadow-orange-500/25 hidden lg:flex items-center justify-center gap-2 cursor-pointer transition"
               >
                 {processing ? (<><Loader2 className="w-5 h-5 animate-spin" /> Processing...</>) : pay === "cash" ? "CONFIRM BOOKING" : `PROCEED & PAY ${inr(paidNow)}`}
               </button>
@@ -840,7 +840,7 @@ export default function CheckoutPage() {
         <button
           onClick={submit}
           disabled={processing}
-          className="flex-1 py-3 rounded-xl bg-[#F26A21] disabled:bg-gray-300 disabled:cursor-not-allowed text-white font-extrabold text-sm shadow-md cursor-pointer"
+          className="flex-1 py-3 rounded-xl bg-accent disabled:bg-gray-300 disabled:cursor-not-allowed text-primary font-extrabold text-sm shadow-md cursor-pointer"
         >
           {processing ? "Processing..." : pay === "cash" ? "CONFIRM BOOKING" : `PAY ${inr(paidNow)}`}
         </button>

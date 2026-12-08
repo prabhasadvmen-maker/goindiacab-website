@@ -176,7 +176,7 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
                       <Car className="w-12 h-12 text-primary mx-auto mb-4" />
                       <h4 className="font-bold text-dark text-lg">{car.name}</h4>
                       <p className="text-sm text-gray-text mb-3">{car.desc}</p>
-                      <p className="font-bold text-accent">{car.price}</p>
+                      <p className="font-bold text-accent-ink">{car.price}</p>
                     </div>
                   ))}
                 </div>

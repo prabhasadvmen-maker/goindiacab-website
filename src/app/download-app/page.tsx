@@ -35,17 +35,17 @@ export default function DownloadAppPage() {
       <div className="max-w-[1380px] mx-auto px-4 sm:px-6 pt-8">
         
         {/* Main Banner Hero */}
-        <div className="bg-gradient-to-r from-slate-900 via-blue-950 to-slate-900 rounded-3xl p-6 sm:p-12 text-white shadow-2xl relative overflow-hidden mb-12">
+        <div className="bg-gradient-to-r from-slate-900 via-primary-dark to-slate-900 rounded-3xl p-6 sm:p-12 text-white shadow-2xl relative overflow-hidden mb-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             
             <div className="lg:col-span-7 space-y-6">
-              <span className="inline-flex items-center gap-2 bg-[#00A5D9]/20 border border-[#00A5D9]/40 text-[#38bdf8] text-xs font-black uppercase tracking-wider px-3 py-1.5 rounded-full">
+              <span className="inline-flex items-center gap-2 bg-primary/20 border border-primary/40 text-primary-light text-xs font-black uppercase tracking-wider px-3 py-1.5 rounded-full">
                 <Smartphone className="w-4 h-4" />
                 GoIndiaCab Mobile App
               </span>
               
               <h1 className="text-3xl sm:text-5xl font-black leading-tight text-white">
-                Book Cabs Faster & Travel Hassle-Free with <span className="text-[#00A5D9]">GoIndiaCab</span>
+                Book Cabs Faster & Travel Hassle-Free with <span className="text-primary">GoIndiaCab</span>
               </h1>
 
               <p className="text-gray-300 text-sm sm:text-base font-medium leading-relaxed max-w-xl">
@@ -78,7 +78,7 @@ export default function DownloadAppPage() {
                   onClick={(e) => { e.preventDefault(); alert("Redirecting to Google Play Store..."); }}
                   className="bg-white text-gray-900 font-extrabold px-6 py-3.5 rounded-2xl flex items-center gap-3 hover:bg-gray-100 transition shadow-lg cursor-pointer"
                 >
-                  <Download className="w-6 h-6 text-[#00A5D9]" />
+                  <Download className="w-6 h-6 text-primary" />
                   <div className="text-left">
                     <div className="text-[10px] uppercase font-bold text-gray-500 leading-none">GET IT ON</div>
                     <div className="text-sm font-black leading-tight">Google Play</div>
@@ -102,7 +102,7 @@ export default function DownloadAppPage() {
             {/* Right: App Preview Mockup / QR Code */}
             <div className="lg:col-span-5 flex flex-col items-center justify-center">
               <div className="bg-white/10 backdrop-blur-xl p-6 rounded-3xl border border-white/20 text-center max-w-sm w-full shadow-2xl">
-                <div className="w-16 h-16 bg-[#00A5D9] text-white rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg">
+                <div className="w-16 h-16 bg-primary text-white rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg">
                   <QrCode className="w-9 h-9" />
                 </div>
                 <h3 className="text-xl font-black text-white mb-1">Scan to Install</h3>
@@ -132,7 +132,7 @@ export default function DownloadAppPage() {
                     />
                     <button
                       type="submit"
-                      className="bg-[#FF6600] hover:bg-[#e65200] text-white px-3 py-2 rounded-xl text-xs font-black flex items-center gap-1 flex-shrink-0 cursor-pointer"
+                      className="bg-accent hover:bg-accent-dark text-primary px-3 py-2 rounded-xl text-xs font-black flex items-center gap-1 flex-shrink-0 cursor-pointer"
                     >
                       <Send className="w-3.5 h-3.5" />
                       Send
@@ -153,7 +153,7 @@ export default function DownloadAppPage() {
         {/* Feature Highlights Grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div className="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm space-y-3">
-            <div className="w-12 h-12 rounded-xl bg-blue-50 text-[#00A5D9] flex items-center justify-center font-black">
+            <div className="w-12 h-12 rounded-xl bg-primary-50 text-primary flex items-center justify-center font-black">
               <CheckCircle2 className="w-6 h-6" />
             </div>
             <h3 className="text-lg font-black text-gray-900">Instant Cab Booking</h3>
@@ -163,7 +163,7 @@ export default function DownloadAppPage() {
           </div>
 
           <div className="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm space-y-3">
-            <div className="w-12 h-12 rounded-xl bg-orange-50 text-[#FF6600] flex items-center justify-center font-black">
+            <div className="w-12 h-12 rounded-xl bg-accent-50 text-accent-ink flex items-center justify-center font-black">
               <ShieldCheck className="w-6 h-6" />
             </div>
             <h3 className="text-lg font-black text-gray-900">Live GPS Driver Tracking</h3>

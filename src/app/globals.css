@@ -1,12 +1,27 @@
 @import "tailwindcss";
 
+/* GoIndiaCab brand: Blue + White, with a Yellow/Orange accent.
+   - primary (navy blue): headings, links, icons, secondary buttons, header/footer
+   - accent (orange): main call-to-action buttons, badges, stars, highlights
+     Text on an accent background is always navy (text-primary / text-dark):
+     white on #F5A623 is only ~2:1 contrast, navy on it is ~5.3:1.
+   - accent-ink: orange-family text on white (passes 4.5:1) */
 @theme {
-  --color-primary: #3E4FB0;
-  --color-accent: #FFB606;
-  --color-dark: #1A1A2E;
-  --color-gray-light: #F8F9FA;
-  --color-gray-text: #6B7280;
-  --color-border: #E5E7EB;
+  --color-primary: #0B3D91;
+  --color-primary-dark: #082D6C;
+  --color-primary-light: #1E56B8;
+  --color-primary-50: #EEF3FB;
+  --color-primary-100: #DCE6F7;
+  --color-primary-200: #B9CDEF;
+  --color-accent: #F5A623;
+  --color-accent-dark: #D98B0C;
+  --color-accent-50: #FFF7E8;
+  --color-accent-100: #FDEBC8;
+  --color-accent-ink: #8A5200;
+  --color-dark: #0F1E3D;
+  --color-gray-light: #F7F9FC;
+  --color-gray-text: #5B6577;
+  --color-border: #E3E8F0;
 }
 
 @layer base {
@@ -20,7 +35,7 @@
     overflow-x: clip;
   }
   body {
-    @apply text-[#4a5568] bg-[#e0e5ec];
+    @apply text-[#3B4658] bg-white;
     max-width: 100%;
     overflow-x: hidden;
     overflow-x: clip;
@@ -28,6 +43,15 @@
   img, video, svg, iframe {
     max-width: 100%;
   }
+  ::selection {
+    background-color: #FDEBC8;
+    color: #0F1E3D;
+  }
+  :focus-visible {
+    outline: 2px solid #F5A623;
+    outline-offset: 2px;
+  }
+  a, button { -webkit-tap-highlight-color: transparent; }
   /* iOS zooms into any focused field under 16px and then leaves the page shifted sideways. */
   @media (max-width: 767px) {
     input, select, textarea {
@@ -38,7 +62,7 @@
 
 @layer utilities {
   .neo-bg {
-    background-color: #f8f9fa;
+    background-color: #F5F8FD;
   }
   .neo-flat {
     background-color: #ffffff;

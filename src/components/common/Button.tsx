@@ -1,11 +1,8 @@
 import * as React from "react"
 import clsx from "clsx"
 
-// We'll just define the styles without relying on class-variance-authority package if it's not installed
-// The user strictly forbade UI libraries but standard components with clsx is fine.
-// Wait, they said `clsx` for conditional classes. I will just use a simple function since I don't have CVA.
-
-type ButtonVariant = 'primary' | 'secondary' | 'outline' | 'ghost';
+// primary = navy, accent = orange call-to-action (navy text), outlineLight = for dark/blue sections
+type ButtonVariant = 'primary' | 'accent' | 'secondary' | 'outline' | 'outlineLight' | 'ghost';
 type ButtonSize = 'sm' | 'md' | 'lg';
 
 export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
@@ -15,13 +12,15 @@ export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElemen
 }
 
 const getButtonStyles = (variant: ButtonVariant = 'primary', size: ButtonSize = 'md', className?: string) => {
-  const baseStyles = "inline-flex items-center justify-center whitespace-nowrap rounded-xl font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent disabled:pointer-events-none disabled:opacity-50";
+  const baseStyles = "inline-flex items-center justify-center whitespace-nowrap rounded-xl font-semibold transition-colors cursor-pointer focus-visible:ring-offset-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent disabled:pointer-events-none disabled:opacity-50";
   
   const variants = {
-    primary: "neo-button text-[#3f51b5]",
-    secondary: "neo-button text-[#4a5568]",
-    outline: "neo-pressed text-[#3f51b5]",
-    ghost: "hover:bg-white/10 text-dark",
+    primary: "bg-primary text-white hover:bg-primary-dark",
+    accent: "bg-accent text-primary font-bold hover:bg-accent-dark",
+    secondary: "bg-white text-primary border border-border hover:border-primary hover:bg-primary-50",
+    outline: "bg-white border-2 border-primary text-primary hover:bg-primary-50",
+    outlineLight: "bg-transparent border-2 border-white/70 text-white hover:bg-white/10",
+    ghost: "hover:bg-primary-50 text-dark",
   };
 
   const sizes = {

@@ -25,7 +25,7 @@ export default function ContactPage() {
   return (
     <div className="bg-white">
       {/* Hero Section */}
-      <div className="bg-white pt-6 md:pt-8 pb-16 md:pb-20 border-b-4 border-[#FFB606]">
+      <div className="bg-white pt-6 md:pt-8 pb-16 md:pb-20 border-b-4 border-accent">
         <Container>
           <Breadcrumb items={[{ label: "Contact Us" }]} />
           <div className="flex flex-col xl:flex-row xl:items-end xl:justify-between gap-8">
@@ -37,7 +37,7 @@ export default function ContactPage() {
             </div>
             <dl className="grid grid-cols-2 sm:grid-cols-4 gap-x-10 gap-y-5">
               {trust.map((t) => (
-                <div key={t.label} className="border-l-2 border-[#FFB606] pl-4">
+                <div key={t.label} className="border-l-2 border-accent pl-4">
                   <dt className="text-2xl font-extrabold text-primary whitespace-nowrap">{t.value}</dt>
                   <dd className="text-xs font-semibold uppercase tracking-wide text-gray-500 mt-0.5">{t.label}</dd>
                 </div>
@@ -92,7 +92,7 @@ export default function ContactPage() {
       </section>
 
       {/* CTA band */}
-      <section className="bg-[#1A1A2E]">
+      <section className="bg-dark">
         <Container>
           <div className="py-10 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
             <div>
@@ -100,7 +100,7 @@ export default function ContactPage() {
               <p className="text-white/60 mt-1">Call or WhatsApp us — we will arrange your ride in minutes.</p>
             </div>
             <div className="flex flex-col sm:flex-row gap-3">
-              <a href={`tel:${siteConfig.phone.booking1.replace(/[^+\d]/g, "")}`} className="inline-flex items-center justify-center gap-2 h-12 px-7 rounded-lg bg-[#FFB606] text-[#1A1A2E] font-bold hover:brightness-95 transition">
+              <a href={`tel:${siteConfig.phone.booking1.replace(/[^+\d]/g, "")}`} className="inline-flex items-center justify-center gap-2 h-12 px-7 rounded-lg bg-accent text-dark font-bold hover:brightness-95 transition">
                 <Phone className="w-5 h-5" /> {siteConfig.phone.booking1}
               </a>
               <a href="https://wa.me/919792000555" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 h-12 px-7 rounded-lg bg-[#25D366] text-white font-bold hover:brightness-95 transition">

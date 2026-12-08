@@ -72,9 +72,9 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
               <Link
                 href="/blogs"
                 onClick={onClose}
-                className="flex items-center space-x-3 p-3 font-bold text-sm text-gray-700 hover:text-[#00A5D9] transition-colors"
+                className="flex items-center space-x-3 p-3 font-bold text-sm text-gray-700 hover:text-primary transition-colors"
               >
-                <div className="w-9 h-9 rounded-[10px] bg-blue-50/80 text-[#00A5D9] flex items-center justify-center border border-blue-100">
+                <div className="w-9 h-9 rounded-[10px] bg-primary-50/80 text-primary flex items-center justify-center border border-primary-100">
                   <FileText className="w-4 h-4" />
                 </div>
                 <span>Blog</span>
@@ -86,9 +86,9 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
               <Link
                 href="/contact-us"
                 onClick={onClose}
-                className="flex items-center space-x-3 p-3 font-bold text-sm text-gray-700 hover:text-[#00A5D9] transition-colors"
+                className="flex items-center space-x-3 p-3 font-bold text-sm text-gray-700 hover:text-primary transition-colors"
               >
-                <div className="w-9 h-9 rounded-[10px] bg-blue-50/80 text-[#00A5D9] flex items-center justify-center border border-blue-100">
+                <div className="w-9 h-9 rounded-[10px] bg-primary-50/80 text-primary flex items-center justify-center border border-primary-100">
                   <Phone className="w-4 h-4" />
                 </div>
                 <span>Contact Us</span>
@@ -100,9 +100,9 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
               <Link
                 href="/download-app"
                 onClick={onClose}
-                className="flex items-center space-x-3 p-3 font-bold text-sm text-gray-700 hover:text-[#00A5D9] transition-colors"
+                className="flex items-center space-x-3 p-3 font-bold text-sm text-gray-700 hover:text-primary transition-colors"
               >
-                <div className="w-9 h-9 rounded-[10px] bg-blue-50/80 text-[#00A5D9] flex items-center justify-center border border-blue-100">
+                <div className="w-9 h-9 rounded-[10px] bg-primary-50/80 text-primary flex items-center justify-center border border-primary-100">
                   <Smartphone className="w-4 h-4" />
                 </div>
                 <span>Download App</span>
@@ -114,9 +114,9 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
               <Link
                 href="/login"
                 onClick={onClose}
-                className="flex items-center space-x-3 p-3 font-bold text-sm text-gray-700 hover:text-[#00A5D9] transition-colors"
+                className="flex items-center space-x-3 p-3 font-bold text-sm text-gray-700 hover:text-primary transition-colors"
               >
-                <div className="w-9 h-9 rounded-[10px] bg-blue-50/80 text-[#00A5D9] flex items-center justify-center border border-blue-100">
+                <div className="w-9 h-9 rounded-[10px] bg-primary-50/80 text-primary flex items-center justify-center border border-primary-100">
                   <LogIn className="w-4 h-4" />
                 </div>
                 <span>Login</span>
@@ -129,7 +129,7 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
         <div className="p-4 border-t border-gray-100 bg-white space-y-2.5">
           <a
             href={`tel:${siteConfig.phone.booking1}`}
-            className="flex items-center justify-center w-full py-3 bg-[#0B4A9C] text-white rounded-xl font-bold text-sm hover:bg-[#093d82] transition shadow-md"
+            className="flex items-center justify-center w-full py-3 bg-primary text-white rounded-xl font-bold text-sm hover:bg-[#093d82] transition shadow-md"
           >
             <Phone className="w-4 h-4 mr-2" />
             Call {siteConfig.phone.booking1}
@@ -137,7 +137,7 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
           <Link
             href="/paynow"
             onClick={onClose}
-            className="flex items-center justify-center w-full py-3 bg-gradient-to-r from-[#FF6600] to-[#e65200] text-white rounded-xl font-bold text-sm shadow-md hover:shadow-lg transition active:scale-[0.98]"
+            className="flex items-center justify-center w-full py-3 bg-accent hover:bg-accent-dark text-primary rounded-xl font-bold text-sm shadow-md hover:shadow-lg transition active:scale-[0.98]"
           >
             <CreditCard className="w-4 h-4 mr-2" />
             Pay Now Online <ArrowRight className="w-4 h-4 ml-1" />

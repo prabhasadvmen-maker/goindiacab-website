@@ -83,7 +83,7 @@ export function PopularRoutesSection() {
           </p>
           <Link
             href="/cab-service-in-delhi"
-            className="inline-flex items-center gap-2 text-[#0B4A9C] font-bold underline underline-offset-2 hover:text-[#083875] transition-colors"
+            className="inline-flex items-center gap-2 text-primary font-bold underline underline-offset-2 hover:text-primary-dark transition-colors"
           >
             Cab Service in Delhi →
           </Link>

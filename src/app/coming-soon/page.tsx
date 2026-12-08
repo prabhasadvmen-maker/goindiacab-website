@@ -37,8 +37,8 @@ export default function ComingSoonPage() {
     <div className="min-h-screen bg-[#0f172a] flex flex-col items-center justify-center px-4 py-16 relative overflow-hidden">
 
       {/* Background glow */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-[#00A5D9]/10 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-0 right-0 w-[400px] h-[400px] bg-[#FF6600]/10 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-primary/10 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute bottom-0 right-0 w-[400px] h-[400px] bg-accent/10 rounded-full blur-3xl pointer-events-none" />
 
       {/* Logo */}
       <div className="mb-8 relative z-10">
@@ -56,13 +56,13 @@ export default function ComingSoonPage() {
       <div className="relative z-10 text-center max-w-2xl w-full">
 
         {/* Badge */}
-        <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#00A5D9]/15 border border-[#00A5D9]/30 text-[#00A5D9] text-xs font-bold mb-6">
+        <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/15 border border-primary/30 text-primary text-xs font-bold mb-6">
           <Clock className="w-3.5 h-3.5" />
           Something Exciting is Coming
         </span>
 
         <h1 className="text-4xl sm:text-5xl md:text-6xl font-black text-white mb-4 leading-tight">
-          Coming <span className="text-[#FF6600]">Soon</span>
+          Coming <span className="text-accent">Soon</span>
         </h1>
 
         <p className="text-gray-400 text-sm sm:text-base mb-10 max-w-md mx-auto leading-relaxed">
@@ -89,14 +89,14 @@ export default function ComingSoonPage() {
         </div>
 
         {/* Divider */}
-        <div className="w-16 h-1 bg-[#FF6600] rounded-full mx-auto mb-8" />
+        <div className="w-16 h-1 bg-accent rounded-full mx-auto mb-8" />
 
         {/* Contact Info */}
         <p className="text-gray-400 text-sm mb-4">Need a cab right now? Contact us:</p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3 mb-8">
           <a
             href={`tel:${siteConfig.phone.booking1}`}
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#00A5D9] text-white font-bold text-sm hover:bg-[#0090c0] transition-all"
+            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-primary text-white font-bold text-sm hover:bg-[#0090c0] transition-all"
           >
             <Phone className="w-4 h-4" />
             {siteConfig.phone.booking1}

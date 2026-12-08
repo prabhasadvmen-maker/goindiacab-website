@@ -56,7 +56,7 @@ export function Chatbot() {
         )}
       >
         {/* Header */}
-        <div className="bg-[#3f51b5] text-white p-4 flex justify-between items-center">
+        <div className="bg-primary text-white p-4 flex justify-between items-center">
           <div className="flex items-center">
             <div className="w-8 h-8 bg-white/20 rounded-full flex items-center justify-center mr-3">
               <Bot className="w-5 h-5" />
@@ -86,7 +86,7 @@ export function Chatbot() {
               )}
             >
               {msg.sender === "bot" && (
-                <div className="w-6 h-6 rounded-full bg-[#3f51b5] flex items-center justify-center shrink-0 mr-2 mt-1">
+                <div className="w-6 h-6 rounded-full bg-primary flex items-center justify-center shrink-0 mr-2 mt-1">
                   <Bot className="w-3 h-3 text-white" />
                 </div>
               )}
@@ -95,7 +95,7 @@ export function Chatbot() {
                 className={clsx(
                   "p-3 rounded-2xl text-sm leading-relaxed",
                   msg.sender === "user" 
-                    ? "bg-[#3f51b5] text-white rounded-br-none" 
+                    ? "bg-primary text-white rounded-br-none" 
                     : "bg-white text-gray-800 border border-gray-100 shadow-sm rounded-bl-none"
                 )}
               >
@@ -118,14 +118,14 @@ export function Chatbot() {
             <input 
               type="text" 
               placeholder="Type your message..." 
-              className="flex-1 bg-gray-100 text-sm px-4 py-2.5 rounded-full focus:outline-none focus:ring-2 focus:ring-[#3f51b5]/50"
+              className="flex-1 bg-gray-100 text-sm px-4 py-2.5 rounded-full focus:outline-none focus:ring-2 focus:ring-primary/50"
               value={inputValue}
               onChange={(e) => setInputValue(e.target.value)}
             />
             <button 
               type="submit"
               disabled={!inputValue.trim()}
-              className="ml-2 w-10 h-10 bg-[#3f51b5] text-white rounded-full flex items-center justify-center shrink-0 hover:bg-[#32408f] transition-colors disabled:opacity-50 disabled:hover:bg-[#3f51b5]"
+              className="ml-2 w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center shrink-0 hover:bg-[#32408f] transition-colors disabled:opacity-50 disabled:hover:bg-primary"
             >
               <Send className="w-4 h-4 ml-1" />
             </button>
@@ -138,7 +138,7 @@ export function Chatbot() {
         onClick={toggleChat}
         className={clsx(
           "w-16 h-16 rounded-full flex items-center justify-center text-white shadow-xl transition-transform duration-300 hover:scale-110 pointer-events-auto",
-          isOpen ? "bg-gray-800" : "bg-[#3f51b5]"
+          isOpen ? "bg-gray-800" : "bg-primary"
         )}
         aria-label="Open Chat Support"
       >

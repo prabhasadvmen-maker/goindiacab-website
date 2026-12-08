@@ -317,7 +317,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
                 : "Book your private car with driver online, or talk to our team any time of day or night."}
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center mt-6">
-              <a href="#top" className="rounded-xl bg-[#FF6600] hover:bg-[#e65200] text-white font-bold px-6 py-3 transition">Search &amp; Book a Cab</a>
+              <a href="#top" className="rounded-xl bg-accent hover:bg-accent-dark text-primary font-bold px-6 py-3 transition">Search &amp; Book a Cab</a>
               <a href={`tel:${siteConfig.phone.booking1}`} className="rounded-xl border border-white/30 text-white font-bold px-6 py-3 hover:bg-white/10 transition inline-flex items-center justify-center gap-2">
                 <Phone className="w-4 h-4" /> {siteConfig.phone.booking1}
               </a>

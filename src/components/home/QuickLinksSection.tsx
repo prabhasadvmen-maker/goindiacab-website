@@ -28,7 +28,7 @@ export function QuickLinksSection() {
                   <Link
                     key={link.href}
                     href={link.href}
-                    className="block w-full text-[#00A5D9] hover:text-[#008db9] hover:underline text-[13px] sm:text-sm font-semibold transition-colors py-1 cursor-pointer"
+                    className="block w-full text-primary hover:text-primary-dark hover:underline text-[13px] sm:text-sm font-semibold transition-colors py-1 cursor-pointer"
                   >
                     {link.label}
                   </Link>

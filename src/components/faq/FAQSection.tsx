@@ -45,7 +45,7 @@ export function FAQSection({ faqs, title = "Frequently Asked Questions (FAQ's): 
           <h2 className="text-3xl md:text-4xl font-extrabold text-[#2d3748] mb-12 text-center">
             {title}
           </h2>
-          <div className="w-24 h-1 bg-[#3f51b5] opacity-50 mx-auto -mt-6 mb-12 rounded-full"></div>
+          <div className="w-24 h-1 bg-primary opacity-50 mx-auto -mt-6 mb-12 rounded-full"></div>
           
           <div className="space-y-6">
             {faqs.map((faq, index) => {
@@ -60,14 +60,14 @@ export function FAQSection({ faqs, title = "Frequently Asked Questions (FAQ's): 
                     className="flex items-center w-full px-6 py-5 md:px-8 md:py-6 text-left focus:outline-none group"
                     onClick={() => toggleFAQ(index)}
                   >
-                    <div className="flex-shrink-0 mr-5 w-10 h-10 rounded-full neo-pressed flex items-center justify-center text-[#3f51b5] transition-transform duration-300">
+                    <div className="flex-shrink-0 mr-5 w-10 h-10 rounded-full neo-pressed flex items-center justify-center text-primary transition-transform duration-300">
                       {isOpen ? (
                         <Minus className="w-5 h-5 stroke-[3]" />
                       ) : (
                         <Plus className="w-5 h-5 stroke-[3]" />
                       )}
                     </div>
-                    <span className={clsx("font-bold text-sm md:text-base transition-colors", isOpen ? "text-[#3f51b5]" : "text-[#4a5568] group-hover:text-[#3f51b5]")}>
+                    <span className={clsx("font-bold text-sm md:text-base transition-colors", isOpen ? "text-primary" : "text-[#4a5568] group-hover:text-primary")}>
                       {faq.question}
                     </span>
                   </button>

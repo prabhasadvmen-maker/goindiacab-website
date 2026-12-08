@@ -78,12 +78,12 @@ function FilterGroup({ title, options, selected, onToggle, onClear }: {
           {title} {open ? <ChevronUp className="w-4 h-4 text-gray-400" /> : <ChevronDown className="w-4 h-4 text-gray-400" />}
         </button>
         {selected.length > 0 && (
-          <button type="button" onClick={onClear} className="text-xs font-bold text-[#0B4A9C] cursor-pointer">CLEAR</button>
+          <button type="button" onClick={onClear} className="text-xs font-bold text-primary cursor-pointer">CLEAR</button>
         )}
       </div>
       {open && options.map((o) => (
         <label key={o.value} className="flex items-center gap-2 py-1.5 text-sm text-gray-700 cursor-pointer">
-          <input type="checkbox" checked={selected.includes(o.value)} onChange={() => onToggle(o.value)} className="accent-[#0B4A9C] w-4 h-4" />
+          <input type="checkbox" checked={selected.includes(o.value)} onChange={() => onToggle(o.value)} className="accent-primary w-4 h-4" />
           <span className="flex-1 min-w-0 truncate">{o.label}</span>
           <span className="text-xs text-gray-400">({o.count})</span>
         </label>
@@ -309,13 +309,13 @@ function SearchInner() {
         <h3 className="text-sm font-bold text-gray-800 mb-3">Sort by</h3>
         {(hasRatings ? (["price", "rating"] as Sort[]) : (["price"] as Sort[])).map((s) => (
           <label key={s} className="flex items-center gap-2 py-1.5 text-sm text-gray-700 cursor-pointer">
-            <input type="radio" name="sort" checked={sort === s} onChange={() => setSort(s)} className="accent-[#0B4A9C]" />
+            <input type="radio" name="sort" checked={sort === s} onChange={() => setSort(s)} className="accent-primary" />
             {s === "price" ? "Price (low to high)" : "Rating (high to low)"}
           </label>
         ))}
       </div>
       {hasFilters && (
-        <button type="button" onClick={clearAll} className="text-xs font-bold text-[#0B4A9C] cursor-pointer">CLEAR ALL FILTERS</button>
+        <button type="button" onClick={clearAll} className="text-xs font-bold text-primary cursor-pointer">CLEAR ALL FILTERS</button>
       )}
       <FilterGroup title="Cab Type" options={typeOptions} selected={types} onToggle={toggleIn(setTypes)} onClear={() => setTypes([])} />
       <FilterGroup title="Cab Model" options={modelOptions} selected={models} onToggle={toggleIn(setModels)} onClear={() => setModels([])} />
@@ -323,12 +323,12 @@ function SearchInner() {
     </div>
   );
 
-  const inputCls = "w-full h-11 px-3 rounded-xl border border-gray-200 text-sm outline-none focus:border-[#0B4A9C] bg-white";
+  const inputCls = "w-full h-11 px-3 rounded-xl border border-gray-200 text-sm outline-none focus:border-primary bg-white";
 
   return (
     <div className="bg-gray-50 min-h-screen pb-16">
       {/* Sticky summary bar — sits below Header (h-16) */}
-      <div className="sticky top-16 z-30 bg-[#0B4A9C] text-white shadow-md">
+      <div className="sticky top-16 z-30 bg-primary text-white shadow-md">
         <div className="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
           <div className="min-w-0 text-sm sm:text-base font-semibold truncate">
             {from || "—"}
@@ -346,7 +346,7 @@ function SearchInner() {
           </div>
           <button
             onClick={() => { setDraft({ from, to, date, time, tripType, passengers }); setEditing((v) => !v); }}
-            className="shrink-0 flex items-center gap-1.5 bg-white text-[#0B4A9C] text-sm font-bold px-4 py-1.5 rounded-xl cursor-pointer"
+            className="shrink-0 flex items-center gap-1.5 bg-white text-primary text-sm font-bold px-4 py-1.5 rounded-xl cursor-pointer"
           >
             <Pencil className="w-3.5 h-3.5" /> Modify
           </button>
@@ -373,7 +373,7 @@ function SearchInner() {
                 <select aria-label="Passengers" className={inputCls} value={draft.passengers} onChange={(e) => setDraft({ ...draft, passengers: e.target.value })}>
                   {[1, 2, 3, 4, 5, 6, 7, 8].map((n) => <option key={n}>{n}</option>)}
                 </select>
-                <button onClick={applyModify} className="px-4 rounded-xl bg-[#FF6600] text-white font-bold text-sm cursor-pointer">Search</button>
+                <button onClick={applyModify} className="px-4 rounded-xl bg-accent text-primary font-bold text-sm cursor-pointer">Search</button>
               </div>
               {draftErr && <p className="text-xs text-red-600 sm:col-span-2 lg:col-span-6">{draftErr}</p>}
             </div>
@@ -395,14 +395,14 @@ function SearchInner() {
             >
               <Filter className="w-4 h-4" /> Sort &amp; Filter
               {types.length + models.length + fuels.length > 0 && (
-                <span className="w-5 h-5 rounded-full bg-[#0B4A9C] text-white text-[11px] font-bold flex items-center justify-center">
+                <span className="w-5 h-5 rounded-full bg-primary text-white text-[11px] font-bold flex items-center justify-center">
                   {types.length + models.length + fuels.length}
                 </span>
               )}
             </button>
             <button
               onClick={() => setTypes([])}
-              className={`shrink-0 rounded-full px-5 h-10 text-sm font-semibold border cursor-pointer ${types.length === 0 ? "bg-[#0B4A9C] border-[#0B4A9C] text-white" : "bg-white border-gray-300 text-gray-700"}`}
+              className={`shrink-0 rounded-full px-5 h-10 text-sm font-semibold border cursor-pointer ${types.length === 0 ? "bg-primary border-primary text-white" : "bg-white border-gray-300 text-gray-700"}`}
             >
               All
             </button>
@@ -410,7 +410,7 @@ function SearchInner() {
               <button
                 key={cab.id}
                 onClick={() => setTypes(types.length === 1 && types[0] === cab.id ? [] : [cab.id])}
-                className={`shrink-0 rounded-full px-5 h-10 text-sm font-semibold border cursor-pointer whitespace-nowrap ${types.includes(cab.id) ? "bg-[#0B4A9C] border-[#0B4A9C] text-white" : "bg-white border-gray-300 text-gray-700"}`}
+                className={`shrink-0 rounded-full px-5 h-10 text-sm font-semibold border cursor-pointer whitespace-nowrap ${types.includes(cab.id) ? "bg-primary border-primary text-white" : "bg-white border-gray-300 text-gray-700"}`}
               >
                 {cab.name}
               </button>
@@ -427,7 +427,7 @@ function SearchInner() {
             <div className="bg-white rounded-xl shadow-sm border border-red-100 p-8 text-center">
               <Car className="w-10 h-10 mx-auto text-gray-300 mb-3" />
               <p className="font-bold text-gray-800">{loadError}</p>
-              <button onClick={() => setReloadKey((k) => k + 1)} className="mt-4 px-5 py-2.5 rounded-xl bg-[#FF6600] text-white font-bold text-sm cursor-pointer">Try again</button>
+              <button onClick={() => setReloadKey((k) => k + 1)} className="mt-4 px-5 py-2.5 rounded-xl bg-accent text-primary font-bold text-sm cursor-pointer">Try again</button>
             </div>
           ) : loading ? (
             <div className="space-y-4">{[0, 1, 2, 3].map((i) => <SkeletonCard key={i} />)}</div>
@@ -442,11 +442,11 @@ function SearchInner() {
                   { icon: Clock, label: "On-Time Pickup" },
                 ].map(({ icon: Icon, label }) => (
                   <div key={label} className="flex flex-col sm:flex-row items-center justify-center gap-1.5 px-1 text-center text-[11px] sm:text-sm font-bold text-gray-800">
-                    <Icon className="w-5 h-5 shrink-0 text-[#0B4A9C]" /> {label}
+                    <Icon className="w-5 h-5 shrink-0 text-primary" /> {label}
                   </div>
                 ))}
               </div>
-              <p className="rounded-xl border border-blue-100 bg-blue-50/60 px-3 py-2 text-xs sm:text-sm text-gray-700">
+              <p className="rounded-xl border border-primary-100 bg-primary-50/60 px-3 py-2 text-xs sm:text-sm text-gray-700">
                 {tripType === "local" || tripType === "airport" ? (
                   <>{filtered.length} cab{filtered.length === 1 ? "" : "s"} available</>
                 ) : (
@@ -464,7 +464,7 @@ function SearchInner() {
                 return (
                   <article key={cab.id} className="relative bg-white rounded-2xl border border-gray-200 shadow-sm hover:shadow-lg hover:border-gray-300 transition overflow-hidden">
                     {badge && (
-                      <span className={`absolute top-0 left-0 z-10 text-[10px] sm:text-[11px] font-extrabold tracking-wide px-3 py-1 rounded-br-xl ${badge === "LOWEST PRICE" ? "bg-amber-400 text-amber-950" : "bg-[#0B4A9C] text-white"}`}>
+                      <span className={`absolute top-0 left-0 z-10 text-[10px] sm:text-[11px] font-extrabold tracking-wide px-3 py-1 rounded-br-xl ${badge === "LOWEST PRICE" ? "bg-amber-400 text-amber-950" : "bg-primary text-white"}`}>
                         {badge}
                       </span>
                     )}
@@ -479,7 +479,7 @@ function SearchInner() {
                           className="w-full h-16 sm:h-28 object-contain"
                         />
                         {cab.fuelType && (
-                          <span className="inline-flex items-center gap-1 rounded-full border border-teal-200 bg-teal-50 text-teal-700 text-[10px] sm:text-xs font-bold px-2.5 py-0.5">
+                          <span className="inline-flex items-center gap-1 rounded-full border border-primary-200 bg-primary-50 text-primary-dark text-[10px] sm:text-xs font-bold px-2.5 py-0.5">
                             <Fuel className="w-3 h-3" /> {cab.fuelType}
                           </span>
                         )}
@@ -497,7 +497,7 @@ function SearchInner() {
                           )}
                         </div>
                         <p className="mt-2 flex items-center gap-1.5 text-sm font-bold text-gray-900">
-                          <Route className="w-4 h-4 text-[#0B4A9C] shrink-0" />
+                          <Route className="w-4 h-4 text-primary shrink-0" />
                           {fare.billableKm} km {minBilling ? "minimum billing" : "included"}
                         </p>
                         <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs sm:text-sm text-gray-600">
@@ -515,7 +515,7 @@ function SearchInner() {
                           type="button"
                           onClick={() => setExpanded(expanded === cab.id ? null : cab.id)}
                           aria-expanded={expanded === cab.id}
-                          className="mt-2 inline-flex items-center gap-0.5 text-xs font-semibold text-[#0B4A9C] cursor-pointer"
+                          className="mt-2 inline-flex items-center gap-0.5 text-xs font-semibold text-primary cursor-pointer"
                         >
                           Fare details {expanded === cab.id ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
                         </button>
@@ -542,7 +542,7 @@ function SearchInner() {
                       </p>
                       <button
                         onClick={() => selectCab(cab, fare, partPercent)}
-                        className="shrink-0 px-5 sm:px-7 py-2.5 rounded-xl bg-[#FF6600] hover:bg-[#e65c00] active:scale-[0.98] text-white font-bold text-sm shadow-md shadow-orange-500/25 cursor-pointer transition"
+                        className="shrink-0 px-5 sm:px-7 py-2.5 rounded-xl bg-accent hover:bg-accent-dark active:scale-[0.98] text-primary font-bold text-sm shadow-md shadow-orange-500/25 cursor-pointer transition"
                       >
                         SELECT CAB
                       </button>
@@ -565,7 +565,7 @@ function SearchInner() {
               <button onClick={() => setSheet(false)} aria-label="Close" className="cursor-pointer"><X className="w-5 h-5" /></button>
             </div>
             {filters}
-            <button onClick={() => setSheet(false)} className="mt-6 w-full py-3 rounded-xl bg-[#FF6600] text-white font-bold cursor-pointer">
+            <button onClick={() => setSheet(false)} className="mt-6 w-full py-3 rounded-xl bg-accent text-primary font-bold cursor-pointer">
               Apply
             </button>
           </div>

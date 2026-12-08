@@ -27,7 +27,7 @@ function renderContent(content: string) {
         <ul key={key} className="space-y-2 my-3">
           {listItems.map((item, i) => (
             <li key={i} className="flex items-start gap-2 text-gray-text">
-              <CheckCircle2 className="w-4 h-4 text-[#00A5D9] mt-1 flex-shrink-0" />
+              <CheckCircle2 className="w-4 h-4 text-primary mt-1 flex-shrink-0" />
               <span>{item.replace(/^[•\-]\s*/, "")}</span>
             </li>
           ))}
@@ -46,7 +46,7 @@ function renderContent(content: string) {
       flushList(`list-${i}`);
       elements.push(
         <div key={i} className="flex items-start gap-3 mb-2">
-          <span className="w-6 h-6 rounded-full bg-[#00A5D9] text-white text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">
+          <span className="w-6 h-6 rounded-full bg-primary text-white text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">
             {line.trim().match(/^(\d+)/)?.[1]}
           </span>
           <span className="text-gray-text">{line.trim().replace(/^\d+\.\s*/, "")}</span>
@@ -103,7 +103,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
         <CabSearchWidget />
 
         {/* Hero */}
-        <div className="bg-gradient-to-r from-slate-900 via-blue-950 to-slate-900 py-12 md:py-16 text-white border-b border-gray-800">
+        <div className="bg-gradient-to-r from-slate-900 via-primary-dark to-slate-900 py-12 md:py-16 text-white border-b border-gray-800">
           <Container>
             <Breadcrumb
               items={[
@@ -114,7 +114,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
             />
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mt-6">
               <div className="lg:col-span-7 space-y-5">
-                <span className="inline-flex items-center gap-2 bg-[#00A5D9]/20 border border-[#00A5D9]/40 text-[#38bdf8] text-xs font-black uppercase tracking-wider px-3.5 py-1.5 rounded-full">
+                <span className="inline-flex items-center gap-2 bg-primary/20 border border-primary/40 text-primary-light text-xs font-black uppercase tracking-wider px-3.5 py-1.5 rounded-full">
                   <Car className="w-4 h-4" />
                   Go India Cab – {cityPage.city}
                 </span>
@@ -134,13 +134,13 @@ export default async function GenericCityServicePage({ params }: { params: Promi
                     <span className="text-xs font-bold text-white">Transparent Fares</span>
                   </div>
                   <div className="flex items-center gap-2 bg-white/10 backdrop-blur-md px-3.5 py-2 rounded-xl border border-white/15">
-                    <Headphones className="w-4 h-4 text-[#38bdf8]" />
+                    <Headphones className="w-4 h-4 text-primary-light" />
                     <span className="text-xs font-bold text-white">24/7 Support</span>
                   </div>
                 </div>
                 <div className="flex flex-wrap gap-3 pt-1">
                   <Link href="#book">
-                    <Button size="lg" className="bg-[#00A5D9] hover:bg-blue-600">Get {cityPage.city} Cab Fare</Button>
+                    <Button size="lg" variant="accent">Get {cityPage.city} Cab Fare</Button>
                   </Link>
                   <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center gap-2 bg-white/10 border border-white/20 text-white font-bold text-sm px-5 py-3 rounded-xl hover:bg-white/20 transition">
                     <Phone className="w-4 h-4" /> {siteConfig.phone.booking1}
@@ -167,9 +167,9 @@ export default async function GenericCityServicePage({ params }: { params: Promi
             <h2 className="text-xl font-black text-dark mb-6">Vehicle Options for {cityPage.city}</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
               {[
-                { badge: "Economy / Executive", badgeColor: "bg-blue-100 text-[#00A5D9]", btnColor: "bg-[#00A5D9] hover:bg-blue-600", title: "Sedan Cab", sub: "Dzire, Etios or equivalent", specs: ["4 Passengers", "2 Luggage Bags", "Full AC"] },
-                { badge: "Family / Spacious", badgeColor: "bg-orange-100 text-[#FF6600]", btnColor: "bg-[#FF6600] hover:bg-orange-600", title: "SUV / Ertiga", sub: "Ertiga, Carens or equivalent", specs: ["6 Passengers", "4 Luggage Bags", "Dual AC"] },
-                { badge: "Premium / Group", badgeColor: "bg-purple-100 text-purple-700", btnColor: "bg-purple-700 hover:bg-purple-800", title: "Innova Crysta / Tempo", sub: "Innova Crysta, 12–26 Seater Tempo", specs: ["7–26 Passengers", "Extra Luggage", "Luxury Seats"] },
+                { badge: "Economy / Executive", badgeColor: "bg-primary-100 text-primary", btnColor: "bg-primary hover:bg-primary-dark text-white", title: "Sedan Cab", sub: "Dzire, Etios or equivalent", specs: ["4 Passengers", "2 Luggage Bags", "Full AC"] },
+                { badge: "Family / Spacious", badgeColor: "bg-accent-100 text-accent-ink", btnColor: "bg-accent hover:bg-accent-dark text-primary", title: "SUV / Ertiga", sub: "Ertiga, Carens or equivalent", specs: ["6 Passengers", "4 Luggage Bags", "Dual AC"] },
+                { badge: "Premium / Group", badgeColor: "bg-primary-100 text-primary-dark", btnColor: "bg-primary-dark hover:bg-primary text-white", title: "Innova Crysta / Tempo", sub: "Innova Crysta, 12–26 Seater Tempo", specs: ["7–26 Passengers", "Extra Luggage", "Luxury Seats"] },
               ].map((car, i) => (
                 <div key={i} className="bg-white rounded-2xl border border-border p-5 shadow-sm space-y-3 flex flex-col justify-between">
                   <div>
@@ -184,7 +184,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
                       ))}
                     </ul>
                   </div>
-                  <a href={`tel:${siteConfig.phone.booking1}`} className={`w-full py-2.5 ${car.btnColor} text-white font-extrabold text-xs text-center rounded-xl transition block`}>
+                  <a href={`tel:${siteConfig.phone.booking1}`} className={`w-full py-2.5 ${car.btnColor} font-extrabold text-xs text-center rounded-xl transition block`}>
                     Book {car.title}
                   </a>
                 </div>
@@ -227,35 +227,35 @@ export default async function GenericCityServicePage({ params }: { params: Promi
 
               {/* Internal Links — dynamic per city page */}
               {cityPage.slug === "delhi-to-nainital-cab" && (
-                <div className="bg-blue-50 border border-blue-100 rounded-2xl p-6 space-y-3">
+                <div className="bg-primary-50 border border-primary-100 rounded-2xl p-6 space-y-3">
                   <h3 className="font-black text-dark text-base">Related Routes &amp; Services</h3>
                   <ul className="space-y-2 text-sm">
                     <li>
-                      <Link href="/taxi/uttarakhand-taxi-service-from-delhi" className="text-[#00A5D9] hover:underline font-semibold">
+                      <Link href="/taxi/uttarakhand-taxi-service-from-delhi" className="text-primary hover:underline font-semibold">
                         Delhi to Uttarakhand Taxi Service →
                       </Link>
                       <span className="text-gray-text ml-2">State-level route coverage: Haridwar, Rishikesh, Dehradun, Mussoorie, Jim Corbett</span>
                     </li>
                     <li>
-                      <Link href="/taxi" className="text-[#00A5D9] hover:underline font-semibold">
+                      <Link href="/taxi" className="text-primary hover:underline font-semibold">
                         Outstation Taxi Services →
                       </Link>
                       <span className="text-gray-text ml-2">Browse all outstation cab routes from Delhi</span>
                     </li>
                     <li>
-                      <Link href="/cab-service-in-delhi" className="text-[#00A5D9] hover:underline font-semibold">
+                      <Link href="/cab-service-in-delhi" className="text-primary hover:underline font-semibold">
                         Cab Service in Delhi →
                       </Link>
                       <span className="text-gray-text ml-2">Local Delhi pickup and service coverage</span>
                     </li>
                     <li>
-                      <Link href="/20-seater-tempo-traveller-in-delhi" className="text-[#00A5D9] hover:underline font-semibold">
+                      <Link href="/20-seater-tempo-traveller-in-delhi" className="text-primary hover:underline font-semibold">
                         20 Seater Tempo Traveller in Delhi →
                       </Link>
                       <span className="text-gray-text ml-2">For large group travel to Nainital</span>
                     </li>
                     <li>
-                      <Link href="/contact-us" className="text-[#00A5D9] hover:underline font-semibold">
+                      <Link href="/contact-us" className="text-primary hover:underline font-semibold">
                         Contact Go India Cab →
                       </Link>
                       <span className="text-gray-text ml-2">Booking and support enquiries</span>
@@ -264,29 +264,29 @@ export default async function GenericCityServicePage({ params }: { params: Promi
                 </div>
               )}
               {cityPage.slug === "delhi-to-agra-cab-service" && (
-                <div className="bg-blue-50 border border-blue-100 rounded-2xl p-6 space-y-3">
+                <div className="bg-primary-50 border border-primary-100 rounded-2xl p-6 space-y-3">
                   <h3 className="font-black text-dark text-base">Related Routes &amp; Services</h3>
                   <ul className="space-y-2 text-sm">
                     <li>
-                      <Link href="/popular-routes/cab-service-in-agra" className="text-[#00A5D9] hover:underline font-semibold">
+                      <Link href="/popular-routes/cab-service-in-agra" className="text-primary hover:underline font-semibold">
                         Agra Local Sightseeing Cab →
                       </Link>
                       <span className="text-gray-text ml-2">Local cab for Taj Mahal, Agra Fort and city sightseeing</span>
                     </li>
                     <li>
-                      <Link href="/taxi/rajasthan-taxi-service-from-delhi" className="text-[#00A5D9] hover:underline font-semibold">
+                      <Link href="/taxi/rajasthan-taxi-service-from-delhi" className="text-primary hover:underline font-semibold">
                         Delhi to Jaipur Cab →
                       </Link>
                       <span className="text-gray-text ml-2">Golden Triangle: Delhi–Agra–Jaipur (~280 km)</span>
                     </li>
                     <li>
-                      <Link href="/taxi/uttar-pradesh-taxi-service-from-delhi" className="text-[#00A5D9] hover:underline font-semibold">
+                      <Link href="/taxi/uttar-pradesh-taxi-service-from-delhi" className="text-primary hover:underline font-semibold">
                         Delhi to Mathura &amp; Vrindavan Cab →
                       </Link>
                       <span className="text-gray-text ml-2">Combine with Agra for a multi-stop UP tour</span>
                     </li>
                     <li>
-                      <Link href="/popular-routes" className="text-[#00A5D9] hover:underline font-semibold">
+                      <Link href="/popular-routes" className="text-primary hover:underline font-semibold">
                         All Popular Routes →
                       </Link>
                       <span className="text-gray-text ml-2">Browse all outstation routes covered by Go India Cab</span>
@@ -295,35 +295,35 @@ export default async function GenericCityServicePage({ params }: { params: Promi
                 </div>
               )}
               {cityPage.slug === "cab-service-in-varanasi" && (
-                <div className="bg-blue-50 border border-blue-100 rounded-2xl p-6 space-y-3">
+                <div className="bg-primary-50 border border-primary-100 rounded-2xl p-6 space-y-3">
                   <h3 className="font-black text-dark text-base">Related Routes &amp; Services</h3>
                   <ul className="space-y-2 text-sm">
                     <li>
-                      <Link href="/popular-routes/cab-service-in-varanasi" className="text-[#00A5D9] hover:underline font-semibold">
+                      <Link href="/popular-routes/cab-service-in-varanasi" className="text-primary hover:underline font-semibold">
                         Delhi to Varanasi Cab Service →
                       </Link>
                       <span className="text-gray-text ml-2">Intercity transfer from Delhi to Varanasi (~820 km, one-way &amp; round-trip)</span>
                     </li>
                     <li>
-                      <Link href="/popular-routes/cab-service-in-ayodhya" className="text-[#00A5D9] hover:underline font-semibold">
+                      <Link href="/popular-routes/cab-service-in-ayodhya" className="text-primary hover:underline font-semibold">
                         Varanasi to Ayodhya Taxi →
                       </Link>
                       <span className="text-gray-text ml-2">Outstation pilgrimage route from Varanasi to Ayodhya (~200 km)</span>
                     </li>
                     <li>
-                      <Link href="/taxi/uttar-pradesh-taxi-service-from-delhi" className="text-[#00A5D9] hover:underline font-semibold">
+                      <Link href="/taxi/uttar-pradesh-taxi-service-from-delhi" className="text-primary hover:underline font-semibold">
                         Varanasi to Prayagraj Taxi →
                       </Link>
                       <span className="text-gray-text ml-2">Outstation intercity cab from Varanasi to Prayagraj (~120 km)</span>
                     </li>
                     <li>
-                      <Link href="/popular-routes/cab-service-in-agra" className="text-[#00A5D9] hover:underline font-semibold">
+                      <Link href="/popular-routes/cab-service-in-agra" className="text-primary hover:underline font-semibold">
                         Cab Service in Agra →
                       </Link>
                       <span className="text-gray-text ml-2">Local taxi and sightseeing in Agra</span>
                     </li>
                     <li>
-                      <Link href="/popular-routes" className="text-[#00A5D9] hover:underline font-semibold">
+                      <Link href="/popular-routes" className="text-primary hover:underline font-semibold">
                         All Popular Routes →
                       </Link>
                       <span className="text-gray-text ml-2">Browse all outstation routes covered by Go India Cab</span>
@@ -346,13 +346,13 @@ export default async function GenericCityServicePage({ params }: { params: Promi
             <div className="lg:col-span-1" id="book">
               <div className="sticky top-28 space-y-6">
                 <BookingForm variant="sidebar" />
-                <div className="bg-gradient-to-br from-[#00A5D9] to-blue-700 rounded-2xl p-6 text-white text-center space-y-4">
+                <div className="bg-gradient-to-br from-primary to-primary rounded-2xl p-6 text-white text-center space-y-4">
                   <div className="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center mx-auto">
                     <Phone className="w-6 h-6" />
                   </div>
                   <p className="font-black text-lg">Need Instant Booking?</p>
-                  <p className="text-xs text-blue-100 leading-relaxed">Call our team for a fare estimate and quick driver assignment.</p>
-                  <a href={`tel:${siteConfig.phone.booking1}`} className="block w-full py-3 bg-white text-[#00A5D9] font-black text-sm uppercase rounded-xl hover:bg-gray-100 transition">
+                  <p className="text-xs text-primary-100 leading-relaxed">Call our team for a fare estimate and quick driver assignment.</p>
+                  <a href={`tel:${siteConfig.phone.booking1}`} className="block w-full py-3 bg-white text-primary font-black text-sm uppercase rounded-xl hover:bg-gray-100 transition">
                     Call {siteConfig.phone.booking1}
                   </a>
                 </div>
@@ -402,7 +402,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
     <div className="bg-white min-h-screen">
       <CabSearchWidget />
 
-      <div className="bg-gradient-to-r from-slate-900 via-blue-950 to-slate-900 py-12 md:py-16 text-white border-b border-gray-800 relative overflow-hidden">
+      <div className="bg-gradient-to-r from-slate-900 via-primary-dark to-slate-900 py-12 md:py-16 text-white border-b border-gray-800 relative overflow-hidden">
         <Container>
           <div className="relative z-10">
             <Breadcrumb
@@ -414,7 +414,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mt-6">
               <div className="lg:col-span-7 space-y-4">
-                <span className="inline-flex items-center gap-2 bg-[#00A5D9]/20 border border-[#00A5D9]/40 text-[#38bdf8] text-xs font-black uppercase tracking-wider px-3.5 py-1.5 rounded-full">
+                <span className="inline-flex items-center gap-2 bg-primary/20 border border-primary/40 text-primary-light text-xs font-black uppercase tracking-wider px-3.5 py-1.5 rounded-full">
                   <Car className="w-4 h-4" />
                   Go India Cab Premier Service
                 </span>
@@ -437,7 +437,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
                     <span className="text-xs font-bold text-white">Transparent Fares</span>
                   </div>
                   <div className="flex items-center gap-2 bg-white/10 backdrop-blur-md px-3.5 py-2 rounded-xl border border-white/15">
-                    <Headphones className="w-4 h-4 text-[#38bdf8]" />
+                    <Headphones className="w-4 h-4 text-primary-light" />
                     <span className="text-xs font-bold text-white">24/7 Support</span>
                   </div>
                 </div>
@@ -466,10 +466,10 @@ export default async function GenericCityServicePage({ params }: { params: Promi
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
                 {[
-                  { icon: <CheckCircle2 className="w-5 h-5" />, color: "bg-[#00A5D9]", bg: "bg-blue-50/60 border-blue-100", title: "Clean & Well-Maintained Cabs", desc: "All cabs undergo quality checks before every pickup." },
-                  { icon: <Clock className="w-5 h-5" />, color: "bg-[#FF6600]", bg: "bg-orange-50/60 border-orange-100", title: "Punctual Pickup", desc: "On-time doorstep pickup so you never miss a flight or train." },
+                  { icon: <CheckCircle2 className="w-5 h-5" />, color: "bg-primary", bg: "bg-primary-50/60 border-primary-100", title: "Clean & Well-Maintained Cabs", desc: "All cabs undergo quality checks before every pickup." },
+                  { icon: <Clock className="w-5 h-5" />, color: "bg-accent", bg: "bg-accent-50/60 border-accent-100", title: "Punctual Pickup", desc: "On-time doorstep pickup so you never miss a flight or train." },
                   { icon: <Award className="w-5 h-5" />, color: "bg-emerald-600", bg: "bg-emerald-50/60 border-emerald-100", title: "Experienced Drivers", desc: "Background-verified drivers familiar with local and highway routes." },
-                  { icon: <ShieldCheck className="w-5 h-5" />, color: "bg-purple-600", bg: "bg-purple-50/60 border-purple-100", title: "Transparent Billing", desc: "Clear fare structure with no surprise charges." },
+                  { icon: <ShieldCheck className="w-5 h-5" />, color: "bg-primary", bg: "bg-primary-50/60 border-primary-100", title: "Transparent Billing", desc: "Clear fare structure with no surprise charges." },
                 ].map((item, i) => (
                   <div key={i} className={`p-5 rounded-2xl border ${item.bg} space-y-2`}>
                     <div className={`w-10 h-10 rounded-xl ${item.color} text-white flex items-center justify-center`}>
@@ -488,9 +488,9 @@ export default async function GenericCityServicePage({ params }: { params: Promi
               </h2>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                 {[
-                  { badge: "Economy / Executive", badgeColor: "bg-blue-100 text-[#00A5D9]", btnColor: "bg-[#00A5D9] hover:bg-blue-600", title: "Sedan Cab", sub: "Dzire, Etios or equivalent", specs: ["4 Passengers", "2 Luggage Bags", "Full AC Comfort"] },
-                  { badge: "Family / Spacious", badgeColor: "bg-orange-100 text-[#FF6600]", btnColor: "bg-[#FF6600] hover:bg-orange-600", title: "SUV / Ertiga", sub: "Ertiga, Carens or equivalent", specs: ["6 Passengers", "4 Luggage Bags", "Dual AC Comfort"] },
-                  { badge: "Premium / Group", badgeColor: "bg-purple-100 text-purple-700", btnColor: "bg-purple-700 hover:bg-purple-800", title: "Innova Crysta / Tempo", sub: "Innova Crysta, 12–26 Seater Tempo", specs: ["7–26 Passengers", "Extra Luggage Space", "Luxury Seats"] },
+                  { badge: "Economy / Executive", badgeColor: "bg-primary-100 text-primary", btnColor: "bg-primary hover:bg-primary-dark text-white", title: "Sedan Cab", sub: "Dzire, Etios or equivalent", specs: ["4 Passengers", "2 Luggage Bags", "Full AC Comfort"] },
+                  { badge: "Family / Spacious", badgeColor: "bg-accent-100 text-accent-ink", btnColor: "bg-accent hover:bg-accent-dark text-primary", title: "SUV / Ertiga", sub: "Ertiga, Carens or equivalent", specs: ["6 Passengers", "4 Luggage Bags", "Dual AC Comfort"] },
+                  { badge: "Premium / Group", badgeColor: "bg-primary-100 text-primary-dark", btnColor: "bg-primary-dark hover:bg-primary text-white", title: "Innova Crysta / Tempo", sub: "Innova Crysta, 12–26 Seater Tempo", specs: ["7–26 Passengers", "Extra Luggage Space", "Luxury Seats"] },
                 ].map((car, i) => (
                   <div key={i} className="bg-white rounded-2xl border border-gray-200 p-5 shadow-sm space-y-3 flex flex-col justify-between">
                     <div>
@@ -505,7 +505,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
                         ))}
                       </ul>
                     </div>
-                    <a href={`tel:${siteConfig.phone.booking1}`} className={`w-full py-2.5 ${car.btnColor} text-white font-extrabold text-xs text-center rounded-xl transition block`}>
+                    <a href={`tel:${siteConfig.phone.booking1}`} className={`w-full py-2.5 ${car.btnColor} font-extrabold text-xs text-center rounded-xl transition block`}>
                       Book {car.title}
                     </a>
                   </div>
@@ -521,15 +521,15 @@ export default async function GenericCityServicePage({ params }: { params: Promi
 
           <div className="lg:col-span-4">
             <div className="sticky top-28 space-y-6">
-              <div className="bg-gradient-to-br from-[#00A5D9] to-blue-700 rounded-2xl p-6 text-white shadow-xl text-center space-y-4">
+              <div className="bg-gradient-to-br from-primary to-primary rounded-2xl p-6 text-white shadow-xl text-center space-y-4">
                 <div className="w-14 h-14 bg-white/20 rounded-full flex items-center justify-center mx-auto">
                   <Phone className="w-7 h-7" />
                 </div>
                 <h3 className="text-xl font-black">Need Instant Booking?</h3>
-                <p className="text-xs text-blue-100 font-medium leading-relaxed">
+                <p className="text-xs text-primary-100 font-medium leading-relaxed">
                   Call our team for an instant fare estimate and quick driver assignment.
                 </p>
-                <a href={`tel:${siteConfig.phone.booking1}`} className="block w-full py-3 bg-white text-[#00A5D9] font-black text-sm uppercase rounded-xl hover:bg-gray-100 transition shadow-md">
+                <a href={`tel:${siteConfig.phone.booking1}`} className="block w-full py-3 bg-white text-primary font-black text-sm uppercase rounded-xl hover:bg-gray-100 transition shadow-md">
                   Call {siteConfig.phone.booking1}
                 </a>
               </div>

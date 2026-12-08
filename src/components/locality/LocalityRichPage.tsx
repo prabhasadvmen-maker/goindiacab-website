@@ -56,7 +56,7 @@ const PHRASE_LINKS: { re: RegExp; href: string }[] = [
 
 type Linker = { used: Set<string>; self: string; phrases: { re: RegExp; href: string }[] }
 
-const linkClass = "text-[#0B4A9C] font-medium underline underline-offset-2 hover:text-[#083875]"
+const linkClass = "text-primary font-medium underline underline-offset-2 hover:text-primary-dark"
 
 /** Adds a link to the first unlinked mention of each target in a text run. */
 function autoLink(text: string, linker: Linker, keyBase: string): ReactNode[] {
@@ -242,15 +242,15 @@ export function LocalityRichPage({ slug, kind }: { slug: string; kind: LocalityK
         <Container>
           <Breadcrumb items={[{ label: "Cab Service in Delhi", href: "/cab-service-in-delhi" }, { label: `${label} in ${area}` }]} />
           <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mt-4 leading-tight">{h1}</h1>
-          {docSubtitle && <p className="text-lg font-semibold text-[#0B4A9C] mt-2">{docSubtitle} – 24×7, from {fare}</p>}
+          {docSubtitle && <p className="text-lg font-semibold text-primary mt-2">{docSubtitle} – 24×7, from {fare}</p>}
           <div className="text-gray-600 mt-4 max-w-3xl text-lg leading-relaxed">
             <RichText content={doc.intro} linker={linker} keyBase="intro" />
           </div>
           <div className="flex flex-wrap gap-3 mt-2">
-            <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center gap-2 bg-[#0B4A9C] hover:bg-[#083875] text-white font-bold px-6 py-3 rounded-xl transition-all">
+            <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-bold px-6 py-3 rounded-xl transition-all">
               <Phone className="w-4 h-4" /> Call {siteConfig.phone.booking1}
             </a>
-            <a href={`tel:${siteConfig.phone.booking2}`} className="inline-flex items-center gap-2 border border-gray-300 text-gray-700 font-bold px-6 py-3 rounded-xl hover:border-[#0B4A9C] hover:text-[#0B4A9C] transition-all">
+            <a href={`tel:${siteConfig.phone.booking2}`} className="inline-flex items-center gap-2 border border-gray-300 text-gray-700 font-bold px-6 py-3 rounded-xl hover:border-primary hover:text-primary transition-all">
               {siteConfig.phone.booking2}
             </a>
           </div>
@@ -262,7 +262,7 @@ export function LocalityRichPage({ slug, kind }: { slug: string; kind: LocalityK
           <div className="lg:col-span-2 space-y-12">
 
             {/* Quick answer (AEO): a direct, quotable summary */}
-            <section className="quick-answer p-6 rounded-2xl border border-blue-100 bg-blue-50">
+            <section className="quick-answer p-6 rounded-2xl border border-primary-100 bg-primary-50">
               <h2 className="text-xl font-bold text-gray-900 mb-3">{label} in {area} at a glance</h2>
               <p className="text-gray-700 leading-relaxed">
                 Go India Cab runs a 24×7 {label.toLowerCase()} in {area}, Delhi{geo ? ` (PIN ${geo.pincode})` : ""}. Local taxi
@@ -287,7 +287,7 @@ export function LocalityRichPage({ slug, kind }: { slug: string; kind: LocalityK
                     { icon: Phone, k: "Booking", v: `${siteConfig.phone.booking1}, ${siteConfig.phone.booking2}` },
                   ].map(({ icon: Icon, k, v }) => (
                     <div key={k} className="flex gap-3 p-4 rounded-xl border border-gray-200 bg-gray-50">
-                      <Icon className="w-5 h-5 text-[#0B4A9C] shrink-0 mt-0.5" />
+                      <Icon className="w-5 h-5 text-primary shrink-0 mt-0.5" />
                       <div>
                         <dt className="text-xs font-semibold uppercase tracking-wide text-gray-500">{k}</dt>
                         <dd className="text-sm text-gray-800 mt-0.5">{v}</dd>
@@ -312,7 +312,7 @@ export function LocalityRichPage({ slug, kind }: { slug: string; kind: LocalityK
                     <div className="overflow-x-auto rounded-xl border border-gray-200 mt-2">
                       <table className="w-full text-sm">
                         <caption className="sr-only">Local taxi fare in {area} by vehicle</caption>
-                        <thead className="bg-[#0B4A9C] text-white">
+                        <thead className="bg-primary text-white">
                           <tr>
                             <th scope="col" className="px-4 py-3 text-left font-semibold">Vehicle</th>
                             <th scope="col" className="px-4 py-3 text-left font-semibold">Capacity</th>
@@ -326,8 +326,8 @@ export function LocalityRichPage({ slug, kind }: { slug: string; kind: LocalityK
                             <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-gray-50"}>
                               <td className="px-4 py-3 font-medium text-gray-900">{row.vehicle}</td>
                               <td className="px-4 py-3 text-gray-600">{row.capacity}</td>
-                              <td className="px-4 py-3 font-semibold text-[#0B4A9C]">{row.pkg80km}</td>
-                              <td className="px-4 py-3 font-semibold text-[#0B4A9C]">{row.pkg100km}</td>
+                              <td className="px-4 py-3 font-semibold text-primary">{row.pkg80km}</td>
+                              <td className="px-4 py-3 font-semibold text-primary">{row.pkg100km}</td>
                               <td className="px-4 py-3 text-gray-600">{row.extraKm}</td>
                             </tr>
                           ))}
@@ -351,7 +351,7 @@ export function LocalityRichPage({ slug, kind }: { slug: string; kind: LocalityK
                 </p>
                 <div className="flex flex-wrap gap-2">
                   {nearby.map((n) => (
-                    <Link key={n.href} href={n.href} className="px-4 py-2 bg-gray-100 rounded-full text-sm font-medium text-gray-700 border border-gray-200 hover:border-[#0B4A9C] hover:text-[#0B4A9C] transition-all">
+                    <Link key={n.href} href={n.href} className="px-4 py-2 bg-gray-100 rounded-full text-sm font-medium text-gray-700 border border-gray-200 hover:border-primary hover:text-primary transition-all">
                       {n.href.startsWith("/taxi") ? "Taxi" : "Cab"} service in {n.name}
                     </Link>
                   ))}
@@ -364,7 +364,7 @@ export function LocalityRichPage({ slug, kind }: { slug: string; kind: LocalityK
               <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Popular Outstation Cabs from {area}</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 {OUTSTATION_LINKS.map((r) => (
-                  <Link key={r.href} href={r.href} className="p-4 rounded-xl border border-gray-200 bg-white hover:border-[#0B4A9C] hover:shadow-sm transition-all text-sm font-bold text-gray-800 hover:text-[#0B4A9C]">
+                  <Link key={r.href} href={r.href} className="p-4 rounded-xl border border-gray-200 bg-white hover:border-primary hover:shadow-sm transition-all text-sm font-bold text-gray-800 hover:text-primary">
                     {r.label} from {area}
                   </Link>
                 ))}
@@ -385,13 +385,13 @@ export function LocalityRichPage({ slug, kind }: { slug: string; kind: LocalityK
             )}
 
             {/* Final CTA */}
-            <section className="p-6 md:p-8 rounded-2xl bg-[#0B4A9C] text-white text-center">
+            <section className="p-6 md:p-8 rounded-2xl bg-primary text-white text-center">
               <h2 className="text-xl md:text-2xl font-bold mb-3">Book a {label} in {area}</h2>
-              <p className="text-blue-100 mb-6 leading-relaxed">
+              <p className="text-primary-100 mb-6 leading-relaxed">
                 Local taxi from {fare}, airport transfers and outstation cabs – available 24×7.
               </p>
               <div className="flex flex-wrap gap-3 justify-center">
-                <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center gap-2 bg-white text-[#0B4A9C] font-bold px-6 py-3 rounded-xl hover:bg-blue-50 transition-all">
+                <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center gap-2 bg-white text-primary font-bold px-6 py-3 rounded-xl hover:bg-primary-50 transition-all">
                   Call {siteConfig.phone.booking1}
                 </a>
                 <Link href="/contact-us" className="inline-flex items-center gap-2 border border-white/40 text-white font-bold px-6 py-3 rounded-xl hover:bg-white/10 transition-all">
@@ -414,12 +414,12 @@ export function LocalityRichPage({ slug, kind }: { slug: string; kind: LocalityK
                   <Button className="w-full text-lg mb-3">{siteConfig.phone.booking1}</Button>
                 </a>
               </div>
-              <nav aria-label="Related services" className="bg-blue-50 p-5 rounded-2xl border border-blue-100">
-                <p className="text-sm font-bold text-[#0B4A9C] mb-3">Related Services</p>
+              <nav aria-label="Related services" className="bg-primary-50 p-5 rounded-2xl border border-primary-100">
+                <p className="text-sm font-bold text-primary mb-3">Related Services</p>
                 <ul className="space-y-2">
                   {SERVICE_LINKS.map((s) => (
                     <li key={s.href}>
-                      <Link href={s.href} className="text-sm text-gray-700 hover:text-[#0B4A9C] underline-offset-2 hover:underline">{s.label}</Link>
+                      <Link href={s.href} className="text-sm text-gray-700 hover:text-primary underline-offset-2 hover:underline">{s.label}</Link>
                     </li>
                   ))}
                 </ul>
@@ -430,7 +430,7 @@ export function LocalityRichPage({ slug, kind }: { slug: string; kind: LocalityK
                   <ul className="space-y-2">
                     {sameZone.map((s) => (
                       <li key={s.href}>
-                        <Link href={s.href} className="text-sm text-gray-700 hover:text-[#0B4A9C] underline-offset-2 hover:underline">{s.name}</Link>
+                        <Link href={s.href} className="text-sm text-gray-700 hover:text-primary underline-offset-2 hover:underline">{s.name}</Link>
                       </li>
                     ))}
                   </ul>

@@ -29,10 +29,10 @@ const EMPTY: FormState = {
 };
 
 const fieldCls = (invalid: boolean) =>
-  `w-full h-11 px-3.5 rounded-lg border bg-white text-[#1A1A2E] text-sm placeholder-gray-400 outline-none transition-colors focus:ring-2 ${
-    invalid ? "border-red-400 focus:ring-red-100" : "border-gray-300 hover:border-gray-400 focus:border-[#3E4FB0] focus:ring-[#3E4FB0]/20"
+  `w-full h-11 px-3.5 rounded-lg border bg-white text-dark text-sm placeholder-gray-400 outline-none transition-colors focus:ring-2 ${
+    invalid ? "border-red-400 focus:ring-red-100" : "border-gray-300 hover:border-gray-400 focus:border-primary focus:ring-primary/20"
   }`;
-const labelCls = "block text-[13px] font-semibold text-[#1A1A2E] mb-1.5";
+const labelCls = "block text-[13px] font-semibold text-dark mb-1.5";
 
 const socials = [
   {
@@ -59,14 +59,14 @@ const infoRows = [
     icon: Phone, label: "Phone",
     content: (
       <>
-        <a href={telHref(siteConfig.phone.booking1)} className="block text-[15px] font-semibold text-white hover:text-[#FFB606] transition-colors">{siteConfig.phone.booking1}</a>
-        <a href={telHref(siteConfig.phone.booking2)} className="block text-[15px] font-semibold text-white hover:text-[#FFB606] transition-colors">{siteConfig.phone.booking2}</a>
+        <a href={telHref(siteConfig.phone.booking1)} className="block text-[15px] font-semibold text-white hover:text-accent transition-colors">{siteConfig.phone.booking1}</a>
+        <a href={telHref(siteConfig.phone.booking2)} className="block text-[15px] font-semibold text-white hover:text-accent transition-colors">{siteConfig.phone.booking2}</a>
       </>
     ),
   },
   {
     icon: Mail, label: "Email",
-    content: <a href={`mailto:${siteConfig.email}`} className="block text-[15px] font-semibold text-white hover:text-[#FFB606] transition-colors break-all">{siteConfig.email}</a>,
+    content: <a href={`mailto:${siteConfig.email}`} className="block text-[15px] font-semibold text-white hover:text-accent transition-colors break-all">{siteConfig.email}</a>,
   },
   { icon: Clock, label: "Business Hours", content: <p className="text-[15px] font-semibold text-white">Mon–Sun, 24/7</p> },
 ];
@@ -145,39 +145,39 @@ export function ContactFormSection() {
           {/* Quick contact strip */}
           <div className="grid grid-cols-1 md:grid-cols-3 bg-white rounded-2xl border border-gray-200 shadow-lg divide-y md:divide-y-0 md:divide-x divide-gray-200 overflow-hidden mb-10">
             <a href={telHref(siteConfig.phone.booking1)} className="group flex items-center gap-4 p-5 hover:bg-gray-50 transition-colors">
-              <span className="w-12 h-12 rounded-lg bg-[#3E4FB0] text-white flex items-center justify-center shrink-0"><Phone className="w-5 h-5" /></span>
+              <span className="w-12 h-12 rounded-lg bg-primary text-white flex items-center justify-center shrink-0"><Phone className="w-5 h-5" /></span>
               <span className="min-w-0">
                 <span className="block text-[11px] font-bold uppercase tracking-wider text-gray-500">Call 24/7</span>
-                <span className="block font-bold text-[#1A1A2E] group-hover:text-[#3E4FB0] transition-colors">{siteConfig.phone.booking1}</span>
+                <span className="block font-bold text-dark group-hover:text-primary transition-colors">{siteConfig.phone.booking1}</span>
               </span>
             </a>
             <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="group flex items-center gap-4 p-5 hover:bg-gray-50 transition-colors">
               <span className="w-12 h-12 rounded-lg bg-[#25D366] text-white flex items-center justify-center shrink-0"><MessageCircle className="w-5 h-5" /></span>
               <span className="min-w-0">
                 <span className="block text-[11px] font-bold uppercase tracking-wider text-gray-500">WhatsApp</span>
-                <span className="block font-bold text-[#1A1A2E] group-hover:text-[#3E4FB0] transition-colors">Chat with our team</span>
+                <span className="block font-bold text-dark group-hover:text-primary transition-colors">Chat with our team</span>
               </span>
             </a>
             <a href={`mailto:${siteConfig.email}`} className="group flex items-center gap-4 p-5 hover:bg-gray-50 transition-colors">
-              <span className="w-12 h-12 rounded-lg bg-[#FFB606] text-[#1A1A2E] flex items-center justify-center shrink-0"><Mail className="w-5 h-5" /></span>
+              <span className="w-12 h-12 rounded-lg bg-accent text-dark flex items-center justify-center shrink-0"><Mail className="w-5 h-5" /></span>
               <span className="min-w-0">
                 <span className="block text-[11px] font-bold uppercase tracking-wider text-gray-500">Email</span>
-                <span className="block font-bold text-[#1A1A2E] group-hover:text-[#3E4FB0] transition-colors truncate">{siteConfig.email}</span>
+                <span className="block font-bold text-dark group-hover:text-primary transition-colors truncate">{siteConfig.email}</span>
               </span>
             </a>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-0 rounded-2xl overflow-hidden border border-gray-200 shadow-xl bg-white">
             {/* Info panel */}
-            <aside className="lg:col-span-5 order-2 lg:order-1 bg-[#1A1A2E] text-white p-8 md:p-10 flex flex-col">
-              <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#FFB606] mb-2">Reach Us</p>
+            <aside className="lg:col-span-5 order-2 lg:order-1 bg-dark text-white p-8 md:p-10 flex flex-col">
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-accent mb-2">Reach Us</p>
               <h2 className="text-2xl md:text-[28px] font-extrabold leading-tight">Contact Information</h2>
               <p className="text-sm text-white/60 mt-2 mb-8">Our support team is available round the clock for bookings, queries and partnerships.</p>
 
               <ul className="divide-y divide-white/10 border-y border-white/10">
                 {infoRows.map((r) => (
                   <li key={r.label} className="flex items-start gap-4 py-5">
-                    <span className="w-10 h-10 rounded-lg border border-white/15 bg-white/5 flex items-center justify-center shrink-0"><r.icon className="w-[18px] h-[18px] text-[#FFB606]" /></span>
+                    <span className="w-10 h-10 rounded-lg border border-white/15 bg-white/5 flex items-center justify-center shrink-0"><r.icon className="w-[18px] h-[18px] text-accent" /></span>
                     <div className="min-w-0">
                       <p className="text-[11px] font-bold uppercase tracking-wider text-white/50 mb-1">{r.label}</p>
                       {r.content}
@@ -195,7 +195,7 @@ export function ContactFormSection() {
                 <div className="flex gap-2.5">
                   {socials.map((s) => (
                     <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.label} title={s.label}
-                      className="w-10 h-10 rounded-lg border border-white/15 bg-white/5 hover:bg-[#FFB606] hover:border-[#FFB606] hover:text-[#1A1A2E] flex items-center justify-center transition-colors">
+                      className="w-10 h-10 rounded-lg border border-white/15 bg-white/5 hover:bg-accent hover:border-accent hover:text-dark flex items-center justify-center transition-colors">
                       {s.icon}
                     </a>
                   ))}
@@ -218,7 +218,7 @@ export function ContactFormSection() {
                 <>
                   <div className="flex flex-wrap items-start justify-between gap-3 pb-4 mb-5 border-b border-gray-200">
                     <div>
-                      <h3 className="text-2xl font-extrabold text-[#1A1A2E]">Send us a message</h3>
+                      <h3 className="text-2xl font-extrabold text-dark">Send us a message</h3>
                       <p className="text-sm text-gray-500 mt-1">Fill in the form and we will respond shortly.</p>
                     </div>
                     <span className="inline-flex items-center gap-1.5 rounded-full bg-green-50 text-green-700 border border-green-200 px-3 py-1 text-xs font-semibold">
@@ -254,7 +254,7 @@ export function ContactFormSection() {
                         <div className="relative">
                           <select id="contact_subject" value={form.subject} onChange={set("subject")} onBlur={blur("subject")} aria-invalid={!!showErr("subject")} className={`${fieldCls(!!showErr("subject"))} appearance-none pr-10 ${form.subject ? "" : "text-gray-400"}`}>
                             <option value="">Select a subject</option>
-                            {SUBJECTS.map((s) => <option key={s} value={s} className="text-[#1A1A2E]">{s}</option>)}
+                            {SUBJECTS.map((s) => <option key={s} value={s} className="text-dark">{s}</option>)}
                           </select>
                           <ChevronDown className="absolute right-4 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-500 pointer-events-none" />
                         </div>
@@ -263,7 +263,7 @@ export function ContactFormSection() {
                     </div>
 
                     <div className="pt-1">
-                      <p className="text-xs font-bold uppercase tracking-wider text-[#3E4FB0] mb-3 flex items-center gap-3">
+                      <p className="text-xs font-bold uppercase tracking-wider text-primary mb-3 flex items-center gap-3">
                         Trip Details <span className="font-medium normal-case tracking-normal text-gray-400">(optional — helps us quote faster)</span>
                         <span className="flex-1 h-px bg-gray-200" />
                       </p>
@@ -273,7 +273,7 @@ export function ContactFormSection() {
                           <div className="relative">
                             <select id="contact_service" value={form.serviceType} onChange={set("serviceType")} className={`${fieldCls(false)} appearance-none pr-10 ${form.serviceType ? "" : "text-gray-400"}`}>
                               <option value="">Select service type</option>
-                              {SERVICE_TYPES.map((s) => <option key={s} value={s} className="text-[#1A1A2E]">{s}</option>)}
+                              {SERVICE_TYPES.map((s) => <option key={s} value={s} className="text-dark">{s}</option>)}
                             </select>
                             <ChevronDown className="absolute right-4 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-500 pointer-events-none" />
                           </div>
@@ -301,7 +301,7 @@ export function ContactFormSection() {
 
                     <div>
                       <div className="flex items-center justify-between mb-1.5">
-                        <label htmlFor="contact_message" className="text-[13px] font-semibold text-[#1A1A2E]">Your Message <span className="text-red-500">*</span></label>
+                        <label htmlFor="contact_message" className="text-[13px] font-semibold text-dark">Your Message <span className="text-red-500">*</span></label>
                         <span className="text-xs text-gray-400">{form.message.length}/2000</span>
                       </div>
                       <textarea id="contact_message" value={form.message} onChange={set("message")} onBlur={blur("message")} rows={3} maxLength={2000} placeholder="Tell us how we can help you (minimum 10 characters)" aria-invalid={!!showErr("message")} className={`${fieldCls(!!showErr("message"))} h-auto py-3 resize-none`} />
@@ -316,7 +316,7 @@ export function ContactFormSection() {
                     )}
 
                     <button type="submit" disabled={status === "submitting"}
-                      className="w-full inline-flex items-center justify-center gap-2 h-11 rounded-lg bg-[#3E4FB0] text-white font-bold hover:bg-[#33419a] transition-colors disabled:opacity-60 disabled:cursor-not-allowed">
+                      className="w-full inline-flex items-center justify-center gap-2 h-11 rounded-lg bg-primary text-white font-bold hover:bg-[#33419a] transition-colors disabled:opacity-60 disabled:cursor-not-allowed">
                       {status === "submitting" ? (<><Loader2 className="w-5 h-5 animate-spin" /> Sending Message...</>) : (<><Send className="w-4 h-4" /> Send Message</>)}
                     </button>
 

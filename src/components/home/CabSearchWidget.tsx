@@ -154,12 +154,12 @@ function LocationInput({
           "w-full pl-9 pr-9 py-3 border rounded-xl text-sm sm:text-base font-extrabold focus:outline-none transition-all shadow-sm",
           disabled
             ? "bg-gray-100 text-gray-600 border-gray-300 cursor-not-allowed"
-            : "bg-white text-gray-900 border-gray-300 focus:border-[#00A5D9]"
+            : "bg-white text-gray-900 border-gray-300 focus:border-primary"
         )}
       />
       {loading ? (
         <div className="absolute right-3 top-1/2 -translate-y-1/2">
-          <div className="w-4 h-4 border-2 border-[#00A5D9] border-t-transparent rounded-full animate-spin" />
+          <div className="w-4 h-4 border-2 border-primary border-t-transparent rounded-full animate-spin" />
         </div>
       ) : value && !disabled ? (
         <button
@@ -186,7 +186,7 @@ function LocationInput({
                     type="button"
                     onMouseDown={(e) => e.preventDefault()}
                     onClick={() => handleSelect(name)}
-                    className="w-full text-left px-3 py-2.5 text-sm font-medium text-gray-900 hover:bg-blue-50 cursor-pointer"
+                    className="w-full text-left px-3 py-2.5 text-sm font-medium text-gray-900 hover:bg-primary-50 cursor-pointer"
                   >
                     {name}
                   </button>
@@ -202,7 +202,7 @@ function LocationInput({
                 type="button"
                 onMouseDown={(e) => e.preventDefault()}
                 onClick={() => handleSelect(dest.name)}
-                className="w-full text-left px-3 py-2.5 text-sm font-medium text-gray-900 hover:bg-blue-50 cursor-pointer flex items-center justify-between gap-2"
+                className="w-full text-left px-3 py-2.5 text-sm font-medium text-gray-900 hover:bg-primary-50 cursor-pointer flex items-center justify-between gap-2"
               >
                 {dest.name}
                 <span className="text-xs font-normal text-gray-400">{dest.state}</span>
@@ -224,7 +224,7 @@ function LocationInput({
                 onClick={() => handleSelect(s.value)}
                 className={clsx(
                   "w-full text-left px-3 py-2.5 text-sm text-gray-700 flex items-center gap-2 cursor-pointer",
-                  i === active ? "bg-blue-50" : "hover:bg-blue-50"
+                  i === active ? "bg-primary-50" : "hover:bg-primary-50"
                 )}
               >
                 <MapPin className="w-3.5 h-3.5 text-gray-400 shrink-0" /> {s.label}
@@ -295,7 +295,7 @@ function AirportInput({
         onFocus={() => setOpen(true)}
         onChange={(e) => { onChange(e.target.value); setOpen(true); setActive(-1); }}
         onKeyDown={handleKeyDown}
-        className="w-full pl-9 pr-9 py-3 border rounded-xl text-sm sm:text-base font-extrabold focus:outline-none transition-all shadow-sm bg-white text-gray-900 border-gray-300 focus:border-[#00A5D9]"
+        className="w-full pl-9 pr-9 py-3 border rounded-xl text-sm sm:text-base font-extrabold focus:outline-none transition-all shadow-sm bg-white text-gray-900 border-gray-300 focus:border-primary"
       />
       {value && (
         <button
@@ -328,7 +328,7 @@ function AirportInput({
                     onClick={() => select(a.label)}
                     className={clsx(
                       "w-full text-left px-3 py-2.5 text-sm font-medium text-gray-900 cursor-pointer",
-                      i === active ? "bg-blue-50" : "hover:bg-blue-50"
+                      i === active ? "bg-primary-50" : "hover:bg-primary-50"
                     )}
                   >
                     {a.label}
@@ -376,7 +376,7 @@ function TrustTicker({ messages }: { messages: TickerMessage[] }) {
       onMouseLeave={() => setPaused(false)}
       onFocus={() => setPaused(true)}
       onBlur={() => setPaused(false)}
-      className="bg-[#f0f6ff] border border-blue-100 rounded-lg pl-3 pr-2.5 mb-1.5 flex items-center justify-between gap-3"
+      className="bg-[#f0f6ff] border border-primary-100 rounded-lg pl-3 pr-2.5 mb-1.5 flex items-center justify-between gap-3"
     >
       <div className="relative h-8 overflow-hidden min-w-0 flex-1" aria-live={paused ? "polite" : "off"}>
         {messages.map(({ icon: Icon, text }, i) => {
@@ -393,7 +393,7 @@ function TrustTicker({ messages }: { messages: TickerMessage[] }) {
                 state === "next" && "opacity-0 translate-y-full"
               )}
             >
-              <Icon className="w-4 h-4 text-[#00A5D9] shrink-0" />
+              <Icon className="w-4 h-4 text-primary shrink-0" />
               <span className="truncate">{text}</span>
             </div>
           );
@@ -408,7 +408,7 @@ function TrustTicker({ messages }: { messages: TickerMessage[] }) {
               aria-label={`Show message ${i + 1} of ${count}`}
               aria-current={i === current}
               onClick={() => setIndex(i)}
-              className={clsx("h-1.5 rounded-full transition-all cursor-pointer", i === current ? "w-4 bg-[#00A5D9]" : "w-1.5 bg-[#00A5D9]/30 hover:bg-[#00A5D9]/60")}
+              className={clsx("h-1.5 rounded-full transition-all cursor-pointer", i === current ? "w-4 bg-primary" : "w-1.5 bg-primary/30 hover:bg-primary/60")}
             />
           ))}
         </div>
@@ -443,8 +443,8 @@ function Segmented<T extends string>({ name, value, onChange, options, className
           <label
             key={o.value}
             className={clsx(
-              "flex items-center justify-center gap-1.5 rounded-lg px-2 py-2 text-[13px] sm:text-sm font-extrabold cursor-pointer select-none transition-all focus-within:ring-2 focus-within:ring-[#00A5D9]/40",
-              on ? "bg-[#00A5D9] text-white shadow-sm" : "text-gray-700 hover:bg-white/70"
+              "flex items-center justify-center gap-1.5 rounded-lg px-2 py-2 text-[13px] sm:text-sm font-extrabold cursor-pointer select-none transition-all focus-within:ring-2 focus-within:ring-primary/40",
+              on ? "bg-primary text-white shadow-sm" : "text-gray-700 hover:bg-white/70"
             )}
           >
             <input type="radio" name={name} checked={on} onChange={() => onChange(o.value)} className="sr-only" />
@@ -592,7 +592,7 @@ export function CabSearchWidget() {
           className="object-cover object-center opacity-85"
           priority
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-blue-950/40 via-sky-950/20 to-slate-900/60" />
+        <div className="absolute inset-0 bg-gradient-to-b from-primary-dark/40 via-primary-dark/20 to-slate-900/60" />
       </div>
 
       <div className="max-w-[1380px] mx-auto px-4 sm:px-6 relative z-10">
@@ -614,7 +614,7 @@ export function CabSearchWidget() {
                       onClick={() => setTab(id)}
                       className={clsx(
                         "flex items-center justify-center gap-1.5 rounded-lg px-1 py-2 text-[13px] sm:text-sm font-extrabold transition-all cursor-pointer",
-                        active ? "bg-white text-[#00A5D9] shadow-sm ring-1 ring-black/5" : "text-gray-500 hover:text-gray-800"
+                        active ? "bg-white text-primary shadow-sm ring-1 ring-black/5" : "text-gray-500 hover:text-gray-800"
                       )}
                     >
                       <Icon className="w-4 h-4 sm:w-5 sm:h-5 shrink-0" />
@@ -677,7 +677,7 @@ export function CabSearchWidget() {
                             onChange={(e) => setFromLocation(e.target.value)}
                             required
                             className={clsx(
-                              "w-full appearance-none pl-9 pr-9 py-3 border rounded-xl text-sm sm:text-base font-extrabold bg-white border-gray-300 focus:outline-none focus:border-[#00A5D9] shadow-sm cursor-pointer transition-all",
+                              "w-full appearance-none pl-9 pr-9 py-3 border rounded-xl text-sm sm:text-base font-extrabold bg-white border-gray-300 focus:outline-none focus:border-primary shadow-sm cursor-pointer transition-all",
                               fromLocation ? "text-gray-900" : "text-gray-500"
                             )}
                           >
@@ -693,7 +693,7 @@ export function CabSearchWidget() {
                       {/* Package */}
                       <div className="min-w-0">
                         <div className="flex items-center gap-1 mb-0.5">
-                          <Clock className="w-2.5 h-2.5 text-[#00A5D9]" />
+                          <Clock className="w-2.5 h-2.5 text-primary" />
                           <label htmlFor="hourly-package" className="text-[10px] font-black text-gray-500 uppercase tracking-wider">Select package</label>
                         </div>
                         <div className="relative">
@@ -703,7 +703,7 @@ export function CabSearchWidget() {
                             onChange={(e) => setHourlyPackage(e.target.value)}
                             disabled={packages.length === 0}
                             required
-                            className="w-full appearance-none pl-3 pr-9 py-3 border rounded-xl text-sm sm:text-base font-extrabold bg-white text-gray-900 border-gray-300 focus:outline-none focus:border-[#00A5D9] shadow-sm cursor-pointer disabled:bg-gray-100 disabled:text-gray-500 disabled:cursor-not-allowed transition-all"
+                            className="w-full appearance-none pl-3 pr-9 py-3 border rounded-xl text-sm sm:text-base font-extrabold bg-white text-gray-900 border-gray-300 focus:outline-none focus:border-primary shadow-sm cursor-pointer disabled:bg-gray-100 disabled:text-gray-500 disabled:cursor-not-allowed transition-all"
                           >
                             {packages.length === 0 ? (
                               <option value="">No rental packages available</option>
@@ -751,7 +751,7 @@ export function CabSearchWidget() {
                           disabled={!fromLocation && !toLocation}
                           aria-label="Swap pickup and destination"
                           title="Swap pickup and destination"
-                          className="w-8 h-8 md:w-9 md:h-9 rounded-full bg-white border border-gray-300 text-[#00A5D9] shadow-sm flex items-center justify-center hover:bg-[#f0f9ff] hover:border-[#00A5D9] disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer transition-colors"
+                          className="w-8 h-8 md:w-9 md:h-9 rounded-full bg-white border border-gray-300 text-primary shadow-sm flex items-center justify-center hover:bg-primary-50 hover:border-primary disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer transition-colors"
                         >
                           <ArrowLeftRight className="w-4 h-4 rotate-90 md:rotate-0" />
                         </button>
@@ -763,7 +763,7 @@ export function CabSearchWidget() {
                     {/* TO */}
                     <div className="relative min-w-0">
                       <div className="flex items-center gap-1 mb-0.5">
-                        <span className="w-2 h-2 rounded-full bg-[#FF6600]" />
+                        <span className="w-2 h-2 rounded-full bg-accent" />
                         <label className="text-[10px] font-black text-gray-500 uppercase tracking-wider">TO</label>
                       </div>
                       {airportTo ? (
@@ -785,10 +785,10 @@ export function CabSearchWidget() {
                   {/* Optional stop on the way (outstation only) */}
                   {tab === "outstation" && (
                     hasStop ? (
-                      <div className="flex items-start gap-2.5 rounded-xl border border-blue-200 bg-blue-50/60 p-2.5">
-                        <span className="mt-1 w-2.5 h-2.5 rounded-full bg-blue-500 shrink-0" />
+                      <div className="flex items-start gap-2.5 rounded-xl border border-primary-200 bg-primary-50/60 p-2.5">
+                        <span className="mt-1 w-2.5 h-2.5 rounded-full bg-primary shrink-0" />
                         <div className="flex-1 min-w-0">
-                          <label className="mb-0.5 block text-[10px] font-black uppercase tracking-wider text-blue-900">Stop on the way</label>
+                          <label className="mb-0.5 block text-[10px] font-black uppercase tracking-wider text-primary-dark">Stop on the way</label>
                           <LocationInput
                             value={stopLocation}
                             onChange={setStopLocation}
@@ -811,7 +811,7 @@ export function CabSearchWidget() {
                       <button
                         type="button"
                         onClick={() => setHasStop(true)}
-                        className="inline-flex items-center gap-1.5 rounded-full border border-dashed border-[#00A5D9]/60 bg-[#f0f9ff] px-3.5 py-1.5 text-xs font-extrabold text-[#0B7AA8] hover:bg-[#e0f2fe] hover:border-[#00A5D9] cursor-pointer transition-colors"
+                        className="inline-flex items-center gap-1.5 rounded-full border border-dashed border-primary/60 bg-primary-50 px-3.5 py-1.5 text-xs font-extrabold text-[#0B7AA8] hover:bg-primary-100 hover:border-primary cursor-pointer transition-colors"
                       >
                         <Plus className="w-3.5 h-3.5" /> Add a stop on the way
                       </button>
@@ -824,7 +824,7 @@ export function CabSearchWidget() {
 
                   {/* DATE */}
                   <div className="p-1 px-3 bg-[#f8fafc] rounded-xl border border-gray-200 flex items-center gap-2 min-w-0">
-                    <div className="w-7 h-7 rounded-lg bg-orange-100 text-orange-600 flex items-center justify-center flex-shrink-0">
+                    <div className="w-7 h-7 rounded-lg bg-accent-100 text-accent flex items-center justify-center flex-shrink-0">
                       <Calendar className="w-3.5 h-3.5" />
                     </div>
                     <div className="min-w-0 flex-1">
@@ -862,7 +862,7 @@ export function CabSearchWidget() {
 
                   {/* TIME */}
                   <div className="p-1 px-3 bg-[#f8fafc] rounded-xl border border-gray-200 flex items-center gap-2 min-w-0">
-                    <div className="w-7 h-7 rounded-lg bg-blue-100 text-blue-600 flex items-center justify-center flex-shrink-0">
+                    <div className="w-7 h-7 rounded-lg bg-primary-100 text-primary flex items-center justify-center flex-shrink-0">
                       <Clock className="w-3.5 h-3.5" />
                     </div>
                     <div className="min-w-0 flex-1">
@@ -873,7 +873,7 @@ export function CabSearchWidget() {
 
                   {/* PASSENGERS */}
                   <div className="p-1 px-3 bg-[#f8fafc] rounded-xl border border-gray-200 flex items-center gap-2 min-w-0">
-                    <div className="w-7 h-7 rounded-lg bg-purple-100 text-purple-600 flex items-center justify-center flex-shrink-0">
+                    <div className="w-7 h-7 rounded-lg bg-primary-100 text-primary flex items-center justify-center flex-shrink-0">
                       <Briefcase className="w-3.5 h-3.5" />
                     </div>
                     <div className="min-w-0 flex-1">
@@ -900,7 +900,7 @@ export function CabSearchWidget() {
                 {/* 6. CTA Button */}
                 <button
                   type="submit"
-                  className="w-full py-2 px-8 rounded-xl bg-gradient-to-r from-[#FF6600] to-[#E65200] hover:from-[#e65200] hover:to-[#cc4400] text-white font-black text-base tracking-wider uppercase shadow-lg shadow-orange-500/25 transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer active:scale-[0.99]"
+                  className="w-full py-2 px-8 rounded-xl bg-accent hover:bg-accent-dark text-primary font-black text-base tracking-wider uppercase shadow-lg shadow-orange-500/25 transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer active:scale-[0.99]"
                 >
                   <Search className="w-4 h-4 stroke-[3]" />
                   <span>SEARCH CABS</span>
@@ -933,7 +933,7 @@ export function CabSearchWidget() {
               </div>
               <div className="flex flex-col items-center sm:items-start mt-1 sm:mt-0">
                 <span className="font-extrabold text-gray-900 text-[10px] sm:text-sm leading-tight">Google</span>
-                <div className="flex text-[#ffb400] my-0.5 gap-[1px]">
+                <div className="flex text-accent my-0.5 gap-[1px]">
                   {[...Array(5)].map((_, i) => (
                     <Star key={i} className="w-[10px] h-[10px] sm:w-[14px] sm:h-[14px] fill-current" />
                   ))}
@@ -957,8 +957,8 @@ export function CabSearchWidget() {
 
             {/* 24/7 Support */}
             <div className="flex flex-col sm:flex-row items-center gap-1.5 sm:gap-3.5 text-center sm:text-left">
-              <div className="w-9 h-9 sm:w-11 sm:h-11 bg-blue-50 rounded-full flex items-center justify-center shadow-sm border border-blue-100 flex-shrink-0">
-                <Headphones className="w-5 h-5 text-[#0B4A9C]" />
+              <div className="w-9 h-9 sm:w-11 sm:h-11 bg-primary-50 rounded-full flex items-center justify-center shadow-sm border border-primary-100 flex-shrink-0">
+                <Headphones className="w-5 h-5 text-primary" />
               </div>
               <div className="flex flex-col items-center sm:items-start mt-1 sm:mt-0">
                 <span className="font-extrabold text-gray-900 text-[10px] sm:text-sm leading-tight">24/7 Support</span>

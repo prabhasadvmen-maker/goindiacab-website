@@ -66,7 +66,7 @@ export function SavaariHero() {
                 className={clsx(
                   "px-6 py-2.5 font-black text-xs sm:text-sm uppercase tracking-wider transition-colors cursor-pointer min-w-[110px]",
                   tripTab === "oneway"
-                    ? "bg-[#00A5D9] text-white"
+                    ? "bg-primary text-white"
                     : "bg-white text-gray-800 hover:bg-gray-50"
                 )}
               >
@@ -80,7 +80,7 @@ export function SavaariHero() {
                 className={clsx(
                   "px-6 py-2.5 font-black text-xs sm:text-sm uppercase tracking-wider transition-colors border-l border-gray-300 cursor-pointer min-w-[110px]",
                   tripTab === "roundtrip"
-                    ? "bg-[#00A5D9] text-white"
+                    ? "bg-primary text-white"
                     : "bg-white text-gray-800 hover:bg-gray-50"
                 )}
               >
@@ -94,7 +94,7 @@ export function SavaariHero() {
                 className={clsx(
                   "px-6 py-2.5 font-black text-xs sm:text-sm uppercase tracking-wider transition-colors border-l border-gray-300 cursor-pointer min-w-[110px]",
                   tripTab === "local"
-                    ? "bg-[#00A5D9] text-white"
+                    ? "bg-primary text-white"
                     : "bg-white text-gray-800 hover:bg-gray-50"
                 )}
               >
@@ -108,7 +108,7 @@ export function SavaariHero() {
                 className={clsx(
                   "px-6 py-2.5 font-black text-xs sm:text-sm uppercase tracking-wider transition-colors border-l border-gray-300 cursor-pointer min-w-[110px]",
                   tripTab === "airport"
-                    ? "bg-[#00A5D9] text-white"
+                    ? "bg-primary text-white"
                     : "bg-white text-gray-800 hover:bg-gray-50"
                 )}
               >
@@ -127,7 +127,7 @@ export function SavaariHero() {
                 <label className="block text-xs font-black text-gray-800 uppercase mb-1">
                   FROM
                 </label>
-                <div className="relative flex items-center border-b-2 border-gray-300 focus-within:border-[#00A5D9] pb-1.5 transition-colors">
+                <div className="relative flex items-center border-b-2 border-gray-300 focus-within:border-primary pb-1.5 transition-colors">
                   <Search className="w-4 h-4 text-gray-400 mr-2 flex-shrink-0" />
                   <input
                     type="text"
@@ -150,7 +150,7 @@ export function SavaariHero() {
                   onClick={handleSwap}
                   title="Swap Locations"
                   style={{ cursor: "pointer" }}
-                  className="w-9 h-9 rounded-full border border-cyan-400 text-[#00A5D9] hover:bg-cyan-50 flex items-center justify-center transition-all cursor-pointer shadow-sm"
+                  className="w-9 h-9 rounded-full border border-primary-light text-primary hover:bg-primary-50 flex items-center justify-center transition-all cursor-pointer shadow-sm"
                 >
                   <ArrowLeftRight className="w-4 h-4" />
                 </button>
@@ -161,7 +161,7 @@ export function SavaariHero() {
                 <label className="block text-xs font-black text-gray-800 uppercase mb-1">
                   TO
                 </label>
-                <div className="relative flex items-center border-b-2 border-gray-300 focus-within:border-[#00A5D9] pb-1.5 transition-colors">
+                <div className="relative flex items-center border-b-2 border-gray-300 focus-within:border-primary pb-1.5 transition-colors">
                   <Search className="w-4 h-4 text-gray-400 mr-2 flex-shrink-0" />
                   <input
                     type="text"
@@ -185,7 +185,7 @@ export function SavaariHero() {
                     onChange={(e) => setPickupDate(e.target.value)}
                     className="w-full text-xs sm:text-sm font-bold text-gray-900 bg-transparent focus:outline-none cursor-pointer"
                   />
-                  <ChevronDown className="w-4 h-4 text-[#00A5D9] pointer-events-none ml-1" />
+                  <ChevronDown className="w-4 h-4 text-primary pointer-events-none ml-1" />
                 </div>
               </div>
 
@@ -201,7 +201,7 @@ export function SavaariHero() {
                     onChange={(e) => setPickupTime(e.target.value)}
                     className="w-full text-xs sm:text-sm font-bold text-gray-900 bg-transparent focus:outline-none cursor-pointer"
                   />
-                  <ChevronDown className="w-4 h-4 text-[#00A5D9] pointer-events-none ml-1" />
+                  <ChevronDown className="w-4 h-4 text-primary pointer-events-none ml-1" />
                 </div>
               </div>
 
@@ -212,7 +212,7 @@ export function SavaariHero() {
               <button
                 type="submit"
                 style={{ cursor: "pointer" }}
-                className="px-12 py-3.5 rounded-xl bg-gradient-to-r from-[#FF6600] to-[#E65200] hover:from-[#e65200] hover:to-[#cc4400] text-white font-black text-base sm:text-lg tracking-wider uppercase shadow-xl hover:shadow-2xl transition-all cursor-pointer whitespace-nowrap active:scale-95"
+                className="px-12 py-3.5 rounded-xl bg-accent hover:bg-accent-dark text-primary font-black text-base sm:text-lg tracking-wider uppercase shadow-xl hover:shadow-2xl transition-all cursor-pointer whitespace-nowrap active:scale-95"
               >
                 EXPLORE CABS
               </button>
@@ -234,7 +234,7 @@ export function SavaariHero() {
           
           {/* App Store Rating */}
           <div className="flex items-center gap-2.5">
-            <div className="w-7 h-7 rounded-lg bg-sky-500 text-white flex items-center justify-center font-black text-xs shadow-sm">
+            <div className="w-7 h-7 rounded-lg bg-primary text-white flex items-center justify-center font-black text-xs shadow-sm">
               
             </div>
             <div className="text-left">

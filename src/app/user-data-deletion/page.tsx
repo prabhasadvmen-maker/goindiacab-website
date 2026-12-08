@@ -24,7 +24,7 @@ export default function UserDataDeletionPage() {
         <Container>
           <Breadcrumb items={[{ label: "User Data Deletion" }]} />
           <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mt-4">
-            User Data <span className="text-[#00A5D9]">Deletion Request</span>
+            User Data <span className="text-primary">Deletion Request</span>
           </h1>
           <p className="text-gray-500 mt-3 text-base max-w-2xl">
             You have the right to request deletion of your personal data from our systems. Fill the form below and we will process your request within 7 business days.
@@ -58,7 +58,7 @@ export default function UserDataDeletionPage() {
                   placeholder="Enter your full name"
                   value={form.name}
                   onChange={(e) => setForm({ ...form, name: e.target.value })}
-                  className="w-full px-4 py-3 border border-gray-300 rounded-xl text-sm focus:outline-none focus:border-[#00A5D9] focus:ring-1 focus:ring-[#00A5D9]"
+                  className="w-full px-4 py-3 border border-gray-300 rounded-xl text-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary"
                 />
               </div>
 
@@ -70,7 +70,7 @@ export default function UserDataDeletionPage() {
                   placeholder="Enter your registered email"
                   value={form.email}
                   onChange={(e) => setForm({ ...form, email: e.target.value })}
-                  className="w-full px-4 py-3 border border-gray-300 rounded-xl text-sm focus:outline-none focus:border-[#00A5D9] focus:ring-1 focus:ring-[#00A5D9]"
+                  className="w-full px-4 py-3 border border-gray-300 rounded-xl text-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary"
                 />
               </div>
 
@@ -82,7 +82,7 @@ export default function UserDataDeletionPage() {
                   placeholder="Enter your registered phone number"
                   value={form.phone}
                   onChange={(e) => setForm({ ...form, phone: e.target.value })}
-                  className="w-full px-4 py-3 border border-gray-300 rounded-xl text-sm focus:outline-none focus:border-[#00A5D9] focus:ring-1 focus:ring-[#00A5D9]"
+                  className="w-full px-4 py-3 border border-gray-300 rounded-xl text-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary"
                 />
               </div>
 
@@ -93,7 +93,7 @@ export default function UserDataDeletionPage() {
                   placeholder="Tell us why you want to delete your data..."
                   value={form.reason}
                   onChange={(e) => setForm({ ...form, reason: e.target.value })}
-                  className="w-full px-4 py-3 border border-gray-300 rounded-xl text-sm focus:outline-none focus:border-[#00A5D9] focus:ring-1 focus:ring-[#00A5D9] resize-none"
+                  className="w-full px-4 py-3 border border-gray-300 rounded-xl text-sm focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary resize-none"
                 />
               </div>
 
@@ -107,8 +107,8 @@ export default function UserDataDeletionPage() {
             </form>
 
             <div className="mt-10 pt-8 border-t border-gray-200 text-sm text-gray-500 space-y-2">
-              <p>For any queries, contact us at <a href={`mailto:${siteConfig.email}`} className="text-[#00A5D9] font-semibold">{siteConfig.email}</a></p>
-              <p>Or call us at <a href={`tel:${siteConfig.phone.support}`} className="text-[#00A5D9] font-semibold">{siteConfig.phone.support}</a></p>
+              <p>For any queries, contact us at <a href={`mailto:${siteConfig.email}`} className="text-primary font-semibold">{siteConfig.email}</a></p>
+              <p>Or call us at <a href={`tel:${siteConfig.phone.support}`} className="text-primary font-semibold">{siteConfig.phone.support}</a></p>
             </div>
           </div>
         )}

@@ -56,8 +56,8 @@ export function Breadcrumb({ items, showBackButton = true }: BreadcrumbProps) {
         <nav aria-label="Breadcrumb" className="flex-1 min-w-[200px]">
           <ol className="flex items-center space-x-2 text-xs sm:text-sm text-gray-600 overflow-x-auto whitespace-nowrap pb-1 scrollbar-hide">
             <li>
-              <Link href="/" className="flex items-center hover:text-[#00A5D9] transition font-semibold">
-                <Home className="w-4 h-4 text-gray-500 hover:text-[#00A5D9]" />
+              <Link href="/" className="flex items-center hover:text-primary transition font-semibold">
+                <Home className="w-4 h-4 text-gray-500 hover:text-primary" />
                 <span className="sr-only">Home</span>
               </Link>
             </li>
@@ -71,7 +71,7 @@ export function Breadcrumb({ items, showBackButton = true }: BreadcrumbProps) {
                       {item.label}
                     </span>
                   ) : (
-                    <Link href={item.href} className="hover:text-[#00A5D9] transition truncate font-medium">
+                    <Link href={item.href} className="hover:text-primary transition truncate font-medium">
                       {item.label}
                     </Link>
                   )}
@@ -87,9 +87,9 @@ export function Breadcrumb({ items, showBackButton = true }: BreadcrumbProps) {
             type="button"
             onClick={handleBack}
             style={{ cursor: "pointer" }}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-gray-300 hover:border-[#00A5D9] bg-white text-gray-700 hover:text-[#00A5D9] font-bold text-xs sm:text-sm shadow-2xs transition-all cursor-pointer active:scale-95 flex-shrink-0"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-gray-300 hover:border-primary bg-white text-gray-700 hover:text-primary font-bold text-xs sm:text-sm shadow-2xs transition-all cursor-pointer active:scale-95 flex-shrink-0"
           >
-            <ArrowLeft className="w-4 h-4 text-[#00A5D9]" />
+            <ArrowLeft className="w-4 h-4 text-primary" />
             <span>Back</span>
           </button>
         )}

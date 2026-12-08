@@ -17,7 +17,7 @@ export function ServicesSection() {
             {/* Box 1 */}
             <div className="neo-flat p-6 md:p-8 rounded-3xl flex flex-col sm:flex-row items-start transition-all hover:-translate-y-1">
               <div className="w-16 h-16 rounded-2xl neo-pressed flex items-center justify-center shrink-0 mb-5 sm:mb-0 sm:mr-6">
-                <Car className="w-7 h-7 text-[#3f51b5]" />
+                <Car className="w-7 h-7 text-primary" />
               </div>
               <div>
                 <h3 className="text-xl font-bold mb-3 text-[#2d3748]">Outstation Cab Service</h3>
@@ -30,13 +30,13 @@ export function ServicesSection() {
             {/* Box 2 */}
             <div className="neo-flat p-6 md:p-8 rounded-3xl flex flex-col sm:flex-row items-start transition-all hover:-translate-y-1">
               <div className="w-16 h-16 rounded-2xl neo-pressed flex items-center justify-center shrink-0 mb-5 sm:mb-0 sm:mr-6">
-                <CarFront className="w-7 h-7 text-[#3f51b5]" />
+                <CarFront className="w-7 h-7 text-primary" />
               </div>
               <div>
                 <h3 className="text-xl font-bold mb-3 text-[#2d3748]">Local Cab &amp; Taxi Tour Packages</h3>
                 <p className="text-[15px] text-[#718096] leading-relaxed">
                   Need a cab for meetings, shopping, hospital visits or sightseeing within the city? Go India Cab offers local hourly rentals and taxi tour packages covering popular destinations like Agra, Jaipur, Shimla, Manali and Rishikesh. Confirm package duration, kilometre limits and extra-hour charges before booking.{" "}
-                  <Link href="/tempo-traveller-on-rent-in-delhi" className="text-[#3f51b5] font-semibold underline underline-offset-2 hover:text-[#2d3748]">
+                  <Link href="/tempo-traveller-on-rent-in-delhi" className="text-primary font-semibold underline underline-offset-2 hover:text-[#2d3748]">
                     Tempo Traveller on Rent in Delhi
                   </Link>{" "}is also available for group travel.
                 </p>

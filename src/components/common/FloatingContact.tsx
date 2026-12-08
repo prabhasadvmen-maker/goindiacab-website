@@ -9,7 +9,7 @@ export function FloatingContact() {
       {/* Phone FAB */}
       <a 
         href={`tel:${siteConfig.phone.booking1}`}
-        className="w-14 h-14 bg-[#3f51b5] rounded-full flex items-center justify-center text-white shadow-lg hover:scale-110 transition-transform duration-300"
+        className="w-14 h-14 bg-primary rounded-full flex items-center justify-center text-white shadow-lg hover:scale-110 transition-transform duration-300"
         aria-label="Call Us"
       >
         <Phone className="w-6 h-6 fill-current" />

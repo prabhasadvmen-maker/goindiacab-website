@@ -49,7 +49,7 @@ export function BookingForm({ variant = 'hero' }: BookingFormProps) {
             </h3>
             <p className="text-xs text-gray-500 mt-0.5">Lowest Prices Guaranteed Across India</p>
           </div>
-          <span className="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-blue-50 text-[#0B4A9C]">
+          <span className="inline-flex items-center px-2.5 py-1 rounded-full text-xs font-semibold bg-primary-50 text-primary">
             <ShieldCheck className="w-3.5 h-3.5 mr-1" />
             100% Safe
           </span>
@@ -71,7 +71,7 @@ export function BookingForm({ variant = 'hero' }: BookingFormProps) {
                 type="text"
                 id="name"
                 required
-                className="w-full pl-10 pr-4 py-3 bg-gray-50/80 border border-gray-200 rounded-xl text-sm font-medium text-gray-900 placeholder-gray-400 focus:outline-none focus:bg-white focus:border-[#0B4A9C] focus:ring-2 focus:ring-[#0B4A9C]/10 transition-all"
+                className="w-full pl-10 pr-4 py-3 bg-gray-50/80 border border-gray-200 rounded-xl text-sm font-medium text-gray-900 placeholder-gray-400 focus:outline-none focus:bg-white focus:border-primary focus:ring-2 focus:ring-primary/10 transition-all"
                 placeholder="e.g. Rahul Sharma"
               />
             </div>
@@ -92,7 +92,7 @@ export function BookingForm({ variant = 'hero' }: BookingFormProps) {
                 required
                 pattern="[0-9]{10}"
                 title="Please enter a valid 10-digit phone number"
-                className="w-full pl-10 pr-4 py-3 bg-gray-50/80 border border-gray-200 rounded-xl text-sm font-medium text-gray-900 placeholder-gray-400 focus:outline-none focus:bg-white focus:border-[#0B4A9C] focus:ring-2 focus:ring-[#0B4A9C]/10 transition-all"
+                className="w-full pl-10 pr-4 py-3 bg-gray-50/80 border border-gray-200 rounded-xl text-sm font-medium text-gray-900 placeholder-gray-400 focus:outline-none focus:bg-white focus:border-primary focus:ring-2 focus:ring-primary/10 transition-all"
                 placeholder="9876543210"
               />
             </div>
@@ -104,14 +104,14 @@ export function BookingForm({ variant = 'hero' }: BookingFormProps) {
               Pickup Location
             </label>
             <div className="relative">
-              <div className="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-blue-600">
+              <div className="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-primary">
                 <MapPin className="w-4 h-4" />
               </div>
               <input
                 type="text"
                 id="pickup"
                 required
-                className="w-full pl-10 pr-4 py-3 bg-gray-50/80 border border-gray-200 rounded-xl text-sm font-medium text-gray-900 placeholder-gray-400 focus:outline-none focus:bg-white focus:border-[#0B4A9C] focus:ring-2 focus:ring-[#0B4A9C]/10 transition-all"
+                className="w-full pl-10 pr-4 py-3 bg-gray-50/80 border border-gray-200 rounded-xl text-sm font-medium text-gray-900 placeholder-gray-400 focus:outline-none focus:bg-white focus:border-primary focus:ring-2 focus:ring-primary/10 transition-all"
                 placeholder="e.g. Delhi Airport / Connaught Place"
               />
             </div>
@@ -123,14 +123,14 @@ export function BookingForm({ variant = 'hero' }: BookingFormProps) {
               Drop Location
             </label>
             <div className="relative">
-              <div className="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-orange-500">
+              <div className="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-accent">
                 <Navigation className="w-4 h-4" />
               </div>
               <input
                 type="text"
                 id="drop"
                 required
-                className="w-full pl-10 pr-4 py-3 bg-gray-50/80 border border-gray-200 rounded-xl text-sm font-medium text-gray-900 placeholder-gray-400 focus:outline-none focus:bg-white focus:border-[#0B4A9C] focus:ring-2 focus:ring-[#0B4A9C]/10 transition-all"
+                className="w-full pl-10 pr-4 py-3 bg-gray-50/80 border border-gray-200 rounded-xl text-sm font-medium text-gray-900 placeholder-gray-400 focus:outline-none focus:bg-white focus:border-primary focus:ring-2 focus:ring-primary/10 transition-all"
                 placeholder="e.g. Jaipur / Agra / Shimla"
               />
             </div>
@@ -140,7 +140,7 @@ export function BookingForm({ variant = 'hero' }: BookingFormProps) {
         <button
           type="submit"
           disabled={status === 'submitting'}
-          className="w-full mt-4 bg-[#F27A1A] hover:bg-[#d96912] text-white font-bold py-3.5 px-6 rounded-xl shadow-md flex items-center justify-center gap-2 transition-all cursor-pointer active:scale-[0.99] disabled:opacity-75"
+          className="w-full mt-4 bg-accent hover:bg-accent-dark text-primary font-bold py-3.5 px-6 rounded-xl shadow-md flex items-center justify-center gap-2 transition-all cursor-pointer active:scale-[0.99] disabled:opacity-75"
         >
           <span>{status === 'submitting' ? 'Getting Fare Quote...' : 'Get Best Price Now'}</span>
           <ArrowRight className="w-4 h-4" />

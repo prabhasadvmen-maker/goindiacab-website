@@ -93,7 +93,7 @@ export default function BookingPage({ params }: { params: Promise<{ id: string }
       <div className="min-h-[60vh] bg-gray-50 flex flex-col items-center justify-center px-4 text-center">
         <h1 className="text-2xl font-bold text-gray-900">Booking not found</h1>
         <p className="text-gray-500 mt-2">We couldn&apos;t find this booking on this device.</p>
-        <Link href="/" className="mt-5 px-6 py-3 rounded-xl bg-[#FF6600] text-white font-bold shadow-lg">Go to Home</Link>
+        <Link href="/" className="mt-5 px-6 py-3 rounded-xl bg-accent text-primary font-bold shadow-lg">Go to Home</Link>
       </div>
     );
   }
@@ -181,7 +181,7 @@ export default function BookingPage({ params }: { params: Promise<{ id: string }
                       <div className="flex flex-col items-center">
                         <span
                           className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full border-2 text-xs font-bold ${
-                            done ? "bg-green-600 border-green-600 text-white" : active ? "border-[#FF6600] bg-orange-50 text-[#FF6600] ring-4 ring-orange-100" : "border-gray-200 bg-white text-gray-300"
+                            done ? "bg-green-600 border-green-600 text-white" : active ? "border-accent bg-accent-50 text-accent-ink ring-4 ring-accent-100" : "border-gray-200 bg-white text-gray-300"
                           }`}
                         >
                           {done ? <Check className="w-4 h-4" /> : i + 1}
@@ -204,21 +204,21 @@ export default function BookingPage({ params }: { params: Promise<{ id: string }
             )}
 
             {!cancelled && currentIdx === 0 && (
-              <p className="mt-1 rounded-lg bg-blue-50 px-3 py-2 text-xs text-blue-800">
+              <p className="mt-1 rounded-lg bg-primary-50 px-3 py-2 text-xs text-primary-dark">
                 A driver has not been assigned yet. You will get an email and see the driver details on this page as soon as one is assigned.
               </p>
             )}
 
             {!cancelled && currentIdx >= 1 && b.driver && (
-              <div className="mt-1 flex items-center justify-between gap-3 rounded-xl border border-indigo-100 bg-indigo-50 p-4">
+              <div className="mt-1 flex items-center justify-between gap-3 rounded-xl border border-primary-100 bg-primary-50 p-4">
                 <div className="min-w-0">
-                  <p className="text-[11px] font-bold uppercase tracking-wide text-indigo-500">Your driver</p>
+                  <p className="text-[11px] font-bold uppercase tracking-wide text-primary">Your driver</p>
                   <p className="font-bold text-gray-900 truncate">{b.driver.name}</p>
                   {b.driver.vehicleNumber && <p className="text-xs text-gray-600">Vehicle no. <b className="font-mono">{b.driver.vehicleNumber}</b></p>}
                   {b.driver.vehicleModel && <p className="text-xs text-gray-600">{b.driver.vehicleModel}</p>}
                 </div>
                 {b.driver.phone && (
-                  <a href={`tel:${b.driver.phone}`} className="shrink-0 flex items-center gap-1.5 rounded-lg bg-indigo-600 px-4 py-2 text-sm font-bold text-white print:hidden">
+                  <a href={`tel:${b.driver.phone}`} className="shrink-0 flex items-center gap-1.5 rounded-lg bg-primary px-4 py-2 text-sm font-bold text-white print:hidden">
                     <Phone className="w-4 h-4" /> Call
                   </a>
                 )}
@@ -227,10 +227,10 @@ export default function BookingPage({ params }: { params: Promise<{ id: string }
           </div>
 
           <div className="p-5 space-y-3 text-sm text-gray-700 border-b border-gray-100">
-            <p className="flex items-center gap-2"><Car className="w-4 h-4 text-[#0B4A9C]" /> {b.trip.from} <ArrowRight className="w-3.5 h-3.5" /> {b.trip.to || "Local Rental"}</p>
-            <p className="flex items-center gap-2"><Calendar className="w-4 h-4 text-[#0B4A9C]" /> {dateTime}</p>
-            <p className="flex items-center gap-2"><User className="w-4 h-4 text-[#0B4A9C]" /> {b.passenger.name} | {b.passenger.mobile}</p>
-            <p className="flex items-center gap-2"><Car className="w-4 h-4 text-[#0B4A9C]" /> {b.vehicle.name} ({b.vehicle.model})</p>
+            <p className="flex items-center gap-2"><Car className="w-4 h-4 text-primary" /> {b.trip.from} <ArrowRight className="w-3.5 h-3.5" /> {b.trip.to || "Local Rental"}</p>
+            <p className="flex items-center gap-2"><Calendar className="w-4 h-4 text-primary" /> {dateTime}</p>
+            <p className="flex items-center gap-2"><User className="w-4 h-4 text-primary" /> {b.passenger.name} | {b.passenger.mobile}</p>
+            <p className="flex items-center gap-2"><Car className="w-4 h-4 text-primary" /> {b.vehicle.name} ({b.vehicle.model})</p>
             <p className="text-xs text-gray-500">Pickup: {b.passenger.pickupAddress}</p>
           </div>
 
@@ -250,7 +250,7 @@ export default function BookingPage({ params }: { params: Promise<{ id: string }
           </div>
 
           <div className="p-5 text-sm text-gray-700 flex items-center gap-2">
-            <Phone className="w-4 h-4 text-[#0B4A9C]" /> Need help? Call {siteConfig.phone.booking1}
+            <Phone className="w-4 h-4 text-primary" /> Need help? Call {siteConfig.phone.booking1}
           </div>
         </div>
 
@@ -258,7 +258,7 @@ export default function BookingPage({ params }: { params: Promise<{ id: string }
           <a
             href={pdfUrl}
             download
-            className="py-3.5 rounded-xl bg-[#0B4A9C] text-white font-bold shadow-lg flex items-center justify-center gap-2"
+            className="py-3.5 rounded-xl bg-primary text-white font-bold shadow-lg flex items-center justify-center gap-2"
           >
             <Download className="w-5 h-5" /> Download Receipt (PDF)
           </a>
@@ -270,7 +270,7 @@ export default function BookingPage({ params }: { params: Promise<{ id: string }
           >
             <MessageCircle className="w-5 h-5" /> Share Receipt on WhatsApp
           </a>
-          <Link href="/" className="py-3.5 rounded-xl bg-[#FF6600] text-white font-bold shadow-lg text-center">Book Another Cab</Link>
+          <Link href="/" className="py-3.5 rounded-xl bg-accent text-primary font-bold shadow-lg text-center">Book Another Cab</Link>
         </div>
       </div>
     </div>

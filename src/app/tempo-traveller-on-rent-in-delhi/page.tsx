@@ -307,13 +307,13 @@ export default function TempoTravellerPage() {
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <a href={`tel:${siteConfig.phone.booking1}`}>
-              <Button size="lg" className="bg-primary hover:bg-primary/90">
+              <Button size="lg" variant="accent">
                 <Phone className="w-4 h-4 mr-2" />
                 {siteConfig.phone.booking1}
               </Button>
             </a>
             <a href={`tel:${siteConfig.phone.booking2}`}>
-              <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
+              <Button size="lg" variant="outlineLight">
                 {siteConfig.phone.booking2}
               </Button>
             </a>

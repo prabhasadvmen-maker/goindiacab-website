@@ -62,15 +62,15 @@ export function ReviewsSection() {
       <Container>
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-extrabold mb-4 text-[#2d3748]">What Travellers Say</h2>
-          <div className="w-24 h-1 bg-[#3f51b5] opacity-50 mx-auto rounded-full mb-6"></div>
+          <div className="w-24 h-1 bg-primary opacity-50 mx-auto rounded-full mb-6"></div>
           <div className="flex items-center justify-center flex-col">
             <div className="flex items-center space-x-1 mb-2">
               {[...Array(5)].map((_, i) => (
-                <Star key={i} className="w-6 h-6 fill-[#f9c004] text-[#f9c004]" />
+                <Star key={i} className="w-6 h-6 fill-accent text-accent" />
               ))}
             </div>
             <p className="text-lg text-[#718096] font-medium">
-              Google Rating: <strong className="text-[#3f51b5]">{rating} ★</strong> based on {totalReviews} reviews
+              Google Rating: <strong className="text-primary">{rating} ★</strong> based on {totalReviews} reviews
             </p>
           </div>
         </div>
@@ -80,18 +80,18 @@ export function ReviewsSection() {
             <div key={index} className="neo-flat p-8 rounded-3xl relative">
               <div className="flex items-center space-x-1 mb-4">
                 {[...Array(review.rating)].map((_, i) => (
-                  <Star key={i} className="w-4 h-4 fill-[#f9c004] text-[#f9c004]" />
+                  <Star key={i} className="w-4 h-4 fill-accent text-accent" />
                 ))}
               </div>
               <div className="flex items-center relative z-10 min-h-[100px]">
-                <Quote className="w-8 h-8 text-[#3f51b5] opacity-20 absolute -top-2 -left-2" />
+                <Quote className="w-8 h-8 text-primary opacity-20 absolute -top-2 -left-2" />
                 <p className="text-[#4a5568] italic relative z-10 leading-relaxed font-medium mt-4">&quot;{review.text}&quot;</p>
               </div>
               <div className="flex items-center mt-8">
                 {review.photoUrl ? (
                   <img src={review.photoUrl} alt={review.name} className="w-12 h-12 rounded-full mr-4 object-cover" />
                 ) : (
-                  <div className="w-12 h-12 neo-pressed rounded-full flex items-center justify-center text-[#3f51b5] font-extrabold text-xl mr-4">
+                  <div className="w-12 h-12 neo-pressed rounded-full flex items-center justify-center text-primary font-extrabold text-xl mr-4">
                     {review.name.charAt(0)}
                   </div>
                 )}

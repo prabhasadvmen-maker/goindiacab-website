@@ -119,13 +119,13 @@ function AgraCabServicePage({ locality }: { locality: (typeof cabServiceLocaliti
           <div className="flex flex-wrap gap-3 mt-6">
             <a
               href={`tel:${siteConfig.phone.booking1}`}
-              className="inline-flex items-center gap-2 bg-[#0B4A9C] hover:bg-[#083875] text-white font-bold px-6 py-3 rounded-xl transition-all"
+              className="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-bold px-6 py-3 rounded-xl transition-all"
             >
               Call {siteConfig.phone.booking1}
             </a>
             <a
               href={`mailto:${siteConfig.email}`}
-              className="inline-flex items-center gap-2 border border-gray-300 text-gray-700 font-bold px-6 py-3 rounded-xl hover:border-[#0B4A9C] hover:text-[#0B4A9C] transition-all"
+              className="inline-flex items-center gap-2 border border-gray-300 text-gray-700 font-bold px-6 py-3 rounded-xl hover:border-primary hover:text-primary transition-all"
             >
               {siteConfig.email}
             </a>
@@ -197,7 +197,7 @@ function AgraCabServicePage({ locality }: { locality: (typeof cabServiceLocaliti
                 ].map((s) => (
                   <div key={s.title} className="p-6 rounded-2xl border border-gray-100 bg-gray-50">
                     <h3 className="text-lg font-bold text-gray-900 mb-2 flex items-center gap-2">
-                      <s.icon className="w-5 h-5 text-[#0B4A9C] shrink-0" />
+                      <s.icon className="w-5 h-5 text-primary shrink-0" />
                       {s.title}
                     </h3>
                     <p className="text-gray-600 leading-relaxed text-sm">{s.body}</p>
@@ -217,7 +217,7 @@ function AgraCabServicePage({ locality }: { locality: (typeof cabServiceLocaliti
               <div className="overflow-x-auto">
                 <table className="w-full text-sm border-collapse">
                   <thead>
-                    <tr className="bg-[#0B4A9C] text-white">
+                    <tr className="bg-primary text-white">
                       <th className="text-left p-3 font-bold rounded-tl-lg">Attraction</th>
                       <th className="text-left p-3 font-bold rounded-tr-lg">Visitor Note</th>
                     </tr>
@@ -253,9 +253,9 @@ function AgraCabServicePage({ locality }: { locality: (typeof cabServiceLocaliti
                   <Link
                     key={r.href}
                     href={r.href}
-                    className="flex flex-col p-4 rounded-xl border border-gray-200 bg-white hover:border-[#0B4A9C] hover:shadow-sm transition-all group"
+                    className="flex flex-col p-4 rounded-xl border border-gray-200 bg-white hover:border-primary hover:shadow-sm transition-all group"
                   >
-                    <span className="text-sm font-bold text-gray-800 group-hover:text-[#0B4A9C] mb-1">{r.title}</span>
+                    <span className="text-sm font-bold text-gray-800 group-hover:text-primary mb-1">{r.title}</span>
                     <span className="text-xs text-gray-500">{r.note}</span>
                   </Link>
                 ))}
@@ -279,9 +279,9 @@ function AgraCabServicePage({ locality }: { locality: (typeof cabServiceLocaliti
                   <div key={v.name} className="p-5 rounded-xl border border-gray-200 bg-gray-50 flex flex-col gap-2">
                     <h3 className="font-bold text-gray-900">{v.name}</h3>
                     <p className="text-sm text-gray-600 leading-relaxed flex-1">{v.desc}</p>
-                    <span className="text-xs font-semibold text-[#0B4A9C] bg-blue-50 px-3 py-1 rounded-full w-fit">{v.seats}</span>
+                    <span className="text-xs font-semibold text-primary bg-primary-50 px-3 py-1 rounded-full w-fit">{v.seats}</span>
                     {"link" in v && v.link && (
-                      <Link href={v.link} className="text-sm font-semibold text-[#0B4A9C] underline underline-offset-2 hover:text-[#083875]">
+                      <Link href={v.link} className="text-sm font-semibold text-primary underline underline-offset-2 hover:text-primary-dark">
                         {v.linkLabel}
                       </Link>
                     )}
@@ -349,7 +349,7 @@ function AgraCabServicePage({ locality }: { locality: (typeof cabServiceLocaliti
                   "Confirm the booking and save the booking reference and driver details provided by the team.",
                 ].map((step, i) => (
                   <li key={i} className="flex items-start gap-3 text-gray-600">
-                    <span className="w-7 h-7 rounded-full bg-[#0B4A9C] text-white text-sm font-bold flex items-center justify-center shrink-0">{i + 1}</span>
+                    <span className="w-7 h-7 rounded-full bg-primary text-white text-sm font-bold flex items-center justify-center shrink-0">{i + 1}</span>
                     <span className="pt-0.5 text-sm">{step}</span>
                   </li>
                 ))}
@@ -364,15 +364,15 @@ function AgraCabServicePage({ locality }: { locality: (typeof cabServiceLocaliti
             )}
 
             {/* Final CTA */}
-            <section className="p-6 md:p-8 rounded-2xl bg-[#0B4A9C] text-white text-center">
+            <section className="p-6 md:p-8 rounded-2xl bg-primary text-white text-center">
               <h2 className="text-xl md:text-2xl font-bold mb-3">Book Your Agra Cab</h2>
-              <p className="text-blue-100 mb-6 leading-relaxed">
+              <p className="text-primary-100 mb-6 leading-relaxed">
                 Need a local taxi, sightseeing ride or outstation cab from Agra? Share your travel details and request an available vehicle and fare quote. Review the booking terms before confirming.
               </p>
               <div className="flex flex-wrap gap-3 justify-center">
                 <a
                   href={`tel:${siteConfig.phone.booking1}`}
-                  className="inline-flex items-center gap-2 bg-white text-[#0B4A9C] font-bold px-6 py-3 rounded-xl hover:bg-blue-50 transition-all"
+                  className="inline-flex items-center gap-2 bg-white text-primary font-bold px-6 py-3 rounded-xl hover:bg-primary-50 transition-all"
                 >
                   Call {siteConfig.phone.booking1}
                 </a>
@@ -405,12 +405,12 @@ function AgraCabServicePage({ locality }: { locality: (typeof cabServiceLocaliti
                 </a>
               </div>
               {/* Delhi to Agra contextual link */}
-              <div className="bg-blue-50 p-5 rounded-2xl border border-blue-100">
-                <p className="text-sm font-bold text-[#0B4A9C] mb-2">Travelling from Delhi?</p>
+              <div className="bg-primary-50 p-5 rounded-2xl border border-primary-100">
+                <p className="text-sm font-bold text-primary mb-2">Travelling from Delhi?</p>
                 <p className="text-xs text-gray-600 mb-3">Visit the dedicated route page for Delhi to Agra cab details and booking options.</p>
                 <Link
                   href="/delhi-to-agra-cab-service"
-                  className="inline-flex items-center gap-1.5 text-sm font-bold text-[#0B4A9C] underline underline-offset-2 hover:text-[#083875]"
+                  className="inline-flex items-center gap-1.5 text-sm font-bold text-primary underline underline-offset-2 hover:text-primary-dark"
                 >
                   Delhi to Agra Cab Service →
                 </Link>
@@ -507,13 +507,13 @@ function JaipurCabServicePage({ locality }: { locality: (typeof cabServiceLocali
           <div className="flex flex-wrap gap-3 mt-6">
             <a
               href={`tel:${siteConfig.phone.booking1}`}
-              className="inline-flex items-center gap-2 bg-[#0B4A9C] hover:bg-[#083875] text-white font-bold px-6 py-3 rounded-xl transition-all"
+              className="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-bold px-6 py-3 rounded-xl transition-all"
             >
               Call {siteConfig.phone.booking1}
             </a>
             <a
               href={`mailto:${siteConfig.email}`}
-              className="inline-flex items-center gap-2 border border-gray-300 text-gray-700 font-bold px-6 py-3 rounded-xl hover:border-[#0B4A9C] hover:text-[#0B4A9C] transition-all"
+              className="inline-flex items-center gap-2 border border-gray-300 text-gray-700 font-bold px-6 py-3 rounded-xl hover:border-primary hover:text-primary transition-all"
             >
               {siteConfig.email}
             </a>
@@ -585,7 +585,7 @@ function JaipurCabServicePage({ locality }: { locality: (typeof cabServiceLocali
                 ].map((s) => (
                   <div key={s.title} className="p-6 rounded-2xl border border-gray-100 bg-gray-50">
                     <h3 className="text-lg font-bold text-gray-900 mb-2 flex items-center gap-2">
-                      <s.icon className="w-5 h-5 text-[#0B4A9C] shrink-0" />
+                      <s.icon className="w-5 h-5 text-primary shrink-0" />
                       {s.title}
                     </h3>
                     <p className="text-gray-600 leading-relaxed text-sm">{s.body}</p>
@@ -605,7 +605,7 @@ function JaipurCabServicePage({ locality }: { locality: (typeof cabServiceLocali
               <div className="overflow-x-auto">
                 <table className="w-full text-sm border-collapse">
                   <thead>
-                    <tr className="bg-[#0B4A9C] text-white">
+                    <tr className="bg-primary text-white">
                       <th className="text-left p-3 font-bold rounded-tl-lg">Attraction</th>
                       <th className="text-left p-3 font-bold rounded-tr-lg">Itinerary Note</th>
                     </tr>
@@ -641,9 +641,9 @@ function JaipurCabServicePage({ locality }: { locality: (typeof cabServiceLocali
                   <Link
                     key={r.href}
                     href={r.href}
-                    className="flex flex-col p-4 rounded-xl border border-gray-200 bg-white hover:border-[#0B4A9C] hover:shadow-sm transition-all group"
+                    className="flex flex-col p-4 rounded-xl border border-gray-200 bg-white hover:border-primary hover:shadow-sm transition-all group"
                   >
-                    <span className="text-sm font-bold text-gray-800 group-hover:text-[#0B4A9C] mb-1">{r.title}</span>
+                    <span className="text-sm font-bold text-gray-800 group-hover:text-primary mb-1">{r.title}</span>
                     <span className="text-xs text-gray-500">{r.note}</span>
                   </Link>
                 ))}
@@ -668,9 +668,9 @@ function JaipurCabServicePage({ locality }: { locality: (typeof cabServiceLocali
                   <div key={v.name} className="p-5 rounded-xl border border-gray-200 bg-gray-50 flex flex-col gap-2">
                     <h3 className="font-bold text-gray-900">{v.name}</h3>
                     <p className="text-sm text-gray-600 leading-relaxed flex-1">{v.desc}</p>
-                    <span className="text-xs font-semibold text-[#0B4A9C] bg-blue-50 px-3 py-1 rounded-full w-fit">{v.seats}</span>
+                    <span className="text-xs font-semibold text-primary bg-primary-50 px-3 py-1 rounded-full w-fit">{v.seats}</span>
                     {"link" in v && v.link && (
-                      <Link href={v.link} className="text-sm font-semibold text-[#0B4A9C] underline underline-offset-2 hover:text-[#083875]">
+                      <Link href={v.link} className="text-sm font-semibold text-primary underline underline-offset-2 hover:text-primary-dark">
                         {v.linkLabel}
                       </Link>
                     )}
@@ -738,7 +738,7 @@ function JaipurCabServicePage({ locality }: { locality: (typeof cabServiceLocali
                   "Confirm the booking and save the booking reference and driver details provided by the team.",
                 ].map((step, i) => (
                   <li key={i} className="flex items-start gap-3 text-gray-600">
-                    <span className="w-7 h-7 rounded-full bg-[#0B4A9C] text-white text-sm font-bold flex items-center justify-center shrink-0">{i + 1}</span>
+                    <span className="w-7 h-7 rounded-full bg-primary text-white text-sm font-bold flex items-center justify-center shrink-0">{i + 1}</span>
                     <span className="pt-0.5 text-sm">{step}</span>
                   </li>
                 ))}
@@ -753,15 +753,15 @@ function JaipurCabServicePage({ locality }: { locality: (typeof cabServiceLocali
             )}
 
             {/* Final CTA */}
-            <section className="p-6 md:p-8 rounded-2xl bg-[#0B4A9C] text-white text-center">
+            <section className="p-6 md:p-8 rounded-2xl bg-primary text-white text-center">
               <h2 className="text-xl md:text-2xl font-bold mb-3">Book Your Jaipur Cab</h2>
-              <p className="text-blue-100 mb-6 leading-relaxed">
+              <p className="text-primary-100 mb-6 leading-relaxed">
                 Need a local taxi, sightseeing ride, airport transfer or outstation cab from Jaipur? Share your travel details with Go India Cab and request an available vehicle and fare quote. Review the booking terms before confirming.
               </p>
               <div className="flex flex-wrap gap-3 justify-center">
                 <a
                   href={`tel:${siteConfig.phone.booking1}`}
-                  className="inline-flex items-center gap-2 bg-white text-[#0B4A9C] font-bold px-6 py-3 rounded-xl hover:bg-blue-50 transition-all"
+                  className="inline-flex items-center gap-2 bg-white text-primary font-bold px-6 py-3 rounded-xl hover:bg-primary-50 transition-all"
                 >
                   Call {siteConfig.phone.booking1}
                 </a>
@@ -794,12 +794,12 @@ function JaipurCabServicePage({ locality }: { locality: (typeof cabServiceLocali
                 </a>
               </div>
               {/* Agra contextual link */}
-              <div className="bg-blue-50 p-5 rounded-2xl border border-blue-100">
-                <p className="text-sm font-bold text-[#0B4A9C] mb-2">Travelling to Agra?</p>
+              <div className="bg-primary-50 p-5 rounded-2xl border border-primary-100">
+                <p className="text-sm font-bold text-primary mb-2">Travelling to Agra?</p>
                 <p className="text-xs text-gray-600 mb-3">Visit the dedicated page for Agra cab details and booking options.</p>
                 <Link
                   href="/cab-service-in-agra"
-                  className="inline-flex items-center gap-1.5 text-sm font-bold text-[#0B4A9C] underline underline-offset-2 hover:text-[#083875]"
+                  className="inline-flex items-center gap-1.5 text-sm font-bold text-primary underline underline-offset-2 hover:text-primary-dark"
                 >
                   Cab Service in Agra →
                 </Link>
@@ -876,7 +876,7 @@ function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceLocalit
           <div className="flex flex-wrap gap-3 mt-6">
             <a
               href={`tel:${siteConfig.phone.booking1}`}
-              className="inline-flex items-center gap-2 bg-[#0B4A9C] hover:bg-[#083875] text-white font-bold px-6 py-3 rounded-xl transition-all"
+              className="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-bold px-6 py-3 rounded-xl transition-all"
             >
               Call {siteConfig.phone.booking1}
             </a>
@@ -912,7 +912,7 @@ function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceLocalit
               <div className="space-y-6">
                 <div className="p-6 rounded-2xl border border-gray-100 bg-gray-50">
                   <h3 className="text-xl font-bold text-gray-900 mb-2 flex items-center gap-2">
-                    <Clock className="w-5 h-5 text-[#0B4A9C]" /> Local Cab Service in Delhi
+                    <Clock className="w-5 h-5 text-primary" /> Local Cab Service in Delhi
                   </h3>
                   <p className="text-gray-600 leading-relaxed">
                     Book a local taxi in Delhi for appointments, shopping, business meetings, hotel transfers, family visits and city travel. If you need the cab for multiple stops or a fixed duration, share the expected itinerary and booking hours in advance. Confirm the package duration, included kilometres, extra-hour charges and any waiting fees before the trip.
@@ -921,7 +921,7 @@ function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceLocalit
 
                 <div className="p-6 rounded-2xl border border-gray-100 bg-gray-50">
                   <h3 className="text-xl font-bold text-gray-900 mb-2 flex items-center gap-2">
-                    <Plane className="w-5 h-5 text-[#0B4A9C]" /> Delhi Airport Taxi Service
+                    <Plane className="w-5 h-5 text-primary" /> Delhi Airport Taxi Service
                   </h3>
                   <p className="text-gray-600 leading-relaxed">
                     Arrange a taxi for pickup from or drop-off at Indira Gandhi International Airport (IGI), subject to availability. For an airport pickup, provide your flight number, arrival date, terminal and expected landing time. For a drop, share your pickup address and flight departure time. Confirm the meeting point, waiting-time allowance, parking charges and any applicable airport fees before confirming the booking.
@@ -930,7 +930,7 @@ function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceLocalit
 
                 <div className="p-6 rounded-2xl border border-gray-100 bg-gray-50">
                   <h3 className="text-xl font-bold text-gray-900 mb-2 flex items-center gap-2">
-                    <CarFront className="w-5 h-5 text-[#0B4A9C]" /> Outstation Cab Service from Delhi
+                    <CarFront className="w-5 h-5 text-primary" /> Outstation Cab Service from Delhi
                   </h3>
                   <p className="text-gray-600 leading-relaxed">
                     Planning a trip outside the capital? Request an outstation cab from Delhi for a family visit, holiday, pilgrimage or business journey. Depending on the route, you may be able to choose a one-way drop or a round trip. Share all planned stops and return details when requesting the quote so the fare reflects the complete itinerary.
@@ -939,7 +939,7 @@ function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceLocalit
 
                 <div className="p-6 rounded-2xl border border-gray-100 bg-gray-50">
                   <h3 className="text-xl font-bold text-gray-900 mb-2 flex items-center gap-2">
-                    <Users className="w-5 h-5 text-[#0B4A9C]" /> Corporate Cab Service in Delhi
+                    <Users className="w-5 h-5 text-primary" /> Corporate Cab Service in Delhi
                   </h3>
                   <p className="text-gray-600 leading-relaxed">
                     For business travel, client visits, employee movement or scheduled transfers, contact the Go India Cab team with your pickup locations, travel schedule, passenger count and billing requirements. Corporate availability, invoicing and recurring booking arrangements must be confirmed directly with the team.
@@ -989,10 +989,10 @@ function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceLocalit
                   <Link
                     key={route.href}
                     href={route.href}
-                    className="flex items-center justify-between p-4 rounded-xl border border-gray-200 bg-white hover:border-[#0B4A9C] hover:shadow-sm transition-all group"
+                    className="flex items-center justify-between p-4 rounded-xl border border-gray-200 bg-white hover:border-primary hover:shadow-sm transition-all group"
                   >
-                    <span className="text-sm font-semibold text-gray-800 group-hover:text-[#0B4A9C]">{route.title}</span>
-                    <ArrowRight className="w-4 h-4 text-gray-400 group-hover:text-[#0B4A9C]" />
+                    <span className="text-sm font-semibold text-gray-800 group-hover:text-primary">{route.title}</span>
+                    <ArrowRight className="w-4 h-4 text-gray-400 group-hover:text-primary" />
                   </Link>
                 ))}
               </div>
@@ -1015,9 +1015,9 @@ function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceLocalit
                   <div key={v.name} className="p-5 rounded-xl border border-gray-200 bg-gray-50 flex flex-col gap-2">
                     <h3 className="font-bold text-gray-900">{v.name}</h3>
                     <p className="text-sm text-gray-600 leading-relaxed flex-1">{v.desc}</p>
-                    <span className="text-xs font-semibold text-[#0B4A9C] bg-blue-50 px-3 py-1 rounded-full w-fit">{v.seats}</span>
+                    <span className="text-xs font-semibold text-primary bg-primary-50 px-3 py-1 rounded-full w-fit">{v.seats}</span>
                     {"link" in v && v.link && (
-                      <Link href={v.link} className="text-sm font-semibold text-[#0B4A9C] underline underline-offset-2 hover:text-[#083875]">
+                      <Link href={v.link} className="text-sm font-semibold text-primary underline underline-offset-2 hover:text-primary-dark">
                         {v.linkLabel}
                       </Link>
                     )}
@@ -1050,7 +1050,7 @@ function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceLocalit
                   .sort((a, b) => a.name.localeCompare(b.name))
                   .map((l) => (
                     <li key={l.s}>
-                      <Link href={l.href} className="text-sm text-[#0B4A9C] hover:underline underline-offset-2">
+                      <Link href={l.href} className="text-sm text-primary hover:underline underline-offset-2">
                         {l.href.startsWith("/taxi") ? "Taxi" : "Cab"} Service in {l.name}
                       </Link>
                     </li>
@@ -1097,7 +1097,7 @@ function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceLocalit
                   "Confirm the booking and retain the booking reference and driver details shared by the team.",
                 ].map((step, i) => (
                   <li key={i} className="flex items-start gap-3 text-gray-600">
-                    <span className="w-7 h-7 rounded-full bg-[#0B4A9C] text-white text-sm font-bold flex items-center justify-center shrink-0">{i + 1}</span>
+                    <span className="w-7 h-7 rounded-full bg-primary text-white text-sm font-bold flex items-center justify-center shrink-0">{i + 1}</span>
                     <span className="pt-0.5">{step}</span>
                   </li>
                 ))}
@@ -1125,15 +1125,15 @@ function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceLocalit
             )}
 
             {/* Final CTA */}
-            <section className="p-6 md:p-8 rounded-2xl bg-[#0B4A9C] text-white text-center">
+            <section className="p-6 md:p-8 rounded-2xl bg-primary text-white text-center">
               <h2 className="text-xl md:text-2xl font-bold mb-3">Book Your Delhi Cab Today</h2>
-              <p className="text-blue-100 mb-6 leading-relaxed">
+              <p className="text-primary-100 mb-6 leading-relaxed">
                 Planning a local ride, airport transfer or outstation journey? Share your travel details and request an available cab option. Review the fare and booking conditions before confirming.
               </p>
               <div className="flex flex-wrap gap-3 justify-center">
                 <a
                   href={`tel:${siteConfig.phone.booking1}`}
-                  className="inline-flex items-center gap-2 bg-white text-[#0B4A9C] font-bold px-6 py-3 rounded-xl hover:bg-blue-50 transition-all"
+                  className="inline-flex items-center gap-2 bg-white text-primary font-bold px-6 py-3 rounded-xl hover:bg-primary-50 transition-all"
                 >
                   Call {siteConfig.phone.booking1}
                 </a>
@@ -1234,10 +1234,10 @@ function KarolBaghCabServicePage({ locality }: { locality: (typeof cabServiceLoc
             {locality.description}
           </p>
           <div className="flex flex-wrap gap-3 mt-6">
-            <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center gap-2 bg-[#0B4A9C] hover:bg-[#083875] text-white font-bold px-6 py-3 rounded-xl transition-all">
+            <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-bold px-6 py-3 rounded-xl transition-all">
               Call {siteConfig.phone.booking1}
             </a>
-            <a href={`tel:${siteConfig.phone.booking2}`} className="inline-flex items-center gap-2 border border-gray-300 text-gray-700 font-bold px-6 py-3 rounded-xl hover:border-[#0B4A9C] hover:text-[#0B4A9C] transition-all">
+            <a href={`tel:${siteConfig.phone.booking2}`} className="inline-flex items-center gap-2 border border-gray-300 text-gray-700 font-bold px-6 py-3 rounded-xl hover:border-primary hover:text-primary transition-all">
               {siteConfig.phone.booking2}
             </a>
           </div>
@@ -1262,15 +1262,15 @@ function KarolBaghCabServicePage({ locality }: { locality: (typeof cabServiceLoc
               </ul>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div className="bg-gray-50 p-5 rounded-2xl border border-gray-200 text-center">
-                  <ShieldCheck className="w-9 h-9 text-[#0B4A9C] mx-auto mb-2" />
+                  <ShieldCheck className="w-9 h-9 text-primary mx-auto mb-2" />
                   <p className="font-bold text-gray-900 text-sm">Verified Drivers</p>
                 </div>
                 <div className="bg-gray-50 p-5 rounded-2xl border border-gray-200 text-center">
-                  <CarFront className="w-9 h-9 text-[#0B4A9C] mx-auto mb-2" />
+                  <CarFront className="w-9 h-9 text-primary mx-auto mb-2" />
                   <p className="font-bold text-gray-900 text-sm">Clean Vehicles</p>
                 </div>
                 <div className="bg-gray-50 p-5 rounded-2xl border border-gray-200 text-center">
-                  <MapPin className="w-9 h-9 text-[#0B4A9C] mx-auto mb-2" />
+                  <MapPin className="w-9 h-9 text-primary mx-auto mb-2" />
                   <p className="font-bold text-gray-900 text-sm">GPS Tracking</p>
                 </div>
               </div>
@@ -1308,7 +1308,7 @@ function KarolBaghCabServicePage({ locality }: { locality: (typeof cabServiceLoc
                 <h2 className="text-2xl font-bold text-gray-900 mb-4">Taxi Fare by Vehicle Type</h2>
                 <div className="overflow-x-auto rounded-xl border border-gray-200">
                   <table className="w-full text-sm">
-                    <thead className="bg-[#0B4A9C] text-white">
+                    <thead className="bg-primary text-white">
                       <tr>
                         <th className="px-4 py-3 text-left font-semibold">Vehicle</th>
                         <th className="px-4 py-3 text-left font-semibold">Capacity</th>
@@ -1322,8 +1322,8 @@ function KarolBaghCabServicePage({ locality }: { locality: (typeof cabServiceLoc
                         <tr key={i} className={i % 2 === 0 ? "bg-white" : "bg-gray-50"}>
                           <td className="px-4 py-3 font-medium text-gray-900">{row.vehicle}</td>
                           <td className="px-4 py-3 text-gray-600">{row.capacity}</td>
-                          <td className="px-4 py-3 font-semibold text-[#0B4A9C]">{row.pkg80km}</td>
-                          <td className="px-4 py-3 font-semibold text-[#0B4A9C]">{row.pkg100km}</td>
+                          <td className="px-4 py-3 font-semibold text-primary">{row.pkg80km}</td>
+                          <td className="px-4 py-3 font-semibold text-primary">{row.pkg100km}</td>
                           <td className="px-4 py-3 text-gray-600">{row.extraKm}</td>
                         </tr>
                       ))}
@@ -1360,8 +1360,8 @@ function KarolBaghCabServicePage({ locality }: { locality: (typeof cabServiceLoc
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 {outstationRoutes.map((r) => (
-                  <Link key={r.href} href={r.href} className="flex flex-col p-4 rounded-xl border border-gray-200 bg-white hover:border-[#0B4A9C] hover:shadow-sm transition-all group">
-                    <span className="text-sm font-bold text-gray-800 group-hover:text-[#0B4A9C] mb-1">{r.title}</span>
+                  <Link key={r.href} href={r.href} className="flex flex-col p-4 rounded-xl border border-gray-200 bg-white hover:border-primary hover:shadow-sm transition-all group">
+                    <span className="text-sm font-bold text-gray-800 group-hover:text-primary mb-1">{r.title}</span>
                     <span className="text-xs text-gray-500">{r.note}</span>
                   </Link>
                 ))}
@@ -1385,7 +1385,7 @@ function KarolBaghCabServicePage({ locality }: { locality: (typeof cabServiceLoc
                   <div key={v.name} className="p-5 rounded-xl border border-gray-200 bg-gray-50 flex flex-col gap-2">
                     <h3 className="font-bold text-gray-900">{v.name}</h3>
                     <p className="text-sm text-gray-600 leading-relaxed flex-1">{v.desc}</p>
-                    <span className="text-xs font-semibold text-[#0B4A9C] bg-blue-50 px-3 py-1 rounded-full w-fit">{v.seats}</span>
+                    <span className="text-xs font-semibold text-primary bg-primary-50 px-3 py-1 rounded-full w-fit">{v.seats}</span>
                   </div>
                 ))}
               </div>
@@ -1422,7 +1422,7 @@ function KarolBaghCabServicePage({ locality }: { locality: (typeof cabServiceLoc
                   "Confirm package limits, extra charges, vehicle details and booking information.",
                 ].map((step, i) => (
                   <li key={i} className="flex items-start gap-3 text-gray-600">
-                    <span className="w-7 h-7 rounded-full bg-[#0B4A9C] text-white text-sm font-bold flex items-center justify-center shrink-0">{i + 1}</span>
+                    <span className="w-7 h-7 rounded-full bg-primary text-white text-sm font-bold flex items-center justify-center shrink-0">{i + 1}</span>
                     <span className="pt-0.5 text-sm">{step}</span>
                   </li>
                 ))}
@@ -1447,13 +1447,13 @@ function KarolBaghCabServicePage({ locality }: { locality: (typeof cabServiceLoc
             )}
 
             {/* Final CTA */}
-            <section className="p-6 md:p-8 rounded-2xl bg-[#0B4A9C] text-white text-center">
+            <section className="p-6 md:p-8 rounded-2xl bg-primary text-white text-center">
               <h2 className="text-xl md:text-2xl font-bold mb-3">Book a Cab in Karol Bagh</h2>
-              <p className="text-blue-100 mb-6 leading-relaxed">
+              <p className="text-primary-100 mb-6 leading-relaxed">
                 Need a local taxi, airport transfer or outstation cab from Karol Bagh? Share your travel details and request an available vehicle and fare quote. Review the booking terms before confirming.
               </p>
               <div className="flex flex-wrap gap-3 justify-center">
-                <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center gap-2 bg-white text-[#0B4A9C] font-bold px-6 py-3 rounded-xl hover:bg-blue-50 transition-all">
+                <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center gap-2 bg-white text-primary font-bold px-6 py-3 rounded-xl hover:bg-primary-50 transition-all">
                   Call {siteConfig.phone.booking1}
                 </a>
                 <a href={`tel:${siteConfig.phone.booking2}`} className="inline-flex items-center gap-2 border border-white/40 text-white font-bold px-6 py-3 rounded-xl hover:bg-white/10 transition-all">
@@ -1481,10 +1481,10 @@ function KarolBaghCabServicePage({ locality }: { locality: (typeof cabServiceLoc
                   <Button variant="outline" className="w-full">{siteConfig.phone.booking2}</Button>
                 </a>
               </div>
-              <div className="bg-blue-50 p-5 rounded-2xl border border-blue-100">
-                <p className="text-sm font-bold text-[#0B4A9C] mb-2">Nearby Neighbourhood</p>
+              <div className="bg-primary-50 p-5 rounded-2xl border border-primary-100">
+                <p className="text-sm font-bold text-primary mb-2">Nearby Neighbourhood</p>
                 <p className="text-xs text-gray-600 mb-3">Looking for taxi service in Paharganj? Visit the dedicated page.</p>
-                <Link href="/taxi-service-in-paharganj" className="inline-flex items-center gap-1.5 text-sm font-bold text-[#0B4A9C] underline underline-offset-2 hover:text-[#083875]">
+                <Link href="/taxi-service-in-paharganj" className="inline-flex items-center gap-1.5 text-sm font-bold text-primary underline underline-offset-2 hover:text-primary-dark">
                   Taxi Service in Paharganj →
                 </Link>
               </div>
@@ -1528,15 +1528,15 @@ function GenericLocalityPage({ locality }: { locality: (typeof cabServiceLocalit
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
                 <div className="bg-gray-50 p-6 rounded-2xl border border-gray-200 text-center">
-                  <ShieldCheck className="w-10 h-10 text-[#0B4A9C] mx-auto mb-3" />
+                  <ShieldCheck className="w-10 h-10 text-primary mx-auto mb-3" />
                   <p className="font-bold text-gray-900">Verified Drivers</p>
                 </div>
                 <div className="bg-gray-50 p-6 rounded-2xl border border-gray-200 text-center">
-                  <CarFront className="w-10 h-10 text-[#0B4A9C] mx-auto mb-3" />
+                  <CarFront className="w-10 h-10 text-primary mx-auto mb-3" />
                   <p className="font-bold text-gray-900">Clean Vehicles</p>
                 </div>
                 <div className="bg-gray-50 p-6 rounded-2xl border border-gray-200 text-center">
-                  <MapPin className="w-10 h-10 text-[#0B4A9C] mx-auto mb-3" />
+                  <MapPin className="w-10 h-10 text-primary mx-auto mb-3" />
                   <p className="font-bold text-gray-900">Booking Support</p>
                 </div>
               </div>

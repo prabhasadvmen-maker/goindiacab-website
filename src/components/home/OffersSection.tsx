@@ -16,32 +16,32 @@ export function OffersSection() {
   const offers = [
     {
       code: "GOINDIA15",
-      badgeBg: "bg-[#00A5D9] text-white",
-      cardBg: "bg-gradient-to-br from-[#e0f2fe] via-[#f0f9ff] to-[#ffffff]",
+      badgeBg: "bg-primary text-white",
+      cardBg: "bg-gradient-to-br from-primary-100 via-primary-50 to-[#ffffff]",
       title: "Flat 15% OFF on Outstation Cabs",
       desc: "Use code GOINDIA15 on first booking. Check terms before applying.",
       img: "/hero_white_sedan.png"
     },
     {
       code: "AIRPORT10",
-      badgeBg: "bg-[#f97316] text-white",
-      cardBg: "bg-gradient-to-br from-[#ffedd5] via-[#fff7ed] to-[#ffffff]",
+      badgeBg: "bg-accent text-primary",
+      cardBg: "bg-gradient-to-br from-accent-100 via-accent-50 to-[#ffffff]",
       title: "Flat ₹250 OFF on Airport Transfers",
       desc: "Valid for IGI Airport cab bookings. Confirm terms at checkout.",
       img: "/offer_airplane.png"
     },
     {
       code: "ROUNDTRIP",
-      badgeBg: "bg-[#10b981] text-white",
-      cardBg: "bg-gradient-to-br from-[#dcfce7] via-[#f0fdf4] to-[#ffffff]",
+      badgeBg: "bg-primary-dark text-white",
+      cardBg: "bg-gradient-to-br from-primary-100 via-primary-50 to-[#ffffff]",
       title: "Save Extra 20% on Round Trips",
       desc: "Book a round-trip outstation cab. Check included km and terms.",
       img: "/offer_scenic_road.png"
     },
     {
       code: "TEMPO2000",
-      badgeBg: "bg-[#8b5cf6] text-white",
-      cardBg: "bg-gradient-to-br from-[#f3e8ff] via-[#faf5ff] to-[#ffffff]",
+      badgeBg: "bg-accent-dark text-dark",
+      cardBg: "bg-gradient-to-br from-accent-100 via-accent-50 to-[#ffffff]",
       title: "₹500 Discount on Tempo Travellers",
       desc: "Valid on 9 to 26 seater Tempo Traveller rentals. Confirm availability.",
       img: "/hero_white_sedan.png"
@@ -49,13 +49,13 @@ export function OffersSection() {
   ];
 
   return (
-    <section className="w-full bg-gradient-to-b from-[#f0f6fc] via-[#f8fafc] to-white py-12 border-b border-gray-200/60 relative">
+    <section className="w-full bg-gradient-to-b from-primary-50 via-[#f8fafc] to-white py-12 border-b border-gray-200/60 relative">
       <div className="max-w-[1380px] mx-auto px-4 sm:px-6">
         
         {/* 1. Header Row */}
         <div className="flex items-center justify-between mb-6">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-orange-100 text-[#FF6600] flex items-center justify-center shadow-xs">
+            <div className="w-10 h-10 rounded-xl bg-accent-100 text-accent flex items-center justify-center shadow-xs">
               <Gift className="w-5 h-5" />
             </div>
             <div>
@@ -104,7 +104,7 @@ export function OffersSection() {
                 />
               </div>
 
-              <div className="mt-4 pt-2 border-t border-gray-200/60 text-xs font-black text-[#0066FF]">
+              <div className="mt-4 pt-2 border-t border-gray-200/60 text-xs font-black text-primary">
                 Apply at checkout
               </div>
             </div>
@@ -115,7 +115,7 @@ export function OffersSection() {
         <div className="mt-12 pt-8 border-t border-gray-200/80 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
           
           <div className="flex items-center justify-center gap-3">
-            <div className="w-10 h-10 rounded-full bg-blue-100 text-[#0066FF] flex items-center justify-center flex-shrink-0">
+            <div className="w-10 h-10 rounded-full bg-primary-100 text-primary flex items-center justify-center flex-shrink-0">
               <Car className="w-5 h-5" />
             </div>
             <div className="text-left">
@@ -145,7 +145,7 @@ export function OffersSection() {
           </div>
 
           <div className="flex items-center justify-center gap-3">
-            <div className="w-10 h-10 rounded-full bg-sky-100 text-[#00A5D9] flex items-center justify-center flex-shrink-0">
+            <div className="w-10 h-10 rounded-full bg-primary-100 text-primary flex items-center justify-center flex-shrink-0">
               <Headphones className="w-5 h-5" />
             </div>
             <div className="text-left">

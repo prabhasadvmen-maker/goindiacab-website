@@ -40,11 +40,11 @@ export function FleetSection() {
             <div key={v.name} className="neo-flat p-6 rounded-3xl flex flex-col gap-3">
               <h3 className="text-lg font-bold text-[#2d3748]">{v.name}</h3>
               <p className="text-sm text-[#718096] leading-relaxed flex-1">{v.desc}</p>
-              <span className="text-xs font-semibold text-[#3f51b5] bg-blue-50 px-3 py-1 rounded-full w-fit">{v.seats}</span>
+              <span className="text-xs font-semibold text-primary bg-primary-50 px-3 py-1 rounded-full w-fit">{v.seats}</span>
               {v.link && (
                 <Link
                   href={v.link}
-                  className="text-sm font-semibold text-[#3f51b5] underline underline-offset-2 hover:text-[#2d3748] transition-colors"
+                  className="text-sm font-semibold text-primary underline underline-offset-2 hover:text-[#2d3748] transition-colors"
                 >
                   {v.linkLabel}
                 </Link>

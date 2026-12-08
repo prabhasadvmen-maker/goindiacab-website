@@ -173,7 +173,7 @@ export default function HomePage() {
             </p>
             <Link
               href="/go-india-cab-the-perfect-travel-partner-for-nris-and-international-tourists"
-              className="inline-flex items-center gap-2 text-[#0B4A9C] font-bold underline underline-offset-2 hover:text-[#083875] transition-colors"
+              className="inline-flex items-center gap-2 text-primary font-bold underline underline-offset-2 hover:text-primary-dark transition-colors"
             >
               Read our guide for NRIs and international visitors →
             </Link>
@@ -182,18 +182,18 @@ export default function HomePage() {
       </section>
 
       {/* Final CTA Section */}
-      <section className="py-14 bg-[#0B4A9C]">
+      <section className="py-14 bg-primary">
         <div className="max-w-[1400px] mx-auto px-4 text-center">
           <h2 className="text-2xl md:text-3xl font-extrabold text-white mb-3">
             Plan Your Next Journey
           </h2>
-          <p className="text-blue-100 leading-relaxed mb-8 max-w-2xl mx-auto">
+          <p className="text-primary-100 leading-relaxed mb-8 max-w-2xl mx-auto">
             Tell us where you are travelling, when you want to leave and how many people are travelling. Request a suitable cab option and review the fare before confirming.
           </p>
           <div className="flex flex-wrap gap-4 justify-center">
             <a
               href="#search"
-              className="inline-flex items-center gap-2 bg-[#FF6600] hover:bg-[#e65200] text-white font-bold px-8 py-3.5 rounded-xl shadow-lg transition-all"
+              className="inline-flex items-center gap-2 bg-accent hover:bg-accent-dark text-primary font-bold px-8 py-3.5 rounded-xl shadow-lg transition-all"
             >
               Search Cabs
             </a>

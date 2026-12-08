@@ -97,7 +97,7 @@ export default function LoginPage() {
         <div className="bg-white rounded-3xl border border-gray-200 shadow-xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 min-h-[520px]">
           
           {/* Left Hero Graphic */}
-          <div className="lg:col-span-5 bg-gradient-to-br from-slate-900 via-blue-950 to-slate-900 p-8 sm:p-12 text-white flex flex-col justify-between relative overflow-hidden">
+          <div className="lg:col-span-5 bg-gradient-to-br from-slate-900 via-primary-dark to-slate-900 p-8 sm:p-12 text-white flex flex-col justify-between relative overflow-hidden">
             <div className="relative z-10 space-y-4">
               <Link href="/">
                 <Image
@@ -109,7 +109,7 @@ export default function LoginPage() {
                 />
               </Link>
               <h2 className="text-2xl sm:text-3xl font-black leading-tight pt-4">
-                Welcome to <span className="text-[#00A5D9]">GoIndiaCab</span>
+                Welcome to <span className="text-primary">GoIndiaCab</span>
               </h2>
               <p className="text-gray-300 text-xs sm:text-sm font-medium leading-relaxed">
                 Log in to manage your cab bookings, view digital trip invoices, access exclusive ride discounts, and enjoy 24/7 priority support.
@@ -122,12 +122,12 @@ export default function LoginPage() {
                 <span>100% Safe & Secure Passwordless Login</span>
               </div>
               <div className="flex items-center gap-2.5 text-xs font-bold text-gray-200">
-                <Car className="w-4 h-4 text-[#00A5D9]" />
+                <Car className="w-4 h-4 text-primary" />
                 <span>Pan-India Outstation & Local Rides</span>
               </div>
             </div>
 
-            <div className="absolute -bottom-10 -right-10 w-48 h-48 bg-[#00A5D9]/20 rounded-full blur-2xl"></div>
+            <div className="absolute -bottom-10 -right-10 w-48 h-48 bg-primary/20 rounded-full blur-2xl"></div>
           </div>
 
           {/* Right Form Area */}
@@ -140,7 +140,7 @@ export default function LoginPage() {
                 onClick={() => { setRole("customer"); setStep("mobile"); setIsSuccess(false); setError(""); setOtp(["","","","","",""]); }}
                 className={`flex-1 py-2.5 text-xs font-black rounded-xl transition-all cursor-pointer ${
                   role === "customer"
-                    ? "bg-white text-[#00A5D9] shadow-sm"
+                    ? "bg-white text-primary shadow-sm"
                     : "text-gray-500 hover:text-gray-900"
                 }`}
               >
@@ -152,7 +152,7 @@ export default function LoginPage() {
                 onClick={() => { setRole("driver"); setStep("mobile"); setIsSuccess(false); setError(""); setOtp(["","","","","",""]); }}
                 className={`flex-1 py-2.5 text-xs font-black rounded-xl transition-all cursor-pointer ${
                   role === "driver"
-                    ? "bg-white text-[#FF6600] shadow-sm"
+                    ? "bg-white text-primary shadow-sm"
                     : "text-gray-500 hover:text-gray-900"
                 }`}
               >
@@ -171,7 +171,7 @@ export default function LoginPage() {
                 </p>
                 <Link
                   href="/"
-                  className="inline-flex items-center justify-center bg-[#00A5D9] hover:bg-[#008db9] text-white font-extrabold px-6 py-3 rounded-xl text-sm transition shadow-md"
+                  className="inline-flex items-center justify-center bg-primary hover:bg-primary-dark text-white font-extrabold px-6 py-3 rounded-xl text-sm transition shadow-md"
                 >
                   Go to Homepage
                 </Link>
@@ -201,7 +201,7 @@ export default function LoginPage() {
                       onChange={(e) => setMobile(e.target.value.replace(/\D/g, "").slice(0, 10))}
                       placeholder="9876543210"
                       required
-                      className="w-full pl-14 pr-4 py-3.5 bg-gray-50 border border-gray-300 rounded-2xl text-base font-black text-gray-900 focus:outline-none focus:border-[#00A5D9] focus:bg-white transition"
+                      className="w-full pl-14 pr-4 py-3.5 bg-gray-50 border border-gray-300 rounded-2xl text-base font-black text-gray-900 focus:outline-none focus:border-primary focus:bg-white transition"
                     />
                   </div>
                 </div>
@@ -211,15 +211,15 @@ export default function LoginPage() {
                 <button
                   type="submit"
                   disabled={loading}
-                  className="w-full py-4 bg-[#FF6600] hover:bg-[#e65200] text-white font-black text-sm uppercase tracking-wider rounded-2xl shadow-lg shadow-orange-500/20 transition flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60"
+                  className="w-full py-4 bg-accent hover:bg-accent-dark text-primary font-black text-sm uppercase tracking-wider rounded-2xl shadow-lg shadow-orange-500/20 transition flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60"
                 >
                   {loading ? <span>Sending...</span> : <><span>Get OTP</span><ArrowRight className="w-4 h-4" /></>}
                 </button>
 
                 <p className="text-[11px] font-bold text-gray-400 text-center">
                   By logging in, you agree to GoIndiaCab's{" "}
-                  <Link href="/terms-conditions" className="text-[#00A5D9] underline">Terms & Conditions</Link>{" "}and{" "}
-                  <Link href="/privacy-policy" className="text-[#00A5D9] underline">Privacy Policy</Link>.
+                  <Link href="/terms-conditions" className="text-primary underline">Terms & Conditions</Link>{" "}and{" "}
+                  <Link href="/privacy-policy" className="text-primary underline">Privacy Policy</Link>.
                 </p>
               </form>
             ) : (
@@ -228,7 +228,7 @@ export default function LoginPage() {
                   <h3 className="text-2xl font-black text-gray-900">Enter Verification Code</h3>
                   <p className="text-xs font-bold text-gray-500 mt-1">
                     OTP sent to <span className="text-gray-900 font-black">+91 {mobile}</span>.{" "}
-                    <button type="button" onClick={() => { setStep("mobile"); setError(""); setOtp(["","","","","",""]); }} className="text-[#00A5D9] underline cursor-pointer">
+                    <button type="button" onClick={() => { setStep("mobile"); setError(""); setOtp(["","","","","",""]); }} className="text-primary underline cursor-pointer">
                       Edit Number
                     </button>
                   </p>
@@ -253,7 +253,7 @@ export default function LoginPage() {
                       onKeyDown={(e) => {
                         if (e.key === "Backspace" && !otp[idx] && idx > 0) document.getElementById(`otp-${idx - 1}`)?.focus();
                       }}
-                      className="w-11 h-12 text-center text-xl font-black bg-gray-50 border-2 border-gray-300 rounded-xl text-gray-900 focus:outline-none focus:border-[#00A5D9] focus:bg-white transition"
+                      className="w-11 h-12 text-center text-xl font-black bg-gray-50 border-2 border-gray-300 rounded-xl text-gray-900 focus:outline-none focus:border-primary focus:bg-white transition"
                     />
                   ))}
                 </div>
@@ -263,14 +263,14 @@ export default function LoginPage() {
                 <button
                   type="submit"
                   disabled={loading}
-                  className="w-full py-4 bg-[#00A5D9] hover:bg-[#008db9] text-white font-black text-sm uppercase tracking-wider rounded-2xl shadow-lg shadow-blue-500/20 transition flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60"
+                  className="w-full py-4 bg-primary hover:bg-primary-dark text-white font-black text-sm uppercase tracking-wider rounded-2xl shadow-lg shadow-blue-500/20 transition flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60"
                 >
                   <Lock className="w-4 h-4" />
                   <span>{loading ? "Verifying..." : "Verify OTP & Continue"}</span>
                 </button>
 
                 <div className="text-center">
-                  <button type="button" onClick={handleResendOtp} disabled={loading} className="text-xs font-bold text-[#00A5D9] hover:underline cursor-pointer disabled:opacity-50">
+                  <button type="button" onClick={handleResendOtp} disabled={loading} className="text-xs font-bold text-primary hover:underline cursor-pointer disabled:opacity-50">
                     Didn't receive code? Resend OTP
                   </button>
                 </div>

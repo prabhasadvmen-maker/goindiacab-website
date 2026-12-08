@@ -40,13 +40,13 @@ export function StatsSection() {
       <Container className="relative z-10">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-extrabold mb-4 text-[#2d3748]">Go India Cab – Trusted Across India</h2>
-          <div className="w-24 h-1 bg-[#3f51b5] opacity-50 mx-auto rounded-full"></div>
+          <div className="w-24 h-1 bg-primary opacity-50 mx-auto rounded-full"></div>
         </div>
 
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
           {stats.map((stat, index) => (
             <div key={index} className="p-6 rounded-3xl neo-pressed flex flex-col items-center justify-center">
-              <stat.icon className="w-12 h-12 mx-auto mb-4 text-[#3f51b5]" />
+              <stat.icon className="w-12 h-12 mx-auto mb-4 text-primary" />
               <div className="text-4xl md:text-5xl font-extrabold mb-2 flex justify-center items-baseline text-[#2d3748]">
                 {isVisible ? <AnimatedCounter end={stat.value} duration={2000} /> : "0"}
                 <span className="text-2xl">{stat.suffix}</span>

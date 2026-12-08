@@ -491,7 +491,7 @@ export default function BusRentalPage() {
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <a href={`tel:${siteConfig.phone.booking1}`}>
-              <Button size="lg" className="bg-primary hover:bg-primary/90">
+              <Button size="lg" variant="accent">
                 <Phone className="w-4 h-4 mr-2" />
                 {siteConfig.phone.booking1}
               </Button>
@@ -499,8 +499,7 @@ export default function BusRentalPage() {
             <a href={`tel:${siteConfig.phone.booking2}`}>
               <Button
                 size="lg"
-                variant="outline"
-                className="border-white text-white hover:bg-white/10"
+                variant="outlineLight"
               >
                 {siteConfig.phone.booking2}
               </Button>

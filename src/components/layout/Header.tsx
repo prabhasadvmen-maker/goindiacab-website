@@ -29,14 +29,14 @@ export default function Header() {
   };
 
   return (
-    <header className="w-full bg-white z-50 sticky top-0 border-b border-gray-200/80 shadow-sm">
+    <header className="w-full bg-white z-50 sticky top-0 border-b border-border border-t-4 border-t-primary">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-8 py-2.5 flex items-center justify-between gap-2 sm:gap-4">
         
         {/* Left: Brand Logo */}
         <Link
           href="/"
           aria-label={`${siteConfig.name} home`}
-          className="flex-shrink-0 inline-flex items-center rounded-xl border border-gray-200 bg-white px-2 pt-2 pb-1 sm:px-3 sm:pt-2.5 sm:pb-1 shadow-sm ring-1 ring-black/[0.02] transition hover:border-[#00A5D9]/60 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00A5D9]/50"
+          className="flex-shrink-0 inline-flex items-center rounded-xl border border-gray-200 bg-white px-2 pt-2 pb-1 sm:px-3 sm:pt-2.5 sm:pb-1 shadow-sm ring-1 ring-black/[0.02] transition hover:border-primary/60 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50"
         >
           <Image
             src={siteConfig.logo}
@@ -52,13 +52,13 @@ export default function Header() {
         <div className="hidden lg:flex items-center justify-center">
           <a
             href={`tel:${siteConfig.phone.booking1}`}
-            className="inline-flex items-center rounded-lg border-2 border-[#00A5D9] bg-white text-[#00A5D9] overflow-hidden text-xs sm:text-sm font-black hover:opacity-90 transition-all shadow-sm"
+            className="inline-flex items-center rounded-lg border-2 border-accent bg-white text-primary overflow-hidden text-xs sm:text-sm font-black hover:opacity-90 transition-all shadow-sm"
           >
-            <span className="bg-[#00A5D9] text-white px-3 py-1.5 flex items-center gap-1.5 font-bold">
+            <span className="bg-accent text-primary px-3 py-1.5 flex items-center gap-1.5 font-bold">
               <Phone className="w-3.5 h-3.5 fill-current" />
               24x7
             </span>
-            <span className="px-3.5 py-1.5 tracking-wide text-[#00A5D9] font-black">
+            <span className="px-3.5 py-1.5 tracking-wide text-primary font-black">
               {siteConfig.phone.booking1}
             </span>
           </a>
@@ -68,23 +68,23 @@ export default function Header() {
         <div className="flex items-center gap-2 sm:gap-4">
           <Link
             href="/blogs"
-            className="hidden sm:inline-block text-xs sm:text-sm font-bold text-gray-700 hover:text-[#00A5D9] transition-colors"
+            className="hidden sm:inline-block text-xs sm:text-sm font-bold text-gray-700 hover:text-primary transition-colors"
           >
             Blog
           </Link>
 
           <Link
             href="/contact-us"
-            className="hidden sm:inline-block whitespace-nowrap text-xs sm:text-sm font-bold text-gray-700 hover:text-[#00A5D9] transition-colors"
+            className="hidden sm:inline-block whitespace-nowrap text-xs sm:text-sm font-bold text-gray-700 hover:text-primary transition-colors"
           >
             Contact Us
           </Link>
 
           <Link
             href="/download-app"
-            className="hidden lg:inline-flex whitespace-nowrap items-center gap-1.5 px-3 py-1.5 rounded-lg border border-gray-300 hover:border-[#00A5D9] text-gray-700 hover:text-[#00A5D9] font-bold text-xs transition-all shadow-sm"
+            className="hidden lg:inline-flex whitespace-nowrap items-center gap-1.5 px-3 py-1.5 rounded-lg border border-gray-300 hover:border-primary text-gray-700 hover:text-primary font-bold text-xs transition-all shadow-sm"
           >
-            <Smartphone className="w-3.5 h-3.5 text-[#00A5D9]" />
+            <Smartphone className="w-3.5 h-3.5 text-primary" />
             <span>Download App</span>
           </Link>
 
@@ -99,7 +99,7 @@ export default function Header() {
           ) : (
             <Link
               href="/login"
-              className="hidden sm:inline-flex whitespace-nowrap items-center gap-1.5 px-3 py-1.5 rounded-lg border border-gray-300 hover:border-[#00A5D9] text-gray-700 hover:text-[#00A5D9] font-bold text-xs transition-all shadow-sm"
+              className="hidden sm:inline-flex whitespace-nowrap items-center gap-1.5 px-3 py-1.5 rounded-lg border border-gray-300 hover:border-primary text-gray-700 hover:text-primary font-bold text-xs transition-all shadow-sm"
             >
               <User className="w-3.5 h-3.5 text-gray-500" />
               <span>Login</span>
@@ -110,7 +110,7 @@ export default function Header() {
           <a
             href={`tel:${siteConfig.phone.booking1}`}
             aria-label={`Call ${siteConfig.phone.booking1}`}
-            className="lg:hidden inline-flex items-center gap-1.5 rounded-lg bg-[#00A5D9] text-white px-2.5 py-2 text-[11px] sm:text-sm font-bold whitespace-nowrap shadow-sm active:scale-[0.98] transition"
+            className="lg:hidden inline-flex items-center gap-1.5 rounded-lg bg-primary text-white px-2.5 py-2 text-[11px] sm:text-sm font-bold whitespace-nowrap shadow-sm active:scale-[0.98] transition"
           >
             <Phone className="w-3.5 h-3.5 fill-current shrink-0" />
             {siteConfig.phone.booking1}
