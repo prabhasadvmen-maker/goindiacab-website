@@ -11,9 +11,10 @@ import { CabSearchWidget } from "@/src/components/home/CabSearchWidget";
 import { FAQSection } from "@/src/components/faq/FAQSection";
 import { JsonLd } from "@/src/components/seo/JsonLd";
 import {
-  internationalPages, getInternationalPage, internationalHref,
+  internationalPages, getInternationalPage, internationalHref, DEFAULT_UI,
   type PageBlock, type PageSection, type SectionKind,
 } from "@/src/data/internationalPages";
+import { inline } from "@/src/components/agra/AgraClusterPage";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -90,7 +91,38 @@ function Blocks({ blocks, kind }: { blocks: PageBlock[]; kind: SectionKind }) {
   return (
     <>
       {blocks.map((b, i) => {
-        if (b.t === "p") return <p key={i} className="text-gray-text text-lg leading-relaxed mt-4 first:mt-0">{b.text}</p>;
+        if (b.t === "p") return <p key={i} className="text-gray-text text-lg leading-relaxed mt-4 first:mt-0">{inline(b.text, `p${i}`)}</p>;
+        if (b.t === "ol") {
+          return (
+            <ol key={i} className="space-y-3 mt-5">
+              {b.items.map((item, j) => (
+                <li key={j} className="flex gap-3 text-dark">
+                  <span className="w-7 h-7 rounded-full bg-primary text-white text-xs font-bold flex items-center justify-center shrink-0">{j + 1}</span>
+                  <span className="pt-0.5 leading-relaxed">{inline(item, `ol${i}-${j}`)}</span>
+                </li>
+              ))}
+            </ol>
+          );
+        }
+        if (b.t === "table") {
+          return (
+            <div key={i} className="overflow-x-auto rounded-2xl border border-border mt-5">
+              <table className="w-full text-sm">
+                {b.caption && <caption className="text-start text-xs text-gray-500 px-4 pt-3">{b.caption}</caption>}
+                <thead className="bg-primary text-white">
+                  <tr>{b.head.map((h) => <th key={h} scope="col" className="px-4 py-3 text-start font-semibold">{h}</th>)}</tr>
+                </thead>
+                <tbody className="divide-y divide-gray-100">
+                  {b.rows.map((r, j) => (
+                    <tr key={j} className="even:bg-gray-50">
+                      {r.map((c, k) => <td key={k} className={`px-4 py-3 ${k === 0 ? "font-semibold text-dark" : "text-gray-text"}`}>{inline(c, `t${i}-${j}-${k}`)}</td>)}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          );
+        }
         if (b.t === "h3") return <h3 key={i} className="text-lg font-bold text-dark mt-7">{b.text}</h3>;
         if (b.t === "cities") {
           return (
@@ -118,7 +150,7 @@ function Blocks({ blocks, kind }: { blocks: PageBlock[]; kind: SectionKind }) {
               {b.items.map((item) => (
                 <li key={item} className="flex items-start gap-3 rounded-xl border border-border bg-white p-4 shadow-sm">
                   <span className="w-9 h-9 rounded-lg bg-primary/10 text-primary flex items-center justify-center shrink-0"><Check className="w-5 h-5" /></span>
-                  <span className="text-dark font-medium leading-snug">{item}</span>
+                  <span className="text-dark font-medium leading-snug">{inline(item, `w${i}-${item.length}`)}</span>
                 </li>
               ))}
             </ul>
@@ -128,7 +160,7 @@ function Blocks({ blocks, kind }: { blocks: PageBlock[]; kind: SectionKind }) {
           <ul key={i} className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-4">
             {b.items.map((item) => (
               <li key={item} className="flex items-start gap-3 text-dark font-medium">
-                <Check className="w-5 h-5 text-accent mt-0.5 shrink-0" />{item}
+                <Check className="w-5 h-5 text-accent mt-0.5 shrink-0" /><span>{inline(item, `u${i}-${item.length}`)}</span>
               </li>
             ))}
           </ul>
@@ -138,9 +170,9 @@ function Blocks({ blocks, kind }: { blocks: PageBlock[]; kind: SectionKind }) {
   );
 }
 
-function Section({ s }: { s: PageSection }) {
+function Section({ s, autoLinks }: { s: PageSection; autoLinks: boolean }) {
   const Icon = SECTION_ICON[s.kind];
-  const links = SECTION_LINKS[s.kind];
+  const links = autoLinks ? SECTION_LINKS[s.kind] : undefined;
   return (
     <section>
       {s.heading && (
@@ -172,7 +204,10 @@ export default async function InternationalCountryPage({ params }: { params: Pro
   const bookSection = page.sections.find((s) => s.kind === "book");
   const bookText = bookSection?.blocks.find((b) => b.t === "p");
   const body = page.sections.filter((s) => s.kind !== "book");
-  const others = internationalPages.filter((p) => p.locale !== page.locale);
+  const others = page.related
+    ? page.related.map((l) => getInternationalPage(l)).filter((p): p is NonNullable<typeof p> => Boolean(p))
+    : internationalPages.filter((p) => p.locale !== page.locale);
+  const ui = { ...DEFAULT_UI, ...page.ui };
 
   const title = page.metaTitle || `${page.h1} | GoIndiaCab`;
   const description = page.metaDescription || `Safe, reliable cab service in India for ${page.short} travellers.`;
@@ -200,14 +235,17 @@ export default async function InternationalCountryPage({ params }: { params: Pro
     },
   };
 
-  const breadcrumbSchema = {
+  // BreadcrumbList is emitted by the <Breadcrumb> component.
+  const webPageSchema = {
     "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: siteConfig.url },
-      { "@type": "ListItem", position: 2, name: "International Travellers", item: HUB_URL },
-      { "@type": "ListItem", position: 3, name: page.h1, item: url },
-    ],
+    "@type": "WebPage",
+    "@id": `${url}#webpage`,
+    url,
+    name: title,
+    description,
+    inLanguage: page.locale,
+    isPartOf: { "@type": "WebSite", name: siteConfig.fullName, url: siteConfig.url },
+    about: { "@type": "Service", name: page.h1 },
   };
 
   const faqSchema = {
@@ -240,7 +278,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
   return (
     <div className="bg-white" lang={page.lang || "en"} dir={page.dir || "ltr"}>
       <JsonLd data={serviceSchema} />
-      <JsonLd data={breadcrumbSchema} />
+      <JsonLd data={webPageSchema} />
       <JsonLd data={faqSchema} />
       <JsonLd data={organizationSchema} />
 
@@ -252,7 +290,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
         <Container>
           <Breadcrumb
             items={[
-              { label: "International Travellers", href: "/international-cab-service" },
+              { label: ui.hub, href: "/international-cab-service" },
               { label: page.h1 },
             ]}
           />
@@ -261,17 +299,17 @@ export default async function InternationalCountryPage({ params }: { params: Pro
             {page.h1Tagline && <> – <span className="text-primary">{page.h1Tagline}</span></>}
           </h1>
           <p className="text-gray-text text-lg mt-4 max-w-3xl leading-relaxed">
-            Enter your pickup and drop in the search box above to see fares for a private car with driver in Delhi and across India.
+            {page.intro ? inline(page.intro, "intro") : "Enter your pickup and drop in the search box above to see fares for a private car with driver in Delhi and across India."}
           </p>
         </Container>
       </div>
 
       <Container className="py-14 md:py-20">
         <div className="max-w-4xl mx-auto space-y-16">
-          {body.map((s, i) => <Section key={`${s.kind}-${i}`} s={s} />)}
+          {body.map((s, i) => <Section key={`${s.kind}-${i}`} s={s} autoLinks={!page.inlineLinks} />)}
 
           {/* Keywords / secondary content block */}
-          {page.secondaryKeywords && page.secondaryKeywords.length > 0 && (
+          {!page.inlineLinks && page.secondaryKeywords && page.secondaryKeywords.length > 0 && (
             <section className="rounded-2xl bg-gray-light border border-border p-6">
               <h2 className="text-lg font-bold text-dark mb-3">Related Services</h2>
               <div className="flex flex-wrap gap-2">
@@ -284,8 +322,9 @@ export default async function InternationalCountryPage({ params }: { params: Pro
             </section>
           )}
 
+          {!page.inlineLinks && (
           <section className="rounded-2xl bg-gray-light border border-border p-6 md:p-8">
-            <h2 className="text-xl md:text-2xl font-bold text-dark mb-4">More ways to travel with us</h2>
+            <h2 className="text-xl md:text-2xl font-bold text-dark mb-4">{ui.moreWays}</h2>
             <div className="flex flex-wrap gap-3">
               {[
                 { label: "Tempo Traveller on Rent", href: "/tempo-traveller-on-rent-in-delhi" },
@@ -301,10 +340,11 @@ export default async function InternationalCountryPage({ params }: { params: Pro
               ))}
             </div>
           </section>
+          )}
         </div>
       </Container>
 
-      <FAQSection faqs={page.faqs.map((f) => ({ question: f.question, answer: f.answer }))} title={`FAQs – ${page.h1}`} />
+      <FAQSection faqs={page.faqs.map((f) => ({ question: f.question, answer: f.answer }))} title={`${ui.faqTitle} – ${page.h1}`} />
 
       <section className="bg-white border-t border-gray-200 py-12 md:py-16">
         <Container>
@@ -317,7 +357,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
                 : "Book your private car with driver online, or talk to our team any time of day or night."}
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center mt-6">
-              <a href="#top" className="rounded-xl bg-accent hover:bg-accent-dark text-white font-bold px-6 py-3 transition">Search &amp; Book a Cab</a>
+              <a href="#top" className="rounded-xl bg-accent hover:bg-accent-dark text-white font-bold px-6 py-3 transition">{ui.searchBook}</a>
               <a href={`tel:${siteConfig.phone.booking1}`} className="rounded-xl border border-primary text-primary font-bold px-6 py-3 hover:bg-primary hover:text-white transition inline-flex items-center justify-center gap-2">
                 <Phone className="w-4 h-4" /> {siteConfig.phone.booking1}
               </a>
@@ -330,7 +370,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
         <Container>
           <div className="max-w-5xl mx-auto">
             <h2 className="text-lg font-bold text-dark flex items-center gap-2 mb-4">
-              <Globe2 className="w-5 h-5 text-primary" /> Travelling from another country?
+              <Globe2 className="w-5 h-5 text-primary" /> {ui.otherCountries}
             </h2>
             <div className="flex flex-wrap gap-2">
               {others.map((p) => (
@@ -339,7 +379,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
                 </Link>
               ))}
               <Link href="/international-cab-service" className="rounded-full bg-primary text-white px-3.5 py-1.5 text-sm font-semibold hover:opacity-90 transition">
-                All countries
+                {ui.allCountries}
               </Link>
             </div>
           </div>

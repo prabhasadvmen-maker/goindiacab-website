@@ -22,7 +22,7 @@ export const metadata: Metadata = {
       "x-default": URL,
       ...Object.fromEntries(
         internationalPages.map((p) => [
-          `en-${p.code.toUpperCase()}`,
+          p.locale,
           `${siteConfig.url}${internationalHref(p.locale)}`,
         ])
       ),
