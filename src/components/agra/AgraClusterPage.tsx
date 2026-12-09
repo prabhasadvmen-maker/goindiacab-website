@@ -11,12 +11,13 @@ import { FAQSection } from "@/src/components/faq/FAQSection"
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget"
 import { CLUSTER, CLUSTER_GROUPS } from "@/src/data/agraCluster"
 import { MAIN } from "@/src/data/agraCluster/facts"
+import { NCR_BY_CITY } from "@/src/data/ncrTaxi"
 import type { Block, ClusterPage } from "@/src/data/agraCluster/types"
 
 const linkClass = "text-primary font-semibold underline underline-offset-2 hover:text-primary-dark"
 
 /** **bold** and [label](href) inline markup. */
-function inline(text: string, key: string): ReactNode[] {
+export function inline(text: string, key: string): ReactNode[] {
   const out: ReactNode[] = []
   const re = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)]+)\)/g
   let last = 0
@@ -34,7 +35,7 @@ function inline(text: string, key: string): ReactNode[] {
   return out
 }
 
-function BlockView({ b, k }: { b: Block; k: string }) {
+export function BlockView({ b, k }: { b: Block; k: string }) {
   switch (b.t) {
     case "p":
       return <p className="mb-4">{inline(b.text, k)}</p>
@@ -184,6 +185,8 @@ export function AgraClusterPage({ slug }: { slug: string }) {
   const p = CLUSTER[slug]
   if (!p) notFound()
   const related = p.related.map((s) => CLUSTER[s]).filter(Boolean)
+  const originCity = p.slug.split("-to-agra")[0]
+  const localTaxi = p.kind === "location" ? NCR_BY_CITY[originCity] : undefined
 
   return (
     <div className="bg-white min-h-screen">
@@ -267,6 +270,11 @@ export function AgraClusterPage({ slug }: { slug: string }) {
               <Link href={MAIN.href} className="mt-4 flex items-center justify-between text-sm font-semibold text-primary hover:underline">
                 {p.kind === "info" ? "Book a taxi from Delhi to Agra" : "All Delhi to Agra cab options"} <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </Link>
+              {localTaxi && (
+                <Link href={localTaxi} className="mt-2 flex items-center justify-between text-sm font-semibold text-primary hover:underline">
+                  Local taxi in {originCity.charAt(0).toUpperCase() + originCity.slice(1)} <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                </Link>
+              )}
             </div>
 
             {related.length > 0 && (

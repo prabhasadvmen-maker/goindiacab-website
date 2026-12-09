@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { fetchGoogleRating, formatCount } from "@/src/lib/googleRating";
 import Link from "next/link";
 import {
   Phone,
@@ -185,7 +186,8 @@ function routeRows(): DestinationLink[] {
   return POPULAR_ROUTE_SLUGS.map(destinationLink).filter((r): r is DestinationLink => Boolean(r && r.fare));
 }
 
-export default function BestCabServiceInDelhiPage() {
+export default async function BestCabServiceInDelhiPage() {
+  const google = await fetchGoogleRating();
   const routes = routeRows();
   const cabAreas = cabServiceLocalities.filter((l) => DELHI_AREAS.includes(l.slug));
   const taxiAreas = taxiServiceLocalities.filter((l) => DELHI_TAXI_AREAS.includes(l.slug));
@@ -283,7 +285,7 @@ export default function BestCabServiceInDelhiPage() {
             </p>
             <div className="flex flex-wrap gap-3">
               {[
-                { icon: Star, text: `${siteConfig.googleRating}/5 on Google (${siteConfig.googleReviewCount} reviews)` },
+                { icon: Star, text: `${google.rating}/5 on Google (${formatCount(google.count)} reviews)` },
                 { icon: ShieldCheck, text: "Fare breakup before booking" },
                 { icon: Headphones, text: "24x7 support" },
                 { icon: Clock, text: `${siteConfig.stats.yearsOfExperience} years on the road` },

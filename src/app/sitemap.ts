@@ -4,6 +4,7 @@ import { outstationRoutes, popularRoutes } from '@/src/data/routes';
 import { delhiRoutes } from '@/src/data/delhiRoutes';
 import { ROUTE_ALIASES } from '@/src/lib/routePages';
 import { CLUSTER_SLUGS } from '@/src/data/agraCluster';
+import { NCR_SLUGS } from '@/src/data/ncrTaxi';
 import { cabServiceLocalities, taxiServiceLocalities } from '@/src/data/localities';
 import { blogs } from '@/src/data/blogs';
 import { canonicalPath } from '@/src/lib/localityPages';
@@ -28,6 +29,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/bus-rental-in-delhi',
     '/best-cab-service-in-delhi',
     ...CLUSTER_SLUGS.map((s) => `/${s}`),
+    ...NCR_SLUGS.map((s) => `/${s}`),
     '/tempo-traveller-on-rent-in-delhi',
     '/privacy-policy',
     '/terms-conditions',

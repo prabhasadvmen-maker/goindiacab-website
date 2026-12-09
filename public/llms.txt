@@ -17,9 +17,9 @@ Phone booking 2: +91-8433-381-888
 Phone support: +91-9557-479-080
 Email: info@goindiacab.com
 Website: https://www.goindiacab.com
-Google rating: 4.9 (418+ reviews)
+Google rating: 4.9 (528+ reviews)
 Years of experience: 10+
-Trips completed: 700,000+
+Rides completed: 70,000+
 Starting fare: ₹11/km
 
 Social:
@@ -120,6 +120,27 @@ Services: local hourly rental, IGI Airport T1/T2/T3 transfers, New Delhi / Old D
   Hazrat Nizamuddin / Anand Vihar station transfers, one-way and round-trip outstation,
   corporate and wedding travel
 Tolls, parking, state entry tax, night charges and GST are extra unless stated in the quote.
+
+### Taxi Service in Gurgaon (Gurugram)
+URL: https://www.goindiacab.com/taxi-service-in-gurgaon
+Primary keyword: Taxi Service in Gurgaon
+Intent: LOCAL — office travel (Cyber City, Udyog Vihar, Golf Course Road), IGI Airport
+  transfers (≈ 15–20 km), local packages, outstation to Jaipur, Agra, Chandigarh
+Same published local package and per-km rates as above.
+
+### Taxi Service in Ghaziabad
+URL: https://www.goindiacab.com/taxi-service-in-ghaziabad
+Primary keyword: Taxi Service in Ghaziabad
+Intent: LOCAL — Indirapuram, Vaishali, Raj Nagar Extension pickups; IGI and Hindon
+  airport transfers; outstation to Haridwar (≈ 190 km), Rishikesh, Nainital, Jim Corbett
+Same published local package and per-km rates as above.
+
+### Taxi Service in Faridabad
+URL: https://www.goindiacab.com/taxi-service-in-faridabad
+Primary keyword: Taxi Service in Faridabad
+Intent: LOCAL — NIT, Greater Faridabad, Ballabhgarh pickups; IGI Airport transfers;
+  Mathura (≈ 115 km), Vrindavan and Agra trips along NH-19
+Same published local package and per-km rates as above.
 
 ### Agra Local Cab
 URL: https://www.goindiacab.com/popular-routes/cab-service-in-agra

@@ -1,8 +1,10 @@
 import Link from "next/link";
+import { fetchGoogleRating } from "@/src/lib/googleRating";
 import { CheckCircle2, Award, Star, ArrowRight } from "lucide-react";
 import { siteConfig } from "@/src/config/site";
 
-export function AboutSection() {
+export async function AboutSection() {
+  const google = await fetchGoogleRating();
   const points = [
     { title: "Fare Clarity Before Confirmation", desc: "Ask for a full fare breakup including tolls, driver allowance and state taxes." },
     { title: "Verified & Experienced Drivers", desc: "Background-checked professional drivers for every trip." },
@@ -46,14 +48,14 @@ export function AboutSection() {
 
                 <div className="bg-primary-50 rounded-2xl p-4 border border-primary-100">
                   <div className="text-3xl font-extrabold text-primary">
-                    700K+
+                    {siteConfig.stats.drivingCompleted}
                   </div>
                   <div className="text-xs text-gray-600 font-medium mt-1">Rides Completed</div>
                 </div>
 
                 <div className="bg-primary-50 rounded-2xl p-4 border border-primary-100">
                   <div className="flex items-center text-primary gap-1 text-2xl font-extrabold">
-                    <span>4.9</span>
+                    <span>{google.rating}</span>
                     <Star className="w-5 h-5 fill-current" />
                   </div>
                   <div className="text-xs text-gray-600 font-medium mt-1">Google Rating</div>

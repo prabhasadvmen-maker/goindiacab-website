@@ -1,5 +1,8 @@
 "use client";
 
+import { useGoogleRating } from "@/src/hooks/useGoogleRating";
+import { formatCount } from "@/src/lib/googleRating";
+
 import { useState, useEffect, useRef } from "react";
 import { useRouter } from "next/navigation";
 import {
@@ -462,6 +465,7 @@ function Segmented<T extends string>({ name, value, onChange, options, className
 }
 
 export function CabSearchWidget() {
+  const google = useGoogleRating();
   const router = useRouter();
   const [tab, setTab] = useState<"outstation" | "airport" | "hourly">("outstation");
   const [tripType, setTripType] = useState<"oneway" | "roundtrip">("oneway");
@@ -511,7 +515,7 @@ export function CabSearchWidget() {
     { icon: IndianRupee, text: "Transparent fares • Fuel & driver allowance included" },
     { icon: Headphones, text: `24x7 support • ${siteConfig.phone.booking1}` },
     ...(config && config.partPaymentPercent > 0 ? [{ icon: Wallet, text: `Book with just ${config.partPaymentPercent}% now, pay the rest to the driver` }] : []),
-    { icon: Star, text: `Rated ${siteConfig.googleRating}/5 by ${siteConfig.googleReviewCount} travellers on Google` },
+    { icon: Star, text: `Rated ${google.rating}/5 by ${formatCount(google.count)} travellers on Google` },
   ];
 
   const swapPlaces = () => {
@@ -939,7 +943,7 @@ export function CabSearchWidget() {
                   ))}
                 </div>
                 <span className="text-[9px] sm:text-[11px] font-bold text-gray-800 leading-tight">
-                  {siteConfig.googleRating} ({siteConfig.googleReviewCount})
+                  {google.rating} ({formatCount(google.count)})
                 </span>
               </div>
             </div>

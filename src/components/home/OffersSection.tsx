@@ -6,21 +6,29 @@ import {
   Car, 
   Star, 
   MapPin, 
-  Headphones 
+  Headphones,
+  Plane,
+  Repeat,
+  Bus,
+  type LucideIcon
 } from "lucide-react";
 import clsx from "clsx";
-import Image from "next/image";
 import { siteConfig } from "@/src/config/site";
+import { useGoogleRating } from "@/src/hooks/useGoogleRating";
+import { formatCount } from "@/src/lib/googleRating";
 
 export function OffersSection() {
-  const offers = [
+  const google = useGoogleRating();
+  const offers: { code: string; badgeBg: string; cardBg: string; title: string; desc: string; icon: LucideIcon; tile: string; glow: string }[] = [
     {
       code: "GOINDIA15",
       badgeBg: "bg-primary text-white",
       cardBg: "bg-gradient-to-br from-primary-100 via-primary-50 to-[#ffffff]",
       title: "Flat 15% OFF on Outstation Cabs",
       desc: "Use code GOINDIA15 on first booking. Check terms before applying.",
-      img: "/hero_white_sedan.webp"
+      icon: Car,
+      tile: "from-[#7b8cf0] via-[#4054B8] to-[#26347f]",
+      glow: "shadow-[0_12px_22px_-8px_rgba(64,84,184,0.7)]"
     },
     {
       code: "AIRPORT10",
@@ -28,7 +36,9 @@ export function OffersSection() {
       cardBg: "bg-gradient-to-br from-accent-100 via-accent-50 to-[#ffffff]",
       title: "Flat ₹250 OFF on Airport Transfers",
       desc: "Valid for IGI Airport cab bookings. Confirm terms at checkout.",
-      img: "/offer_airplane.webp"
+      icon: Plane,
+      tile: "from-[#7dd3fc] via-[#0ea5e9] to-[#0369a1]",
+      glow: "shadow-[0_12px_22px_-8px_rgba(14,165,233,0.7)]"
     },
     {
       code: "ROUNDTRIP",
@@ -36,7 +46,9 @@ export function OffersSection() {
       cardBg: "bg-gradient-to-br from-primary-100 via-primary-50 to-[#ffffff]",
       title: "Save Extra 20% on Round Trips",
       desc: "Book a round-trip outstation cab. Check included km and terms.",
-      img: "/offer_scenic_road.webp"
+      icon: Repeat,
+      tile: "from-[#6ee7b7] via-[#10b981] to-[#047857]",
+      glow: "shadow-[0_12px_22px_-8px_rgba(16,185,129,0.7)]"
     },
     {
       code: "TEMPO2000",
@@ -44,7 +56,9 @@ export function OffersSection() {
       cardBg: "bg-gradient-to-br from-accent-100 via-accent-50 to-[#ffffff]",
       title: "₹500 Discount on Tempo Travellers",
       desc: "Valid on 9 to 26 seater Tempo Traveller rentals. Confirm availability.",
-      img: "/hero_white_sedan.webp"
+      icon: Bus,
+      tile: "from-[#fcd34d] via-[#f59e0b] to-[#b45309]",
+      glow: "shadow-[0_12px_22px_-8px_rgba(245,158,11,0.7)]"
     },
   ];
 
@@ -75,7 +89,7 @@ export function OffersSection() {
             <div 
               key={offer.code}
               className={clsx(
-                "p-5 rounded-2xl shadow-sm border border-gray-200/80 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col justify-between relative overflow-hidden min-h-[160px]",
+                "group isolate p-5 rounded-2xl shadow-sm border border-gray-200/80 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 flex flex-col justify-between relative overflow-hidden min-h-[160px]",
                 offer.cardBg
               )}
             >
@@ -84,24 +98,27 @@ export function OffersSection() {
                   {offer.code}
                 </span>
                 
-                <h3 className="font-extrabold text-sm text-gray-900 leading-tight mb-1 pr-14">
+                <h3 className="font-extrabold text-sm text-gray-900 leading-tight mb-1 pr-16">
                   {offer.title}
                 </h3>
                 
-                <p className="text-xs text-gray-600 font-medium leading-snug pr-14">
+                <p className="text-xs text-gray-600 font-medium leading-snug pr-4">
                   {offer.desc}
                 </p>
               </div>
 
-              {/* Offer Image Graphic */}
-              <div className="absolute right-2 bottom-3 w-16 h-14 pointer-events-none opacity-90">
-                <Image
-                  src={offer.img}
-                  alt=""
-                  fill
-                  sizes="64px"
-                  className="object-contain"
-                />
+              {/* 3D offer icon */}
+              <div
+                aria-hidden="true"
+                className={clsx(
+                  "absolute right-4 top-4 w-14 h-14 rounded-2xl bg-gradient-to-br flex items-center justify-center pointer-events-none transition-transform duration-300 group-hover:-translate-y-1 group-hover:rotate-[-6deg]",
+                  "ring-1 ring-white/40 [box-shadow:inset_0_2px_1px_rgba(255,255,255,0.45),inset_0_-5px_8px_rgba(0,0,0,0.22)]",
+                  offer.tile
+                )}
+              >
+                <span className={clsx("absolute inset-0 rounded-2xl -z-10", offer.glow)} />
+                <span className="absolute inset-x-1.5 top-1 h-1/2 rounded-t-xl rounded-b-[40%] bg-gradient-to-b from-white/45 to-white/0" />
+                <offer.icon className="relative w-7 h-7 text-white drop-shadow-[0_3px_2px_rgba(0,0,0,0.35)]" strokeWidth={2.2} />
               </div>
 
               <div className="mt-4 pt-2 border-t border-gray-200/60 text-xs font-black text-primary">
@@ -129,8 +146,8 @@ export function OffersSection() {
               <Star className="w-5 h-5 fill-current" />
             </div>
             <div className="text-left">
-              <span className="block font-black text-sm text-gray-900">{siteConfig.googleRating} / 5</span>
-              <span className="text-xs text-gray-600 font-semibold">Google Rating ({siteConfig.googleReviewCount})</span>
+              <span className="block font-black text-sm text-gray-900">{google.rating} / 5</span>
+              <span className="text-xs text-gray-600 font-semibold">Google Rating ({formatCount(google.count)})</span>
             </div>
           </div>
 

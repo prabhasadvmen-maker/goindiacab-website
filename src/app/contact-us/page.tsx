@@ -17,7 +17,7 @@ const MAP_SRC =
 const trust = [
   { value: siteConfig.stats.yearsOfExperience, label: "Years of Experience" },
   { value: siteConfig.stats.happyCustomers, label: "Happy Customers" },
-  { value: siteConfig.stats.drivingCompleted, label: "Km Driven" },
+  { value: siteConfig.stats.drivingCompleted, label: "Rides Completed" },
   { value: "24/7", label: "Customer Support" },
 ];
 

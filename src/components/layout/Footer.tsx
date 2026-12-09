@@ -80,6 +80,9 @@ export default function Footer() {
                 <Link href="/popular-routes/cab-service-in-jaipur" className="block pb-4 border-b border-gray-200 hover:text-primary hover:underline underline-offset-4 transition">Cab Service in Jaipur</Link>
               </li>
               <li className="pt-2"><Link href="/popular-routes/cab-service-in-varanasi" className="hover:text-primary hover:underline underline-offset-4 transition">Cab Service in Varanasi</Link></li>
+              <li><Link href="/taxi-service-in-gurgaon" className="hover:text-primary hover:underline underline-offset-4 transition">Taxi Service in Gurgaon</Link></li>
+              <li><Link href="/taxi-service-in-ghaziabad" className="hover:text-primary hover:underline underline-offset-4 transition">Taxi Service in Ghaziabad</Link></li>
+              <li><Link href="/taxi-service-in-faridabad" className="hover:text-primary hover:underline underline-offset-4 transition">Taxi Service in Faridabad</Link></li>
             </ul>
           </div>
 

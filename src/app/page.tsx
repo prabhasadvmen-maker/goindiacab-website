@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { fetchGoogleRating } from "@/src/lib/googleRating";
 import { siteConfig } from "@/src/config/site";
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget";
 import { OffersSection } from "@/src/components/home/OffersSection";
@@ -34,7 +35,8 @@ export const metadata: Metadata = {
   },
 };
 
-export default function HomePage() {
+export default async function HomePage() {
+  const google = await fetchGoogleRating();
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -96,8 +98,8 @@ export default function HomePage() {
         },
         "aggregateRating": {
           "@type": "AggregateRating",
-          "ratingValue": siteConfig.googleRating,
-          "reviewCount": siteConfig.googleReviewCount.replace('+', ''),
+          "ratingValue": google.rating,
+          "reviewCount": String(google.count),
           "bestRating": "5",
           "worstRating": "1"
         },
