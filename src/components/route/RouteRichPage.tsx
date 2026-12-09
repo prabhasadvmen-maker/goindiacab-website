@@ -18,8 +18,8 @@ import {
   routeFaqs,
   routeHref,
   startingFare,
+  routeDocContent,
 } from "@/src/lib/routePages"
-import { routeDocContent } from "@/src/data/routeDocContent"
 import { RichText, escapeRe, linkClass, type Linker } from "@/src/components/content/RichText"
 
 // Pages updated from the route content doc on this date.
@@ -66,6 +66,8 @@ function FareTable({ slug }: { slug: string }) {
     </div>
   )
 }
+
+const hasPrice = (v: string) => /\d/.test(v)
 
 export function RouteRichPage({ slug }: { slug: string }) {
   const doc = routeDoc(slug)!
@@ -137,7 +139,7 @@ export function RouteRichPage({ slug }: { slug: string }) {
             [
               ["One way", row.oneWay],
               ["Round trip", row.roundTrip],
-            ].map(([trip, range]) => {
+            ].filter(([, range]) => /\d/.test(range)).map(([trip, range]) => {
               const [min, max] = range.split(/\s*[–-]\s*/).map((p) => p.replace(/[^\d]/g, ""))
               return {
                 "@type": "Offer",
@@ -232,7 +234,7 @@ export function RouteRichPage({ slug }: { slug: string }) {
               <p className="text-gray-700 leading-relaxed">
                 Delhi to {dest} is about {doc.distance} by road and takes around {doc.travelTime} by cab
                 {doc.roads[0] ? `, usually via ${stops.slice(1, -1).join(", ")}` : ""}. A one-way Go India Cab taxi starts at {fare}
-                {sedan ? `; a ${sedan.carType} costs ${sedan.oneWay}` : ""}{suv ? ` and an ${suv.carType} ${suv.oneWay}` : ""}.
+                {sedan && hasPrice(sedan.oneWay) ? `; a ${sedan.carType} costs ${sedan.oneWay}` : ""}{suv && hasPrice(suv.oneWay) ? ` and an ${suv.carType} ${suv.oneWay}` : ""}.
                 Round trips start at {lowFare(doc.fareTable[0]?.roundTrip)}. Tolls, state entry tax and parking are charged extra.
                 Book 24×7 on {siteConfig.phone.booking1}.
               </p>

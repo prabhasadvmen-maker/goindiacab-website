@@ -1,4 +1,5 @@
 import { Route } from "@/src/types"
+import { popularRouteRich } from "./popularRouteRich"
 
 export const outstationRoutes: Route[] = [
   {
@@ -608,7 +609,7 @@ export const outstationRoutes: Route[] = [
   },
 ]
 
-export const popularRoutes: Route[] = [
+const basePopularRoutes: Route[] = [
   {
     id: "agra",
     slug: "cab-service-in-agra",
@@ -1764,3 +1765,6 @@ export const popularRoutes: Route[] = [
     ],
   },
 ]
+
+// Long-form content for selected pages (popularRouteRich.ts) is applied over the base entries.
+export const popularRoutes: Route[] = basePopularRoutes.map((r) => (popularRouteRich[r.slug] ? { ...r, ...popularRouteRich[r.slug] } : r))

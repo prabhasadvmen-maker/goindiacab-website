@@ -30,6 +30,8 @@ export interface Route {
   metaDescription?: string
   contentSections?: ContentSection[]
   faqs?: FAQ[]
+  /** Section content uses the RichText format (links, bullets, bold). */
+  rich?: boolean
 }
 
 export interface Package {

@@ -11,6 +11,7 @@ import { Check, Clock, MapPin, Car } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget";
+import { RichText, type Linker } from "@/src/components/content/RichText";
 
 export function generateStaticParams() {
   return popularRoutes.map((route) => ({
@@ -53,8 +54,31 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
   const h1 = route.h1 ?? `Cab Service in ${route.to}`;
   const breadcrumbLabel = route.breadcrumb ?? `Cab Service in ${route.to}`;
 
+  // Rich pages: explicit [text](/path) links only, plus a TaxiService schema.
+  const pageUrl = `${siteConfig.url}/popular-routes/${route.slug}`;
+  const linker: Linker = { used: new Set(), self: `/popular-routes/${route.slug}`, phrases: [] };
+  const richJsonLd = route.rich
+    ? {
+        "@context": "https://schema.org",
+        "@type": "TaxiService",
+        "@id": `${pageUrl}#service`,
+        name: h1,
+        description: route.metaDescription ?? route.description,
+        url: pageUrl,
+        provider: {
+          "@type": "Organization",
+          name: siteConfig.fullName,
+          url: siteConfig.url,
+          telephone: siteConfig.phone.booking1,
+          address: { "@type": "PostalAddress", streetAddress: "WZ-69, First Floor, Todapur Periphery Rd, Todapur", addressLocality: "New Delhi", postalCode: "110012", addressCountry: "IN" },
+        },
+        areaServed: [{ "@type": "City", name: route.from }, { "@type": "City", name: route.to }],
+      }
+    : null;
+
   return (
     <div className="bg-white min-h-screen">
+      {richJsonLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(richJsonLd) }} />}
       <CabSearchWidget />
 
       {/* Hero Section */}
@@ -126,7 +150,12 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
                   <section key={index} className="scroll-mt-20">
                     <h2 className="text-3xl font-bold text-dark mb-6">{section.title}</h2>
 
-                    {section.content && (
+                    {section.content && route.rich && (
+                      <div className={`text-lg${index === 0 ? " quick-answer" : ""}`}>
+                        <RichText content={section.content} linker={linker} keyBase={`s${index}`} />
+                      </div>
+                    )}
+                    {section.content && !route.rich && (
                       <div className="prose prose-lg max-w-none text-gray-text leading-relaxed">
                         {section.content.split("\n").map((paragraph, pIndex) => (
                           <p key={pIndex} className="mb-4">

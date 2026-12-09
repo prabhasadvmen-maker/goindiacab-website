@@ -1,8 +1,12 @@
 import type { Metadata } from "next"
 import { siteConfig } from "@/src/config/site"
-import { routeDocContent } from "@/src/data/routeDocContent"
+import { routeDocContent as generatedRouteDocs } from "@/src/data/routeDocContent"
+import { routeDocExtra } from "@/src/data/routeDocExtra"
 import { delhiRoutes } from "@/src/data/delhiRoutes"
 import type { FAQ, RouteDocContent } from "@/src/types"
+
+/** Generated docs plus hand-written ones (routeDocExtra) for destinations the doc does not cover. */
+export const routeDocContent: Record<string, RouteDocContent> = { ...generatedRouteDocs, ...routeDocExtra }
 
 /**
  * Some destinations have two URLs (e.g. /delhi-to-jaipur-cab and
