@@ -184,8 +184,9 @@ export function CharDhamPage({ slug }: { slug: string }) {
                 </a>
               </div>
             </div>
-            <div className="lg:col-span-5 relative h-[220px] sm:h-[300px] rounded-2xl overflow-hidden border border-gray-200">
-              <Image src={p.image.src} alt={p.image.alt} fill sizes="(max-width: 1024px) 100vw, 40vw" className="object-cover" priority />
+            {/* Banner images are 3:2 with text in them: show the whole image, never crop */}
+            <div className="lg:col-span-5 relative w-full aspect-[3/2] rounded-2xl overflow-hidden border border-gray-200 bg-white">
+              <Image src={p.image.src} alt={p.image.alt} fill sizes="(max-width: 1024px) 100vw, 40vw" className="object-contain" priority />
             </div>
           </div>
           <dl className="grid grid-cols-2 md:grid-cols-4 gap-3 mt-8">
