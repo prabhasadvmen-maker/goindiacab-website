@@ -95,7 +95,7 @@ When you book, tell us the number of family members, the time of the ritual and 
         title: "Haridwar as the Gateway to the Char Dham Yatra",
         content: `Haridwar is the traditional starting point for the Char Dham Yatra to Yamunotri, Gangotri, Kedarnath and Badrinath. The yatra season usually runs from late April or May until October or November, and pilgrims must register with Uttarakhand Tourism before travelling.
 
-We arrange cabs and Tempo Travellers for the full circuit from Delhi or from Haridwar. See [Delhi to Kedarnath](/delhi-to-kedarnath-cab-service), [Delhi to Badrinath](/delhi-to-badrinath-cab-service), [Delhi to Gangotri](/delhi-to-gangotri-cab-service) and [Delhi to Yamunotri](/delhi-to-yamunotri-cab-service) for each route, or the [Uttarakhand taxi service from Delhi](/taxi/uttarakhand-taxi-service-from-delhi) page for the full list.`,
+We arrange cabs and Tempo Travellers for the full circuit from Delhi or from Haridwar: see our [Char Dham Yatra taxi service](/char-dham-yatra-taxi-service) and the [Haridwar to Char Dham taxi](/haridwar-to-char-dham-yatra-taxi) page. For single routes, see [Delhi to Kedarnath](/delhi-to-kedarnath-cab-service), [Delhi to Badrinath](/delhi-to-badrinath-cab-service), [Delhi to Gangotri](/delhi-to-gangotri-cab-service) and [Delhi to Yamunotri](/delhi-to-yamunotri-cab-service) for each route, or the [Uttarakhand taxi service from Delhi](/taxi/uttarakhand-taxi-service-from-delhi) page for the full list.`,
       },
       {
         title: "Festival and Crowd Seasons",

@@ -6,6 +6,7 @@ import { Breadcrumb } from "@/src/components/common/Breadcrumb"
 import { BookingForm } from "@/src/components/booking/BookingForm"
 import { Button } from "@/src/components/common/Button"
 import { FAQSection } from "@/src/components/faq/FAQSection"
+import { CharDhamRouteLinks } from "@/src/components/charDham/CharDhamLinks"
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget"
 import {
   DESTINATION_CITY_PAGES,
@@ -277,6 +278,8 @@ export function RouteRichPage({ slug }: { slug: string }) {
                 )}
               </section>
             )}
+
+            <CharDhamRouteLinks routeSlug={canonicalRouteSlug(slug)} />
 
             {/* FAQs: FAQSection emits the FAQPage schema */}
             {faqs.length > 0 && (

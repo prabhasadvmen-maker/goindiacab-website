@@ -11,6 +11,7 @@ import { CheckCircle, MapPin, Clock, CreditCard } from "lucide-react";
 import Image from "next/image";
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget";
 import { RouteRichPage } from "@/src/components/route/RouteRichPage";
+import { CharDhamRouteLinks } from "@/src/components/charDham/CharDhamLinks";
 import Link from "next/link";
 import { AgraClusterLinks } from "@/src/components/agra/AgraClusterPage";
 import { ROUTE_ALIASES, canonicalRouteSlug, hasRouteDoc, hubDestinations, hubForRoute, routeMetadata } from "@/src/lib/routePages";
@@ -129,6 +130,8 @@ export default async function DelhiToCityRoutePage({ params }: { params: Promise
             </section>
 
             {canonicalRouteSlug(slug) === "agra-cab-service" && <AgraClusterLinks />}
+
+            <CharDhamRouteLinks routeSlug={canonicalRouteSlug(slug)} />
 
             {hub && (
               <section>
