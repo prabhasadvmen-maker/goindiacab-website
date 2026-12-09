@@ -167,7 +167,7 @@ export const enCA: InternationalPage = {
           "Pay the advance to confirm.",
           "Receive driver details before you fly."
         ),
-        p("See the [international travellers page](/international-cab-service) for more, or the [USA page](/en-US/private-car-with-driver-delhi-india) if relatives are flying from the States."),
+        p("See the [international travellers page](/international-cab-service) for more, or the [USA page](/en-us/private-car-with-driver-delhi-india) if relatives are flying from the States."),
       ],
     },
     {

@@ -187,7 +187,7 @@ export const arAE: InternationalPage = {
           "ادفعوا الدفعة المقدمة لتأكيد الحجز.",
           "تصلكم بيانات السائق ورقم السيارة قبل السفر."
         ),
-        p("لمزيد من المعلومات: [صفحة المسافرين من الخارج](/international-cab-service)، وللقادمين من المملكة: [صفحة السعودية](/ar-SA/private-car-with-driver-delhi-india)."),
+        p("لمزيد من المعلومات: [صفحة المسافرين من الخارج](/international-cab-service)، وللقادمين من المملكة: [صفحة السعودية](/ar-sa/private-car-with-driver-delhi-india)."),
       ],
     },
     {

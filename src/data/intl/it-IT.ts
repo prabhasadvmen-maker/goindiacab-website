@@ -174,7 +174,7 @@ export const itIT: InternationalPage = {
           "Confermate con l'acconto.",
           "Ricevete nome, telefono dell'autista e targa prima della partenza."
         ),
-        p("Altre informazioni nella [pagina per i viaggiatori internazionali](/international-cab-service). Dal Ticino? Vedi la [pagina Svizzera italiana](/it-CH/private-car-with-driver-delhi-india)."),
+        p("Altre informazioni nella [pagina per i viaggiatori internazionali](/international-cab-service). Dal Ticino? Vedi la [pagina Svizzera italiana](/it-ch/private-car-with-driver-delhi-india)."),
       ],
     },
     {

@@ -245,7 +245,7 @@ export const arSA: InternationalPage = {
           "أكّدوا الحجز بالدفعة المقدمة.",
           "استلموا اسم السائق ورقم هاتفه ورقم السيارة قبل الرحلة."
         ),
-        p("لمزيد من المعلومات انظروا [صفحة المسافرين الدوليين](/international-cab-service) أو [صفحة الإمارات](/ar-AE/private-car-with-driver-delhi-india)."),
+        p("لمزيد من المعلومات انظروا [صفحة المسافرين الدوليين](/international-cab-service) أو [صفحة الإمارات](/ar-ae/private-car-with-driver-delhi-india)."),
       ],
     },
     {

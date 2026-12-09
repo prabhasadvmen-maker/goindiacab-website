@@ -187,7 +187,7 @@ export const enIE: InternationalPage = {
           "Pay the advance to confirm.",
           "Get the driver's details before your arrival, and his phone number for the whole trip."
         ),
-        p("Read more about us on the [international travellers page](/international-cab-service), or see the page for [visitors from the United Kingdom](/en-GB/private-car-with-driver-delhi-india)."),
+        p("Read more about us on the [international travellers page](/international-cab-service), or see the page for [visitors from the United Kingdom](/en-gb/private-car-with-driver-delhi-india)."),
       ],
     },
     {

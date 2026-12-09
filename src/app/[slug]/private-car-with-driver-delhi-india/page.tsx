@@ -18,7 +18,7 @@ import { inline } from "@/src/components/agra/AgraClusterPage";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
-  return internationalPages.map((p) => ({ slug: p.locale }));
+  return internationalPages.map((p) => ({ slug: p.locale.toLowerCase() }));
 }
 
 const absolute = (locale: string) => `${siteConfig.url}${internationalHref(locale)}`;

@@ -167,7 +167,7 @@ export const frBE: InternationalPage = {
           "Confirmez avec l'acompte.",
           "Recevez les coordonnées du chauffeur avant le départ."
         ),
-        p("Plus d'informations sur la [page des voyageurs internationaux](/international-cab-service). En néerlandais : [page pour la Flandre](/nl-BE/private-car-with-driver-delhi-india)."),
+        p("Plus d'informations sur la [page des voyageurs internationaux](/international-cab-service). En néerlandais : [page pour la Flandre](/nl-be/private-car-with-driver-delhi-india)."),
       ],
     },
     {

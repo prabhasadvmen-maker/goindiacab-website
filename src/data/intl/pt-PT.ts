@@ -220,7 +220,7 @@ export const ptPT: InternationalPage = {
           "Pague o sinal para confirmar.",
           "Receba o nome do motorista, o telefone e a matrícula antes da viagem."
         ),
-        p("Saiba mais na [página para viajantes internacionais](/international-cab-service) ou veja a [página para viajantes do Brasil](/pt-BR/private-car-with-driver-delhi-india)."),
+        p("Saiba mais na [página para viajantes internacionais](/international-cab-service) ou veja a [página para viajantes do Brasil](/pt-br/private-car-with-driver-delhi-india)."),
       ],
     },
     {

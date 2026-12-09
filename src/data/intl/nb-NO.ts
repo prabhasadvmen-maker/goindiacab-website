@@ -233,7 +233,7 @@ export const nbNO: InternationalPage = {
           "Bekreft med forskuddet.",
           "Før avreise får du sjåførens navn, telefonnummer og registreringsnummer."
         ),
-        p("Mer på [siden for internasjonale reisende](/international-cab-service). Reiser du fra Sverige eller Danmark, se også [Sverige](/sv-SE/private-car-with-driver-delhi-india) og [Danmark](/da-DK/private-car-with-driver-delhi-india)."),
+        p("Mer på [siden for internasjonale reisende](/international-cab-service). Reiser du fra Sverige eller Danmark, se også [Sverige](/sv-se/private-car-with-driver-delhi-india) og [Danmark](/da-dk/private-car-with-driver-delhi-india)."),
       ],
     },
     {

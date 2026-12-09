@@ -171,7 +171,7 @@ export const nlNL: InternationalPage = {
           "Bevestig met de aanbetaling.",
           "Ontvang naam, telefoonnummer van de chauffeur en kenteken voor vertrek."
         ),
-        p("Meer op de [pagina voor internationale reizigers](/international-cab-service). Uit Vlaanderen? Zie de [pagina voor België](/nl-BE/private-car-with-driver-delhi-india)."),
+        p("Meer op de [pagina voor internationale reizigers](/international-cab-service). Uit Vlaanderen? Zie de [pagina voor België](/nl-be/private-car-with-driver-delhi-india)."),
       ],
     },
     {

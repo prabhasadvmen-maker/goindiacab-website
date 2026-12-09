@@ -213,7 +213,7 @@ export const csCZ: InternationalPage = {
           "Potvrďte zálohou.",
           "Před cestou dostanete jméno a telefon řidiče a SPZ vozu."
         ),
-        p("Více na [stránce pro zahraniční cestovatele](/international-cab-service). Viz také stránky pro [Polsko](/pl-PL/private-car-with-driver-delhi-india) a [Maďarsko](/hu-HU/private-car-with-driver-delhi-india)."),
+        p("Více na [stránce pro zahraniční cestovatele](/international-cab-service). Viz také stránky pro [Polsko](/pl-pl/private-car-with-driver-delhi-india) a [Maďarsko](/hu-hu/private-car-with-driver-delhi-india)."),
       ],
     },
     {
@@ -243,6 +243,13 @@ export const csCZ: InternationalPage = {
       ],
     },
     {
+      kind: "other",
+      heading: "Vrindávan a Mathura cestou do Ágry",
+      blocks: [
+        p("Mezi Dillí a Ágrou, nedaleko dálnice Yamuna Expressway, leží Krišnova posvátná města **Mathura** a **Vrindávan**. V chrámech Vrindávanu je nejživěji ráno a večer a zastávka prodlouží cestu jen o pár hodin. Viz [Dillí–Vrindávan](/delhi-to-vrindavan-cab-service) a [Dillí–Mathura](/delhi-to-mathura-cab-service)."),
+      ],
+    },
+    {
       kind: "book",
       heading: "Požádejte o nabídku auta s řidičem",
       blocks: [
@@ -265,5 +272,6 @@ export const csCZ: InternationalPage = {
     { question: "Jak daleko je z Dillí do Amritsaru?", answer: "Asi 450 km, 8–9 hodin jízdy po NH-44." },
     { question: "Mohu jet jen část trasy autem a zbytek vlakem?", answer: "Ano. Odvezeme vás na nádraží a vyzvedneme v cíli; jízdenky si koupíte sami." },
     { question: "Bude v Indii fungovat můj český tarif?", answer: "Roaming je možný, ale Indie je mimo EU; ověřte si ceny u operátora nebo si kupte místní SIM či eSIM." },
+    { question: "Dá se cestou do Ágry zastavit ve Vrindávanu?", answer: "Ano, leží nedaleko trasy; zastávka prodlouží cestu o několik hodin." },
   ],
 }

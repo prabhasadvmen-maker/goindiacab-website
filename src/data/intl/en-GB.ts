@@ -180,7 +180,7 @@ export const enGB: InternationalPage = {
           "Pay the advance to confirm.",
           "Receive the driver's name, number and registration before the trip."
         ),
-        p("More on the [international travellers page](/international-cab-service). Travelling from Ireland? See the [Ireland page](/en-IE/private-car-with-driver-delhi-india)."),
+        p("More on the [international travellers page](/international-cab-service). Travelling from Ireland? See the [Ireland page](/en-ie/private-car-with-driver-delhi-india)."),
       ],
     },
     {

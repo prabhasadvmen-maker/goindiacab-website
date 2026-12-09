@@ -168,7 +168,7 @@ export const frFR: InternationalPage = {
           "Confirmez avec l'acompte.",
           "Recevez le nom, le téléphone du chauffeur et l'immatriculation avant le départ."
         ),
-        p("Plus d'informations sur la [page des voyageurs internationaux](/international-cab-service). Voir aussi les pages [Belgique](/fr-BE/private-car-with-driver-delhi-india) et [Suisse romande](/fr-CH/private-car-with-driver-delhi-india)."),
+        p("Plus d'informations sur la [page des voyageurs internationaux](/international-cab-service). Voir aussi les pages [Belgique](/fr-be/private-car-with-driver-delhi-india) et [Suisse romande](/fr-ch/private-car-with-driver-delhi-india)."),
       ],
     },
     {

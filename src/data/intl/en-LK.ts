@@ -193,7 +193,7 @@ export const enLK: InternationalPage = {
           "Confirm with the advance shown on the booking page.",
           "Receive the driver's name, phone number and vehicle number before the trip."
         ),
-        p("Read more about our service for overseas visitors on the [international travellers page](/international-cab-service), or see the page for [travellers from Nepal](/en-NP/private-car-with-driver-delhi-india)."),
+        p("Read more about our service for overseas visitors on the [international travellers page](/international-cab-service), or see the page for [travellers from Nepal](/en-np/private-car-with-driver-delhi-india)."),
       ],
     },
     {

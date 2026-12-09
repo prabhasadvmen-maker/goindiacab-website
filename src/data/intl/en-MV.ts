@@ -188,7 +188,7 @@ export const enMV: InternationalPage = {
           "Confirm with the advance shown on the booking page; the balance is paid to the driver as agreed.",
           "Receive the driver's name, phone number and car number before the pickup."
         ),
-        p("More about how we work with visitors from other countries is on the [international travellers page](/international-cab-service). Visitors from Sri Lanka will find a separate [Sri Lanka page](/en-LK/private-car-with-driver-delhi-india)."),
+        p("More about how we work with visitors from other countries is on the [international travellers page](/international-cab-service). Visitors from Sri Lanka will find a separate [Sri Lanka page](/en-lk/private-car-with-driver-delhi-india)."),
       ],
     },
     {

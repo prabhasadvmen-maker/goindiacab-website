@@ -160,7 +160,7 @@ export const nlBE: InternationalPage = {
           "Bevestig met de aanbetaling.",
           "Ontvang de gegevens van je chauffeur voor vertrek."
         ),
-        p("Meer op de [pagina voor internationale reizigers](/international-cab-service). In het Frans: [pagina voor België](/fr-BE/private-car-with-driver-delhi-india)."),
+        p("Meer op de [pagina voor internationale reizigers](/international-cab-service). In het Frans: [pagina voor België](/fr-be/private-car-with-driver-delhi-india)."),
       ],
     },
     {

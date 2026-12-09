@@ -216,7 +216,7 @@ export const daDK: InternationalPage = {
           "Bekræft med depositummet.",
           "Før afrejse får du chaufførens navn, telefonnummer og nummerplade."
         ),
-        p("Mere på [siden for internationale rejsende](/international-cab-service). Se også siderne for [Norge](/nb-NO/private-car-with-driver-delhi-india) og [Sverige](/sv-SE/private-car-with-driver-delhi-india)."),
+        p("Mere på [siden for internationale rejsende](/international-cab-service). Se også siderne for [Norge](/nb-no/private-car-with-driver-delhi-india) og [Sverige](/sv-se/private-car-with-driver-delhi-india)."),
       ],
     },
     {
@@ -246,6 +246,13 @@ export const daDK: InternationalPage = {
       ],
     },
     {
+      kind: "other",
+      heading: "Tog eller bil?",
+      blocks: [
+        p("Fra Delhi kører der også hurtige tog til Agra og Jaipur, og mange kombinerer tog og bil. Bilen er bedst, når I har meget bagage, rejser med børn eller vil gøre flere stop på én dag. Til en enkelt lang strækning kan toget være et godt valg; vi kører jer til stationen og henter jer ved ankomsten. Togbilletterne køber I selv."),
+      ],
+    },
+    {
       kind: "book",
       heading: "Få et tilbud på bil med chauffør",
       blocks: [
@@ -269,5 +276,6 @@ export const daDK: InternationalPage = {
     { question: "Kommer børn gratis ind på Taj Mahal?", answer: "Ja, børn under 15 år har gratis adgang." },
     { question: "Kan vi rejse flere familier sammen?", answer: "Ja, med en Tempo Traveller til 9–26 personer; prisen pr. kilometer deles mellem alle." },
     { question: "Virker mit danske telefonabonnement i Indien?", answer: "Roaming er muligt, men Indien er uden for EU-området; tjek priserne hos dit teleselskab eller køb et lokalt SIM-kort eller eSIM." },
+    { question: "Kan vi kombinere tog og bil?", answer: "Ja. Vi kører jer til stationen og henter jer på destinationen; togbilletterne køber I selv." },
   ],
 }

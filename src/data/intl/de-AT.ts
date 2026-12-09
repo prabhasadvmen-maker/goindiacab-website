@@ -167,7 +167,7 @@ export const deAT: InternationalPage = {
           "Mit Anzahlung bestätigen.",
           "Fahrerdaten vor Reisebeginn erhalten."
         ),
-        p("Mehr auf der [Seite für internationale Reisende](/international-cab-service) oder auf der [Seite für Deutschland](/de-DE/private-car-with-driver-delhi-india) mit einer ausführlichen Rajasthan-Route."),
+        p("Mehr auf der [Seite für internationale Reisende](/international-cab-service) oder auf der [Seite für Deutschland](/de-de/private-car-with-driver-delhi-india) mit einer ausführlichen Rajasthan-Route."),
       ],
     },
     {

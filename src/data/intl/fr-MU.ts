@@ -158,7 +158,7 @@ export const frMU: InternationalPage = {
           "Confirmez avec l'acompte.",
           "Recevez les coordonnées du chauffeur avant le voyage."
         ),
-        p("Plus d'informations sur la [page des voyageurs internationaux](/international-cab-service). Les familles indo-fidjiennes ont aussi leur [page Fidji](/en-FJ/private-car-with-driver-delhi-india)."),
+        p("Plus d'informations sur la [page des voyageurs internationaux](/international-cab-service). Les familles indo-fidjiennes ont aussi leur [page Fidji](/en-fj/private-car-with-driver-delhi-india)."),
       ],
     },
     {

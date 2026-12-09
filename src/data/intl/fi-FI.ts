@@ -216,7 +216,7 @@ export const fiFI: InternationalPage = {
           "Vahvista varaus ennakkomaksulla.",
           "Saat kuljettajan nimen, puhelinnumeron ja rekisterinumeron ennen matkaa."
         ),
-        p("Lisätietoa [kansainvälisten matkailijoiden sivulla](/international-cab-service). Katso myös [Ruotsin](/sv-SE/private-car-with-driver-delhi-india) ja [Norjan](/nb-NO/private-car-with-driver-delhi-india) sivut."),
+        p("Lisätietoa [kansainvälisten matkailijoiden sivulla](/international-cab-service). Katso myös [Ruotsin](/sv-se/private-car-with-driver-delhi-india) ja [Norjan](/nb-no/private-car-with-driver-delhi-india) sivut."),
       ],
     },
     {
@@ -275,6 +275,20 @@ export const fiFI: InternationalPage = {
       ],
     },
     {
+      kind: "other",
+      heading: "Vrindavan ja Mathura Agran tien varrella",
+      blocks: [
+        p("Delhin ja Agran puolivälissä, Yamuna Expresswayn läheisyydessä, ovat Krishnan pyhät kaupungit **Mathura** ja **Vrindavan**. Vrindavanin temppeleissä on eloisa tunnelma erityisesti aamuisin ja iltaisin, ja pysähdys lisää matkaan vain muutaman tunnin. Katso [Delhi–Vrindavan](/delhi-to-vrindavan-cab-service) ja [Delhi–Mathura](/delhi-to-mathura-cab-service)."),
+      ],
+    },
+    {
+      kind: "other",
+      heading: "Juna vai auto?",
+      blocks: [
+        p("Delhistä pääsee Agraan ja Jaipuriin myös nopeilla junilla, ja moni yhdistää junan ja auton. Auto sopii paremmin, kun matkassa on paljon matkatavaraa, lapsia tai useita pysähdyksiä päivän aikana, tai kun haluat lähteä omaan tahtiisi. Juna on hyvä vaihtoehto yksittäiselle pitkälle välille, ja voimme hakea sinut asemalta. Junaliput ostat itse."),
+      ],
+    },
+    {
       kind: "book",
       heading: "Pyydä tarjous autosta kuljettajalla",
       blocks: [
@@ -299,5 +313,6 @@ export const fiFI: InternationalPage = {
     { question: "Onko autoissa turvaistuimia?", answer: "Ei vakiona. Ota mukaan istuinkoroke ja mainitse siitä varatessasi." },
     { question: "Mitä Agrassa kannattaa nähdä Taj Mahalin lisäksi?", answer: "Agran linnoitus, Itimad-ud-Daulahin hauta ja Mehtab Bagh -puutarha joen toisella puolella." },
     { question: "Toimiiko suomalainen liittymä Intiassa?", answer: "Verkkovierailu on mahdollista, mutta Intia ei kuulu EU-alueeseen; tarkista hinnat operaattoriltasi tai osta paikallinen SIM tai eSIM." },
+    { question: "Voiko junan ja auton yhdistää?", answer: "Kyllä. Viemme asemalle ja haemme määränpäässä; junaliput ostat itse." },
   ],
 }

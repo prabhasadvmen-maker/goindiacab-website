@@ -169,7 +169,7 @@ export const deDE: InternationalPage = {
           "Mit der Anzahlung bestätigen.",
           "Vor der Reise erhalten Sie Name, Telefonnummer des Fahrers und das Kennzeichen."
         ),
-        p("Mehr auf der [Seite für internationale Reisende](/international-cab-service). Aus Österreich oder der Schweiz? Siehe [Österreich](/de-AT/private-car-with-driver-delhi-india) und [Schweiz](/de-CH/private-car-with-driver-delhi-india)."),
+        p("Mehr auf der [Seite für internationale Reisende](/international-cab-service). Aus Österreich oder der Schweiz? Siehe [Österreich](/de-at/private-car-with-driver-delhi-india) und [Schweiz](/de-ch/private-car-with-driver-delhi-india)."),
       ],
     },
     {

@@ -250,7 +250,7 @@ export const idID: InternationalPage = {
           "Konfirmasi dengan uang muka di halaman pemesanan.",
           "Terima nama sopir, nomor telepon dan nomor kendaraan sebelum perjalanan."
         ),
-        p("Informasi lebih lanjut ada di [halaman wisatawan internasional](/international-cab-service). Bepergian bersama teman dari Malaysia? Lihat [halaman Malaysia](/en-MY/private-car-with-driver-delhi-india)."),
+        p("Informasi lebih lanjut ada di [halaman wisatawan internasional](/international-cab-service). Bepergian bersama teman dari Malaysia? Lihat [halaman Malaysia](/en-my/private-car-with-driver-delhi-india)."),
       ],
     },
     {

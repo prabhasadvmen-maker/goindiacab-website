@@ -158,7 +158,7 @@ export const enSG: InternationalPage = {
           "Pay the advance to confirm.",
           "Receive the driver's name, phone number and car details before you land."
         ),
-        p("See the [international travellers page](/international-cab-service), or the [Malaysia page](/en-MY/private-car-with-driver-delhi-india) if colleagues are flying from Kuala Lumpur."),
+        p("See the [international travellers page](/international-cab-service), or the [Malaysia page](/en-my/private-car-with-driver-delhi-india) if colleagues are flying from Kuala Lumpur."),
       ],
     },
     {

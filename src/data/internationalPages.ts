@@ -64,8 +64,9 @@ export const INTERNATIONAL_PATH = "private-car-with-driver-delhi-india";
 import { tierAPages } from "./intl";
 import { legacyPages } from "./intl/legacy";
 import { tierBPages } from "./intl/tierB";
+import { regionalPages } from "./intl/regional";
 
-export const internationalPages: InternationalPage[] = [...legacyPages, ...tierAPages, ...tierBPages];
+export const internationalPages: InternationalPage[] = [...legacyPages, ...tierAPages, ...tierBPages, ...regionalPages];
 
-export const getInternationalPage = (locale: string) => internationalPages.find((p) => p.locale === locale);
-export const internationalHref = (locale: string) => `/${locale}/${INTERNATIONAL_PATH}`;
+export const getInternationalPage = (locale: string) => internationalPages.find((p) => p.locale.toLowerCase() === locale.toLowerCase());
+export const internationalHref = (locale: string) => `/${locale.toLowerCase()}/${INTERNATIONAL_PATH}`;

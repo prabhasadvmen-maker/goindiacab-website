@@ -222,7 +222,7 @@ export const koKR: InternationalPage = {
           "예약 페이지의 선금으로 예약을 확정합니다.",
           "출발 전 기사 이름, 전화번호, 차량 번호를 받습니다."
         ),
-        p("해외 방문객을 위한 서비스는 [해외 여행객 페이지](/international-cab-service)에서, 일본 방문객 안내는 [일본어 페이지](/ja-JP/private-car-with-driver-delhi-india)에서 확인하세요."),
+        p("해외 방문객을 위한 서비스는 [해외 여행객 페이지](/international-cab-service)에서, 일본 방문객 안내는 [일본어 페이지](/ja-jp/private-car-with-driver-delhi-india)에서 확인하세요."),
       ],
     },
     {

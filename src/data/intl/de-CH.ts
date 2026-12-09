@@ -153,7 +153,7 @@ export const deCH: InternationalPage = {
           "Anzahlung leisten.",
           "Chauffeurdaten vor der Reise erhalten."
         ),
-        p("Mehr unter [internationale Reisende](/international-cab-service). Auf Französisch: [Seite für die Romandie](/fr-CH/private-car-with-driver-delhi-india); auf Italienisch: [Seite für das Tessin](/it-CH/private-car-with-driver-delhi-india)."),
+        p("Mehr unter [internationale Reisende](/international-cab-service). Auf Französisch: [Seite für die Romandie](/fr-ch/private-car-with-driver-delhi-india); auf Italienisch: [Seite für das Tessin](/it-ch/private-car-with-driver-delhi-india)."),
       ],
     },
     {

@@ -3,6 +3,7 @@ import { Container } from "@/src/components/common/Container";
 import { BookingForm } from "@/src/components/booking/BookingForm";
 import { Breadcrumb } from "@/src/components/common/Breadcrumb";
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget";
+import { DelhiClusterLinks } from "@/src/components/delhi/DelhiClusterPage";
 
 // No pages are built ahead of time; each one is rendered on its first visit
 // and then served from the cache instead of being re-rendered on every request.
@@ -38,6 +39,15 @@ export default async function GenericServicePage({ params }: { params: Promise<{
           </div>
         </Container>
       </div>
+
+      {slug === "delhi" && (
+        <Container className="pt-16">
+          <div className="max-w-4xl mx-auto space-y-10">
+            <DelhiClusterLinks group="car" title="Choose Your Car in Delhi" />
+            <DelhiClusterLinks group="tempo" title="Group Travel: Tempo Traveller Options" />
+          </div>
+        </Container>
+      )}
 
       <Container className="py-20">
         <div className="max-w-4xl mx-auto">

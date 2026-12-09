@@ -187,7 +187,7 @@ export const esES: InternationalPage = {
           "Confirma con la señal.",
           "Recibe nombre, teléfono del conductor y matrícula antes de viajar."
         ),
-        p("Más información en la [página de viajeros internacionales](/international-cab-service). Desde México, consulta la [página de México](/es-MX/private-car-with-driver-delhi-india)."),
+        p("Más información en la [página de viajeros internacionales](/international-cab-service). Desde México, consulta la [página de México](/es-mx/private-car-with-driver-delhi-india)."),
       ],
     },
     {

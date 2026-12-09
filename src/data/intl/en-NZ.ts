@@ -162,7 +162,7 @@ export const enNZ: InternationalPage = {
           "Pay the advance to confirm.",
           "Receive the driver's details before your trip."
         ),
-        p("More on the [international travellers page](/international-cab-service), or see the [Australia page](/en-AU/private-car-with-driver-delhi-india)."),
+        p("More on the [international travellers page](/international-cab-service), or see the [Australia page](/en-au/private-car-with-driver-delhi-india)."),
       ],
     },
     {

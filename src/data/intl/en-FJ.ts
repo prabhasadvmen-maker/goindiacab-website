@@ -147,7 +147,7 @@ export const enFJ: InternationalPage = {
           "Pay the advance to confirm.",
           "Receive the driver's details before you travel."
         ),
-        p("More on the [international travellers page](/international-cab-service). Families from Mauritius will find a [Mauritius page](/fr-MU/private-car-with-driver-delhi-india)."),
+        p("More on the [international travellers page](/international-cab-service). Families from Mauritius will find a [Mauritius page](/fr-mu/private-car-with-driver-delhi-india)."),
       ],
     },
     {

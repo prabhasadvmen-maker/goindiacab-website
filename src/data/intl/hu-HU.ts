@@ -223,7 +223,7 @@ export const huHU: InternationalPage = {
           "Erősítse meg az előleggel.",
           "Indulás előtt megkapja a sofőr nevét, telefonszámát és az autó rendszámát."
         ),
-        p("További információ a [nemzetközi utazók oldalán](/international-cab-service). Lásd még a [cseh](/cs-CZ/private-car-with-driver-delhi-india) és a [román](/ro-RO/private-car-with-driver-delhi-india) oldalt."),
+        p("További információ a [nemzetközi utazók oldalán](/international-cab-service). Lásd még a [cseh](/cs-cz/private-car-with-driver-delhi-india) és a [román](/ro-ro/private-car-with-driver-delhi-india) oldalt."),
       ],
     },
     {
@@ -260,6 +260,20 @@ export const huHU: InternationalPage = {
       ],
     },
     {
+      kind: "other",
+      heading: "Vrindávan és Mathura az agrai úton",
+      blocks: [
+        p("Delhi és Agra között, a Yamuna Expressway közelében fekszik Krisna két szent városa, **Mathura** és **Vrindávan**. Vrindávan templomaiban reggel és este különösen élénk a hangulat, a kitérő pedig csak néhány órával hosszabbítja meg az utat. Lásd: [Delhi–Vrindávan](/delhi-to-vrindavan-cab-service) és [Delhi–Mathura](/delhi-to-mathura-cab-service)."),
+      ],
+    },
+    {
+      kind: "other",
+      heading: "Vonat vagy autó?",
+      blocks: [
+        p("Delhiből Agrába és Dzsaipurba gyorsvonatok is járnak, és sokan kombinálják a vonatot az autóval. Az autó akkor jobb, ha sok a csomag, gyerekekkel utazik, vagy egy nap alatt több helyen is megállna. Egy-egy hosszabb szakaszra a vonat is jó választás; kivisszük az állomásra, és a célállomáson várjuk. A vonatjegyet Ön veszi meg."),
+      ],
+    },
+    {
       kind: "book",
       heading: "Kérjen ajánlatot autóra sofőrrel",
       blocks: [
@@ -283,5 +297,6 @@ export const huHU: InternationalPage = {
     { question: "Milyen messze van Dzsaipur Delhitől?", answer: "Körülbelül 280 km az NH-48-on, a forgalomtól függően öt-hat óra." },
     { question: "Utazhat együtt egy jógacsoport?", answer: "Igen, egy 9–26 üléses Tempo Travellerrel; a kilométerdíj megoszlik a résztvevők között." },
     { question: "Mit érdemes Agrában megnézni a Tádzs Mahalon kívül?", answer: "Az agrai vörös erődöt, Itimád-ud-Daula síremlékét és a Mehtab Bagh kertet a folyó túlpartján." },
+    { question: "Kombinálható a vonat és az autó?", answer: "Igen. Kivisszük az állomásra és a célállomáson várjuk; a vonatjegyet Ön veszi meg." },
   ],
 }

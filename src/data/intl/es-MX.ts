@@ -228,7 +228,7 @@ export const esMX: InternationalPage = {
           "Paga el anticipo para confirmar.",
           "Recibe nombre y teléfono del chofer y placas del auto antes del viaje."
         ),
-        p("Más información en la [página para viajeros internacionales](/international-cab-service) o en nuestra [página en español para España](/es-ES/private-car-with-driver-delhi-india)."),
+        p("Más información en la [página para viajeros internacionales](/international-cab-service) o en nuestra [página en español para España](/es-es/private-car-with-driver-delhi-india)."),
       ],
     },
     {

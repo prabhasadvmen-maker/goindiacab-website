@@ -147,7 +147,7 @@ export const frCH: InternationalPage = {
           "Confirmez avec l'acompte.",
           "Recevez les coordonnées du chauffeur avant le départ."
         ),
-        p("Plus d'informations sur la [page des voyageurs internationaux](/international-cab-service) ; en allemand, voir la [page Suisse](/de-CH/private-car-with-driver-delhi-india)."),
+        p("Plus d'informations sur la [page des voyageurs internationaux](/international-cab-service) ; en allemand, voir la [page Suisse](/de-ch/private-car-with-driver-delhi-india)."),
       ],
     },
     {

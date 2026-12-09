@@ -183,7 +183,7 @@ export const enUS: InternationalPage = {
           "Pay the advance to confirm.",
           "Get the driver's name, phone number and license plate before your trip."
         ),
-        p("More about how we work with overseas visitors is on the [international travelers page](/international-cab-service). Traveling from Canada? See the [Canada page](/en-CA/private-car-with-driver-delhi-india)."),
+        p("More about how we work with overseas visitors is on the [international travelers page](/international-cab-service). Traveling from Canada? See the [Canada page](/en-ca/private-car-with-driver-delhi-india)."),
       ],
     },
     {

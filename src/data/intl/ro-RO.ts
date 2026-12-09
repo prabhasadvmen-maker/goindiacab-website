@@ -246,6 +246,13 @@ export const roRO: InternationalPage = {
       ],
     },
     {
+      kind: "other",
+      heading: "Tren sau mașină?",
+      blocks: [
+        p("Din Delhi circulă și trenuri rapide spre Agra și Jaipur, iar mulți combină trenul cu mașina. Mașina e mai potrivită când aveți mult bagaj, călătoriți cu copii sau vreți mai multe opriri într-o zi. Pentru o singură distanță lungă, trenul poate fi o variantă bună; vă ducem la gară și vă așteptăm la destinație. Biletele de tren le cumpărați voi."),
+      ],
+    },
+    {
       kind: "book",
       heading: "Cereți o ofertă pentru mașină cu șofer",
       blocks: [
@@ -267,5 +274,6 @@ export const roRO: InternationalPage = {
     { question: "Intră copiii gratuit la Taj Mahal?", answer: "Da, copiii sub 15 ani au intrare gratuită." },
     { question: "Cât durează drumul de la Delhi la Jaipur?", answer: "Aproximativ 280 km pe NH-48, între cinci și șase ore, în funcție de trafic." },
     { question: "Funcționează abonamentul meu românesc în India?", answer: "Roamingul este posibil, dar India este în afara UE; verificați tarifele la operator sau cumpărați o cartelă SIM locală sau un eSIM." },
+    { question: "Pot combina trenul cu mașina?", answer: "Da. Vă ducem la gară și vă preluăm la destinație; biletele de tren le cumpărați voi." },
   ],
 }

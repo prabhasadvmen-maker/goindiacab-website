@@ -7,6 +7,7 @@ import { Button } from "@/src/components/common/Button";
 import { FAQSection } from "@/src/components/faq/FAQSection";
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget";
 import { Check, Users, Phone } from "lucide-react";
+import { DelhiClusterLinks } from "@/src/components/delhi/DelhiClusterPage";
 
 export const metadata: Metadata = {
   title: "Tempo Traveller on Rent in Delhi | 9 to 26 Seater – Go India Cab",
@@ -278,6 +279,8 @@ export default function TempoTravellerPage() {
         </section>
 
         {/* How to Book */}
+        <DelhiClusterLinks group="tempo" title="Tempo Traveller Options in Delhi" />
+
         <section>
           <h2 className="text-3xl font-bold text-dark mb-6">How to Book a Tempo Traveller in Delhi</h2>
           <div className="space-y-4 max-w-2xl">

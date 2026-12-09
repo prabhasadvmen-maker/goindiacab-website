@@ -181,7 +181,7 @@ export const enMY: InternationalPage = {
           "Confirm with the advance payment, or send your itinerary on WhatsApp for a multi-day quote.",
           "Receive the driver's name, phone number and car number before the trip."
         ),
-        p("More details about Go India Cab are on the [international travellers page](/international-cab-service). Travelling with friends from Singapore or Indonesia? See our [Singapore page](/en-SG/private-car-with-driver-delhi-india) or the [Indonesian page](/id-ID/private-car-with-driver-delhi-india)."),
+        p("More details about Go India Cab are on the [international travellers page](/international-cab-service). Travelling with friends from Singapore or Indonesia? See our [Singapore page](/en-sg/private-car-with-driver-delhi-india) or the [Indonesian page](/id-id/private-car-with-driver-delhi-india)."),
       ],
     },
     {
