@@ -27,6 +27,12 @@ export const luxuryTempo: DelhiClusterPage = {
   ],
   sections: [
     {
+      h2: "Quick Answer: Luxury Tempo Traveller Hire in Delhi",
+      blocks: [
+        { t: "p", text: "A luxury Tempo Traveller in Delhi is a 9, 12 or 16 seater with **2×1 pushback seats**, charging points, reading lights and bottle holders, always hired with a driver. Our [12 seater page](/12-seater-tempo-traveller-in-delhi) lists **₹27–₹33 per km** and our [16 seater page](/16-seater-tempo-traveller-in-delhi) **₹30–₹35 per km** for premium layouts on outstation trips. The exact rate depends on the vehicle available for your date and is written in the quote, together with the ₹500 daily driver allowance, tolls, parking and state taxes." },
+      ],
+    },
+    {
       h2: "Luxury Tempo Traveller Rental Service in Delhi",
       blocks: [
         { t: "p", text: "A standard Tempo Traveller packs seats in rows of three. In the luxury version the same Force Traveller body is fitted with **2×1 seating**: two seats on one side, one on the other and a proper aisle between them. That single change is why groups pay more for it: you can recline without hitting the person behind, walk to the back without climbing over bags, and sleep on an overnight stretch to Manali or Haridwar." },
@@ -131,6 +137,12 @@ export const luxuryTempo: DelhiClusterPage = {
       ],
     },
     {
+      h2: "Luxury or Standard Tempo Traveller: Is the Upgrade Worth It?",
+      blocks: [
+        { t: "p", text: "On a two-hour airport run, a standard [AC Tempo Traveller](/delhi/ac-tempo-traveller-on-rent) is perfectly comfortable. The luxury layout earns its higher fare on long days: a 10-hour drive to Manali, a Golden Triangle tour or a pilgrimage with elders. Fewer seats per row means a proper aisle, armrests and recline, so passengers arrive less tired. If your group is price-sensitive, compare the per-person cost: on a 12 seater shared by ten people, the difference between the standard ₹26/km and a ₹30/km luxury rate on a 560 km Jaipur round trip is about ₹224 per person." },
+      ],
+    },
+    {
       h2: "Why Choose GO INDIA CAB",
       blocks: [
         {
@@ -161,6 +173,8 @@ export const luxuryTempo: DelhiClusterPage = {
     },
   ],
   faqs: [
+    { question: "Which pickup points in Delhi NCR do you cover?", answer: "Homes, hotels, offices, railway stations and IGI Airport across Delhi, Gurgaon, Noida, Faridabad and Ghaziabad." },
+    { question: "Is a luxury Tempo Traveller worth it for a short trip?", answer: "For short city or airport runs a standard AC Tempo Traveller is usually enough; the luxury layout pays off on long drives and multi-day tours." },
     { question: "What is a luxury Tempo Traveller?", answer: "A Tempo Traveller with fewer, wider seats in a 2×1 layout, pushback recline, charging points and reading lights. The exact amenities depend on the vehicle and are confirmed at booking." },
     { question: "How much does a luxury Tempo Traveller cost in Delhi?", answer: "Our 12 seater page lists ₹27–₹33 per km for outstation trips depending on the variant, and the 16 seater page lists ₹30–₹35 per km. Driver allowance (₹500 per day), tolls, parking and taxes are extra." },
     { question: "How many people fit in a luxury Tempo Traveller?", answer: "Luxury layouts are usually available as 9, 12 or 16 seaters, plus the driver." },
@@ -197,6 +211,12 @@ export const maharajaTempo: DelhiClusterPage = {
     ["Best for", "Weddings, VIP guests, elders"],
   ],
   sections: [
+    {
+      h2: "Quick Answer: What Is a Maharaja Tempo Traveller?",
+      blocks: [
+        { t: "p", text: "A **Maharaja Tempo Traveller** is the most premium Tempo Traveller fit-out: fewer, wider sofa-style seats with extra legroom, a plush interior, a music system and AC vents. In Delhi it is hired mainly for **wedding baraats, VIP guest movement and long family tours**. Most Maharaja vehicles carry about 9 to 12 passengers. Fares are quoted for the exact vehicle; for reference, our 12 seater page lists ₹27–₹33 per km for premium layouts on outstation trips." },
+      ],
+    },
     {
       h2: "Maharaja Tempo Traveller Rental in Delhi",
       blocks: [
@@ -314,6 +334,21 @@ export const maharajaTempo: DelhiClusterPage = {
       ],
     },
     {
+      h2: "Planning a Wedding Day with a Maharaja Traveller",
+      blocks: [
+        {
+          t: "ol",
+          items: [
+            "**Reporting time:** the vehicle reaches the groom's house or hotel 30–45 minutes before the family needs to leave.",
+            "**Baraat movement:** the driver follows the planned route to the venue; tell us if the procession walks the last stretch, so the vehicle waits nearby.",
+            "**Waiting at the venue:** wedding functions run late. Waiting hours and night charges are written in the quote, so there are no surprises at 2 am.",
+            "**Return and guest drops:** list every drop point in advance; the driver plans the order.",
+          ],
+        },
+        { t: "p", text: "If guests are also arriving by train or plane, add a standard [AC Tempo Traveller](/delhi/ac-tempo-traveller-on-rent) for pickups so the Maharaja stays free for the family." },
+      ],
+    },
+    {
       h2: "Why Choose GO INDIA CAB",
       blocks: [
         {
@@ -344,6 +379,7 @@ export const maharajaTempo: DelhiClusterPage = {
     },
   ],
   faqs: [
+    { question: "Can a Maharaja Traveller go to Agra or Jaipur?", answer: "Yes. Outstation trips are per km plus allowance, tolls and taxes. A 460 km Agra round trip at ₹27–₹33 per km is about ₹12,400–₹15,200 for the kilometres." },
     { question: "What is a Maharaja Tempo Traveller?", answer: "The most premium Tempo Traveller fit-out, with wide padded seats, extra legroom and a plusher cabin. It carries fewer passengers than a standard vehicle of the same size." },
     { question: "How many seats does a Maharaja Tempo Traveller have?", answer: "Usually around 9 to 12 passengers plus the driver, depending on the vehicle." },
     { question: "What is the Maharaja Tempo Traveller fare in Delhi?", answer: "Our 12 seater page lists ₹27–₹33 per km for outstation trips depending on the variant; Maharaja is at the top of that range. The exact rate is confirmed in your quote." },
@@ -380,6 +416,12 @@ export const acTempo: DelhiClusterPage = {
     ["Cooling", "Roof AC vents"],
   ],
   sections: [
+    {
+      h2: "Quick Answer: AC Tempo Traveller Rent in Delhi",
+      blocks: [
+        { t: "p", text: "AC Tempo Travellers in Delhi come in **9, 12, 16, 20, 22 and 26 seat** sizes, all hired with a driver. Outstation rates run from **₹24 per km** (9 seater) to **₹34 per km** (26 seater). Local 8 hour / 80 km packages start at ₹4,500–₹5,000 for a 9 seater and reach ₹7,500–₹8,500 for a 20 seater; 22 and 26 seaters are quoted on request. A ₹500 daily driver allowance applies on outstation trips, and tolls, parking and state taxes are shown separately." },
+      ],
+    },
     {
       h2: "AC Tempo Traveller Rental Service in Delhi",
       blocks: [
@@ -482,6 +524,24 @@ export const acTempo: DelhiClusterPage = {
       ],
     },
     {
+      h2: "Which Size AC Tempo Traveller Should You Book?",
+      blocks: [
+        {
+          t: "table",
+          head: ["Group size", "Recommended vehicle", "Outstation rate"],
+          rows: [
+            ["6–9 people", "[9 seater](/9-seater-tempo-traveller-in-delhi)", "₹24/km"],
+            ["10–12 people", "[12 seater](/12-seater-tempo-traveller-in-delhi)", "₹26/km"],
+            ["13–16 people", "[16 seater](/16-seater-tempo-traveller-in-delhi)", "₹28/km"],
+            ["17–20 people", "[20 seater](/20-seater-tempo-traveller-in-delhi)", "₹30/km"],
+            ["21–26 people", "[22 seater](/22-seater-tempo-traveller-in-delhi) or [26 seater](/26-seater-tempo-traveller-in-delhi)", "₹32–₹34/km"],
+            ["27 or more", "[Bus rental](/bus-rental-in-delhi) or two vehicles", "On quote"],
+          ],
+        },
+        { t: "p", text: "On trips longer than five or six hours, leave one or two seats empty for bags and stretching. For example, a group of 11 with suitcases travels better in a 16 seater than a full 12 seater, and the difference is only ₹2 per km." },
+      ],
+    },
+    {
       h2: "Why Choose GO INDIA CAB",
       blocks: [
         {
@@ -510,6 +570,7 @@ export const acTempo: DelhiClusterPage = {
     },
   ],
   faqs: [
+    { question: "Which Tempo Traveller size is best for 15 people?", answer: "A 16 seater. For 15 people with large suitcases on a long trip, ask about a 20 seater for extra luggage room." },
     { question: "Are your Tempo Travellers air-conditioned?", answer: "Yes, the Tempo Travellers we supply are AC, with vents along the passenger cabin." },
     { question: "What is the AC Tempo Traveller rate in Delhi?", answer: "Outstation: ₹24/km (9 seater), ₹26 (12), ₹28 (16), ₹30 (20), ₹32 (22) and ₹34/km (26 seater). Local 8 hrs/80 km from ₹4,500 for a 9 seater." },
     { question: "Is the driver allowance included?", answer: "No. A driver allowance of ₹500 per day applies on outstation trips and is shown in the quote." },
@@ -546,6 +607,12 @@ export const outstationTempo: DelhiClusterPage = {
     ["Trip types", "One-way, round, multi-day"],
   ],
   sections: [
+    {
+      h2: "Quick Answer: How Is an Outstation Tempo Traveller Fare Calculated?",
+      blocks: [
+        { t: "p", text: "Outstation fare = **total kilometres × per-km rate + ₹500 per day driver allowance + tolls, parking and state entry taxes**. Per-km rates are ₹24 (9 seater), ₹26 (12), ₹28 (16), ₹30 (20), ₹32 (22) and ₹34 (26 seater). Example: a 12 seater from Delhi to Jaipur and back over two days covers about 560 km, so 560 × ₹26 = ₹14,560 plus ₹1,000 allowance, or roughly ₹15,560 before tolls and taxes." },
+      ],
+    },
     {
       h2: "Outstation Tempo Traveller Rental in Delhi",
       blocks: [
@@ -649,6 +716,21 @@ export const outstationTempo: DelhiClusterPage = {
       ],
     },
     {
+      h2: "Best Time to Travel on Popular Routes from Delhi",
+      blocks: [
+        {
+          t: "ul",
+          items: [
+            "**Hill stations** ([Shimla](/delhi-to-shimla-cab-service), [Manali](/delhi-to-manali-cab-service), [Mussoorie](/delhi-to-mussoorie-cab-service)): March to June and September to November. In the monsoon (July–September) landslides can close roads; keep a buffer day.",
+            "**Rajasthan** ([Jaipur](/delhi-to-jaipur-cab)): October to March is the most pleasant; summer afternoons are very hot.",
+            "**Agra**: all year, but the Taj Mahal is closed on Fridays, so plan around it. See [Delhi to Agra](/delhi-to-agra-cab-service).",
+            "**Haridwar and Rishikesh**: busy during the Kanwar Yatra in the Sawan month (usually July–August), when traffic diversions apply on the Delhi–Meerut–Haridwar route.",
+            "**Winter fog** (December–January): early-morning visibility on the plains can be very low, so start after sunrise on long highway stretches.",
+          ],
+        },
+      ],
+    },
+    {
       h2: "Why Choose GO INDIA CAB",
       blocks: [
         {
@@ -677,6 +759,7 @@ export const outstationTempo: DelhiClusterPage = {
     },
   ],
   faqs: [
+    { question: "Can we change the itinerary during the trip?", answer: "Yes. Extra kilometres are charged at the same per-km rate; tell the driver and keep us informed so permits and taxes are covered." },
     { question: "How are outstation Tempo Traveller fares calculated?", answer: "Per kilometre on the total distance run from pickup and back, plus a driver allowance of ₹500 per day, tolls, parking, state taxes and GST." },
     { question: "What is the per-km rate?", answer: "₹24 (9 seater), ₹26 (12), ₹28 (16), ₹30 (20), ₹32 (22) and ₹34/km (26 seater) for the standard variant." },
     { question: "Is there a minimum kilometre charge per day?", answer: "A minimum daily running may apply on outstation days; it is written in your quote." },
@@ -713,6 +796,12 @@ export const corporateTempo: DelhiClusterPage = {
     ["Booking", "One coordinator per event"],
   ],
   sections: [
+    {
+      h2: "Quick Answer: Hiring a Tempo Traveller for a Corporate Trip in Delhi",
+      blocks: [
+        { t: "p", text: "Companies in Delhi NCR hire Tempo Travellers in **9 to 26 seat** sizes for offsites, conference shuttles, client visits and team outings. Outstation trips cost **₹24–₹34 per km** depending on size, plus a ₹500 daily driver allowance, tolls and taxes; local duty is quoted as hourly packages. Go India Cab, based in Todapur, New Delhi, provides one coordinator per booking, itemised quotes and **GST invoices on request**, with pickups from office campuses in Gurgaon, Noida, Aerocity and central Delhi." },
+      ],
+    },
     {
       h2: "Corporate Tempo Traveller Rental in Delhi",
       blocks: [
@@ -809,6 +898,28 @@ export const corporateTempo: DelhiClusterPage = {
       ],
     },
     {
+      h2: "Popular Corporate Offsite Destinations from Delhi",
+      blocks: [
+        {
+          t: "table",
+          head: ["Destination", "Approx. km one way", "Why teams go", "16 seater round trip (km only)"],
+          rows: [
+            ["[Jaipur](/delhi-to-jaipur-cab)", "280", "Heritage hotels, team dinners", "about ₹15,700"],
+            ["[Rishikesh](/delhi-to-rishikesh-cab)", "240", "Riverside camps, adventure activities", "about ₹13,400"],
+            ["[Agra](/delhi-to-agra-cab-service)", "230", "One-day team outing to the Taj Mahal", "about ₹12,900"],
+            ["[Mussoorie](/delhi-to-mussoorie-cab-service)", "290", "Hill resorts for two-day offsites", "about ₹16,200"],
+          ],
+          caption: "At ₹28/km for a 16 seater. Driver allowance, tolls, parking and state taxes extra.",
+        },
+      ],
+    },
+    {
+      h2: "Conference and Event Shuttles in Delhi",
+      blocks: [
+        { t: "p", text: "For conferences at venues such as Bharat Mandapam (Pragati Maidan), Yashobhoomi in Dwarka or the hotels at Aerocity, companies often run Tempo Travellers in loops between hotels, the venue and the airport. Share the event schedule, the number of delegates per slot and the hotel list; we suggest how many vehicles you need and quote them by the hour. A coordinator keeps drivers in sync so delegates are not left waiting after sessions end." },
+      ],
+    },
+    {
       h2: "Why Choose GO INDIA CAB",
       blocks: [
         {
@@ -837,6 +948,7 @@ export const corporateTempo: DelhiClusterPage = {
     },
   ],
   faqs: [
+    { question: "Can the same vehicle stay with us for a two-day offsite?", answer: "Yes. Multi-day trips are charged per km with a daily driver allowance, and a minimum daily running may apply; it is written in the quote." },
     { question: "Do you provide GST invoices for corporate bookings?", answer: "Yes, share the company's billing name and GST number when booking." },
     { question: "Can you handle several vehicles for one event?", answer: "Yes. We quote per vehicle and give you one consolidated quote and a single coordinator." },
     { question: "What does a corporate Tempo Traveller cost for an offsite?", answer: "Outstation trips are per km (₹24–₹34/km by size) plus ₹500 per day allowance and road costs. Local packages start at ₹4,500 for a 9 seater." },
@@ -873,6 +985,12 @@ export const familyTempo: DelhiClusterPage = {
     ["Trip types", "Holiday, pilgrimage, functions"],
   ],
   sections: [
+    {
+      h2: "Quick Answer: Which Tempo Traveller Is Best for a Family Trip?",
+      blocks: [
+        { t: "p", text: "For **8–9 people** book a 9 seater, for **10 people** a 12 seater, and for **12–15 people** a 16 seater, leaving a seat or two free for bags on long drives. Outstation fares are ₹24–₹34 per km by size plus a ₹500 daily driver allowance, tolls and state taxes. For a family of ten sharing a 12 seater, a Delhi–Agra–Delhi day trip works out at roughly ₹1,200 per person for the kilometres." },
+      ],
+    },
     {
       h2: "Family Tempo Traveller Rental in Delhi",
       blocks: [
@@ -978,6 +1096,26 @@ export const familyTempo: DelhiClusterPage = {
       ],
     },
     {
+      h2: "Sample 3-Day Family Itinerary: Delhi, Haridwar and Rishikesh",
+      blocks: [
+        {
+          t: "ol",
+          items: [
+            "**Day 1, Delhi to [Haridwar](/delhi-to-haridwar-cab-service)** (about 220 km): leave early, reach by afternoon, and attend the evening Ganga Aarti at Har Ki Pauri.",
+            "**Day 2, Haridwar to [Rishikesh](/delhi-to-rishikesh-cab)** (a short drive): visit Ram Jhula and the ghats, and see the evening aarti at Triveni Ghat or Parmarth Niketan.",
+            "**Day 3, Rishikesh to Delhi** (about 240 km): start after breakfast and break the journey for lunch.",
+          ],
+        },
+        { t: "p", text: "With local driving, the trip comes to roughly 520 km. In a 12 seater at ₹26 per km that is about ₹13,500, plus ₹1,500 driver allowance for three days, tolls and the Uttarakhand entry tax. Shared by ten people, the vehicle costs about ₹1,500 each." },
+      ],
+    },
+    {
+      h2: "Why Families Choose One Tempo Traveller over Two Cars",
+      blocks: [
+        { t: "p", text: "With one vehicle, the whole family travels, stops and eats together, and there is one driver to coordinate instead of two. Per km, a 12 seater at ₹26 costs about the same as two Ertigas at ₹14 each (₹28), and it carries more luggage. Two cars make sense only when the group plans to split up at the destination." },
+      ],
+    },
+    {
       h2: "Why Choose GO INDIA CAB",
       blocks: [
         {
@@ -1007,6 +1145,7 @@ export const familyTempo: DelhiClusterPage = {
     },
   ],
   faqs: [
+    { question: "Is there space for a folded wheelchair?", answer: "Usually yes, in the luggage area. Tell us in advance so we keep the space free and plan the seating." },
     { question: "Which Tempo Traveller is best for a family of 10?", answer: "A 12 seater: it seats 10 comfortably and leaves space for bags." },
     { question: "Is a Tempo Traveller cheaper than two cars for a family?", answer: "Usually yes for 8 or more people, because one per-km fare is shared and there is only one driver allowance." },
     { question: "Do children pay entry at the Taj Mahal?", answer: "Children under 15 enter free. The Taj Mahal is closed on Fridays." },

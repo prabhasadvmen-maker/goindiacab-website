@@ -81,6 +81,9 @@ export function DelhiClusterPage({ slug }: { slug: string }) {
     <div className="bg-white min-h-screen">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd(p)) }} />
 
+      {/* Search box first, same as the other service pages */}
+      <CabSearchWidget />
+
       <section className="bg-white border-b border-gray-200 py-10 md:py-14">
         <Container>
           <Breadcrumb items={[{ label: "Home", href: "/" }, { label: main.label, href: main.href }, { label: p.label }]} />
@@ -185,7 +188,6 @@ export function DelhiClusterPage({ slug }: { slug: string }) {
       </Container>
 
       <FAQSection faqs={p.faqs} title={`${p.label} – FAQs`} />
-      <CabSearchWidget />
     </div>
   )
 }
