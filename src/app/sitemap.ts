@@ -11,6 +11,7 @@ import { canonicalPath } from '@/src/lib/localityPages';
 import { internationalPages, internationalHref } from '@/src/data/internationalPages';
 import { DELHI_CLUSTER_SLUGS, delhiClusterHref } from '@/src/data/delhiCluster';
 import { CHAR_DHAM_SLUGS, charDhamHref } from '@/src/data/charDham';
+import { GOLDEN_TRIANGLE_SLUGS, gtHref } from '@/src/data/goldenTriangle';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = siteConfig.url;
@@ -35,6 +36,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/tempo-traveller-on-rent-in-delhi',
     ...DELHI_CLUSTER_SLUGS.map(delhiClusterHref),
     ...CHAR_DHAM_SLUGS.map(charDhamHref),
+    ...GOLDEN_TRIANGLE_SLUGS.map(gtHref),
     '/privacy-policy',
     '/terms-conditions',
     '/delhi-jaipur-same-day-tour',

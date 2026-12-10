@@ -66,6 +66,7 @@ export const locationPages: ClusterPage[] = [
             ["Expressway end → Agra hotel", "10–20", "20–40 min"],
           ] },
           { t: "p", text: "A late-night arrival makes the city section quick. An evening arrival can add an hour of traffic. For the full route see [Delhi to Agra route map](/delhi-to-agra-route-map)." },
+          { t: "p", text: "Continuing to Jaipur after Agra? The same car can carry on for the whole [Golden Triangle taxi](/golden-triangle-taxi) trip, and if you would rather start in Rajasthan, see the [Delhi Airport to Jaipur taxi](/delhi-airport-to-jaipur-taxi) or our [airport transfers for the Golden Triangle](/golden-triangle-airport-transfer)." },
         ],
       },
       {

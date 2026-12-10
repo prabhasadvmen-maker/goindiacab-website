@@ -174,10 +174,10 @@ export default async function HomePage() {
               Returning to India or visiting from overseas? Plan airport pickups, local transfers and intercity journeys in advance. Share flight details, destination, travel dates and passenger requirements so the booking team can confirm pickup instructions, vehicle availability and fare.
             </p>
             <Link
-              href="/go-india-cab-the-perfect-travel-partner-for-nris-and-international-tourists"
+              href="/golden-triangle-taxi-for-foreign-tourists"
               className="inline-flex items-center gap-2 text-primary font-bold underline underline-offset-2 hover:text-primary-dark transition-colors"
             >
-              Read our guide for NRIs and international visitors →
+              Read our guide for international visitors →
             </Link>
           </div>
         </div>

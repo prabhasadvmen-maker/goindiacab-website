@@ -7,6 +7,7 @@ import { Button } from "@/src/components/common/Button";
 import { BookingForm } from "@/src/components/booking/BookingForm";
 import { FAQSection } from "@/src/components/faq/FAQSection";
 import { cityPages } from "@/src/data/cityPages";
+import { LEGACY_ROOT_SLUGS } from "@/src/lib/knownPlaces";
 import { ShieldCheck, Car, Clock, Phone, CheckCircle2, Star, MapPin, Award, Headphones } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -83,6 +84,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       },
     };
   }
+
+  if (!LEGACY_ROOT_SLUGS.has(slug)) notFound();
 
   const title = formatSlug(slug);
   return {
@@ -377,6 +380,8 @@ export default async function GenericCityServicePage({ params }: { params: Promi
   }
 
   // ── Generic Fallback Page ───────────────────────────────────────────────────
+  // Only linked legacy URLs use this fallback; any other unknown slug is a real 404.
+  if (!LEGACY_ROOT_SLUGS.has(slug)) notFound();
   const formattedTitle = formatSlug(slug);
 
   const cityFaqs = [

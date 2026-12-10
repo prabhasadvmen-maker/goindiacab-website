@@ -1,3 +1,5 @@
+import { notFound } from "next/navigation";
+import { KNOWN_PLACES } from "@/src/lib/knownPlaces";
 import Image from "next/image";
 import { Container } from "@/src/components/common/Container";
 import { BookingForm } from "@/src/components/booking/BookingForm";
@@ -12,6 +14,8 @@ export async function generateStaticParams() {
 
 export default async function GenericServicePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
+  // Only places the site covers get a page; anything else is a real 404, not a thin soft-404 page.
+  if (!KNOWN_PLACES.has(slug)) notFound();
   const formattedSlug = slug.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
   
   return (
