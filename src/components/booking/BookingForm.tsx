@@ -1,23 +1,53 @@
 "use client";
 
-import { useState } from "react";
-import { CheckCircle, User, Phone, MapPin, Navigation, ArrowRight, ShieldCheck } from "lucide-react";
+import { useId, useState } from "react";
+import { CheckCircle, User, Phone, MapPin, Navigation, ArrowRight, ShieldCheck, MessageCircle } from "lucide-react";
 import clsx from "clsx";
+import { siteConfig } from "@/src/config/site";
 
 interface BookingFormProps {
   variant?: 'hero' | 'sidebar' | 'page';
 }
 
+/** Booking number in international format for wa.me links (e.g. 919792000555). */
+const WA_NUMBER = siteConfig.phone.booking1.replace(/\D/g, "");
+
+/**
+ * The enquiry is sent to Go India Cab on WhatsApp: submitting opens WhatsApp (app or web) with the
+ * details already typed in, and the visitor taps Send. The page it was sent from is included so the
+ * team knows which route or service the visitor was looking at.
+ */
+function whatsappUrl(form: HTMLFormElement): string {
+  const v = (name: string) => String(new FormData(form).get(name) ?? "").trim();
+  const lines = [
+    "Hi Go India Cab, I want to book a cab.",
+    "",
+    `Name: ${v("name")}`,
+    `Phone: ${v("phone")}`,
+    `Pickup: ${v("pickup")}`,
+    `Drop: ${v("drop")}`,
+    "",
+    `Page: ${document.title.split("|")[0].trim()}`,
+    window.location.href.split("#")[0],
+  ];
+  return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
+}
+
 export function BookingForm({ variant = 'hero' }: BookingFormProps) {
-  const [status, setStatus] = useState<'idle' | 'submitting' | 'success'>('idle');
+  const [status, setStatus] = useState<'idle' | 'success'>('idle');
+  const [waLink, setWaLink] = useState("");
+  const uid = useId();
+  const id = (name: string) => `${uid}-${name}`;
 
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    setStatus('submitting');
-    setTimeout(() => {
-      setStatus('success');
-      setTimeout(() => setStatus('idle'), 5000);
-    }, 1200);
+    const url = whatsappUrl(e.currentTarget);
+    setWaLink(url);
+    // Opened straight from the submit click so pop-up blockers allow it; if a new tab is still
+    // blocked, open WhatsApp in this tab instead.
+    const win = window.open(url, "_blank", "noopener,noreferrer");
+    if (!win) window.location.href = url;
+    setStatus('success');
   };
 
   const containerClass = clsx(
@@ -31,8 +61,24 @@ export function BookingForm({ variant = 'hero' }: BookingFormProps) {
         <div className="w-16 h-16 rounded-full bg-green-50 text-green-600 flex items-center justify-center mb-4">
           <CheckCircle className="w-10 h-10" />
         </div>
-        <h3 className="text-2xl font-bold text-gray-900 mb-2">Booking Request Received!</h3>
-        <p className="text-gray-600 text-sm max-w-sm">Our team will call you shortly with the best lowest fare estimate and driver details.</p>
+        <h3 className="text-2xl font-bold text-gray-900 mb-2">Almost done!</h3>
+        <p className="text-gray-600 text-sm max-w-sm">
+          WhatsApp has opened with your booking details. Tap <strong>Send</strong> there and our team will reply with the fare.
+        </p>
+        <a
+          href={waLink}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-5 inline-flex items-center gap-2 rounded-xl bg-[#25D366] hover:bg-[#1ebe5a] text-white font-bold px-5 py-3 transition"
+        >
+          <MessageCircle className="w-4 h-4" /> Open WhatsApp again
+        </a>
+        <p className="text-gray-500 text-xs mt-4">
+          No WhatsApp? Call us on <a href={`tel:${siteConfig.phone.booking1}`} className="font-semibold text-primary">{siteConfig.phone.booking1}</a>
+        </p>
+        <button type="button" onClick={() => setStatus('idle')} className="mt-3 text-xs font-semibold text-gray-500 underline underline-offset-2 hover:text-primary">
+          Send another enquiry
+        </button>
       </div>
     );
   }
@@ -56,11 +102,11 @@ export function BookingForm({ variant = 'hero' }: BookingFormProps) {
         </div>
       )}
 
-      <form onSubmit={handleSubmit} className="space-y-4">
+      <form onSubmit={handleSubmit} className="space-y-4" aria-label="Cab booking enquiry">
         <div className={clsx("grid gap-4", isPageVariant ? "grid-cols-1 md:grid-cols-2" : "grid-cols-1")}>
           {/* Full Name */}
           <div>
-            <label htmlFor="name" className="block text-xs font-semibold text-gray-700 mb-1.5 uppercase tracking-wider">
+            <label htmlFor={id("name")} className="block text-xs font-semibold text-gray-700 mb-1.5 uppercase tracking-wider">
               Full Name
             </label>
             <div className="relative">
@@ -69,7 +115,8 @@ export function BookingForm({ variant = 'hero' }: BookingFormProps) {
               </div>
               <input
                 type="text"
-                id="name"
+                id={id("name")}
+                name="name"
                 required
                 className="w-full pl-10 pr-4 py-3 bg-gray-50/80 border border-gray-200 rounded-xl text-sm font-medium text-gray-900 placeholder-gray-400 focus:outline-none focus:bg-white focus:border-primary focus:ring-2 focus:ring-primary/10 transition-all"
                 placeholder="e.g. Rahul Sharma"
@@ -79,7 +126,7 @@ export function BookingForm({ variant = 'hero' }: BookingFormProps) {
 
           {/* Contact Number */}
           <div>
-            <label htmlFor="phone" className="block text-xs font-semibold text-gray-700 mb-1.5 uppercase tracking-wider">
+            <label htmlFor={id("phone")} className="block text-xs font-semibold text-gray-700 mb-1.5 uppercase tracking-wider">
               Contact Number
             </label>
             <div className="relative">
@@ -88,7 +135,8 @@ export function BookingForm({ variant = 'hero' }: BookingFormProps) {
               </div>
               <input
                 type="tel"
-                id="phone"
+                id={id("phone")}
+                name="phone"
                 required
                 pattern="[0-9]{10}"
                 title="Please enter a valid 10-digit phone number"
@@ -100,7 +148,7 @@ export function BookingForm({ variant = 'hero' }: BookingFormProps) {
 
           {/* Pickup Location */}
           <div>
-            <label htmlFor="pickup" className="block text-xs font-semibold text-gray-700 mb-1.5 uppercase tracking-wider">
+            <label htmlFor={id("pickup")} className="block text-xs font-semibold text-gray-700 mb-1.5 uppercase tracking-wider">
               Pickup Location
             </label>
             <div className="relative">
@@ -109,7 +157,8 @@ export function BookingForm({ variant = 'hero' }: BookingFormProps) {
               </div>
               <input
                 type="text"
-                id="pickup"
+                id={id("pickup")}
+                name="pickup"
                 required
                 className="w-full pl-10 pr-4 py-3 bg-gray-50/80 border border-gray-200 rounded-xl text-sm font-medium text-gray-900 placeholder-gray-400 focus:outline-none focus:bg-white focus:border-primary focus:ring-2 focus:ring-primary/10 transition-all"
                 placeholder="e.g. Delhi Airport / Connaught Place"
@@ -119,7 +168,7 @@ export function BookingForm({ variant = 'hero' }: BookingFormProps) {
 
           {/* Drop Location */}
           <div>
-            <label htmlFor="drop" className="block text-xs font-semibold text-gray-700 mb-1.5 uppercase tracking-wider">
+            <label htmlFor={id("drop")} className="block text-xs font-semibold text-gray-700 mb-1.5 uppercase tracking-wider">
               Drop Location
             </label>
             <div className="relative">
@@ -128,7 +177,8 @@ export function BookingForm({ variant = 'hero' }: BookingFormProps) {
               </div>
               <input
                 type="text"
-                id="drop"
+                id={id("drop")}
+                name="drop"
                 required
                 className="w-full pl-10 pr-4 py-3 bg-gray-50/80 border border-gray-200 rounded-xl text-sm font-medium text-gray-900 placeholder-gray-400 focus:outline-none focus:bg-white focus:border-primary focus:ring-2 focus:ring-primary/10 transition-all"
                 placeholder="e.g. Jaipur / Agra / Shimla"
@@ -139,10 +189,9 @@ export function BookingForm({ variant = 'hero' }: BookingFormProps) {
 
         <button
           type="submit"
-          disabled={status === 'submitting'}
           className="w-full mt-4 bg-accent hover:bg-accent-dark text-white font-bold py-3.5 px-6 rounded-xl shadow-md flex items-center justify-center gap-2 transition-all cursor-pointer active:scale-[0.99] disabled:opacity-75"
         >
-          <span>{status === 'submitting' ? 'Getting Fare Quote...' : 'Get Best Price Now'}</span>
+          <span>Get Best Price Now</span>
           <ArrowRight className="w-4 h-4" />
         </button>
       </form>
