@@ -7,6 +7,7 @@ import { Breadcrumb } from "@/src/components/common/Breadcrumb";
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget";
 import { JsonLd } from "@/src/components/seo/JsonLd";
 import { internationalPages, internationalHref } from "@/src/data/internationalPages";
+import { GoldenTriangleIntlLinks } from "@/src/components/goldenTriangle/GoldenTriangleIntlLinks";
 
 const URL = `${siteConfig.url}/international-cab-service`;
 const TITLE = "International Cab Service in India | GoIndiaCab";
@@ -229,6 +230,10 @@ export default function InternationalHubPage() {
           ))}
         </div>
 
+        <div className="mt-16">
+          <GoldenTriangleIntlLinks locale="en" />
+        </div>
+
         {/* Internal linking section */}
         <div className="mt-16 pt-10 border-t border-border">
           <h2 className="text-xl font-bold text-dark mb-4">Explore More Travel Options in India</h2>
@@ -237,7 +242,7 @@ export default function InternationalHubPage() {
               { label: "Delhi Airport Taxi", href: "/airport-taxi-in-delhi" },
               { label: "Cab Service in Delhi", href: "/cab-service-in-delhi" },
               { label: "Outstation Taxi Routes", href: "/taxi" },
-              { label: "Golden Triangle Tour Package", href: "/taxi/rajasthan-taxi-service-from-delhi" },
+              { label: "Golden Triangle Taxi", href: "/golden-triangle-taxi" },
               { label: "Delhi to Agra Cab", href: "/delhi-to-agra-cab-service" },
               { label: "Tempo Traveller on Rent", href: "/tempo-traveller-on-rent-in-delhi" },
               { label: "Bus Rental in Delhi", href: "/bus-rental-in-delhi" },

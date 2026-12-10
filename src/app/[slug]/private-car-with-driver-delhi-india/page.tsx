@@ -15,6 +15,7 @@ import {
   type PageBlock, type PageSection, type SectionKind,
 } from "@/src/data/internationalPages";
 import { inline } from "@/src/components/agra/AgraClusterPage";
+import { GoldenTriangleIntlLinks } from "@/src/components/goldenTriangle/GoldenTriangleIntlLinks";
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -308,6 +309,9 @@ export default async function InternationalCountryPage({ params }: { params: Pro
         <div className="max-w-4xl mx-auto space-y-16">
           {body.map((s, i) => <Section key={`${s.kind}-${i}`} s={s} autoLinks={!page.inlineLinks} />)}
 
+          {/* Golden Triangle cluster: heading and intro in the page language, links to the English pages */}
+          <GoldenTriangleIntlLinks locale={page.locale} lang={page.lang} />
+
           {/* Keywords / secondary content block */}
           {!page.inlineLinks && page.secondaryKeywords && page.secondaryKeywords.length > 0 && (
             <section className="rounded-2xl bg-gray-light border border-border p-6">
@@ -331,7 +335,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
                 { label: "Bus Rental in Delhi", href: "/bus-rental-in-delhi" },
                 { label: "Delhi to Agra Cab", href: "/delhi-to-agra-cab-service" },
                 { label: "Delhi–Jaipur Same Day Tour", href: "/delhi-jaipur-same-day-tour" },
-                { label: "Golden Triangle Package", href: "/taxi/rajasthan-taxi-service-from-delhi" },
+                { label: "Golden Triangle Taxi", href: "/golden-triangle-taxi" },
                 { label: "Contact Us", href: "/contact-us" },
               ].map((l) => (
                 <Link key={l.href} href={l.href} className="rounded-full bg-white border border-border px-4 py-2 text-sm font-semibold text-dark hover:border-primary hover:text-primary transition">
