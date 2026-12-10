@@ -11,19 +11,30 @@
 // advisory and AIIMS Rishikesh medical advisory (altitudes), the DoT short code 1364 (yatra helpline)
 // and published road distances. Distances are given as ranges because sources and routes differ.
 import type { Block } from "./types"
-import { TEMPO, inr } from "@/src/data/delhiCluster/rates"
+import { TEMPO } from "@/src/data/delhiCluster/rates"
+import { T } from "@/src/lib/fareZones"
 
 export { WA } from "@/src/data/delhiCluster/rates"
 
 export const PILLAR = { label: "Char Dham Yatra Taxi Service", href: "/char-dham-yatra-taxi-service" }
 
-/** Per-km outstation rates (cars from /car-rental pages, Tempo from /tempo-traveller-on-rent-in-delhi). */
+// Zone pricing: Yamunotri, Gangotri, Kedarnath and Badrinath are fare zones (default +70% on the per-km
+// rate, set by the SuperAdmin in the admin panel). Every price on these pages is written as a token
+// (see src/lib/fareZones.ts) and filled in with the live zone % when the page renders. RATE below is the
+// normal rate; never print it directly, use T.rate(RATE.x) or the helpers in this file.
+
+/** Normal per-km outstation rates (cars from /car-rental pages, Tempo from /tempo-traveller-on-rent-in-delhi). */
 export const RATE = { sedan: 11, ertiga: 14, crysta: 16, tempo9: 24, tempo12: 26, tempo16: 28, tempo20: 30 }
 
 export const TEMPO_DRIVER_ALLOWANCE = "₹500 per day"
 
-/** Delhi → Dham starting fares listed on the existing /delhi-to-*-cab-service pages. */
-export const DELHI_DROP_FARE = { yamunotri: "₹7,000", gangotri: "₹8,000", kedarnath: "₹7,000", badrinath: "₹8,500" }
+/** Delhi → Dham one-way starting fares from the existing /delhi-to-*-cab-service pages, with each Dham's zone surcharge. */
+export const DELHI_DROP_FARE = {
+  yamunotri: `₹${T.amount(7000, "yamunotri")}`,
+  gangotri: `₹${T.amount(8000, "gangotri")}`,
+  kedarnath: `₹${T.amount(7000, "kedarnath")}`,
+  badrinath: `₹${T.amount(8500, "badrinath")}`,
+}
 
 /** Older cab pages for each Dham (kept live; linked for one-way drops). */
 export const OLD_CAB = {
@@ -33,11 +44,8 @@ export const OLD_CAB = {
   badrinath: "/delhi-to-badrinath-cab-service",
 }
 
-/** Round to the nearest ₹100, as on the other route pages. */
-const r100 = (n: number) => Math.round(n / 100) * 100
-
-/** "₹19,800 – ₹23,100" for a km range at a per-km rate. */
-export const fareRange = (kmLo: number, kmHi: number, rate: number) => `${inr(r100(kmLo * rate))} – ${inr(r100(kmHi * rate))}`
+/** "₹33,700 – ₹39,300" for a km range at a per-km rate, with the zone surcharge, rounded to ₹100 (filled in at render). */
+export const fareRange = (kmLo: number, kmHi: number, rate: number, zone?: string) => T.range(kmLo, kmHi, rate, zone)
 
 /** Approximate total km of each trip (ranges, because route choices change the total). */
 export const KM = {
@@ -67,7 +75,7 @@ export function estimateTable(key: KmKey, caption?: string, linkVehicles = true)
   return {
     t: "table",
     head: ["Vehicle", "Seats", "Rate", `Estimate for ${lo.toLocaleString("en-IN")}–${hi.toLocaleString("en-IN")} km`],
-    rows: VEHICLES.map((v) => [linkVehicles ? `[${v.name}](${v.href})` : v.name, v.seats, `₹${v.rate}/km`, fareRange(lo, hi, v.rate)]),
+    rows: VEHICLES.map((v) => [linkVehicles ? `[${v.name}](${v.href})` : v.name, v.seats, `₹${T.rate(v.rate)}/km`, fareRange(lo, hi, v.rate)]),
     caption:
       caption ??
       "Estimate = approximate km × per-km rate, rounded to ₹100. Driver allowance, tolls, parking, Uttarakhand state tax for an outside-state taxi and GST are extra and listed separately in your written quote. Your final bill follows the actual km driven.",
@@ -77,10 +85,10 @@ export function estimateTable(key: KmKey, caption?: string, linkVehicles = true)
 /** Per-km rate card for all vehicles including the Tempo Traveller sizes. */
 export function rateCard(caption?: string): Block {
   const rows: string[][] = [
-    ["[Sedan (Dzire / Etios)](/char-dham-yatra-sedan-taxi)", "4", `₹${RATE.sedan}/km`],
-    ["[Ertiga / Carens](/char-dham-yatra-ertiga-taxi)", "6", `₹${RATE.ertiga}/km`],
-    ["[Innova Crysta](/char-dham-yatra-innova-crysta-taxi)", "6–7", `₹${RATE.crysta}/km`],
-    ...TEMPO.filter((t) => t.seats <= 20).map((t) => [`[Tempo Traveller ${t.seats} seater](/char-dham-yatra-tempo-traveller)`, String(t.seats), `₹${t.perKm}/km`]),
+    ["[Sedan (Dzire / Etios)](/char-dham-yatra-sedan-taxi)", "4", `₹${T.rate(RATE.sedan)}/km`],
+    ["[Ertiga / Carens](/char-dham-yatra-ertiga-taxi)", "6", `₹${T.rate(RATE.ertiga)}/km`],
+    ["[Innova Crysta](/char-dham-yatra-innova-crysta-taxi)", "6–7", `₹${T.rate(RATE.crysta)}/km`],
+    ...TEMPO.filter((t) => t.seats <= 20).map((t) => [`[Tempo Traveller ${t.seats} seater](/char-dham-yatra-tempo-traveller)`, String(t.seats), `₹${T.rate(t.perKm)}/km`]),
   ]
   return {
     t: "table",

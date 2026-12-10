@@ -22,7 +22,7 @@ export const pillarPage: CharDhamPage = {
   label: "Char Dham Yatra Taxi Service",
   metaTitle: "Char Dham Yatra Taxi Service | Private Car from Delhi",
   metaDescription:
-    "Char Dham Yatra taxi service from Delhi, Haridwar, Rishikesh and Dehradun. Private sedan, Ertiga, Innova Crysta or Tempo Traveller with driver from ₹11/km.",
+    "Char Dham Yatra taxi service from Delhi, Haridwar, Rishikesh and Dehradun. Private sedan, Ertiga, Innova Crysta or Tempo Traveller with driver from ₹{{r:11}}/km.",
   h1: "Char Dham Yatra Taxi Service",
   intro: [
     "**Go India Cab** runs private taxis for the Char Dham Yatra to Yamunotri, Gangotri, Kedarnath and Badrinath, with pickup from Delhi NCR, Haridwar, Rishikesh or Dehradun. One car and one driver stay with your family for the whole circuit, on your schedule, with halts where you want them.",
@@ -33,7 +33,7 @@ export const pillarPage: CharDhamPage = {
     ["Circuit", "Yamunotri → Gangotri → Kedarnath → Badrinath"],
     ["Usual duration", "10–12 days from Delhi"],
     ["Distance", "≈1,800–2,100 km from Delhi"],
-    ["Rates", "Sedan ₹11/km · Crysta ₹16/km"],
+    ["Rates", "Sedan ₹{{r:11}}/km · Crysta ₹{{r:16}}/km"],
   ],
   pickup: "Delhi",
   trip: "Char Dham (all four Dhams)",
@@ -222,7 +222,7 @@ export const pillarPage: CharDhamPage = {
     {
       question: "How much does a Char Dham Yatra taxi cost?",
       answer:
-        "From Delhi the circuit is about 1,800–2,100 km. At our rates the km charge is roughly ₹19,800–₹23,100 in a sedan (₹11/km), ₹25,200–₹29,400 in an Ertiga (₹14/km) and ₹28,800–₹33,600 in an Innova Crysta (₹16/km). Driver allowance, tolls, parking, Uttarakhand state tax and GST are extra and shown in the written quote.",
+        "From Delhi the circuit is about 1,800–2,100 km. At our rates the km charge is roughly ₹{{k:19800}}–₹{{k:23100}} in a sedan (₹{{r:11}}/km), ₹{{k:25200}}–₹{{k:29400}} in an Ertiga (₹{{r:14}}/km) and ₹{{k:28800}}–₹{{k:33600}} in an Innova Crysta (₹{{r:16}}/km). Driver allowance, tolls, parking, Uttarakhand state tax and GST are extra and shown in the written quote.",
     },
     {
       question: "How many days are required for the Char Dham Yatra?",
@@ -279,5 +279,5 @@ export const pillarPage: CharDhamPage = {
     "char-dham-yatra-itinerary-10-days",
   ],
   conclusion:
-    "The Char Dham Yatra by taxi takes 10–12 days from Delhi and about 1,800–2,100 km of driving, in the order Yamunotri, Gangotri, Kedarnath, Badrinath. A private sedan, Ertiga, Innova Crysta or Tempo Traveller from Go India Cab stays with you for the whole circuit, at ₹11 to ₹16 per km for cars. Register every pilgrim with Uttarakhand Tourism, plan for the Yamunotri and Kedarnath treks, and send us your dates for a written quote.",
+    "The Char Dham Yatra by taxi takes 10–12 days from Delhi and about 1,800–2,100 km of driving, in the order Yamunotri, Gangotri, Kedarnath, Badrinath. A private sedan, Ertiga, Innova Crysta or Tempo Traveller from Go India Cab stays with you for the whole circuit, at ₹{{r:11}} to ₹{{r:16}} per km for cars. Register every pilgrim with Uttarakhand Tourism, plan for the Yamunotri and Kedarnath treks, and send us your dates for a written quote.",
 }

@@ -205,6 +205,9 @@ function SearchInner() {
         package: tripType === "local" ? activePkg : undefined,
         days,
         airportDir,
+        from,
+        to: tripType === "local" ? undefined : to,
+        stop: stop || undefined,
       })));
       if (cancelled) return;
 

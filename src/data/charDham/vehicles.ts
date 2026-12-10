@@ -1,6 +1,7 @@
 // Vehicle pages: which vehicle suits which group on the Char Dham roads, with trip estimates per vehicle.
 import type { Block, CharDhamPage } from "./types"
 import { KM, type KmKey, fareRange, RATE, TEMPO_DRIVER_ALLOWANCE, REGISTRATION_NOTE, PILLAR } from "./shared"
+import { T } from "@/src/lib/fareZones"
 
 const SEDAN_IMG = "/hero_white_sedan.webp"
 const UK = "/outstation-images/Uttarakhand-Taxi-Services.jpg.webp"
@@ -19,7 +20,7 @@ const TRIPS: { key: KmKey; label: string; days: string }[] = [
 function vehicleTable(rate: number, caption: string): Block {
   return {
     t: "table",
-    head: ["Trip", "Days", "Approx. km", `Estimate at ₹${rate}/km`],
+    head: ["Trip", "Days", "Approx. km", `Estimate at ₹${T.rate(rate)}/km`],
     rows: TRIPS.map((t) => {
       const [lo, hi] = KM[t.key]
       return [t.label, t.days, `${lo.toLocaleString("en-IN")}–${hi.toLocaleString("en-IN")}`, fareRange(lo, hi, rate)]
@@ -36,18 +37,18 @@ export const sedanPage: CharDhamPage = {
   keyword: "Char Dham Yatra Sedan Taxi",
   secondary: ["Dzire Taxi for Char Dham", "Char Dham Yatra by Sedan Car", "Cheapest Char Dham Taxi", "Etios Taxi for Char Dham"],
   label: "Char Dham Sedan Taxi",
-  metaTitle: "Char Dham Yatra Sedan Taxi | Dzire or Etios at ₹11/km",
+  metaTitle: "Char Dham Yatra Sedan Taxi | Dzire or Etios at ₹{{r:11}}/km",
   metaDescription:
-    "Char Dham Yatra sedan taxi (Dzire or Etios) for up to 4 passengers at ₹11/km. Estimates for the full circuit, Do Dham and single Dham trips.",
+    "Char Dham Yatra sedan taxi (Dzire or Etios) for up to 4 passengers at ₹{{r:11}}/km. Estimates for the full circuit, Do Dham and single Dham trips.",
   h1: "Char Dham Yatra Sedan Taxi",
   intro: [
-    "A sedan is the most economical way to do the Char Dham Yatra by private car. A **Dzire or Etios from Go India Cab** carries up to four passengers with their bags, at **₹11 per km**, with the same driver for the whole trip.",
+    "A sedan is the most economical way to do the Char Dham Yatra by private car. A **Dzire or Etios from Go India Cab** carries up to four passengers with their bags, at **₹{{r:11}} per km**, with the same driver for the whole trip.",
   ],
   image: { src: SEDAN_IMG, alt: "White sedan taxi of the kind used for Char Dham Yatra trips" },
   facts: [
     ["Models", "Dzire / Etios"],
     ["Passengers", "Up to 4"],
-    ["Rate", "₹11/km"],
+    ["Rate", "₹{{r:11}}/km"],
     ["Delhi circuit", fareRange(KM.delhiCircuit[0], KM.delhiCircuit[1], RATE.sedan)],
   ],
   pickup: "Delhi",
@@ -58,7 +59,7 @@ export const sedanPage: CharDhamPage = {
       blocks: [
         {
           t: "p",
-          text: `Yes, for a group of **up to four with moderate luggage**. The Char Dham roads are paved highways and hill roads that sedans use every day in season. At ₹11/km a full Delhi–Char Dham–Delhi circuit costs roughly **${fareRange(KM.delhiCircuit[0], KM.delhiCircuit[1], RATE.sedan)}** in km charges, the lowest of any vehicle. Choose a bigger car if you are five or more, carry heavy luggage, or have elders who need more legroom for ten days.`,
+          text: `Yes, for a group of **up to four with moderate luggage**. The Char Dham roads are paved highways and hill roads that sedans use every day in season. At ₹{{r:11}}/km a full Delhi–Char Dham–Delhi circuit costs roughly **${fareRange(KM.delhiCircuit[0], KM.delhiCircuit[1], RATE.sedan)}** in km charges, the lowest of any vehicle. Choose a bigger car if you are five or more, carry heavy luggage, or have elders who need more legroom for ten days.`,
         },
       ],
     },
@@ -76,7 +77,7 @@ export const sedanPage: CharDhamPage = {
         },
         {
           t: "p",
-          text: "Less suitable for: five or more passengers, large suitcases for every person, or elders with knee or back problems who will sit for 7–9 hours a day. For them, the [Innova Crysta](/char-dham-yatra-innova-crysta-taxi) is worth the extra ₹5 per km.",
+          text: "Less suitable for: five or more passengers, large suitcases for every person, or elders with knee or back problems who will sit for 7–9 hours a day. For them, the [Innova Crysta](/char-dham-yatra-innova-crysta-taxi) is worth the extra ₹{{r:5}} per km.",
         },
       ],
     },
@@ -124,7 +125,7 @@ export const sedanPage: CharDhamPage = {
       blocks: [
         {
           t: "p",
-          text: `For four people on the Delhi circuit, the km charge works out to roughly **₹4,950–₹5,775 per person** (${fareRange(KM.delhiCircuit[0], KM.delhiCircuit[1], RATE.sedan)} ÷ 4), before the driver allowance and other extras. Three people sharing pay about a third more each; at that point an Ertiga for a group of five or six can be similar per head.`,
+          text: `For four people on the Delhi circuit, the km charge works out to roughly **₹{{k:4950}}–₹{{k:5775}} per person** (${fareRange(KM.delhiCircuit[0], KM.delhiCircuit[1], RATE.sedan)} ÷ 4), before the driver allowance and other extras. Three people sharing pay about a third more each; at that point an Ertiga for a group of five or six can be similar per head.`,
         },
         REGISTRATION_NOTE,
       ],
@@ -137,7 +138,7 @@ export const sedanPage: CharDhamPage = {
     },
     {
       question: "What is the sedan fare for Char Dham from Delhi?",
-      answer: "About ₹19,800–₹23,100 in km charges for the 1,800–2,100 km circuit at ₹11/km. Driver allowance, tolls, parking, Uttarakhand state tax and GST are extra.",
+      answer: "About ₹{{k:19800}}–₹{{k:23100}} in km charges for the 1,800–2,100 km circuit at ₹{{r:11}}/km. Driver allowance, tolls, parking, Uttarakhand state tax and GST are extra.",
     },
     {
       question: "Can a sedan handle the Char Dham hill roads?",
@@ -149,11 +150,11 @@ export const sedanPage: CharDhamPage = {
     },
     {
       question: "Is a sedan enough for a Do Dham trip to Kedarnath and Badrinath?",
-      answer: "Yes. A Do Dham trip from Delhi is about 1,200–1,300 km over 6–7 days; in a sedan at ₹11/km the km charge is roughly ₹13,200–₹14,300, plus extras.",
+      answer: "Yes. A Do Dham trip from Delhi is about 1,200–1,300 km over 6–7 days; in a sedan at ₹{{r:11}}/km the km charge is roughly ₹{{k:13200@kedarnath+badrinath}}–₹{{k:14300@kedarnath+badrinath}}, plus extras.",
     },
   ],
   related: ["char-dham-yatra-ertiga-taxi", "char-dham-yatra-innova-crysta-taxi", "char-dham-yatra-taxi-fare", "delhi-to-char-dham-yatra-taxi"],
-  conclusion: `A Dzire or Etios sedan is the cheapest private car for the Char Dham Yatra, at ₹11/km for up to four passengers. Pack light, use the boot for main bags and carry daypacks on the treks. For larger families, compare the Ertiga and Innova Crysta, or go back to the [${PILLAR.label}](${PILLAR.href}) page to plan the whole trip.`,
+  conclusion: `A Dzire or Etios sedan is the cheapest private car for the Char Dham Yatra, at ₹{{r:11}}/km for up to four passengers. Pack light, use the boot for main bags and carry daypacks on the treks. For larger families, compare the Ertiga and Innova Crysta, or go back to the [${PILLAR.label}](${PILLAR.href}) page to plan the whole trip.`,
 }
 
 export const ertigaPage: CharDhamPage = {
@@ -162,18 +163,18 @@ export const ertigaPage: CharDhamPage = {
   keyword: "Char Dham Yatra Ertiga Taxi",
   secondary: ["Ertiga Taxi for Char Dham", "Carens Taxi for Char Dham", "6 Seater Taxi for Char Dham", "Char Dham SUV Taxi"],
   label: "Char Dham Ertiga Taxi",
-  metaTitle: "Char Dham Yatra Ertiga Taxi | 6 Seater at ₹14/km",
+  metaTitle: "Char Dham Yatra Ertiga Taxi | 6 Seater at ₹{{r:14}}/km",
   metaDescription:
-    "Char Dham Yatra Ertiga or Carens taxi for families of 5–6 at ₹14/km. Fare estimates for the circuit, luggage tips and when to choose a Crysta instead.",
+    "Char Dham Yatra Ertiga or Carens taxi for families of 5–6 at ₹{{r:14}}/km. Fare estimates for the circuit, luggage tips and when to choose a Crysta instead.",
   h1: "Char Dham Yatra Ertiga Taxi",
   intro: [
-    "The **Maruti Ertiga** (or Kia Carens) is the budget six-seater for families who do not fit in a sedan. Go India Cab provides Ertiga taxis for the Char Dham Yatra at **₹14 per km**, with the same driver from pickup to drop.",
+    "The **Maruti Ertiga** (or Kia Carens) is the budget six-seater for families who do not fit in a sedan. Go India Cab provides Ertiga taxis for the Char Dham Yatra at **₹{{r:14}} per km**, with the same driver from pickup to drop.",
   ],
   image: { src: DEHRADUN, alt: "Go India Cab vehicles for Char Dham Yatra pickups from Dehradun and Rishikesh" },
   facts: [
     ["Models", "Ertiga / Carens"],
     ["Passengers", "Up to 6"],
-    ["Rate", "₹14/km"],
+    ["Rate", "₹{{r:14}}/km"],
     ["Delhi circuit", fareRange(KM.delhiCircuit[0], KM.delhiCircuit[1], RATE.ertiga)],
   ],
   pickup: "Delhi",
@@ -184,7 +185,7 @@ export const ertigaPage: CharDhamPage = {
       blocks: [
         {
           t: "p",
-          text: `An Ertiga seats **six passengers** in three rows and costs **₹14/km**, so a Delhi–Char Dham–Delhi circuit is roughly **${fareRange(KM.delhiCircuit[0], KM.delhiCircuit[1], RATE.ertiga)}** in km charges. It is the lowest-cost way to keep a family of five or six in one car. The trade-off is luggage space when all three rows are in use, and less legroom than an Innova Crysta.`,
+          text: `An Ertiga seats **six passengers** in three rows and costs **₹{{r:14}}/km**, so a Delhi–Char Dham–Delhi circuit is roughly **${fareRange(KM.delhiCircuit[0], KM.delhiCircuit[1], RATE.ertiga)}** in km charges. It is the lowest-cost way to keep a family of five or six in one car. The trade-off is luggage space when all three rows are in use, and less legroom than an Innova Crysta.`,
         },
       ],
     },
@@ -214,14 +215,14 @@ export const ertigaPage: CharDhamPage = {
           head: ["", "Sedan", "Ertiga / Carens", "Innova Crysta"],
           rows: [
             ["Passengers", "4", "6", "6–7"],
-            ["Rate", "₹11/km", "₹14/km", "₹16/km"],
+            ["Rate", "₹{{r:11}}/km", "₹{{r:14}}/km", "₹{{r:16}}/km"],
             ["Luggage (full car)", "2 medium bags + soft bags", "Soft bags; roof carrier for more", "More room behind the third row"],
             ["Best for", "Couples, small families", "Families of 5–6 on a budget", "Elders, long days, more comfort"],
           ],
         },
         {
           t: "p",
-          text: "For five or six adults with elders, the extra ₹2 per km for an [Innova Crysta](/char-dham-yatra-innova-crysta-taxi) is usually worth it over ten days. For four or fewer, a [sedan](/char-dham-yatra-sedan-taxi) is cheaper.",
+          text: "For five or six adults with elders, the extra ₹{{r:2}} per km for an [Innova Crysta](/char-dham-yatra-innova-crysta-taxi) is usually worth it over ten days. For four or fewer, a [sedan](/char-dham-yatra-sedan-taxi) is cheaper.",
         },
       ],
     },
@@ -245,7 +246,7 @@ export const ertigaPage: CharDhamPage = {
       blocks: [
         {
           t: "p",
-          text: `Six people sharing an Ertiga on the Delhi circuit pay roughly **₹4,200–₹4,900 each** in km charges (${fareRange(KM.delhiCircuit[0], KM.delhiCircuit[1], RATE.ertiga)} ÷ 6), less per head than four people in a sedan. Driver allowance, tolls, parking, state tax and GST are added in the quote.`,
+          text: `Six people sharing an Ertiga on the Delhi circuit pay roughly **₹{{k:4200}}–₹{{k:4900}} each** in km charges (${fareRange(KM.delhiCircuit[0], KM.delhiCircuit[1], RATE.ertiga)} ÷ 6), less per head than four people in a sedan. Driver allowance, tolls, parking, state tax and GST are added in the quote.`,
         },
         REGISTRATION_NOTE,
       ],
@@ -258,11 +259,11 @@ export const ertigaPage: CharDhamPage = {
     },
     {
       question: "What is the Ertiga fare for Char Dham from Delhi?",
-      answer: "About ₹25,200–₹29,400 in km charges for the 1,800–2,100 km circuit at ₹14/km, plus driver allowance, tolls, parking, Uttarakhand state tax and GST.",
+      answer: "About ₹{{k:25200}}–₹{{k:29400}} in km charges for the 1,800–2,100 km circuit at ₹{{r:14}}/km, plus driver allowance, tolls, parking, Uttarakhand state tax and GST.",
     },
     {
       question: "Is the Kia Carens the same price as the Ertiga?",
-      answer: "Yes, we quote the Carens in the same ₹14/km class. The model you get depends on availability for your dates and is named in the quote.",
+      answer: "Yes, we quote the Carens in the same ₹{{r:14}}/km class. The model you get depends on availability for your dates and is named in the quote.",
     },
     {
       question: "Ertiga or Innova Crysta for elders?",
@@ -270,11 +271,11 @@ export const ertigaPage: CharDhamPage = {
     },
     {
       question: "Can we book an Ertiga from Haridwar or Rishikesh for Char Dham?",
-      answer: "Yes. The same ₹14/km rate applies; starting in Haridwar the circuit is about 1,350–1,600 km, roughly ₹18,900–₹22,400 in km charges.",
+      answer: "Yes. The same ₹{{r:14}}/km rate applies; starting in Haridwar the circuit is about 1,350–1,600 km, roughly ₹{{k:18900}}–₹{{k:22400}} in km charges.",
     },
   ],
   related: ["char-dham-yatra-innova-crysta-taxi", "char-dham-yatra-sedan-taxi", "char-dham-yatra-tempo-traveller", "haridwar-to-char-dham-yatra-taxi"],
-  conclusion: `An Ertiga or Carens taxi carries six passengers on the Char Dham Yatra at ₹14/km, the cheapest way to keep a family of five or six together. Plan soft luggage or a roof carrier, and compare with the Innova Crysta if you have elders. Start planning on the [${PILLAR.label}](${PILLAR.href}) page.`,
+  conclusion: `An Ertiga or Carens taxi carries six passengers on the Char Dham Yatra at ₹{{r:14}}/km, the cheapest way to keep a family of five or six together. Plan soft luggage or a roof carrier, and compare with the Innova Crysta if you have elders. Start planning on the [${PILLAR.label}](${PILLAR.href}) page.`,
 }
 
 export const crystaPage: CharDhamPage = {
@@ -283,18 +284,18 @@ export const crystaPage: CharDhamPage = {
   keyword: "Char Dham Yatra Innova Crysta Taxi",
   secondary: ["Innova Crysta for Char Dham", "Char Dham Yatra by Innova", "Innova Taxi for Kedarnath Badrinath", "7 Seater Taxi for Char Dham"],
   label: "Char Dham Innova Crysta Taxi",
-  metaTitle: "Char Dham Yatra Innova Crysta Taxi | 7 Seater at ₹16/km",
+  metaTitle: "Char Dham Yatra Innova Crysta Taxi | 7 Seater at ₹{{r:16}}/km",
   metaDescription:
-    "Innova Crysta taxi for the Char Dham Yatra at ₹16/km: room for 6–7 passengers and luggage, ideal for elders on long hill days. Estimates by trip.",
+    "Innova Crysta taxi for the Char Dham Yatra at ₹{{r:16}}/km: room for 6–7 passengers and luggage, ideal for elders on long hill days. Estimates by trip.",
   h1: "Char Dham Yatra Innova Crysta Taxi",
   intro: [
-    "The **Toyota Innova Crysta** is the car most families pick for the Char Dham Yatra, and for good reason: room for six or seven, space for luggage, and a comfortable ride on long hill days. Go India Cab provides Crystas with a driver at **₹16 per km**.",
+    "The **Toyota Innova Crysta** is the car most families pick for the Char Dham Yatra, and for good reason: room for six or seven, space for luggage, and a comfortable ride on long hill days. Go India Cab provides Crystas with a driver at **₹{{r:16}} per km**.",
   ],
   image: { src: HARIDWAR, alt: "White Innova and Tempo Traveller from Go India Cab with Har Ki Pauri, Haridwar, the gateway to Char Dham" },
   facts: [
     ["Model", "Toyota Innova Crysta"],
     ["Passengers", "6–7"],
-    ["Rate", "₹16/km"],
+    ["Rate", "₹{{r:16}}/km"],
     ["Delhi circuit", fareRange(KM.delhiCircuit[0], KM.delhiCircuit[1], RATE.crysta)],
   ],
   pickup: "Delhi",
@@ -305,7 +306,7 @@ export const crystaPage: CharDhamPage = {
       blocks: [
         {
           t: "p",
-          text: `An Innova Crysta carries **6–7 passengers** with more legroom, ground clearance and luggage space than an Ertiga, which makes 7–9 hour mountain days easier, especially for elders. At ₹16/km the Delhi circuit costs roughly **${fareRange(KM.delhiCircuit[0], KM.delhiCircuit[1], RATE.crysta)}** in km charges. It is the vehicle we suggest for families of five to seven doing all [four Dhams](/char-dham-yatra-taxi-service).`,
+          text: `An Innova Crysta carries **6–7 passengers** with more legroom, ground clearance and luggage space than an Ertiga, which makes 7–9 hour mountain days easier, especially for elders. At ₹{{r:16}}/km the Delhi circuit costs roughly **${fareRange(KM.delhiCircuit[0], KM.delhiCircuit[1], RATE.crysta)}** in km charges. It is the vehicle we suggest for families of five to seven doing all [four Dhams](/char-dham-yatra-taxi-service).`,
         },
       ],
     },
@@ -350,9 +351,9 @@ export const crystaPage: CharDhamPage = {
         {
           t: "ul",
           items: [
-            "**Do Dham (Kedarnath + Badrinath) from Delhi:** about 1,200–1,300 km, roughly ₹19,200–₹20,800 in km charges.",
-            "**[Kedarnath](/delhi-to-kedarnath-taxi) from Delhi:** about 900–1,000 km, roughly ₹14,400–₹16,000.",
-            "**[Badrinath](/delhi-to-badrinath-taxi) from Delhi:** about 1,050–1,100 km, roughly ₹16,800–₹17,600.",
+            "**Do Dham (Kedarnath + Badrinath) from Delhi:** about 1,200–1,300 km, roughly ₹{{k:19200@kedarnath+badrinath}}–₹{{k:20800@kedarnath+badrinath}} in km charges.",
+            "**[Kedarnath](/delhi-to-kedarnath-taxi) from Delhi:** about 900–1,000 km, roughly ₹{{k:14400@kedarnath}}–₹{{k:16000@kedarnath}}.",
+            "**[Badrinath](/delhi-to-badrinath-taxi) from Delhi:** about 1,050–1,100 km, roughly ₹{{k:16800@badrinath}}–₹{{k:17600@badrinath}}.",
           ],
         },
         {
@@ -366,7 +367,7 @@ export const crystaPage: CharDhamPage = {
       blocks: [
         {
           t: "p",
-          text: `Six people on the Delhi circuit pay roughly **₹4,800–₹5,600 each** in km charges (${fareRange(KM.delhiCircuit[0], KM.delhiCircuit[1], RATE.crysta)} ÷ 6), only a little more per head than an Ertiga for noticeably more comfort. With seven people it is about ₹4,100–₹4,800 each, before the driver allowance and other extras.`,
+          text: `Six people on the Delhi circuit pay roughly **₹{{k:4800}}–₹{{k:5600}} each** in km charges (${fareRange(KM.delhiCircuit[0], KM.delhiCircuit[1], RATE.crysta)} ÷ 6), only a little more per head than an Ertiga for noticeably more comfort. With seven people it is about ₹{{k:4100}}–₹{{k:4800}} each, before the driver allowance and other extras.`,
         },
         REGISTRATION_NOTE,
       ],
@@ -379,7 +380,7 @@ export const crystaPage: CharDhamPage = {
     },
     {
       question: "What is the Innova Crysta fare for Char Dham from Delhi?",
-      answer: "About ₹28,800–₹33,600 in km charges for the 1,800–2,100 km circuit at ₹16/km, plus driver allowance, tolls, parking, Uttarakhand state tax and GST.",
+      answer: "About ₹{{k:28800}}–₹{{k:33600}} in km charges for the 1,800–2,100 km circuit at ₹{{r:16}}/km, plus driver allowance, tolls, parking, Uttarakhand state tax and GST.",
     },
     {
       question: "How many passengers fit in an Innova Crysta?",
@@ -387,7 +388,7 @@ export const crystaPage: CharDhamPage = {
     },
     {
       question: "Is the Crysta worth it over an Ertiga?",
-      answer: "On a 10-day trip with long hill days, most families find the extra ₹2 per km worth it for the legroom, ride comfort and luggage space, especially with elders.",
+      answer: "On a 10-day trip with long hill days, most families find the extra ₹{{r:2}} per km worth it for the legroom, ride comfort and luggage space, especially with elders.",
     },
     {
       question: "Can the Innova Crysta drop us at the Kedarnath helipad?",
@@ -395,7 +396,7 @@ export const crystaPage: CharDhamPage = {
     },
   ],
   related: ["char-dham-yatra-ertiga-taxi", "char-dham-yatra-tempo-traveller", "char-dham-yatra-itinerary-15-days", "kedarnath-yatra-taxi-service"],
-  conclusion: `The Innova Crysta is the most comfortable car for the Char Dham Yatra, carrying 6–7 passengers with luggage at ₹16/km. It is the right choice for families with elders and for long hill days. Plan your route on the [${PILLAR.label}](${PILLAR.href}) page and ask us for a Crysta quote.`,
+  conclusion: `The Innova Crysta is the most comfortable car for the Char Dham Yatra, carrying 6–7 passengers with luggage at ₹{{r:16}}/km. It is the right choice for families with elders and for long hill days. Plan your route on the [${PILLAR.label}](${PILLAR.href}) page and ask us for a Crysta quote.`,
 }
 
 export const tempoPage: CharDhamPage = {
@@ -404,9 +405,9 @@ export const tempoPage: CharDhamPage = {
   keyword: "Char Dham Yatra Tempo Traveller",
   secondary: ["Tempo Traveller for Char Dham", "12 Seater Tempo Traveller Char Dham", "Char Dham Group Tour Vehicle", "Tempo Traveller Hire for Char Dham Yatra"],
   label: "Char Dham Tempo Traveller",
-  metaTitle: "Char Dham Yatra Tempo Traveller | 9 to 20 Seats, ₹24–30/km",
+  metaTitle: "Char Dham Yatra Tempo Traveller | 9 to 20 Seats, ₹{{r:24}}–{{r:30}}/km",
   metaDescription:
-    "Tempo Traveller for the Char Dham Yatra: 9, 12, 16 or 20 seats at ₹24–₹30/km plus ₹500/day driver allowance. Group fares and per-person costs.",
+    "Tempo Traveller for the Char Dham Yatra: 9, 12, 16 or 20 seats at ₹{{r:24}}–₹{{r:30}}/km plus ₹500/day driver allowance. Group fares and per-person costs.",
   h1: "Char Dham Yatra Tempo Traveller",
   intro: [
     "For extended families, satsang groups and friends travelling together, a **Tempo Traveller** keeps everyone in one vehicle for the whole yatra, at the lowest cost per person. Go India Cab provides 9 to 20 seater Tempo Travellers with a driver for the Char Dham circuit.",
@@ -414,7 +415,7 @@ export const tempoPage: CharDhamPage = {
   image: { src: UK, alt: "Force Tempo Traveller and sedan from Go India Cab with Uttarakhand pilgrimage sites" },
   facts: [
     ["Sizes", "9, 12, 16, 20 seats"],
-    ["Rates", "₹24–₹30/km"],
+    ["Rates", "₹{{r:24}}–₹{{r:30}}/km"],
     ["Driver allowance", TEMPO_DRIVER_ALLOWANCE],
     ["12 seater, Delhi circuit", fareRange(KM.delhiCircuit[0], KM.delhiCircuit[1], RATE.tempo12)],
   ],
@@ -426,7 +427,7 @@ export const tempoPage: CharDhamPage = {
       blocks: [
         {
           t: "p",
-          text: `A Tempo Traveller for the Char Dham Yatra costs **₹24/km (9 seater), ₹26/km (12), ₹28/km (16) or ₹30/km (20)**, plus a driver allowance of **${TEMPO_DRIVER_ALLOWANCE}**. For a 12 seater on the Delhi circuit of about 1,800–2,100 km, the km charge is roughly **${fareRange(KM.delhiCircuit[0], KM.delhiCircuit[1], RATE.tempo12)}**. Shared by twelve people, that is far less per head than two or three cars.`,
+          text: `A Tempo Traveller for the Char Dham Yatra costs **₹{{r:24}}/km (9 seater), ₹{{r:26}}/km (12), ₹{{r:28}}/km (16) or ₹{{r:30}}/km (20)**, plus a driver allowance of **${TEMPO_DRIVER_ALLOWANCE}**. For a 12 seater on the Delhi circuit of about 1,800–2,100 km, the km charge is roughly **${fareRange(KM.delhiCircuit[0], KM.delhiCircuit[1], RATE.tempo12)}**. Shared by twelve people, that is far less per head than two or three cars.`,
         },
       ],
     },
@@ -437,10 +438,10 @@ export const tempoPage: CharDhamPage = {
           t: "table",
           head: ["Size", "Rate", "Delhi circuit (1,800–2,100 km)", "Haridwar circuit (1,350–1,600 km)"],
           rows: [
-            ["9 seater", `₹${RATE.tempo9}/km`, fareRange(KM.delhiCircuit[0], KM.delhiCircuit[1], RATE.tempo9), fareRange(KM.haridwarCircuit[0], KM.haridwarCircuit[1], RATE.tempo9)],
-            ["12 seater", `₹${RATE.tempo12}/km`, fareRange(KM.delhiCircuit[0], KM.delhiCircuit[1], RATE.tempo12), fareRange(KM.haridwarCircuit[0], KM.haridwarCircuit[1], RATE.tempo12)],
-            ["16 seater", `₹${RATE.tempo16}/km`, fareRange(KM.delhiCircuit[0], KM.delhiCircuit[1], RATE.tempo16), fareRange(KM.haridwarCircuit[0], KM.haridwarCircuit[1], RATE.tempo16)],
-            ["20 seater", `₹${RATE.tempo20}/km`, fareRange(KM.delhiCircuit[0], KM.delhiCircuit[1], RATE.tempo20), fareRange(KM.haridwarCircuit[0], KM.haridwarCircuit[1], RATE.tempo20)],
+            ["9 seater", `₹${T.rate(RATE.tempo9)}/km`, fareRange(KM.delhiCircuit[0], KM.delhiCircuit[1], RATE.tempo9), fareRange(KM.haridwarCircuit[0], KM.haridwarCircuit[1], RATE.tempo9)],
+            ["12 seater", `₹${T.rate(RATE.tempo12)}/km`, fareRange(KM.delhiCircuit[0], KM.delhiCircuit[1], RATE.tempo12), fareRange(KM.haridwarCircuit[0], KM.haridwarCircuit[1], RATE.tempo12)],
+            ["16 seater", `₹${T.rate(RATE.tempo16)}/km`, fareRange(KM.delhiCircuit[0], KM.delhiCircuit[1], RATE.tempo16), fareRange(KM.haridwarCircuit[0], KM.haridwarCircuit[1], RATE.tempo16)],
+            ["20 seater", `₹${T.rate(RATE.tempo20)}/km`, fareRange(KM.delhiCircuit[0], KM.delhiCircuit[1], RATE.tempo20), fareRange(KM.haridwarCircuit[0], KM.haridwarCircuit[1], RATE.tempo20)],
           ],
           caption: `Standard variant rates from our Tempo Traveller pages. Estimate = km × rate, rounded to ₹100. Driver allowance (${TEMPO_DRIVER_ALLOWANCE}), tolls, parking, Uttarakhand state tax and GST are extra.`,
         },
@@ -455,7 +456,7 @@ export const tempoPage: CharDhamPage = {
       blocks: [
         {
           t: "p",
-          text: "Twelve pilgrims on an 11-day Delhi–Char Dham–Delhi trip in a 12 seater: km charge ₹46,800–₹54,600, plus driver allowance of about ₹5,500 (11 days × ₹500). That is roughly **₹4,400–₹5,000 per person**, before tolls, parking, state tax and GST. The same group in two Innova Crystas would pay about ₹57,600–₹67,200 in km charges alone.",
+          text: "Twelve pilgrims on an 11-day Delhi–Char Dham–Delhi trip in a 12 seater: km charge ₹{{k:46800}}–₹{{k:54600}}, plus driver allowance of about ₹5,500 (11 days × ₹500). That is roughly **₹{{pp:46800:5500:12}}–₹{{pp:54600:5500:12}} per person**, before tolls, parking, state tax and GST. The same group in two Innova Crystas would pay about ₹{{k:57600}}–₹{{k:67200}} in km charges alone.",
         },
       ],
     },
@@ -505,7 +506,7 @@ export const tempoPage: CharDhamPage = {
   faqs: [
     {
       question: "What is the Tempo Traveller fare for the Char Dham Yatra?",
-      answer: "Standard rates are ₹24/km (9 seater), ₹26/km (12), ₹28/km (16) and ₹30/km (20), plus ₹500 per day driver allowance. A 12 seater on the 1,800–2,100 km Delhi circuit comes to about ₹46,800–₹54,600 in km charges.",
+      answer: "Standard rates are ₹{{r:24}}/km (9 seater), ₹{{r:26}}/km (12), ₹{{r:28}}/km (16) and ₹{{r:30}}/km (20), plus ₹500 per day driver allowance. A 12 seater on the 1,800–2,100 km Delhi circuit comes to about ₹{{k:46800}}–₹{{k:54600}} in km charges.",
     },
     {
       question: "Which Tempo Traveller size should we book?",
@@ -517,11 +518,11 @@ export const tempoPage: CharDhamPage = {
     },
     {
       question: "Is a Tempo Traveller cheaper than cars for a group?",
-      answer: "Yes. For twelve people, one 12 seater costs about ₹4,400–₹5,000 per person on the Delhi circuit including the driver allowance, less than splitting two or three cars.",
+      answer: "Yes. For twelve people, one 12 seater costs about ₹{{pp:46800:5500:12}}–₹{{pp:54600:5500:12}} per person on the Delhi circuit including the driver allowance, less than splitting two or three cars.",
     },
   ],
   related: ["char-dham-yatra-innova-crysta-taxi", "char-dham-yatra-itinerary-12-days", "char-dham-yatra-taxi-fare", "haridwar-to-char-dham-yatra-taxi"],
-  conclusion: `A Tempo Traveller keeps a group of 9 to 20 together on the Char Dham Yatra at ₹24–₹30 per km plus ${TEMPO_DRIVER_ALLOWANCE} driver allowance, the lowest cost per person. Register everyone under one group ID, book a size with spare seats, and see the [${PILLAR.label}](${PILLAR.href}) page to plan the route.`,
+  conclusion: `A Tempo Traveller keeps a group of 9 to 20 together on the Char Dham Yatra at ₹{{r:24}}–₹{{r:30}} per km plus ${TEMPO_DRIVER_ALLOWANCE} driver allowance, the lowest cost per person. Register everyone under one group ID, book a size with spare seats, and see the [${PILLAR.label}](${PILLAR.href}) page to plan the route.`,
 }
 
 export const vehiclePages: CharDhamPage[] = [sedanPage, ertigaPage, crystaPage, tempoPage]

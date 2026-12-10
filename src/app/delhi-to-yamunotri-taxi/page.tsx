@@ -2,8 +2,13 @@ import { CharDhamPage, charDhamMetadata } from "@/src/components/charDham/CharDh
 
 const SLUG = "delhi-to-yamunotri-taxi"
 
-export const metadata = charDhamMetadata(SLUG)
+// Rates on this page come from the admin fare zones; re-read at most once an hour.
+export const revalidate = 3600
 
-export default function Page() {
+export async function generateMetadata() {
+  return charDhamMetadata(SLUG)
+}
+
+export default async function Page() {
   return <CharDhamPage slug={SLUG} />
 }

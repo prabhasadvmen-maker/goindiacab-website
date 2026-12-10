@@ -1,6 +1,7 @@
 // Informational pages, part A: route map, distance guide, 10- and 12-day itineraries.
 import type { CharDhamPage } from "./types"
 import { KEDARNATH_NOTE, REGISTRATION_NOTE, fareRange, KM, RATE } from "./shared"
+import { T } from "@/src/lib/fareZones"
 
 const ROAD = "/offer_scenic_road.webp"
 const UK = "/outstation-images/Uttarakhand-Taxi-Services.jpg.webp"
@@ -289,7 +290,7 @@ export const distanceGuide: CharDhamPage = {
       blocks: [
         {
           t: "p",
-          text: `Taxi fares are per km, so distance is the biggest part of the cost. At ₹11/km the Delhi circuit comes to roughly ${fareRange(KM.delhiCircuit[0], KM.delhiCircuit[1], RATE.sedan)} in a sedan; the Haridwar circuit ${fareRange(KM.haridwarCircuit[0], KM.haridwarCircuit[1], RATE.sedan)}. Every vehicle and trip is worked out on the [Char Dham taxi fare](/char-dham-yatra-taxi-fare) page, and you can book on the [Char Dham Yatra taxi service](/char-dham-yatra-taxi-service) page.`,
+          text: `Taxi fares are per km, so distance is the biggest part of the cost. At ₹{{r:11}}/km the Delhi circuit comes to roughly ${fareRange(KM.delhiCircuit[0], KM.delhiCircuit[1], RATE.sedan)} in a sedan; the Haridwar circuit ${fareRange(KM.haridwarCircuit[0], KM.haridwarCircuit[1], RATE.sedan)}. Every vehicle and trip is worked out on the [Char Dham taxi fare](/char-dham-yatra-taxi-fare) page, and you can book on the [Char Dham Yatra taxi service](/char-dham-yatra-taxi-service) page.`,
         },
       ],
     },
@@ -400,10 +401,10 @@ export const itinerary10: CharDhamPage = {
           t: "table",
           head: ["Vehicle", "Rate", "Estimate for ≈1,800–2,000 km"],
           rows: [
-            ["[Sedan](/char-dham-yatra-sedan-taxi)", `₹${RATE.sedan}/km`, fareRange(1800, 2000, RATE.sedan)],
-            ["[Ertiga](/char-dham-yatra-ertiga-taxi)", `₹${RATE.ertiga}/km`, fareRange(1800, 2000, RATE.ertiga)],
-            ["[Innova Crysta](/char-dham-yatra-innova-crysta-taxi)", `₹${RATE.crysta}/km`, fareRange(1800, 2000, RATE.crysta)],
-            ["[Tempo Traveller 12 seater](/char-dham-yatra-tempo-traveller)", `₹${RATE.tempo12}/km`, fareRange(1800, 2000, RATE.tempo12)],
+            ["[Sedan](/char-dham-yatra-sedan-taxi)", `₹${T.rate(RATE.sedan)}/km`, fareRange(1800, 2000, RATE.sedan)],
+            ["[Ertiga](/char-dham-yatra-ertiga-taxi)", `₹${T.rate(RATE.ertiga)}/km`, fareRange(1800, 2000, RATE.ertiga)],
+            ["[Innova Crysta](/char-dham-yatra-innova-crysta-taxi)", `₹${T.rate(RATE.crysta)}/km`, fareRange(1800, 2000, RATE.crysta)],
+            ["[Tempo Traveller 12 seater](/char-dham-yatra-tempo-traveller)", `₹${T.rate(RATE.tempo12)}/km`, fareRange(1800, 2000, RATE.tempo12)],
           ],
           caption: "Km charges only, rounded to ₹100. Driver allowance, tolls, parking, Uttarakhand state tax and GST extra; hotels, meals, ponies and helicopter tickets are separate.",
         },
@@ -430,7 +431,7 @@ export const itinerary10: CharDhamPage = {
     },
     {
       question: "How much does a 10-day Char Dham taxi cost?",
-      answer: "For about 1,800–2,000 km, roughly ₹19,800–₹22,000 in a sedan, ₹25,200–₹28,000 in an Ertiga or ₹28,800–₹32,000 in an Innova Crysta in km charges, plus driver allowance, tolls, parking, state tax and GST.",
+      answer: "For about 1,800–2,000 km, roughly ₹{{k:19800}}–₹{{k:22000}} in a sedan, ₹{{k:25200}}–₹{{k:28000}} in an Ertiga or ₹{{k:28800}}–₹{{k:32000}} in an Innova Crysta in km charges, plus driver allowance, tolls, parking, state tax and GST.",
     },
   ],
   related: ["char-dham-yatra-itinerary-12-days", "char-dham-yatra-itinerary-15-days", "delhi-to-char-dham-yatra-taxi", "char-dham-yatra-route-map", "char-dham-yatra-taxi-service"],
@@ -538,10 +539,10 @@ export const itinerary12: CharDhamPage = {
           t: "table",
           head: ["Vehicle", "Rate", "Estimate for ≈1,850–2,100 km"],
           rows: [
-            ["[Sedan](/char-dham-yatra-sedan-taxi)", `₹${RATE.sedan}/km`, fareRange(1850, 2100, RATE.sedan)],
-            ["[Ertiga](/char-dham-yatra-ertiga-taxi)", `₹${RATE.ertiga}/km`, fareRange(1850, 2100, RATE.ertiga)],
-            ["[Innova Crysta](/char-dham-yatra-innova-crysta-taxi)", `₹${RATE.crysta}/km`, fareRange(1850, 2100, RATE.crysta)],
-            ["[Tempo Traveller 12 seater](/char-dham-yatra-tempo-traveller)", `₹${RATE.tempo12}/km`, fareRange(1850, 2100, RATE.tempo12)],
+            ["[Sedan](/char-dham-yatra-sedan-taxi)", `₹${T.rate(RATE.sedan)}/km`, fareRange(1850, 2100, RATE.sedan)],
+            ["[Ertiga](/char-dham-yatra-ertiga-taxi)", `₹${T.rate(RATE.ertiga)}/km`, fareRange(1850, 2100, RATE.ertiga)],
+            ["[Innova Crysta](/char-dham-yatra-innova-crysta-taxi)", `₹${T.rate(RATE.crysta)}/km`, fareRange(1850, 2100, RATE.crysta)],
+            ["[Tempo Traveller 12 seater](/char-dham-yatra-tempo-traveller)", `₹${T.rate(RATE.tempo12)}/km`, fareRange(1850, 2100, RATE.tempo12)],
           ],
           caption: "Km charges only, rounded to ₹100. Driver allowance for 12 days, tolls, parking, Uttarakhand state tax and GST extra.",
         },
@@ -568,7 +569,7 @@ export const itinerary12: CharDhamPage = {
     },
     {
       question: "What does the 12-day Char Dham taxi cost?",
-      answer: "For about 1,850–2,100 km, roughly ₹20,400–₹23,100 in a sedan or ₹29,600–₹33,600 in an Innova Crysta in km charges, plus driver allowance for 12 days, tolls, parking, state tax and GST.",
+      answer: "For about 1,850–2,100 km, roughly ₹{{k:20400}}–₹{{k:23100}} in a sedan or ₹{{k:29600}}–₹{{k:33600}} in an Innova Crysta in km charges, plus driver allowance for 12 days, tolls, parking, state tax and GST.",
     },
   ],
   related: ["char-dham-yatra-itinerary-10-days", "char-dham-yatra-itinerary-15-days", "haridwar-to-char-dham-yatra-taxi", "char-dham-yatra-tempo-traveller", "char-dham-yatra-taxi-service"],

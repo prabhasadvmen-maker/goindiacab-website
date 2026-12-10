@@ -14,7 +14,7 @@ export const yamunotriDham: CharDhamPage = {
   label: "Yamunotri Yatra Taxi",
   metaTitle: "Yamunotri Yatra Taxi Service | Barkot & Janki Chatti Cab",
   metaDescription:
-    "Yamunotri yatra taxi from Dehradun, Haridwar, Rishikesh or Barkot to Janki Chatti, the road head for the 6 km walk to the temple. Rates from ₹11/km.",
+    "Yamunotri yatra taxi from Dehradun, Haridwar, Rishikesh or Barkot to Janki Chatti, the road head for the 6 km walk to the temple. Rates from ₹{{r:11}}/km.",
   h1: "Yamunotri Yatra Taxi Service",
   intro: [
     "The Yamunotri yatra is a short drive and a steep walk: the taxi takes you from your base to **Janki Chatti**, and the last 6 km to the temple of Goddess Yamuna are on foot, pony or palki. Go India Cab runs Yamunotri taxis as part of the Char Dham circuit or as a trip on its own.",
@@ -152,7 +152,7 @@ export const gangotriDham: CharDhamPage = {
   label: "Gangotri Yatra Taxi",
   metaTitle: "Gangotri Yatra Taxi Service | Uttarkashi to Gangotri Cab",
   metaDescription:
-    "Gangotri yatra taxi from Uttarkashi, Rishikesh, Haridwar or Barkot right to Gangotri town. Harsil, Gangnani and Gaumukh options; rates from ₹11/km.",
+    "Gangotri yatra taxi from Uttarkashi, Rishikesh, Haridwar or Barkot right to Gangotri town. Harsil, Gangnani and Gaumukh options; rates from ₹{{r:11}}/km.",
   h1: "Gangotri Yatra Taxi Service",
   intro: [
     "Gangotri is the easiest Dham to reach: the road runs up the Bhagirathi valley to Gangotri town, and the temple is a short walk from the parking. Go India Cab provides **Gangotri yatra taxis** from Uttarkashi, Rishikesh, Haridwar or Barkot, alone or as the second stop of the Char Dham circuit.",
@@ -286,7 +286,7 @@ export const kedarnathDham: CharDhamPage = {
   label: "Kedarnath Yatra Taxi",
   metaTitle: "Kedarnath Yatra Taxi Service | Sonprayag & Helipad Drops",
   metaDescription:
-    "Kedarnath yatra taxi to Sonprayag or the Phata, Sersi and Guptkashi helipads. The car waits during your 16 km trek or flight; rates from ₹11/km.",
+    "Kedarnath yatra taxi to Sonprayag or the Phata, Sersi and Guptkashi helipads. The car waits during your 16 km trek or flight; rates from ₹{{r:11}}/km.",
   h1: "Kedarnath Yatra Taxi Service",
   intro: [
     "The Kedarnath yatra is the most demanding of the four, and the taxi part of it is about timing: reaching Sonprayag early, or your helipad on time, and being there when you come back down. Go India Cab runs **Kedarnath taxis** from Haridwar, Rishikesh, Dehradun and Delhi, and for the base-town days around the trek.",
@@ -430,7 +430,7 @@ export const badrinathDham: CharDhamPage = {
   label: "Badrinath Yatra Taxi",
   metaTitle: "Badrinath Yatra Taxi Service | Joshimath, Mana & Badrinath",
   metaDescription:
-    "Badrinath yatra taxi to Badrinath town and Mana village, from Rishikesh, Haridwar, Guptkashi or Joshimath. Road all the way, no trek; rates from ₹11/km.",
+    "Badrinath yatra taxi to Badrinath town and Mana village, from Rishikesh, Haridwar, Guptkashi or Joshimath. Road all the way, no trek; rates from ₹{{r:11}}/km.",
   h1: "Badrinath Yatra Taxi Service",
   intro: [
     "Badrinath, the abode of Lord Vishnu on the Alaknanda, is the last Dham of the circuit and the easiest for elders: the road goes into the town. Go India Cab provides **Badrinath taxis** for the drive in, darshan days, Mana village and the long road home.",

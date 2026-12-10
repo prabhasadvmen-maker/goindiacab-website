@@ -13,12 +13,26 @@ import { CharDhamEnquiry } from "@/src/components/charDham/CharDhamEnquiry"
 import { CHAR_DHAM, CHAR_DHAM_GROUPS, charDhamHref } from "@/src/data/charDham"
 import { PILLAR, RATE, WA } from "@/src/data/charDham/shared"
 import type { CharDhamGroup, CharDhamPage as Page } from "@/src/data/charDham/types"
+import { charDhamPageCodes, fillPricesDeep, getFareZones, zonePercent, zonedRate } from "@/src/lib/fareZones"
 
 const GROUP_ICON: Record<CharDhamGroup, typeof Map> = { pillar: MountainSnow, route: Map, dham: MountainSnow, vehicle: Car, info: BookOpen }
 
-export function charDhamMetadata(slug: string): Metadata {
-  const p = CHAR_DHAM[slug]
-  if (!p) return {}
+/**
+ * A Char Dham page with its prices filled in. The four Dhams are fare zones (default +70% on the per-km
+ * rate, set by the SuperAdmin), so every rate and estimate on these pages is read live from the zones.
+ */
+async function pricedPage(slug: string): Promise<{ page: Page; pct: number } | null> {
+  const raw = CHAR_DHAM[slug]
+  if (!raw) return null
+  const zones = await getFareZones()
+  const codes = charDhamPageCodes(slug)
+  return { page: fillPricesDeep(raw, { zones, codes }), pct: zonePercent(zones, codes) }
+}
+
+export async function charDhamMetadata(slug: string): Promise<Metadata> {
+  const priced = await pricedPage(slug)
+  if (!priced) return {}
+  const p = priced.page
   const url = `${siteConfig.url}${charDhamHref(slug)}`
   return {
     title: p.metaTitle,
@@ -46,7 +60,7 @@ const perKm = (name: string, price: number) => ({
   priceSpecification: { "@type": "UnitPriceSpecification", price, priceCurrency: "INR", unitText: "km" },
 })
 
-function jsonLd(p: Page) {
+function jsonLd(p: Page, pct: number) {
   const site = siteConfig.url
   const url = `${site}${charDhamHref(p.slug)}`
   const org = {
@@ -96,10 +110,10 @@ function jsonLd(p: Page) {
       provider: { "@id": `${site}#organization` },
       areaServed: [{ "@type": "State", name: "Uttarakhand" }, { "@type": "City", name: "Delhi" }],
       offers: [
-        perKm("Sedan (Dzire / Etios)", RATE.sedan),
-        perKm("Ertiga / Carens", RATE.ertiga),
-        perKm("Innova Crysta", RATE.crysta),
-        perKm("Tempo Traveller 12 seater", RATE.tempo12),
+        perKm("Sedan (Dzire / Etios)", zonedRate(RATE.sedan, pct)),
+        perKm("Ertiga / Carens", zonedRate(RATE.ertiga, pct)),
+        perKm("Innova Crysta", zonedRate(RATE.crysta, pct)),
+        perKm("Tempo Traveller 12 seater", zonedRate(RATE.tempo12, pct)),
       ],
     })
   }
@@ -149,9 +163,10 @@ function ClusterHub() {
   )
 }
 
-export function CharDhamPage({ slug }: { slug: string }) {
-  const p = CHAR_DHAM[slug]
-  if (!p) notFound()
+export async function CharDhamPage({ slug }: { slug: string }) {
+  const priced = await pricedPage(slug)
+  if (!priced) notFound()
+  const { page: p, pct } = priced
   const isPillar = p.group === "pillar"
   const related = p.related.map((s) => CHAR_DHAM[s]).filter(Boolean)
   const crumbs = isPillar
@@ -160,7 +175,7 @@ export function CharDhamPage({ slug }: { slug: string }) {
 
   return (
     <div className="bg-white min-h-screen">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd(p)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd(p, pct)) }} />
 
       {/* Search box first, same as the other service pages */}
       <CabSearchWidget />

@@ -147,6 +147,19 @@ export type WebConfig = {
   cashToDriverEnabled: boolean;
   policies: { kind: "included" | "excluded"; title: string; text: string; tripTypes?: string[] }[];
   addons: WebAddon[];
+  /** Destination surcharges (e.g. Char Dham +70% on the per-km rate); the server applies them to every fare. */
+  fareZones?: FareZone[];
+};
+
+/** A fare zone: trips whose pickup, drop or stop matches a keyword pay surchargePercent more per km. */
+export type FareZone = {
+  code: string;
+  name: string;
+  group: string;
+  keywords: string[];
+  surchargePercent: number;
+  tripTypes: string[];
+  vehicleTypes: string[];
 };
 
 /** Optional checkout extras; the server prices them again when the booking is created. */
@@ -210,6 +223,10 @@ export async function calculateFareApi(params: {
   package?: string;
   days?: number;
   airportDir?: string;
+  /** Searched places: the server uses them to apply fare-zone surcharges (e.g. Char Dham). */
+  from?: string;
+  to?: string;
+  stop?: string;
 }): Promise<FareResult | null> {
   try {
     return await apiFetch<FareResult>("/api/fare/calculate", {
@@ -229,6 +246,10 @@ export type CartQuery = {
   package?: string;
   days?: number;
   airportDir?: string;
+  /** Searched places, so the coupon is checked against the same (zone-priced) fare as the search. */
+  from?: string;
+  to?: string;
+  stop?: string;
 };
 
 export type CouponOffer = {
@@ -256,6 +277,10 @@ export async function getAvailableCoupons(cart: CartQuery): Promise<CouponOffer[
     tripType: cart.tripType,
     ...(cart.package ? { package: cart.package } : {}),
     ...(cart.airportDir ? { airportDir: cart.airportDir } : {}),
+    ...(cart.days ? { days: String(cart.days) } : {}),
+    ...(cart.from ? { from: cart.from } : {}),
+    ...(cart.to ? { to: cart.to } : {}),
+    ...(cart.stop ? { stop: cart.stop } : {}),
   });
   try {
     const data = await apiFetch<{ coupons: CouponOffer[] }>(`/api/coupons/available?${qs.toString()}`);

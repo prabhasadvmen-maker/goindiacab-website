@@ -23,6 +23,7 @@ import {
   routeDocContent,
 } from "@/src/lib/routePages"
 import { RichText, escapeRe, linkClass, type Linker } from "@/src/components/content/RichText"
+import { getFareZones, zonedFareText } from "@/src/lib/fareZones"
 
 // Pages updated from the route content doc on this date.
 const LAST_UPDATED = "2026-12-08"
@@ -71,7 +72,8 @@ function FareTable({ slug }: { slug: string }) {
 
 const hasPrice = (v: string) => /\d/.test(v)
 
-export function RouteRichPage({ slug }: { slug: string }) {
+export async function RouteRichPage({ slug }: { slug: string }) {
+  const zones = await getFareZones()
   const doc = routeDoc(slug)!
   const dest = doc.destination
   const path = routeHref(slug)
@@ -268,7 +270,7 @@ export function RouteRichPage({ slug }: { slug: string }) {
                   {related.map((r) => (
                     <Link key={r.href} href={r.href} className="p-4 rounded-xl border border-gray-200 bg-white hover:border-primary transition-all group">
                       <span className="block text-sm font-bold text-gray-900 group-hover:text-primary">Delhi to {r.name} Cab</span>
-                      <span className="block text-xs text-gray-500 mt-1">{[r.distance, r.duration, r.fare && `from ${r.fare}`].filter(Boolean).join(" · ")}</span>
+                      <span className="block text-xs text-gray-500 mt-1">{[r.distance, r.duration, r.fare && `from ${zonedFareText(r.fare, r.name, zones)}`].filter(Boolean).join(" · ")}</span>
                     </Link>
                   ))}
                 </div>

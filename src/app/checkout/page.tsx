@@ -128,7 +128,7 @@ export default function CheckoutPage() {
   }, [raw, booking, router]);
 
   // Coupons the customer can pick from, with eligibility for this exact cart.
-  const cartKey = booking ? `${booking.vehicle.id}|${booking.distanceKm}|${booking.tripType}|${booking.airportDir ?? ""}|${booking.pkg ?? ""}|${booking.days ?? 1}` : "";
+  const cartKey = booking ? `${booking.vehicle.id}|${booking.distanceKm}|${booking.tripType}|${booking.airportDir ?? ""}|${booking.pkg ?? ""}|${booking.days ?? 1}|${booking.from}|${booking.to}|${booking.stop ?? ""}` : "";
   useEffect(() => {
     if (!booking) return;
     let alive = true;
@@ -139,6 +139,9 @@ export default function CheckoutPage() {
       package: booking.pkg,
       days: booking.days,
       airportDir: booking.airportDir,
+      from: booking.from,
+      to: booking.tripType === "local" ? undefined : booking.to,
+      stop: booking.stop || undefined,
     }).then((list) => {
       if (alive) setOffers([...list].sort((a, b) => Number(b.eligible) - Number(a.eligible) || b.discount - a.discount));
     });
@@ -240,6 +243,9 @@ export default function CheckoutPage() {
         package: booking.pkg,
         days: booking.days,
         airportDir: booking.airportDir,
+        from: booking.from,
+        to: booking.tripType === "local" ? undefined : booking.to,
+        stop: booking.stop || undefined,
         mobile: form.mobile && isValidPhoneNumber(form.mobile) ? form.mobile : undefined,
       });
       setCoupon({ code: r.code, title: r.title, discount: r.discount });

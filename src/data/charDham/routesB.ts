@@ -14,7 +14,7 @@ export const delhiToYamunotri: CharDhamPage = {
   label: "Delhi to Yamunotri Taxi",
   metaTitle: "Delhi to Yamunotri Taxi | Via Mussoorie to Janki Chatti",
   metaDescription:
-    "Delhi to Yamunotri taxi via the expressway, Mussoorie and Barkot to Janki Chatti, about 420–450 km. 3–4 day round trip with the car waiting. From ₹11/km.",
+    "Delhi to Yamunotri taxi via the expressway, Mussoorie and Barkot to Janki Chatti, about 420–450 km. 3–4 day round trip with the car waiting. From ₹{{r:11}}/km.",
   h1: "Delhi to Yamunotri Taxi",
   intro: [
     "Yamunotri, the source of the Yamuna and the first of the four Dhams, is the closest Dham to Delhi. A **Delhi to Yamunotri taxi** from Go India Cab drives you to Janki Chatti, where the road ends, waits while you complete the walk to the temple, and brings you home.",
@@ -35,7 +35,7 @@ export const delhiToYamunotri: CharDhamPage = {
       blocks: [
         {
           t: "p",
-          text: `Delhi to Janki Chatti is about **420–450 km**, usually driven via the Delhi–Dehradun Expressway, Mussoorie and Barkot. From Janki Chatti the temple is a walk of about **6 km**, or a pony or palki ride. A comfortable round trip takes **3 to 4 days** and about 850–900 km of driving, roughly **${fareRange(KM.delhiYamunotri[0], KM.delhiYamunotri[1], RATE.sedan)}** in a sedan at ₹11/km before extras. Only need a drop? Our [Delhi to Yamunotri cab service](${OLD_CAB.yamunotri}) lists one-way fares from ${DELHI_DROP_FARE.yamunotri}.`,
+          text: `Delhi to Janki Chatti is about **420–450 km**, usually driven via the Delhi–Dehradun Expressway, Mussoorie and Barkot. From Janki Chatti the temple is a walk of about **6 km**, or a pony or palki ride. A comfortable round trip takes **3 to 4 days** and about 850–900 km of driving, roughly **${fareRange(KM.delhiYamunotri[0], KM.delhiYamunotri[1], RATE.sedan)}** in a sedan at ₹{{r:11}}/km before extras. Only need a drop? Our [Delhi to Yamunotri cab service](${OLD_CAB.yamunotri}) lists one-way fares from ${DELHI_DROP_FARE.yamunotri}.`,
         },
       ],
     },
@@ -117,7 +117,7 @@ export const delhiToYamunotri: CharDhamPage = {
     {
       question: "What is the taxi fare from Delhi to Yamunotri?",
       answer:
-        "For a round trip of about 850–900 km with the car waiting, the km charge is roughly ₹9,400–₹9,900 in a sedan, ₹11,900–₹12,600 in an Ertiga and ₹13,600–₹14,400 in an Innova Crysta, plus driver allowance, tolls, parking, state tax and GST.",
+        "For a round trip of about 850–900 km with the car waiting, the km charge is roughly ₹{{k:9400}}–₹{{k:9900}} in a sedan, ₹{{k:11900}}–₹{{k:12600}} in an Ertiga and ₹{{k:13600}}–₹{{k:14400}} in an Innova Crysta, plus driver allowance, tolls, parking, state tax and GST.",
     },
     {
       question: "Is the Yamunotri walk difficult for elders?",
@@ -138,7 +138,7 @@ export const delhiToGangotri: CharDhamPage = {
   label: "Delhi to Gangotri Taxi",
   metaTitle: "Delhi to Gangotri Taxi | Via Rishikesh & Uttarkashi by Car",
   metaDescription:
-    "Delhi to Gangotri taxi via Rishikesh, Chamba and Uttarkashi, about 500 km. The car drives right to Gangotri town; 4-day round trip from ₹11/km.",
+    "Delhi to Gangotri taxi via Rishikesh, Chamba and Uttarkashi, about 500 km. The car drives right to Gangotri town; 4-day round trip from ₹{{r:11}}/km.",
   h1: "Delhi to Gangotri Taxi",
   intro: [
     "Gangotri is the one Dham you can reach entirely by road: the car drives up the Bhagirathi valley to Gangotri town, a few minutes' walk from the temple. A **Delhi to Gangotri taxi** from Go India Cab makes it a relaxed 4-day trip, with a night in Uttarkashi on the way.",
@@ -254,7 +254,7 @@ export const delhiToGangotri: CharDhamPage = {
     {
       question: "What is the taxi fare for Delhi to Gangotri and back?",
       answer:
-        "For about 1,000–1,050 km, the km charge is roughly ₹11,000–₹11,600 in a sedan, ₹14,000–₹14,700 in an Ertiga and ₹16,000–₹16,800 in an Innova Crysta, plus driver allowance, tolls, parking, state tax and GST.",
+        "For about 1,000–1,050 km, the km charge is roughly ₹{{k:11000}}–₹{{k:11600}} in a sedan, ₹{{k:14000}}–₹{{k:14700}} in an Ertiga and ₹{{k:16000}}–₹{{k:16800}} in an Innova Crysta, plus driver allowance, tolls, parking, state tax and GST.",
     },
   ],
   related: ["gangotri-yatra-taxi-service", "delhi-to-yamunotri-taxi", "rishikesh-to-char-dham-yatra-taxi", "char-dham-yatra-route-map", "char-dham-yatra-ertiga-taxi"],
@@ -270,7 +270,7 @@ export const delhiToKedarnath: CharDhamPage = {
   label: "Delhi to Kedarnath Taxi",
   metaTitle: "Delhi to Kedarnath Taxi | To Sonprayag, Car Waits for You",
   metaDescription:
-    "Delhi to Kedarnath taxi to Sonprayag, about 450–470 km. The car waits while you trek or fly to the temple; 4–5 day round trip from ₹11/km.",
+    "Delhi to Kedarnath taxi to Sonprayag, about 450–470 km. The car waits while you trek or fly to the temple; 4–5 day round trip from ₹{{r:11}}/km.",
   h1: "Delhi to Kedarnath Taxi",
   intro: [
     "Kedarnath is the Dham most people want to reach first, and the one with the most planning: the last 16 km are on foot or by helicopter. A **Delhi to Kedarnath taxi** from Go India Cab takes you to Sonprayag or your helipad, waits while you complete the darshan, and drives you home.",
@@ -392,7 +392,7 @@ export const delhiToKedarnath: CharDhamPage = {
     {
       question: "What is the taxi fare from Delhi to Kedarnath and back?",
       answer:
-        "For about 900–1,000 km with the car waiting, the km charge is roughly ₹9,900–₹11,000 in a sedan, ₹12,600–₹14,000 in an Ertiga and ₹14,400–₹16,000 in an Innova Crysta, plus driver allowance, tolls, parking, state tax and GST.",
+        "For about 900–1,000 km with the car waiting, the km charge is roughly ₹{{k:9900}}–₹{{k:11000}} in a sedan, ₹{{k:12600}}–₹{{k:14000}} in an Ertiga and ₹{{k:14400}}–₹{{k:16000}} in an Innova Crysta, plus driver allowance, tolls, parking, state tax and GST.",
     },
   ],
   related: ["kedarnath-yatra-taxi-service", "delhi-to-badrinath-taxi", "rishikesh-to-char-dham-yatra-taxi", "char-dham-yatra-innova-crysta-taxi", "best-time-for-char-dham-yatra"],
@@ -408,7 +408,7 @@ export const delhiToBadrinath: CharDhamPage = {
   label: "Delhi to Badrinath Taxi",
   metaTitle: "Delhi to Badrinath Taxi | Via the Panch Prayag Road by Car",
   metaDescription:
-    "Delhi to Badrinath taxi via Rishikesh, the Panch Prayag and Joshimath, about 530–540 km by road. 4–5 day round trip with Mana village, from ₹11/km.",
+    "Delhi to Badrinath taxi via Rishikesh, the Panch Prayag and Joshimath, about 530–540 km by road. 4–5 day round trip with Mana village, from ₹{{r:11}}/km.",
   h1: "Delhi to Badrinath Taxi",
   intro: [
     "Badrinath is reached by road all the way, along the Alaknanda through the five Prayags. A **Delhi to Badrinath taxi** from Go India Cab takes you into Badrinath town, a short walk from the temple, with time for Mana village and the return through Rishikesh.",
@@ -527,7 +527,7 @@ export const delhiToBadrinath: CharDhamPage = {
     {
       question: "What is the taxi fare from Delhi to Badrinath and back?",
       answer:
-        "For about 1,050–1,100 km, the km charge is roughly ₹11,600–₹12,100 in a sedan, ₹14,700–₹15,400 in an Ertiga and ₹16,800–₹17,600 in an Innova Crysta, plus driver allowance, tolls, parking, state tax and GST.",
+        "For about 1,050–1,100 km, the km charge is roughly ₹{{k:11600}}–₹{{k:12100}} in a sedan, ₹{{k:14700}}–₹{{k:15400}} in an Ertiga and ₹{{k:16800}}–₹{{k:17600}} in an Innova Crysta, plus driver allowance, tolls, parking, state tax and GST.",
     },
     {
       question: "Is Mana village included in the Badrinath taxi?",

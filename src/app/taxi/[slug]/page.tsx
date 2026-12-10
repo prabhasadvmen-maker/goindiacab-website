@@ -12,6 +12,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget";
 import { HUB_DESTINATIONS, hubDestinations } from "@/src/lib/routePages";
+import { getFareZones, zonedFareText } from "@/src/lib/fareZones";
+
+// Hub cards show fares to fare-zone places (e.g. the Char Dhams) with the admin's surcharge; re-read hourly.
+export const revalidate = 3600;
 
 export function generateStaticParams() {
   return outstationRoutes.map((route) => ({
@@ -44,6 +48,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 }
 
 export default async function OutstationRoutePage({ params }: { params: Promise<{ slug: string }> }) {
+  const zones = await getFareZones();
   const { slug } = await params;
   const route = outstationRoutes.find((r) => r.slug === slug);
 
@@ -139,7 +144,7 @@ export default async function OutstationRoutePage({ params }: { params: Promise<
                           <span className="block font-bold text-dark group-hover:text-primary">Delhi to {d.name} Cab</span>
                           {(d.distance || d.duration || d.fare) && (
                             <span className="block text-xs text-gray-text mt-1">
-                              {[d.distance, d.duration, d.fare && `from ${d.fare}`].filter(Boolean).join(" · ")}
+                              {[d.distance, d.duration, d.fare && `from ${zonedFareText(d.fare, d.name, zones)}`].filter(Boolean).join(" · ")}
                             </span>
                           )}
                         </span>

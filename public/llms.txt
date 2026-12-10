@@ -317,7 +317,7 @@ Key routes with confirmed fares:
 - /jaisalmer-cab-service — Delhi to Jaisalmer, 780 km, ₹12,000
 - /prayagraj-cab-service — Delhi to Prayagraj, 680 km, ₹9,000
 - /lucknow-cab-service — Delhi to Lucknow, 550 km, ₹7,500
-- /kedarnath-cab-service — Delhi to Kedarnath (Sonprayag), 450 km, ₹7,000
-- /badrinath-cab-service — Delhi to Badrinath, 530 km, ₹8,500
+- /kedarnath-cab-service — Delhi to Kedarnath (Sonprayag), 450 km, Char Dham zone fare (see page)
+- /badrinath-cab-service — Delhi to Badrinath, 530 km, Char Dham zone fare (see page)
 - /spiti-valley-cab-service — Delhi to Spiti Valley, 730 km, ₹15,000
 All fares are indicative starting prices. Confirm exact fare before booking.

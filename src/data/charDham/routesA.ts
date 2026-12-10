@@ -1,6 +1,7 @@
 // Route pages by starting city: Delhi, Haridwar, Rishikesh, Dehradun (full Char Dham circuit).
 import type { CharDhamPage } from "./types"
 import { estimateTable, REGISTRATION_NOTE, KEDARNATH_NOTE, fareRange, KM, RATE, TEMPO_DRIVER_ALLOWANCE } from "./shared"
+import { T } from "@/src/lib/fareZones"
 
 const UK = "/outstation-images/Uttarakhand-Taxi-Services.jpg.webp"
 const HARIDWAR = "/popular-outstation/Haridhar.webp"
@@ -17,7 +18,7 @@ export const delhiToCharDham: CharDhamPage = {
   label: "Delhi to Char Dham Taxi",
   metaTitle: "Delhi to Char Dham Yatra Taxi | Pickup Anywhere in NCR",
   metaDescription:
-    "Delhi to Char Dham Yatra taxi with home pickup in Delhi NCR: 10–12 days, about 1,800–2,100 km. Sedan from ₹11/km, Innova Crysta ₹16/km. Get a written quote.",
+    "Delhi to Char Dham Yatra taxi with home pickup in Delhi NCR: 10–12 days, about 1,800–2,100 km. Sedan from ₹{{r:11}}/km, Innova Crysta ₹{{r:16}}/km. Get a written quote.",
   h1: "Delhi to Char Dham Yatra Taxi",
   intro: [
     "Book a **Delhi to Char Dham taxi** that collects you from home anywhere in Delhi NCR, takes your family to Yamunotri, Gangotri, Kedarnath and Badrinath, and drops you back at your door. The same car and driver stay with you for the whole yatra.",
@@ -105,7 +106,7 @@ export const delhiToCharDham: CharDhamPage = {
         estimateTable("delhiCircuit"),
         {
           t: "p",
-          text: `Groups larger than seven usually travel in a Tempo Traveller: a 12 seater at ₹${RATE.tempo12}/km plus a driver allowance of ${TEMPO_DRIVER_ALLOWANCE}. Fewer days? A Do Dham (Kedarnath and Badrinath) trip from Delhi is about 1,200–1,300 km, roughly ${fareRange(KM.delhiDoDham[0], KM.delhiDoDham[1], RATE.sedan)} in a sedan. Every option is on the [Char Dham taxi fare](/char-dham-yatra-taxi-fare) page.`,
+          text: `Groups larger than seven usually travel in a Tempo Traveller: a 12 seater at ₹${T.rate(RATE.tempo12)}/km plus a driver allowance of ${TEMPO_DRIVER_ALLOWANCE}. Fewer days? A Do Dham (Kedarnath and Badrinath) trip from Delhi is about 1,200–1,300 km, roughly ${fareRange(KM.delhiDoDham[0], KM.delhiDoDham[1], RATE.sedan)} in a sedan. Every option is on the [Char Dham taxi fare](/char-dham-yatra-taxi-fare) page.`,
         },
       ],
     },
@@ -165,7 +166,7 @@ export const haridwarToCharDham: CharDhamPage = {
   label: "Haridwar to Char Dham Taxi",
   metaTitle: "Haridwar to Char Dham Yatra Taxi | Station & Hotel Pickup",
   metaDescription:
-    "Haridwar to Char Dham Yatra taxi from the railway station or your hotel: 8–10 days, about 1,350–1,600 km. Sedan ₹11/km, Ertiga ₹14/km, Crysta ₹16/km.",
+    "Haridwar to Char Dham Yatra taxi from the railway station or your hotel: 8–10 days, about 1,350–1,600 km. Sedan ₹{{r:11}}/km, Ertiga ₹{{r:14}}/km, Crysta ₹{{r:16}}/km.",
   h1: "Haridwar to Char Dham Yatra Taxi",
   intro: [
     "Haridwar is where the Char Dham Yatra has always begun. Arrive by train, take a dip at Har Ki Pauri, and start the circuit next morning in a private taxi from **Go India Cab** that stays with you until you are back in Haridwar.",
@@ -308,7 +309,7 @@ export const rishikeshToCharDham: CharDhamPage = {
   label: "Rishikesh to Char Dham Taxi",
   metaTitle: "Rishikesh to Char Dham Yatra Taxi | Tapovan & Airport Pickup",
   metaDescription:
-    "Rishikesh to Char Dham Yatra taxi with pickup in Tapovan, Muni Ki Reti, the station or Jolly Grant airport. About 1,300–1,550 km in 8–10 days, from ₹11/km.",
+    "Rishikesh to Char Dham Yatra taxi with pickup in Tapovan, Muni Ki Reti, the station or Jolly Grant airport. About 1,300–1,550 km in 8–10 days, from ₹{{r:11}}/km.",
   h1: "Rishikesh to Char Dham Yatra Taxi",
   intro: [
     "Rishikesh is the last big town before the mountains and the gateway to both the Yamuna–Bhagirathi side and the Alaknanda–Mandakini side of the yatra. A **Rishikesh to Char Dham taxi** from Go India Cab picks you up from your ashram, hotel or the airport and stays with you through all four Dhams.",
@@ -441,7 +442,7 @@ export const dehradunToCharDham: CharDhamPage = {
   label: "Dehradun to Char Dham Taxi",
   metaTitle: "Dehradun to Char Dham Yatra Taxi | Airport & City Pickup",
   metaDescription:
-    "Dehradun to Char Dham Yatra taxi from Jolly Grant airport, the railway station or your hotel. Shortest road to Yamunotri via Mussoorie. From ₹11/km.",
+    "Dehradun to Char Dham Yatra taxi from Jolly Grant airport, the railway station or your hotel. Shortest road to Yamunotri via Mussoorie. From ₹{{r:11}}/km.",
   h1: "Dehradun to Char Dham Yatra Taxi",
   intro: [
     "Fly into Jolly Grant, or take the new expressway from Delhi, and start the yatra in Dehradun. From here the road to **Yamunotri via Mussoorie** is the shortest approach to the first Dham, and a **Go India Cab** taxi stays with you through all four Dhams.",

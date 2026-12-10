@@ -15,7 +15,11 @@ import { CharDhamRouteLinks } from "@/src/components/charDham/CharDhamLinks";
 import { GoldenTriangleRouteLinks } from "@/src/components/goldenTriangle/GoldenTriangleLinks";
 import Link from "next/link";
 import { AgraClusterLinks } from "@/src/components/agra/AgraClusterPage";
+import { getFareZones, zonedFareText } from "@/src/lib/fareZones";
 import { ROUTE_ALIASES, canonicalRouteSlug, hasRouteDoc, hubDestinations, hubForRoute, routeMetadata } from "@/src/lib/routePages";
+
+// Fares to fare-zone places (e.g. the Char Dhams) follow the admin's surcharge; re-read at most once an hour.
+export const revalidate = 3600;
 
 export function generateStaticParams() {
   const slugs = new Set([...delhiRoutes.map((route) => route.slug), ...Object.keys(ROUTE_ALIASES)]);
@@ -53,6 +57,8 @@ export default async function DelhiToCityRoutePage({ params }: { params: Promise
     notFound();
   }
 
+  const zones = await getFareZones();
+  const startingFare = zonedFareText(route.fare, route.to, zones);
   const hub = hubForRoute(slug);
   const siblings = hub ? hubDestinations(hub.hubSlug).filter((d) => d.slug !== canonicalRouteSlug(slug)) : [];
 
@@ -116,7 +122,7 @@ export default async function DelhiToCityRoutePage({ params }: { params: Promise
                   <CreditCard className="w-8 h-8 text-primary" />
                   <div>
                     <p className="text-sm text-gray-500">Starting Fare</p>
-                    <p className="font-bold text-dark text-lg">{route.fare}</p>
+                    <p className="font-bold text-dark text-lg">{startingFare}</p>
                   </div>
                 </div>
               </div>
