@@ -161,6 +161,8 @@ export interface RouteFareRow {
 export interface RouteDocContent {
   destination: string
   state: string
+  /** Region for the schema address when it differs from the hub state (e.g. Chandigarh, a Union Territory under the Punjab hub). */
+  region?: string
   tagline: string
   metaTitle?: string
   metaDescription?: string

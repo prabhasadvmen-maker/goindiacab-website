@@ -108,6 +108,7 @@ export const DESTINATION_CITY_PAGES: Record<string, { label: string; href: strin
   Haridwar: { label: "Local Cab Service in Haridwar", href: "/popular-routes/cab-service-in-haridwar" },
   Dehradun: { label: "Local Cab Service in Dehradun", href: "/popular-routes/cab-service-in-dehradun" },
   Jaipur: { label: "Local Cab Service in Jaipur", href: "/popular-routes/cab-service-in-jaipur" },
+  Chandigarh: { label: "Local Cab Service in Chandigarh", href: "/popular-routes/cab-service-in-chandigarh" },
 }
 
 export const canonicalRouteSlug = (slug: string) => ROUTE_ALIASES[slug] ?? slug
@@ -178,7 +179,7 @@ export function routeMetadata(slug: string): Metadata | null {
     twitter: { card: "summary_large_image", title, description },
     other: {
       "geo.region": "IN-DL",
-      "geo.placename": `Delhi to ${dest}, ${doc.state}`,
+      "geo.placename": doc.region === dest ? `Delhi to ${dest}` : `Delhi to ${dest}, ${doc.region ?? doc.state}`,
     },
   }
 }

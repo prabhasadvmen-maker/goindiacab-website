@@ -553,4 +553,197 @@ In the monsoon, both routes can have slow patches after heavy rain. The driver c
       { question: "Are tolls and Himachal entry tax included?", answer: "No, they are charged as per actual and shown separately in the quote." },
     ],
   },
+  "chandigarh-cab": {
+    destination: "Chandigarh",
+    state: "Punjab",
+    region: "Chandigarh",
+    tagline: "One Way & Round Trip Taxi to the City Beautiful",
+    intro: `Chandigarh is one of the smoothest long drives out of Delhi: about 250 km of divided highway on NH-44 through Sonipat, Panipat, Karnal and Ambala, then a short run via Zirakpur into the city's planned sectors. Most trips take four and a half to five and a half hours. **Go India Cab** runs Delhi to Chandigarh taxis in sedans, SUVs, the Innova Crysta and Tempo Travellers, for business meetings, family visits, airport connections and weekend breaks.
+
+This page covers the route and travel time, the fare for each vehicle, where to stop on the way, how drops work across Chandigarh, Mohali, Panchkula and Zirakpur, and how to carry on from Chandigarh to the hills or to Punjab.`,
+    distance: "250 km",
+    travelTime: "4.5–5.5 hours",
+    roads: [
+      "Delhi → Sonipat (Murthal) → Panipat → Karnal → Kurukshetra (Pipli) → Ambala → Zirakpur → Chandigarh",
+    ],
+    sections: [
+      {
+        title: "Delhi to Chandigarh Distance, Route and Travel Time",
+        level: 2,
+        content: `• **Distance:** about 250 km from central Delhi to central Chandigarh; a little more or less depending on your pickup and drop.
+• **Driving time:** 4.5–5.5 hours with one short break. Leaving Delhi in office hours, or arriving on a Friday evening, can add an hour.
+• **Main route:** Delhi → Sonipat (Murthal) → Panipat → Karnal → Kurukshetra (Pipli) → Ambala → Zirakpur → Chandigarh.
+
+Almost the whole drive is on NH-44, the old Grand Trunk Road, now a wide divided highway with service lanes. At Ambala the Chandigarh traffic leaves NH-44 for the Ambala–Zirakpur highway, and from Zirakpur the road enters the city through the southern sectors. The slowest parts are usually getting out of Delhi to the Singhu border and the last few kilometres around Zirakpur, where traffic for Chandigarh, Mohali, Panchkula and the hills meets.`,
+      },
+      {
+        title: "Best Time to Leave Delhi",
+        level: 3,
+        content: `For a morning meeting in Chandigarh, leave by 5–6 am; you reach by about 10–11 am, with time for breakfast on the way. For a relaxed family trip, a 7 am start avoids the worst city traffic and gets you in by lunch. On the way back, leaving Chandigarh by 3 pm usually brings you into Delhi before the late-evening rush near Kundli. In December and January, dense morning fog is common on NH-44 in Haryana; on such days the driver may suggest starting a little later and driving at a safe speed.`,
+      },
+      {
+        title: "Pickup from Gurgaon, Noida or Delhi Airport",
+        level: 3,
+        content: `We pick up anywhere in Delhi NCR. From [Gurgaon](/taxi-service-in-gurgaon) the driver usually takes the KMP Expressway to join NH-44 near Kundli, which avoids central Delhi; the trip is about 270 km. From Noida and [Ghaziabad](/taxi-service-in-ghaziabad) the Eastern Peripheral Expressway reaches NH-44 the same way. For airport pickups at IGI, share your flight number so the pickup is planned around your arrival, and hotels in [Aerocity](/cab-service-in-aerocity) are an easy start for early departures.`,
+      },
+      {
+        title: "Delhi to Chandigarh Taxi Fare",
+        level: 2,
+        content: `One-way sedan drops start at ₹3,000. Round trips are charged per km for the whole distance driven, including any local running in Chandigarh or side trips to Pinjore, Kasauli or Morni Hills.`,
+      },
+      {
+        title: "Price Table – Delhi to Chandigarh Cab Fare",
+        level: 3,
+        content: "",
+        fareTable: true,
+      },
+      {
+        title: "How the Round-Trip Fare Is Worked Out",
+        level: 3,
+        content: `The round-trip figures cover the basic Delhi–Chandigarh–Delhi distance of about 500 km at the per-km rate: sedan ₹11, SUV ₹14, Innova Crysta ₹16 and 12 seater Tempo Traveller ₹26. Local driving and side trips add kilometres. Pinjore Gardens is about 20–25 km from the city centre, Morni Hills about 40–45 km and Kasauli about 60 km.
+
+Driver allowance per day, tolls, parking and any state taxes are shown separately in the quote, and driving between 10 pm and 6 am carries a night charge. Example: a 2-day trip with local sightseeing and Pinjore, about 560 km in all, comes to about ₹6,160 in a sedan or ₹7,840 in an SUV for kilometres.`,
+      },
+      {
+        title: "One Way, Round Trip or Same-Day Return",
+        level: 2,
+        content: `**One way:** best when you are moving to Chandigarh, staying for several days, or flying out of Chandigarh airport. You pay for the one-way drop only.
+
+**Same-day return:** popular for business meetings, court and passport-office visits, and hospital appointments. The car waits in Chandigarh while you finish your work and brings you back the same evening. About 500 km in one day is a long but normal day for our drivers; keep the city part of the day to five or six hours so you are back in Delhi at a reasonable hour.
+
+**Multi-day round trip:** the car and driver stay with you, which suits family visits, weddings and holidays that combine Chandigarh with Kasauli, Shimla or Amritsar. Kilometres are counted from Delhi and back to Delhi.`,
+      },
+      {
+        title: "Choosing a Car for Delhi to Chandigarh",
+        level: 2,
+        content: `**Sedan (Dzire/Etios):** comfortable for up to four people with medium luggage; the highway is smooth, so a sedan is the most economical choice. See [sedan car rental in Delhi](/delhi/sedan-car-rental).
+
+**SUV (Ertiga/Carens):** for five or six people, or four with large suitcases. See [Ertiga cab service](/delhi/ertiga-cab-service).
+
+**Innova Crysta:** the preferred car for business travellers, elders and long same-day returns, thanks to its roomier seats and smoother ride. See [Innova Crysta cab service](/delhi/innova-crysta-cab-service).
+
+**Tempo Traveller:** for weddings, office offsites and group visits of 9 to 16 people. See [Tempo Traveller for outstation trips](/delhi/tempo-traveller-for-outstation).`,
+      },
+      {
+        title: "Food and Rest Stops on NH-44",
+        level: 2,
+        content: `• **Murthal (about 50 km from Delhi):** the highway dhabas here are famous for stuffed parathas with white butter and are the classic breakfast stop.
+• **Panipat and Karnal:** plenty of highway restaurants and fuel stations with clean restrooms, useful for a mid-way tea break.
+• **Pipli, near Kurukshetra:** a common lunch stop. Brahma Sarovar and the Kurukshetra Panorama and Science Centre are a short detour if you have an hour to spare.
+• **Ambala and Zirakpur:** last stops before the city, with cafes and food courts.
+
+Tell the driver in advance if you want to stop at a particular place; a meal break or two is a normal part of the drive.`,
+      },
+      {
+        title: "Drops in Chandigarh, Mohali, Panchkula and Zirakpur",
+        level: 2,
+        content: `Chandigarh, Mohali (in Punjab) and Panchkula (in Haryana) are together called the Tricity, and the one-way fare is quoted to your exact address in any of them. Chandigarh is divided into numbered sectors, so sharing the sector and house number gets you dropped at the door. Zirakpur, on the way into the city, has many hotels and housing societies and is often the nearest drop for people travelling on to Panchkula or the airport.
+
+Chandigarh International Airport (Shaheed Bhagat Singh International Airport) is on the southern edge of the Tricity, reached through Zirakpur or Mohali. If you are catching a flight, tell us the departure time; we plan the start from Delhi with a buffer for traffic at Zirakpur.`,
+      },
+      {
+        title: "Places to Visit in Chandigarh",
+        level: 2,
+        content: `Chandigarh was planned in the 1950s by the architect Le Corbusier and is known for its green belts, wide roads and modernist buildings. With a car and driver you can cover the main sights in a day:
+
+• **Rock Garden (Sector 1):** Nek Chand's sculpture garden built from broken tiles, bangles and industrial waste.
+• **Sukhna Lake (Sector 1):** a lakeside promenade for morning walks, boating and sunsets.
+• **Capitol Complex:** the High Court, Secretariat, Assembly and Open Hand Monument, part of the UNESCO World Heritage listing of Le Corbusier's works. Visits are by guided tour; check timings and ID requirements before you go.
+• **Zakir Hussain Rose Garden (Sector 16):** a large rose garden that is at its best from February to March.
+• **Government Museum and Art Gallery (Sector 10):** art, sculpture and the story of how the city was planned.
+• **Sector 17 Plaza and Elante Mall:** for shopping, cafes and an evening out.
+
+For a full day of city travel, see our [local cab service in Chandigarh](/popular-routes/cab-service-in-chandigarh).`,
+      },
+      {
+        title: "Around Chandigarh: Pinjore, Panchkula and Morni Hills",
+        level: 2,
+        content: `• **Pinjore Gardens (Yadavindra Gardens):** a terraced Mughal-style garden on the Kalka road, about 20–25 km away; easy to add on the way to or from the hills.
+• **Mansa Devi Temple and Gurudwara Nada Sahib, Panchkula:** two of the region's best-known places of worship, both within a short drive of the city.
+• **Morni Hills:** Haryana's only hill station, about 40–45 km away, with lakes and forest viewpoints; a good half-day drive.`,
+      },
+      {
+        title: "Suggested 2-Day Delhi–Chandigarh Trip",
+        level: 2,
+        content: `• **Day 1:** Leave Delhi by 7 am, breakfast at Murthal, reach Chandigarh by early afternoon. Rock Garden after check-in, then sunset at Sukhna Lake.
+• **Day 2:** Capitol Complex tour or Rose Garden in the morning, Pinjore Gardens before lunch, and start back for Delhi by 3 pm.
+
+With a third day, add Kasauli or Morni Hills. The car stays with you throughout, and only the kilometres driven are charged.`,
+      },
+      {
+        title: "Going Beyond Chandigarh: Hills and Punjab",
+        level: 2,
+        content: `Chandigarh is the gateway to Himachal Pradesh and Punjab, so many travellers use it as the first night of a longer trip:
+
+• **Kasauli:** about 60 km, a quiet cantonment town above Dharampur.
+• **Shimla:** about 115 km; see [Delhi to Shimla cab](/delhi-to-shimla-cab).
+• **Manali:** about 300 km via Bilaspur and Mandi; see [Delhi to Manali cab](/delhi-to-manali-cab).
+• **Dharamshala:** about 240 km; see [Delhi to Dharamshala cab](/delhi-to-dharamshala-cab-service).
+• **Ludhiana and Amritsar:** about 100 km and 230 km; see [Delhi to Ludhiana cab](/delhi-to-ludhiana-cab-service) and [Delhi to Amritsar cab](/delhi-to-amritsar-cab-service).
+• **Anandpur Sahib:** about 85–90 km, a major Sikh pilgrimage town.
+
+For every hill destination, see [Delhi to Himachal taxi service](/taxi/delhi-to-himachal-taxi-service); for Punjab cities, see [Punjab taxi service from Delhi](/taxi/punjab-taxi-service-from-delhi).`,
+      },
+      {
+        title: "Business Travel and Corporate Trips",
+        level: 2,
+        content: `Chandigarh and Mohali host government offices, the High Court, IT parks and many company offices, so the route sees a steady flow of business travellers. For these trips we can arrange an early pickup, a car that waits through the meetings, and a same-day return. Companies booking regular trips or several cars for a team can ask for one consolidated quote. Groups going to an offsite can use a [Tempo Traveller for corporate trips](/delhi/tempo-traveller-for-corporate-trips).`,
+      },
+      {
+        title: "Cab, Train or Flight to Chandigarh?",
+        level: 2,
+        content: `• **Train:** the Shatabdi trains take about 3.5 hours station to station and are the cheapest option for one or two people travelling light. You still need transport at both ends, and seats sell out on weekends and holidays.
+• **Flight:** about an hour in the air, but with airport check-in and city transfers the door-to-door time is often four hours or more.
+• **Cab:** door to door in about five hours, with no luggage limits, stops wherever you like, and one fare for the whole car. For families of three or more, elders, or anyone carrying a lot of luggage, the cab is usually the simplest and often the cheapest way to go.`,
+      },
+      {
+        title: "Best Time to Visit Chandigarh",
+        level: 2,
+        content: `**October to March:** pleasant days and cool nights, the most comfortable time for sightseeing; carry warm clothes from December to February, and expect morning fog on the highway in peak winter.
+
+**April to June:** hot afternoons, with May and June the hottest months; plan sightseeing for mornings and evenings.
+
+**July to September:** monsoon showers make the city green and Sukhna Lake full; carry an umbrella and allow extra time on the highway after heavy rain.`,
+      },
+      {
+        title: "Travel Tips for Delhi to Chandigarh",
+        level: 2,
+        content: `• Leave early on Fridays and holiday weekends, when traffic towards Chandigarh and the hills is heaviest.
+• Chandigarh enforces traffic rules strictly; wear seat belts in every seat.
+• Share the exact sector, house number or hotel name for a doorstep drop.
+• If you are flying out of Chandigarh, keep at least an hour of buffer for the Zirakpur traffic.
+• Keep a small amount of cash for parking at sights such as the Rock Garden and Sukhna Lake.`,
+      },
+      {
+        title: "Why Book Your Delhi to Chandigarh Cab with Go India Cab",
+        level: 2,
+        content: `• Published starting fare and per-km rates for every vehicle type.
+• Itemised quotes, with kilometres, driver allowance, tolls and taxes listed separately.
+• Pickups across Delhi, Gurgaon, Noida, Faridabad and Ghaziabad, including IGI Airport.
+• One-way drops, same-day returns and multi-day trips that continue to the hills or Punjab.
+• Sedans for couples, SUVs and the Innova Crysta for families, and Tempo Travellers for groups, booked through one contact.`,
+      },
+    ],
+    fareTable: [
+      { carType: "Sedan (Dzire/Etios)", capacity: "4 Seater", oneWay: "₹3,000", roundTrip: "₹5,500", extraKm: "₹11/km" },
+      { carType: "SUV (Ertiga/Carens)", capacity: "6 Seater", oneWay: "On request", roundTrip: "₹7,000", extraKm: "₹14/km" },
+      { carType: "Innova Crysta", capacity: "6 Seater", oneWay: "On request", roundTrip: "₹8,000", extraKm: "₹16/km" },
+      { carType: "Tempo Traveller", capacity: "12 Seater", oneWay: "On request", roundTrip: "₹13,000", extraKm: "₹26/km" },
+    ],
+    faqs: [
+      { question: "What is the Delhi to Chandigarh cab fare?", answer: "One-way sedan fares start at ₹3,000. For a round trip, the basic 500 km is about ₹5,500 in a sedan, ₹7,000 in an SUV and ₹8,000 in an Innova Crysta, plus driver allowance, tolls and parking." },
+      { question: "How far is Chandigarh from Delhi by road?", answer: "About 250 km from central Delhi, via Sonipat, Panipat, Karnal, Ambala and Zirakpur. From Gurgaon it is about 270 km." },
+      { question: "How long does a Delhi to Chandigarh taxi take?", answer: "Usually 4.5–5.5 hours with one short break. Rush-hour traffic leaving Delhi or around Zirakpur can add up to an hour." },
+      { question: "Can I do a same-day Delhi–Chandigarh–Delhi trip?", answer: "Yes. The car waits while you finish your work in Chandigarh and brings you back the same day. The fare is per km for about 500 km plus any city running, and driving after 10 pm carries a night charge." },
+      { question: "Do you drop in Mohali, Panchkula and Zirakpur?", answer: "Yes. The one-way fare is quoted to your exact address anywhere in the Tricity, including Mohali, Panchkula, Zirakpur and Chandigarh airport." },
+      { question: "Where can we stop for breakfast on the way?", answer: "Murthal, about 50 km from Delhi, is the best-known breakfast stop for its parathas. Panipat, Karnal and Pipli also have good highway restaurants." },
+      { question: "Can I book a cab from Delhi airport to Chandigarh?", answer: "Yes. Share your flight number and terminal so the pickup at IGI Airport is planned around your arrival time." },
+      { question: "Is a sedan comfortable for Delhi to Chandigarh?", answer: "Yes. The highway is smooth, and a sedan suits up to four people with medium luggage. For five or six people, or for elders on a same-day return, an SUV or Innova Crysta is more comfortable." },
+      { question: "Are tolls included in the Delhi to Chandigarh fare?", answer: "No. Tolls, parking and any state taxes are charged as per actual and shown separately in the quote, along with driver allowance." },
+      { question: "Can we continue from Chandigarh to Shimla or Manali?", answer: "Yes. Shimla is about 115 km and Manali about 300 km from Chandigarh. Keep the same car and driver, and the whole trip is charged per km from Delhi and back." },
+      { question: "Is Chandigarh in Punjab or Haryana?", answer: "Neither. Chandigarh is a Union Territory and the shared capital of Punjab and Haryana. Mohali, next door, is in Punjab, and Panchkula is in Haryana." },
+      { question: "Do you offer Tempo Travellers from Delhi to Chandigarh?", answer: "Yes. A 12 seater is ₹26 per km; the basic round trip is about ₹13,000 for kilometres, plus allowance and tolls." },
+      { question: "Is a one-way Delhi to Chandigarh taxi available?", answer: "Yes. One-way sedan fares start at ₹3,000; SUV, Innova Crysta and Tempo Traveller one-way fares are quoted on request." },
+    ],
+  },
 }

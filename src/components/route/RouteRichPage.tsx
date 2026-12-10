@@ -126,7 +126,7 @@ export function RouteRichPage({ slug }: { slug: string }) {
         telephone: siteConfig.phone.booking1,
         areaServed: [
           { "@type": "City", name: "Delhi" },
-          { "@type": "Place", name: `${dest}, ${doc.state}`, address: { "@type": "PostalAddress", addressLocality: dest, addressRegion: doc.state, addressCountry: "IN" } },
+          { "@type": "Place", name: doc.region === dest ? dest : `${dest}, ${doc.region ?? doc.state}`, address: { "@type": "PostalAddress", addressLocality: dest, addressRegion: doc.region ?? doc.state, addressCountry: "IN" } },
         ],
         hoursAvailable: {
           "@type": "OpeningHoursSpecification",
@@ -181,7 +181,7 @@ export function RouteRichPage({ slug }: { slug: string }) {
     { icon: MapPin, k: "Distance", v: doc.distance },
     { icon: Clock, k: "Travel time", v: doc.travelTime },
     { icon: IndianRupee, k: "One-way fare", v: fare ? `From ${fare}` : "On request" },
-    { icon: Navigation, k: "Destination", v: `${dest}, ${doc.state}` },
+    { icon: Navigation, k: "Destination", v: doc.region === dest ? `${dest} (Union Territory)` : `${dest}, ${doc.region ?? doc.state}` },
   ]
 
   return (
