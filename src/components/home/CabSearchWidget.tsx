@@ -403,7 +403,7 @@ function TrustTicker({ messages }: { messages: TickerMessage[] }) {
         })}
       </div>
       {count > 1 && (
-        <div className="flex items-center gap-1 shrink-0">
+        <div className="hidden sm:flex items-center shrink-0 -my-2">
           {messages.map(({ text }, i) => (
             <button
               key={text}
@@ -411,8 +411,10 @@ function TrustTicker({ messages }: { messages: TickerMessage[] }) {
               aria-label={`Show message ${i + 1} of ${count}`}
               aria-current={i === current}
               onClick={() => setIndex(i)}
-              className={clsx("h-1.5 rounded-full transition-all cursor-pointer", i === current ? "w-4 bg-primary" : "w-1.5 bg-primary/30 hover:bg-primary/60")}
-            />
+              className="group flex h-6 min-w-6 items-center justify-center cursor-pointer"
+            >
+              <span className={clsx("block h-1.5 rounded-full transition-all", i === current ? "w-4 bg-primary" : "w-1.5 bg-primary/30 group-hover:bg-primary/60")} />
+            </button>
           ))}
         </div>
       )}
@@ -453,7 +455,7 @@ function Segmented<T extends string>({ name, value, onChange, options, className
             <input type="radio" name={name} checked={on} onChange={() => onChange(o.value)} className="sr-only" />
             <span className="whitespace-nowrap">{o.label}</span>
             {o.badge && (
-              <span className={clsx("rounded px-1.5 py-0.5 text-[9px] font-black leading-none", on ? "bg-white/25 text-white" : "bg-[#00b074] text-white")}>
+              <span className={clsx("rounded px-1.5 py-0.5 text-[9px] font-black leading-none", on ? "bg-white/25 text-white" : "bg-[#047857] text-white")}>
                 {o.badge}
               </span>
             )}
@@ -594,7 +596,10 @@ export function CabSearchWidget() {
           alt="GoIndiaCab Hero Background"
           fill
           className="object-cover object-center opacity-85"
-          priority
+          sizes="100vw"
+          quality={60}
+          preload
+          fetchPriority="high"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-primary-dark/40 via-primary-dark/20 to-slate-900/60" />
       </div>
@@ -618,7 +623,7 @@ export function CabSearchWidget() {
                       onClick={() => setTab(id)}
                       className={clsx(
                         "flex items-center justify-center gap-1.5 rounded-lg px-1 py-2 text-[13px] sm:text-sm font-extrabold transition-all cursor-pointer",
-                        active ? "bg-white text-primary shadow-sm ring-1 ring-black/5" : "text-gray-500 hover:text-gray-800"
+                        active ? "bg-white text-primary shadow-sm ring-1 ring-black/5" : "text-gray-600 hover:text-gray-900"
                       )}
                     >
                       <Icon className="w-4 h-4 sm:w-5 sm:h-5 shrink-0" />
@@ -767,7 +772,7 @@ export function CabSearchWidget() {
                     {/* TO */}
                     <div className="relative min-w-0">
                       <div className="flex items-center gap-1 mb-0.5">
-                        <span className="w-2 h-2 rounded-full bg-accent" />
+                        <span className="w-2 h-2 rounded-full bg-accent-bright" />
                         <label className="text-[10px] font-black text-gray-500 uppercase tracking-wider">TO</label>
                       </div>
                       {airportTo ? (
@@ -779,6 +784,7 @@ export function CabSearchWidget() {
                           mode="to"
                           bare={airportFrom}
                           placeholder={airportFrom ? "Enter drop address" : "Enter destination"}
+                          ariaLabel={airportFrom ? "Drop address" : "Destination"}
                           required
                         />
                       )}
@@ -831,8 +837,8 @@ export function CabSearchWidget() {
                     <div className="w-7 h-7 rounded-lg bg-accent-100 text-accent flex items-center justify-center flex-shrink-0">
                       <Calendar className="w-3.5 h-3.5" />
                     </div>
-                    <div className="min-w-0 flex-1">
-                      <span className="block text-[8px] font-black text-gray-400 uppercase tracking-wider">DATE</span>
+                    <label className="block min-w-0 flex-1">
+                      <span className="block text-[8px] font-black text-gray-600 uppercase tracking-wider">DATE</span>
                       <input
                         type="date"
                         value={pickupDate}
@@ -841,7 +847,7 @@ export function CabSearchWidget() {
                         required
                         className="w-full text-xs font-black text-gray-900 bg-transparent outline-none cursor-pointer"
                       />
-                    </div>
+                    </label>
                   </div>
 
                   {/* RETURN DATE (round trip only) */}
@@ -850,8 +856,8 @@ export function CabSearchWidget() {
                       <div className="w-7 h-7 rounded-lg bg-green-100 text-green-600 flex items-center justify-center flex-shrink-0">
                         <Calendar className="w-3.5 h-3.5" />
                       </div>
-                      <div className="min-w-0 flex-1">
-                        <span className="block text-[8px] font-black text-gray-400 uppercase tracking-wider">RETURN DATE</span>
+                      <label className="block min-w-0 flex-1">
+                        <span className="block text-[8px] font-black text-gray-600 uppercase tracking-wider">RETURN DATE</span>
                         <input
                           type="date"
                           value={returnDate}
@@ -860,7 +866,7 @@ export function CabSearchWidget() {
                           required
                           className="w-full text-xs font-black text-gray-900 bg-transparent outline-none cursor-pointer"
                         />
-                      </div>
+                      </label>
                     </div>
                   )}
 
@@ -870,7 +876,7 @@ export function CabSearchWidget() {
                       <Clock className="w-3.5 h-3.5" />
                     </div>
                     <div className="min-w-0 flex-1">
-                      <span className="block text-[8px] font-black text-gray-400 uppercase tracking-wider">TIME</span>
+                      <span className="block text-[8px] font-black text-gray-600 uppercase tracking-wider">TIME</span>
                       <TimeSelect value={pickupTime} onChange={setPickupTime} ariaLabel="Pickup time" />
                     </div>
                   </div>
@@ -880,8 +886,8 @@ export function CabSearchWidget() {
                     <div className="w-7 h-7 rounded-lg bg-primary-100 text-primary flex items-center justify-center flex-shrink-0">
                       <Briefcase className="w-3.5 h-3.5" />
                     </div>
-                    <div className="min-w-0 flex-1">
-                      <span className="block text-[8px] font-black text-gray-400 uppercase tracking-wider">PASSENGERS</span>
+                    <label className="block min-w-0 flex-1">
+                      <span className="block text-[8px] font-black text-gray-600 uppercase tracking-wider">PASSENGERS</span>
                       <select
                         value={passengers}
                         onChange={(e) => setPassengers(e.target.value)}
@@ -891,7 +897,7 @@ export function CabSearchWidget() {
                           <option key={n} value={String(n)}>{n} Passenger{n > 1 ? "s" : ""}</option>
                         ))}
                       </select>
-                    </div>
+                    </label>
                   </div>
                 </div>
 
@@ -904,7 +910,7 @@ export function CabSearchWidget() {
                 {/* 6. CTA Button */}
                 <button
                   type="submit"
-                  className="w-full py-2 px-8 rounded-xl bg-accent hover:bg-accent-dark text-white font-black text-base tracking-wider uppercase shadow-lg shadow-primary/25 transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer active:scale-[0.99]"
+                  className="w-full py-2 px-8 rounded-xl bg-accent hover:bg-accent-dark text-white font-black text-base tracking-wider uppercase shadow-lg shadow-accent/30 transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer active:scale-[0.99]"
                 >
                   <Search className="w-4 h-4 stroke-[3]" />
                   <span>SEARCH CABS</span>

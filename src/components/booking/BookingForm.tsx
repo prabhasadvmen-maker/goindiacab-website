@@ -69,7 +69,7 @@ export function BookingForm({ variant = 'hero' }: BookingFormProps) {
           href={waLink}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-5 inline-flex items-center gap-2 rounded-xl bg-[#25D366] hover:bg-[#1ebe5a] text-white font-bold px-5 py-3 transition"
+          className="mt-5 inline-flex items-center gap-2 rounded-xl bg-whatsapp hover:bg-whatsapp-dark text-white font-bold px-5 py-3 transition"
         >
           <MessageCircle className="w-4 h-4" /> Open WhatsApp again
         </a>

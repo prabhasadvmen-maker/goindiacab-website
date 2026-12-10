@@ -95,7 +95,7 @@ export function GoldenTriangleEnquiry({ trip = GT_TRIPS[0], pickup = "Delhi", dr
         <label htmlFor="gt-notes" className={label}>Anything else (optional)</label>
         <textarea id="gt-notes" name="notes" rows={2} className={field} placeholder="Number of days, hotels, stops you want…" />
       </div>
-      <button type="submit" className="flex items-center justify-center gap-2 w-full bg-[#25D366] hover:opacity-90 text-white font-bold py-3 rounded-xl transition">
+      <button type="submit" className="flex items-center justify-center gap-2 w-full bg-whatsapp hover:opacity-90 text-white font-bold py-3 rounded-xl transition">
         <MessageCircle className="w-4 h-4" aria-hidden="true" /> Book Your Taxi
       </button>
       <p className="text-xs text-gray-500" role="status">

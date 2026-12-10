@@ -32,7 +32,7 @@ function ReviewCard({ review }: { review: GoogleReview }) {
   return (
     <article className="h-full bg-white border border-gray-200 rounded-3xl p-6 sm:p-7 flex flex-col shadow-sm hover:shadow-md transition-shadow">
       <div className="flex items-center justify-between mb-4">
-        <div className="flex items-center gap-0.5" aria-label={`${review.rating} out of 5 stars`}>
+        <div className="flex items-center gap-0.5" role="img" aria-label={`${review.rating} out of 5 stars`}>
           {[...Array(5)].map((_, i) => (
             <Star key={i} className={clsx("w-4 h-4", i < review.rating ? "fill-accent text-accent" : "text-gray-300")} />
           ))}
@@ -55,7 +55,7 @@ function ReviewCard({ review }: { review: GoogleReview }) {
           <button
             type="button"
             onClick={() => setOpen((v) => !v)}
-            className="mt-2 text-sm font-bold text-primary hover:underline"
+            className="mt-1 min-h-6 py-0.5 text-sm font-bold text-primary hover:underline"
           >
             {open ? "Show less" : "Read more"}
           </button>
@@ -145,7 +145,7 @@ export function ReviewsSection() {
     <section className="py-20 neo-bg" aria-labelledby="reviews-heading">
       <Container>
         <div className="text-center mb-12">
-          <h2 id="reviews-heading" className="text-3xl md:text-4xl font-extrabold mb-4 text-[#2d3748]">
+          <h2 id="reviews-heading" className="title-bar title-bar-center text-3xl md:text-4xl font-extrabold mb-4 text-[#2d3748]">
             What Travellers Say
           </h2>
           <div className="w-24 h-1 bg-primary opacity-50 mx-auto rounded-full mb-6"></div>
@@ -186,6 +186,7 @@ export function ReviewsSection() {
               ref={trackRef}
               onScroll={measure}
               className="flex gap-6 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+              role="region"
               aria-roledescription="carousel"
               aria-label="Google reviews"
             >
@@ -193,6 +194,7 @@ export function ReviewsSection() {
                 <div
                   key={`${review.name}-${i}`}
                   className="snap-start shrink-0 basis-full md:basis-[calc((100%-1.5rem)/2)] lg:basis-[calc((100%-3rem)/3)]"
+                  role="group"
                   aria-roledescription="slide"
                   aria-label={`Review ${i + 1} of ${reviews.length}`}
                 >
@@ -220,7 +222,7 @@ export function ReviewsSection() {
                   <ChevronRight className="w-5 h-5" />
                 </button>
 
-                <div className="flex justify-center gap-2 mt-8">
+                <div className="flex flex-wrap justify-center mt-8">
                   {[...Array(pages)].map((_, i) => (
                     <button
                       key={i}
@@ -228,11 +230,15 @@ export function ReviewsSection() {
                       onClick={() => goTo(i)}
                       aria-label={`Go to review ${i + 1}`}
                       aria-current={i === active}
-                      className={clsx(
-                        "h-2.5 rounded-full transition-all",
-                        i === active ? "w-8 bg-primary" : "w-2.5 bg-gray-300 hover:bg-gray-400"
-                      )}
-                    />
+                      className="group flex h-6 min-w-6 items-center justify-center"
+                    >
+                      <span
+                        className={clsx(
+                          "block h-2.5 rounded-full transition-all",
+                          i === active ? "w-8 bg-primary" : "w-2.5 bg-gray-300 group-hover:bg-gray-400"
+                        )}
+                      />
+                    </button>
                   ))}
                 </div>
               </>

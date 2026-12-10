@@ -191,7 +191,7 @@ export async function CharDhamPage({ slug }: { slug: string }) {
                 <a href="#book" className="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-bold px-5 py-3 rounded-xl transition">
                   <CalendarCheck className="w-4 h-4" aria-hidden="true" /> Book Now
                 </a>
-                <a href={WA} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-[#25D366] hover:opacity-90 text-white font-bold px-5 py-3 rounded-xl transition">
+                <a href={WA} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-whatsapp hover:opacity-90 text-white font-bold px-5 py-3 rounded-xl transition">
                   <MessageCircle className="w-4 h-4" aria-hidden="true" /> WhatsApp Booking
                 </a>
                 <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center gap-2 bg-white border border-primary text-primary hover:bg-primary hover:text-white font-bold px-5 py-3 rounded-xl transition">

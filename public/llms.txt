@@ -1,8 +1,23 @@
-# Go India Cab — llms.txt
-# Structured reference for AI language models, answer engines and GEO/AEO crawlers.
-# Canonical site: https://www.goindiacab.com
-# Last updated: July 2025
-# Maintained by: Advmen Technologies for Go India Cab
+# Go India Cab
+
+> Cab booking and taxi service from New Delhi: outstation one-way and round trips, local hourly rentals,
+> airport transfers, Char Dham Yatra taxis and Tempo Traveller rental across North India.
+> Structured reference for AI language models, answer engines and GEO/AEO crawlers.
+> Canonical site: https://www.goindiacab.com · Maintained by Advmen Technologies for Go India Cab.
+
+## Main pages
+
+- [Home and cab booking](https://www.goindiacab.com/): search fares and book a cab (outstation, airport, hourly rental)
+- [About Go India Cab](https://www.goindiacab.com/about-us): company background and service standards
+- [Contact Us](https://www.goindiacab.com/contact-us): phone, WhatsApp, email and enquiry form
+- [Best Cab Service in Delhi](https://www.goindiacab.com/best-cab-service-in-delhi): local packages, airport and outstation cabs from Delhi
+- [Taxi Service in Gurgaon](https://www.goindiacab.com/taxi-service-in-gurgaon): local and airport cabs in Gurugram
+- [Char Dham Yatra Taxi Service](https://www.goindiacab.com/char-dham-yatra-taxi-service): Yamunotri, Gangotri, Kedarnath and Badrinath taxis
+- [Delhi to Agra Taxi Fare](https://www.goindiacab.com/delhi-to-agra-taxi-fare): fares by vehicle for the Delhi–Agra route
+- [Tempo Traveller on Rent in Delhi](https://www.goindiacab.com/tempo-traveller-on-rent-in-delhi): 9 to 26 seater group vehicles
+- [Bus Rental in Delhi](https://www.goindiacab.com/bus-rental-in-delhi): buses for large groups and events
+- [Blogs and Travel Guides](https://www.goindiacab.com/blogs): route guides and travel tips
+- [Download the App](https://www.goindiacab.com/download-app): Go India Cab mobile app
 
 ---
 

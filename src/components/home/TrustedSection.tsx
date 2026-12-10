@@ -55,7 +55,7 @@ export function TrustedSection() {
     <section className="py-16 neo-bg relative z-10">
       <Container>
         <div className="text-center mb-10">
-          <h2 className="text-2xl md:text-[28px] font-extrabold text-[#2d3748]">
+          <h2 className="title-bar title-bar-center text-2xl md:text-[28px] font-extrabold text-[#2d3748]">
             Trusted & Reliable Cab Service Across Delhi
           </h2>
           <div className="w-24 h-1 bg-primary opacity-50 mx-auto mt-6 rounded-full"></div>

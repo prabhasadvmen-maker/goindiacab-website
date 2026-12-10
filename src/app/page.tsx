@@ -209,7 +209,7 @@ export default async function HomePage() {
               href="https://wa.me/919792000555"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#1ebe5d] text-white font-bold px-8 py-3.5 rounded-xl transition-all"
+              className="inline-flex items-center gap-2 bg-whatsapp hover:bg-whatsapp-dark text-white font-bold px-8 py-3.5 rounded-xl transition-all"
             >
               WhatsApp Us
             </a>

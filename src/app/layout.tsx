@@ -4,7 +4,6 @@ import Header from "@/src/components/layout/Header";
 import Footer from "@/src/components/layout/Footer";
 import { FloatingContact } from "@/src/components/common/FloatingContact";
 import { BackToTop } from "@/src/components/common/BackToTop";
-import { Chatbot } from "@/src/components/common/Chatbot";
 import { NavProgress } from "@/src/components/common/NavProgress";
 
 export const viewport: Viewport = {
@@ -55,7 +54,6 @@ export default function RootLayout({
         <Footer />
         <FloatingContact />
         <BackToTop />
-        <Chatbot />
       </body>
     </html>
   );

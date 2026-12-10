@@ -1,26 +1,17 @@
 "use client";
 
-import { Phone } from "lucide-react";
 import { siteConfig } from "@/src/config/site";
 
+/** Floating WhatsApp button (bottom right). The call button and the chat widget were removed on request. */
 export function FloatingContact() {
   return (
     <div className="floating-fab fixed bottom-6 right-6 z-50 flex flex-col space-y-3 items-end">
-      {/* Phone FAB */}
-      <a 
-        href={`tel:${siteConfig.phone.booking1}`}
-        className="w-14 h-14 bg-primary rounded-full flex items-center justify-center text-white shadow-lg hover:scale-110 transition-transform duration-300"
-        aria-label="Call Us"
-      >
-        <Phone className="w-6 h-6 fill-current" />
-      </a>
-      
       {/* WhatsApp FAB */}
       <a 
         href={`https://wa.me/${siteConfig.phone.booking1.replace(/\D/g,'')}?text=Hi`}
         target="_blank"
         rel="noopener noreferrer"
-        className="w-14 h-14 bg-[#25D366] rounded-full flex items-center justify-center text-white shadow-lg hover:scale-110 transition-transform duration-300"
+        className="w-14 h-14 bg-whatsapp rounded-full flex items-center justify-center text-white shadow-lg hover:scale-110 transition-transform duration-300"
         aria-label="WhatsApp Us"
       >
         <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="currentColor">

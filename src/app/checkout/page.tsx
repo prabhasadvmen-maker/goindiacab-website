@@ -829,7 +829,7 @@ export default function CheckoutPage() {
               <button
                 onClick={submit}
                 disabled={processing}
-                className="mt-5 w-full py-4 rounded-xl bg-accent hover:bg-accent-dark disabled:bg-gray-300 disabled:cursor-not-allowed text-white text-lg font-extrabold tracking-wide shadow-lg shadow-primary/25 hidden lg:flex items-center justify-center gap-2 cursor-pointer transition"
+                className="mt-5 w-full py-4 rounded-xl bg-accent hover:bg-accent-dark disabled:bg-gray-300 disabled:cursor-not-allowed text-white text-lg font-extrabold tracking-wide shadow-lg shadow-accent/30 hidden lg:flex items-center justify-center gap-2 cursor-pointer transition"
               >
                 {processing ? (<><Loader2 className="w-5 h-5 animate-spin" /> Processing...</>) : pay === "cash" ? "CONFIRM BOOKING" : `PROCEED & PAY ${inr(paidNow)}`}
               </button>

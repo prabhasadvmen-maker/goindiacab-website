@@ -30,7 +30,7 @@ export function TrustedTabs({ tabs }: { tabs: AreaTab[] }) {
               type="button"
               className={clsx(
                 "px-6 py-3 font-bold text-sm md:text-base transition-all whitespace-nowrap rounded-xl cursor-pointer select-none",
-                activeTab === index ? "neo-flat text-primary" : "text-[#718096] hover:text-[#4a5568]"
+                activeTab === index ? "neo-flat text-primary" : "text-gray-text hover:text-dark"
               )}
             >
               {tab.name}

@@ -74,7 +74,7 @@ export async function AboutSection() {
 
           {/* Right Column: Information & Guarantees */}
           <div className="lg:col-span-7">
-            <span className="inline-block px-3.5 py-1 rounded-full bg-primary-50 text-primary font-semibold text-xs uppercase tracking-wider mb-3">
+            <span className="inline-block px-3.5 py-1 rounded-full bg-accent-50 text-accent-ink ring-1 ring-accent-100 font-semibold text-xs uppercase tracking-wider mb-3">
               About Go India Cab
             </span>
 
@@ -106,7 +106,7 @@ export async function AboutSection() {
                     <CheckCircle2 className="w-5 h-5" />
                   </div>
                   <div>
-                    <h4 className="font-bold text-gray-900 text-sm">{pt.title}</h4>
+                    <h3 className="font-bold text-gray-900 text-sm">{pt.title}</h3>
                     <p className="text-xs text-gray-500 mt-0.5">{pt.desc}</p>
                   </div>
                 </div>

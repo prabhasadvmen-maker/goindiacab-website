@@ -40,7 +40,7 @@ export function StatsSection() {
       <Container className="relative z-10">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-extrabold mb-4 text-[#2d3748]">Go India Cab – Trusted Across India</h2>
-          <div className="w-24 h-1 bg-primary opacity-50 mx-auto rounded-full"></div>
+          <div className="w-16 h-1 bg-accent-bright mx-auto rounded-full"></div>
         </div>
 
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
@@ -51,7 +51,7 @@ export function StatsSection() {
                 {isVisible ? <AnimatedCounter end={stat.value} duration={2000} /> : "0"}
                 <span className="text-2xl">{stat.suffix}</span>
               </div>
-              <p className="text-[#718096] font-bold text-sm uppercase tracking-wider">{stat.label}</p>
+              <p className="text-gray-text font-bold text-sm uppercase tracking-wider">{stat.label}</p>
             </div>
           ))}
         </div>

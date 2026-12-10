@@ -77,7 +77,7 @@ export function FAQSection({ faqs, title = "Frequently Asked Questions (FAQ's): 
                       isOpen ? "max-h-[500px] opacity-100 mb-6" : "max-h-0 opacity-0"
                     )}
                   >
-                    <div className="px-6 md:px-8 mx-6 md:mx-8 py-6 neo-pressed rounded-xl text-[#718096] text-[15px] leading-relaxed">
+                    <div className="px-6 md:px-8 mx-6 md:mx-8 py-6 neo-pressed rounded-xl text-gray-text text-[15px] leading-relaxed">
                       <div dangerouslySetInnerHTML={{ __html: faq.answer }} />
                     </div>
                   </div>

@@ -47,7 +47,7 @@ export default function AboutPage() {
           </div>
           <div className="order-1 lg:order-2">
             <h2 className="text-3xl font-bold text-dark mb-6">Our Story</h2>
-            <div className="w-16 h-1 bg-accent mb-6 rounded-full"></div>
+            <div className="w-16 h-1 bg-accent-bright mb-6 rounded-full"></div>
             <p className="text-gray-text mb-4 leading-relaxed">
               Founded over a decade ago, <strong>Go India Cab</strong> has grown to become one of the most trusted and reliable taxi service providers in Delhi NCR and across North India. What started with a small fleet of cars has now expanded into a comprehensive travel solutions network.
             </p>

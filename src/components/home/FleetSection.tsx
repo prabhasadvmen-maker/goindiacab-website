@@ -26,10 +26,10 @@ export function FleetSection() {
     <section className="py-12 md:py-24 neo-bg">
       <Container>
         <div className="max-w-4xl mx-auto text-center mb-10">
-          <h2 className="text-2xl md:text-[28px] font-extrabold text-[#2d3748] mb-4">
+          <h2 className="title-bar title-bar-center text-2xl md:text-[28px] font-extrabold text-[#2d3748] mb-4">
             Choose a Vehicle for Your Journey
           </h2>
-          <p className="text-[15px] leading-relaxed text-[#718096]">
+          <p className="text-[15px] leading-relaxed text-gray-text">
             Choose a vehicle according to passenger count, luggage and route. For outstation trips, fares{" "}
             <strong className="text-[#4a5568]">start from ₹11/km</strong> for sedan category — confirm the exact vehicle, minimum running and extra charges before booking.
           </p>
@@ -39,7 +39,7 @@ export function FleetSection() {
           {vehicles.map((v) => (
             <div key={v.name} className="neo-flat p-6 rounded-3xl flex flex-col gap-3">
               <h3 className="text-lg font-bold text-[#2d3748]">{v.name}</h3>
-              <p className="text-sm text-[#718096] leading-relaxed flex-1">{v.desc}</p>
+              <p className="text-sm text-gray-text leading-relaxed flex-1">{v.desc}</p>
               <span className="text-xs font-semibold text-primary bg-primary-50 px-3 py-1 rounded-full w-fit">{v.seats}</span>
               {v.link && (
                 <Link

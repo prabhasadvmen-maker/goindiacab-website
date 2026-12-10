@@ -89,7 +89,7 @@ export default function ComingSoonPage() {
         </div>
 
         {/* Divider */}
-        <div className="w-16 h-1 bg-accent rounded-full mx-auto mb-8" />
+        <div className="w-16 h-1 bg-accent-bright rounded-full mx-auto mb-8" />
 
         {/* Contact Info */}
         <p className="text-gray-600 text-sm mb-4">Need a cab right now? Contact us:</p>

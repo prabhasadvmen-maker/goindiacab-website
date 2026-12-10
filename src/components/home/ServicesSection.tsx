@@ -7,7 +7,7 @@ export function ServicesSection() {
   return (
     <section className="py-12 md:py-24 neo-bg">
       <Container>
-        <h2 className="text-3xl md:text-4xl font-bold mb-12 text-dark">Cab Services for Different Travel Needs</h2>
+        <h2 className="title-bar text-3xl md:text-4xl font-bold mb-12 text-dark">Cab Services for Different Travel Needs</h2>
         
         <div className="grid grid-cols-1 lg:grid-cols-[1.3fr_1fr] gap-10 items-center">
           
@@ -52,8 +52,7 @@ export function ServicesSection() {
               alt="Go India Cab outstation and local cab services across India"
               fill
               className="object-contain"
-              sizes="(max-width: 1024px) 460px, 40vw"
-              priority
+              sizes="(max-width: 520px) calc(100vw - 2rem), 460px"
             />
           </div>
 

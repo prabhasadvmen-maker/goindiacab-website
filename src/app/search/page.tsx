@@ -554,7 +554,7 @@ function SearchInner() {
                       </p>
                       <button
                         onClick={() => selectCab(cab, fare, partPercent)}
-                        className="shrink-0 px-5 sm:px-7 py-2.5 rounded-xl bg-accent hover:bg-accent-dark active:scale-[0.98] text-white font-bold text-sm shadow-md shadow-primary/25 cursor-pointer transition"
+                        className="shrink-0 px-5 sm:px-7 py-2.5 rounded-xl bg-accent hover:bg-accent-dark active:scale-[0.98] text-white font-bold text-sm shadow-md shadow-accent/30 cursor-pointer transition"
                       >
                         SELECT CAB
                       </button>

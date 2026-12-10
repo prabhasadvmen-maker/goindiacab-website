@@ -103,7 +103,7 @@ export default function ContactPage() {
               <a href={`tel:${siteConfig.phone.booking1.replace(/[^+\d]/g, "")}`} className="inline-flex items-center justify-center gap-2 h-12 px-7 rounded-lg bg-accent text-white font-bold hover:brightness-95 transition">
                 <Phone className="w-5 h-5" /> {siteConfig.phone.booking1}
               </a>
-              <a href="https://wa.me/919792000555" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 h-12 px-7 rounded-lg bg-[#25D366] text-white font-bold hover:brightness-95 transition">
+              <a href="https://wa.me/919792000555" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 h-12 px-7 rounded-lg bg-whatsapp text-white font-bold hover:brightness-95 transition">
                 <MessageCircle className="w-5 h-5" /> WhatsApp Us
               </a>
             </div>

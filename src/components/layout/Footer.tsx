@@ -12,7 +12,7 @@ export default function Footer() {
           
           {/* Column 1 - Contact Us */}
           <div>
-            <h3 className="text-lg font-bold mb-8 pb-3 relative after:absolute after:left-0 after:bottom-0 after:h-1 after:w-10 after:rounded-full after:bg-primary">Contact Us</h3>
+            <h3 className="text-lg font-bold mb-8 pb-3 relative after:absolute after:left-0 after:bottom-0 after:h-1 after:w-10 after:rounded-full after:bg-accent-bright">Contact Us</h3>
             <ul className="space-y-4 text-sm font-medium text-gray-600">
               <li className="flex items-start">
                 <MapPin className="w-5 h-5 mr-3 text-primary shrink-0 mt-1" />
@@ -57,7 +57,7 @@ export default function Footer() {
 
           {/* Column 2 - Taxi Tour Packages */}
           <div>
-            <h3 className="text-lg font-bold mb-8 pb-3 relative after:absolute after:left-0 after:bottom-0 after:h-1 after:w-10 after:rounded-full after:bg-primary">Taxi Tour Packages</h3>
+            <h3 className="text-lg font-bold mb-8 pb-3 relative after:absolute after:left-0 after:bottom-0 after:h-1 after:w-10 after:rounded-full after:bg-accent-bright">Taxi Tour Packages</h3>
             <ul className="space-y-4 text-sm font-medium text-gray-600">
               <li><Link href="/cab-service-in-delhi" className="hover:text-primary hover:underline underline-offset-4 transition">Taxi Package in Delhi</Link></li>
               <li><Link href="/taxi/punjab-taxi-service-from-delhi" className="hover:text-primary hover:underline underline-offset-4 transition">Punjab Taxi Package from Delhi</Link></li>
@@ -71,7 +71,7 @@ export default function Footer() {
 
           {/* Column 3 - Popular Routes */}
           <div>
-            <h3 className="text-lg font-bold mb-8 pb-3 relative after:absolute after:left-0 after:bottom-0 after:h-1 after:w-10 after:rounded-full after:bg-primary">Popular Routes</h3>
+            <h3 className="text-lg font-bold mb-8 pb-3 relative after:absolute after:left-0 after:bottom-0 after:h-1 after:w-10 after:rounded-full after:bg-accent-bright">Popular Routes</h3>
             <ul className="space-y-4 text-sm font-medium text-gray-600">
               <li><Link href="/popular-routes/cab-service-in-agra" className="hover:text-primary hover:underline underline-offset-4 transition">Cab Service in Agra</Link></li>
               <li><Link href="/popular-routes/cab-service-in-ayodhya" className="hover:text-primary hover:underline underline-offset-4 transition">Cab Service in Ayodhya</Link></li>
@@ -88,7 +88,7 @@ export default function Footer() {
 
           {/* Column 4 - Out Station Taxi Services */}
           <div>
-            <h3 className="text-lg font-bold mb-8 pb-3 relative after:absolute after:left-0 after:bottom-0 after:h-1 after:w-10 after:rounded-full after:bg-primary">Out Station Taxi Services</h3>
+            <h3 className="text-lg font-bold mb-8 pb-3 relative after:absolute after:left-0 after:bottom-0 after:h-1 after:w-10 after:rounded-full after:bg-accent-bright">Out Station Taxi Services</h3>
             <ul className="space-y-4 text-sm font-medium text-gray-600">
               <li><Link href="/taxi/delhi-to-himachal-taxi-service" className="hover:text-primary hover:underline underline-offset-4 transition">Delhi To Himachal Pradesh Taxi Service</Link></li>
               <li><Link href="/taxi/uttarakhand-taxi-service-from-delhi" className="hover:text-primary hover:underline underline-offset-4 transition">Delhi To Uttarakhand Taxi Service</Link></li>

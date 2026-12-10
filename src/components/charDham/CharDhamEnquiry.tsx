@@ -84,7 +84,7 @@ export function CharDhamEnquiry({ pickup = "Delhi", trip = TRIPS[0] }: { pickup?
         <label htmlFor="cd-notes" className={label}>Anything else (optional)</label>
         <textarea id="cd-notes" name="notes" rows={2} className={field} placeholder="Elderly passengers, helicopter booked, number of days…" />
       </div>
-      <button type="submit" className="flex items-center justify-center gap-2 w-full bg-[#25D366] hover:opacity-90 text-white font-bold py-3 rounded-xl transition">
+      <button type="submit" className="flex items-center justify-center gap-2 w-full bg-whatsapp hover:opacity-90 text-white font-bold py-3 rounded-xl transition">
         <MessageCircle className="w-4 h-4" aria-hidden="true" /> Book Your Char Dham Taxi
       </button>
       <p className="text-xs text-gray-500" role="status">

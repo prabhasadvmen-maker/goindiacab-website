@@ -78,7 +78,7 @@ export function PopularRoutesSection() {
           <h2 className="text-xl md:text-2xl font-extrabold text-[#2d3748] mb-3">
             Need a Cab Service in Delhi?
           </h2>
-          <p className="text-[15px] text-[#718096] leading-relaxed mb-4">
+          <p className="text-[15px] text-gray-text leading-relaxed mb-4">
             Looking for a cab within Delhi or planning an outstation journey from the capital? Go India Cab helps customers request local taxi services, airport transfers and intercity rides. Share your pickup point, destination, date and passenger count to check availability and receive a fare quote.
           </p>
           <Link

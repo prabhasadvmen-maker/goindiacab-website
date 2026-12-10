@@ -59,14 +59,14 @@ const infoRows = [
     icon: Phone, label: "Phone",
     content: (
       <>
-        <a href={telHref(siteConfig.phone.booking1)} className="block text-[15px] font-semibold text-white hover:text-primary-100 hover:underline underline-offset-4 transition-colors">{siteConfig.phone.booking1}</a>
-        <a href={telHref(siteConfig.phone.booking2)} className="block text-[15px] font-semibold text-white hover:text-primary-100 hover:underline underline-offset-4 transition-colors">{siteConfig.phone.booking2}</a>
+        <a href={telHref(siteConfig.phone.booking1)} className="block py-1 text-[15px] font-semibold text-white hover:text-primary-100 hover:underline underline-offset-4 transition-colors">{siteConfig.phone.booking1}</a>
+        <a href={telHref(siteConfig.phone.booking2)} className="block py-1 text-[15px] font-semibold text-white hover:text-primary-100 hover:underline underline-offset-4 transition-colors">{siteConfig.phone.booking2}</a>
       </>
     ),
   },
   {
     icon: Mail, label: "Email",
-    content: <a href={`mailto:${siteConfig.email}`} className="block text-[15px] font-semibold text-white hover:text-primary-100 hover:underline underline-offset-4 transition-colors break-all">{siteConfig.email}</a>,
+    content: <a href={`mailto:${siteConfig.email}`} className="block py-1 text-[15px] font-semibold text-white hover:text-primary-100 hover:underline underline-offset-4 transition-colors break-all">{siteConfig.email}</a>,
   },
   { icon: Clock, label: "Business Hours", content: <p className="text-[15px] font-semibold text-white">Mon–Sun, 24/7</p> },
 ];
@@ -152,7 +152,7 @@ export function ContactFormSection() {
               </span>
             </a>
             <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="group flex items-center gap-4 p-5 hover:bg-gray-50 transition-colors">
-              <span className="w-12 h-12 rounded-lg bg-[#25D366] text-white flex items-center justify-center shrink-0"><MessageCircle className="w-5 h-5" /></span>
+              <span className="w-12 h-12 rounded-lg bg-whatsapp text-white flex items-center justify-center shrink-0"><MessageCircle className="w-5 h-5" /></span>
               <span className="min-w-0">
                 <span className="block text-[11px] font-bold uppercase tracking-wider text-gray-500">WhatsApp</span>
                 <span className="block font-bold text-dark group-hover:text-primary transition-colors">Chat with our team</span>
@@ -186,7 +186,7 @@ export function ContactFormSection() {
                 ))}
               </ul>
 
-              <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="mt-8 flex items-center justify-center gap-2 h-12 rounded-lg bg-[#25D366] text-white font-bold hover:brightness-95 transition">
+              <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="mt-8 flex items-center justify-center gap-2 h-12 rounded-lg bg-whatsapp text-white font-bold hover:brightness-95 transition">
                 <MessageCircle className="w-5 h-5" /> Chat on WhatsApp
               </a>
 
@@ -229,12 +229,12 @@ export function ContactFormSection() {
                   <form onSubmit={handleSubmit} className="space-y-4" noValidate>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                       <div>
-                        <label htmlFor="contact_name" className={labelCls}>Full Name <span className="text-red-500">*</span></label>
+                        <label htmlFor="contact_name" className={labelCls}>Full Name <span className="text-red-600">*</span></label>
                         <input id="contact_name" type="text" value={form.name} onChange={set("name")} onBlur={blur("name")} maxLength={100} autoComplete="name" placeholder="Enter your full name" aria-invalid={!!showErr("name")} className={fieldCls(!!showErr("name"))} />
                         <ErrText k="name" />
                       </div>
                       <div>
-                        <label htmlFor="contact_phone" className={labelCls}>Phone Number <span className="text-red-500">*</span></label>
+                        <label htmlFor="contact_phone" className={labelCls}>Phone Number <span className="text-red-600">*</span></label>
                         <div className="relative">
                           <span className="absolute left-0 top-0 h-11 px-3 flex items-center text-sm font-semibold text-gray-600 bg-gray-50 border border-gray-300 rounded-l-lg pointer-events-none">+91</span>
                           <input id="contact_phone" type="tel" inputMode="numeric" value={form.phone} onChange={set("phone")} onBlur={blur("phone")} autoComplete="tel-national" placeholder="Mobile number" aria-invalid={!!showErr("phone")} className={`${fieldCls(!!showErr("phone"))} pl-[60px]`} />
@@ -245,14 +245,14 @@ export function ContactFormSection() {
 
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                       <div>
-                        <label htmlFor="contact_email" className={labelCls}>Email Address <span className="text-gray-400 font-normal text-xs">(optional)</span></label>
+                        <label htmlFor="contact_email" className={labelCls}>Email Address <span className="text-gray-500 font-normal text-xs">(optional)</span></label>
                         <input id="contact_email" type="email" value={form.email} onChange={set("email")} onBlur={blur("email")} autoComplete="email" placeholder="you@example.com" aria-invalid={!!showErr("email")} className={fieldCls(!!showErr("email"))} />
                         <ErrText k="email" />
                       </div>
                       <div>
-                        <label htmlFor="contact_subject" className={labelCls}>Subject <span className="text-red-500">*</span></label>
+                        <label htmlFor="contact_subject" className={labelCls}>Subject <span className="text-red-600">*</span></label>
                         <div className="relative">
-                          <select id="contact_subject" value={form.subject} onChange={set("subject")} onBlur={blur("subject")} aria-invalid={!!showErr("subject")} className={`${fieldCls(!!showErr("subject"))} appearance-none pr-10 ${form.subject ? "" : "text-gray-400"}`}>
+                          <select id="contact_subject" value={form.subject} onChange={set("subject")} onBlur={blur("subject")} aria-invalid={!!showErr("subject")} className={`${fieldCls(!!showErr("subject"))} appearance-none pr-10 ${form.subject ? "" : "text-gray-500"}`}>
                             <option value="">Select a subject</option>
                             {SUBJECTS.map((s) => <option key={s} value={s} className="text-dark">{s}</option>)}
                           </select>
@@ -264,14 +264,14 @@ export function ContactFormSection() {
 
                     <div className="pt-1">
                       <p className="text-xs font-bold uppercase tracking-wider text-primary mb-3 flex items-center gap-3">
-                        Trip Details <span className="font-medium normal-case tracking-normal text-gray-400">(optional — helps us quote faster)</span>
+                        Trip Details <span className="font-medium normal-case tracking-normal text-gray-500">(optional — helps us quote faster)</span>
                         <span className="flex-1 h-px bg-gray-200" />
                       </p>
                       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                         <div className="md:col-span-2">
                           <label htmlFor="contact_service" className={labelCls}>Service Required</label>
                           <div className="relative">
-                            <select id="contact_service" value={form.serviceType} onChange={set("serviceType")} className={`${fieldCls(false)} appearance-none pr-10 ${form.serviceType ? "" : "text-gray-400"}`}>
+                            <select id="contact_service" value={form.serviceType} onChange={set("serviceType")} className={`${fieldCls(false)} appearance-none pr-10 ${form.serviceType ? "" : "text-gray-500"}`}>
                               <option value="">Select service type</option>
                               {SERVICE_TYPES.map((s) => <option key={s} value={s} className="text-dark">{s}</option>)}
                             </select>
@@ -301,8 +301,8 @@ export function ContactFormSection() {
 
                     <div>
                       <div className="flex items-center justify-between mb-1.5">
-                        <label htmlFor="contact_message" className="text-[13px] font-semibold text-dark">Your Message <span className="text-red-500">*</span></label>
-                        <span className="text-xs text-gray-400">{form.message.length}/2000</span>
+                        <label htmlFor="contact_message" className="text-[13px] font-semibold text-dark">Your Message <span className="text-red-600">*</span></label>
+                        <span className="text-xs text-gray-500">{form.message.length}/2000</span>
                       </div>
                       <textarea id="contact_message" value={form.message} onChange={set("message")} onBlur={blur("message")} rows={3} maxLength={2000} placeholder="Tell us how we can help you (minimum 10 characters)" aria-invalid={!!showErr("message")} className={`${fieldCls(!!showErr("message"))} h-auto py-3 resize-none`} />
                       <ErrText k="message" />
@@ -320,7 +320,7 @@ export function ContactFormSection() {
                       {status === "submitting" ? (<><Loader2 className="w-5 h-5 animate-spin" /> Sending Message...</>) : (<><Send className="w-4 h-4" /> Send Message</>)}
                     </button>
 
-                    <p className="flex items-center justify-center gap-1.5 text-xs text-gray-400">
+                    <p className="flex items-center justify-center gap-1.5 text-xs text-gray-500">
                       <ShieldCheck className="w-4 h-4" /> Your details are kept confidential and used only to respond to your inquiry.
                     </p>
                   </form>

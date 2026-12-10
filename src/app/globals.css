@@ -1,12 +1,16 @@
 @import "tailwindcss";
 
-/* GoIndiaCab brand: Royal / Indigo Blue (#4054B8) + White.
-   Modern, minimal, premium and travel-focused; blue says trust and safety.
-   - primary: buttons, links, icons, header accents, highlighted text.
+/* GoIndiaCab brand: Royal / Indigo Blue (#4054B8) + White, with a bright orange accent.
+   Blue says trust and safety; orange (the dot on the logo's car) marks what to click.
+   - primary: links, icons, header accents, headings, secondary buttons.
      White text on primary is 6.6:1 (WCAG AA).
    - primary-dark / primary-deep: hover states, footer, dark hero panels (white text).
-   - accent-*: kept as aliases of the blue scale so older class names stay on-brand;
-     there is no second brand colour. */
+   - accent (deep orange #D14600): main call-to-action buttons (Search, Book, Pay), badges,
+     rating stars and tick icons. The brightest orange that keeps white text readable (4.6:1, WCAG AA).
+   - accent-bright (#FF6B00): decoration with no text on it only, e.g. the bar under section titles.
+   - accent-dark: hover / pressed state of orange buttons.
+   - accent-ink: orange TEXT on white or light backgrounds (5.2:1, WCAG AA). Never use
+     plain `text-accent` for small text: it is for icons and large display text only. */
 @theme {
   --color-primary: #4054B8;
   --color-primary-dark: #2F3F96;
@@ -15,11 +19,18 @@
   --color-primary-50: #F0F2FB;
   --color-primary-100: #E0E4F6;
   --color-primary-200: #C2CAEE;
-  --color-accent: #4054B8;
-  --color-accent-dark: #2F3F96;
-  --color-accent-50: #F0F2FB;
-  --color-accent-100: #E0E4F6;
-  --color-accent-ink: #2F3F96;
+  --color-accent: #D14600;
+  --color-accent-dark: #A83800;
+  --color-accent-bright: #FF6B00;
+  --color-accent-light: #FF8A33;
+  --color-accent-50: #FFF5ED;
+  --color-accent-100: #FFE6D2;
+  --color-accent-200: #FFC9A0;
+  --color-accent-ink: #C2410C;
+  /* WhatsApp buttons: a deeper WhatsApp green so white text stays readable (5.3:1, WCAG AA).
+     The light brand green #25D366 is only 2:1 with white. */
+  --color-whatsapp: #167C41;
+  --color-whatsapp-dark: #116334;
   --color-dark: #1B2147;
   --color-gray-light: #F7F8FC;
   --color-gray-text: #5A6178;
@@ -88,6 +99,20 @@
   }
   .neo-button:active {
     background-color: #e5e7eb;
+  }
+  /* Short orange bar under a section heading (brand accent). Add title-bar-center on centred headings. */
+  .title-bar::after {
+    content: "";
+    display: block;
+    width: 3.5rem;
+    height: 4px;
+    margin-top: 0.75rem;
+    border-radius: 9999px;
+    background-color: var(--color-accent-bright);
+  }
+  .title-bar-center::after {
+    margin-left: auto;
+    margin-right: auto;
   }
   .hide-scrollbar::-webkit-scrollbar {
     display: none;

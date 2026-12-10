@@ -74,7 +74,7 @@ export function WelcomePopup() {
               Say hello to
             </p>
             <p id="welcome-popup-title" className="text-[2.1rem] sm:text-4xl md:text-[2.6rem] font-bold leading-[1.15] tracking-tight">
-              Your <span className="text-primary-200">24×7</span>
+              Your <span className="text-white underline decoration-accent decoration-4 underline-offset-8">24×7</span>
               <br />
               Travel Expert
             </p>
@@ -97,7 +97,7 @@ export function WelcomePopup() {
               href={`tel:${siteConfig.phone.booking1}`}
               className="group bg-white rounded-full py-4 px-6 sm:px-8 flex items-center justify-center gap-3 hover:bg-primary-50 transition-colors w-full"
             >
-              <span className="w-9 h-9 rounded-full bg-primary flex items-center justify-center shrink-0">
+              <span className="w-9 h-9 rounded-full bg-accent flex items-center justify-center shrink-0">
                 <Phone className="w-4 h-4 text-white fill-white" aria-hidden />
               </span>
               <span className="text-xl sm:text-2xl md:text-[1.7rem] font-bold text-primary-deep tracking-tight whitespace-nowrap">

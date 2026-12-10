@@ -17,10 +17,10 @@ export function SectionTitle({ title, subtitle, centered = true, className }: Se
         </p>
       )}
       {centered && (
-        <div className="w-16 h-1 bg-accent mx-auto mt-6 rounded-full"></div>
+        <div className="w-16 h-1 bg-accent-bright mx-auto mt-6 rounded-full"></div>
       )}
       {!centered && (
-        <div className="w-16 h-1 bg-accent mt-6 rounded-full"></div>
+        <div className="w-16 h-1 bg-accent-bright mt-6 rounded-full"></div>
       )}
     </div>
   );

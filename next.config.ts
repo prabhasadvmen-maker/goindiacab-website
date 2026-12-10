@@ -6,7 +6,7 @@ const nextConfig: NextConfig = {
   compress: true,
   poweredByHeader: false,
   images: {
-    qualities: [75, 90],
+    qualities: [60, 75, 90],
     // AVIF first (smallest), WebP fallback
     formats: ['image/avif', 'image/webp'],
     // Optimised images are cached for 30 days instead of re-generated every minute

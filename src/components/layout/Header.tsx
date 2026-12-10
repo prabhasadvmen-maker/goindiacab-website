@@ -110,7 +110,7 @@ export default function Header() {
           <a
             href={`tel:${siteConfig.phone.booking1}`}
             aria-label={`Call ${siteConfig.phone.booking1}`}
-            className="lg:hidden inline-flex items-center gap-1.5 rounded-lg bg-primary text-white px-2.5 py-2 text-[11px] sm:text-sm font-bold whitespace-nowrap shadow-sm active:scale-[0.98] transition"
+            className="lg:hidden inline-flex items-center gap-1.5 rounded-lg bg-accent hover:bg-accent-dark text-white px-2.5 py-2 text-[11px] sm:text-sm font-bold whitespace-nowrap shadow-sm active:scale-[0.98] transition"
           >
             <Phone className="w-3.5 h-3.5 fill-current shrink-0" />
             {siteConfig.phone.booking1}
