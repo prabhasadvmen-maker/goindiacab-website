@@ -8,7 +8,7 @@ import {
   BadgeCheck, Clock, Filter, Fuel, Pencil, Route, ShieldCheck, Snowflake, Sparkles, Star, Users, X,
 } from "lucide-react";
 import {
-  FALLBACK_IMG, TRIP_LABEL, formatDate,
+  FALLBACK_IMG, TRIP_LABEL, airportFareNote, formatDate,
   apiTripType, inr, nowMs, tripDays,
   AIRPORT_DIR_LABEL, type AirportDir, type BookingData, type CabOption, type FareBreakdown,
 } from "@/src/lib/booking";
@@ -228,6 +228,7 @@ function SearchInner() {
             perKmAfter: apiFare.perKmAfter,
             includedHours: apiFare.includedHours,
             perHourAfter: apiFare.perHourAfter,
+            airport: apiFare.airport,
           },
           partPercent: apiFare.paymentOptions?.part?.percent,
         });
@@ -262,6 +263,7 @@ function SearchInner() {
         rating: cab.rating, fuelType: cab.fuelType,
         includedKm: fare.includedKm, billableKm: fare.billableKm, bags: cab.bags, perKmAfter: fare.perKmAfter,
         includedHours: fare.includedHours, perHourAfter: fare.perHourAfter,
+        airport: fare.airport,
         fare: {
           baseFare: fare.baseFare, extraKmFare: fare.extraKmFare,
           driverAllowance: fare.driverAllowance, gst: fare.gst, total: fare.total,
@@ -501,7 +503,9 @@ function SearchInner() {
                         </div>
                         <p className="mt-2 flex items-center gap-1.5 text-sm font-bold text-gray-900">
                           <Route className="w-4 h-4 text-primary shrink-0" />
-                          {fare.billableKm} km {minBilling ? "minimum billing" : "included"}
+                          {fare.airport?.slab === "minimum"
+                            ? `Minimum fare · up to ${fare.airport.minFareKm} km`
+                            : `${fare.billableKm} km ${minBilling ? "minimum billing" : "included"}`}
                         </p>
                         <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs sm:text-sm text-gray-600">
                           <span className="flex items-center gap-1"><Users className="w-4 h-4 text-gray-400" /> {cab.seats}</span>
@@ -528,10 +532,15 @@ function SearchInner() {
                     {expanded === cab.id && (
                       <div className="mx-3 sm:mx-5 mb-4 rounded-xl border border-gray-200 bg-gray-50 p-4 text-sm text-gray-700 space-y-1.5">
                         <div className="flex justify-between"><span>Base fare</span><span>{inr(fare.baseFare)}</span></div>
+                        {airportFareNote(fare.airport, distanceKm) && (
+                          <p className="text-xs text-gray-500 -mt-1">{airportFareNote(fare.airport, distanceKm)}</p>
+                        )}
                         {fare.extraKmFare > 0 && (
                           <div className="flex justify-between"><span>Extra km charges</span><span>{inr(fare.extraKmFare)}</span></div>
                         )}
-                        <div className="flex justify-between"><span>Driver allowance</span><span>{inr(fare.driverAllowance)}</span></div>
+                        {(fare.driverAllowance > 0 || !fare.airport) && (
+                          <div className="flex justify-between"><span>Driver allowance</span><span>{inr(fare.driverAllowance)}</span></div>
+                        )}
                         <div className="flex justify-between"><span>GST{cab.gstPercent != null ? ` (${cab.gstPercent}%)` : ""}</span><span>{inr(fare.gst)}</span></div>
                         <div className="flex justify-between font-bold text-gray-900 border-t border-gray-200 pt-2"><span>Total</span><span>{inr(fare.total)}</span></div>
                       </div>

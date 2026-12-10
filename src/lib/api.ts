@@ -1,3 +1,4 @@
+import type { AirportFareInfo } from "@/src/lib/booking";
 // GoIndiaCab — API Client
 // Base URL from environment variable
 const BASE = process.env.NEXT_PUBLIC_API_URL || "";
@@ -210,6 +211,8 @@ export type FareResult = {
   perKmAfter: number;
   includedHours?: number;
   perHourAfter?: number;
+  /** Airport trips: how the fare was worked out (minimum fare / + extra km / per km). */
+  airport?: AirportFareInfo;
   paymentOptions: {
     full: { paidNow: number; payLater: number };
     part: { percent: number; paidNow: number; payLater: number };
@@ -347,6 +350,8 @@ export async function createBooking(payload: CreateBookingPayload): Promise<Crea
 // ─── 5. Get Booking ───────────────────────────────────────────────────────────
 export type BookingDetail = {
   bookingId: string;
+  /** Airport bookings: the slab that priced the trip. */
+  airportPricing?: AirportFareInfo;
   status: string;
   paymentStatus: "pending" | "paid" | "failed";
   passenger: {

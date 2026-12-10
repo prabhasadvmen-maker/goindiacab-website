@@ -11,7 +11,7 @@ import {
   ShieldCheck, Snowflake, Sparkles, Star, Tag, Users, X,
 } from "lucide-react";
 import {
-  FALLBACK_IMG, TRIP_LABEL, AIRPORT_DIR_LABEL, apiTripType, formatDate, formatTime, inr, nowMs, useStoredString,
+  FALLBACK_IMG, TRIP_LABEL, AIRPORT_DIR_LABEL, airportFareNote, apiTripType, formatDate, formatTime, inr, nowMs, useStoredString,
   type BookingData,
 } from "@/src/lib/booking";
 import {
@@ -411,7 +411,11 @@ export default function CheckoutPage() {
   // Inclusions / exclusions come from this vehicle's real fare plus the admin-managed policies.
   const inclusionItems = [
     "Base Fare and Fuel Charges",
-    ...(isLocal ? (booking.pkg ? [booking.pkg] : []) : vehicle.includedKm ? [`${vehicle.includedKm} km included`] : []),
+    ...(isLocal
+      ? (booking.pkg ? [booking.pkg] : [])
+      : vehicle.airport?.slab === "minimum"
+        ? [`Minimum fare: up to ${vehicle.airport.minFareKm} km included`]
+        : vehicle.includedKm ? [`${vehicle.includedKm} km included`] : []),
     ...(f.driverAllowance > 0 ? ["Driver allowance"] : []),
     ...included.map((p) => p.text || p.title),
     gstLabel,
@@ -709,6 +713,9 @@ export default function CheckoutPage() {
                 {showFare && (
                   <div className="border-t border-gray-200 px-4 py-3 text-sm text-gray-700 space-y-2">
                     <div className="flex justify-between font-bold text-gray-900"><span>Base Fare</span><span>{inr(f.baseFare + f.extraKmFare)}</span></div>
+                    {airportFareNote(vehicle.airport, booking.distanceKm) && (
+                      <p className="pl-3 text-xs text-gray-500">{airportFareNote(vehicle.airport, booking.distanceKm)}</p>
+                    )}
                     {f.extraKmFare > 0 && (
                       <div className="flex justify-between pl-3 text-gray-500"><span>Includes extra km charges</span><span>{inr(f.extraKmFare)}</span></div>
                     )}

@@ -5,7 +5,7 @@ import Link from "next/link";
 import { ArrowRight, Calendar, Check, CheckCircle2, Download, MessageCircle, Phone, User, Car, XCircle } from "lucide-react";
 import { siteConfig } from "@/src/config/site";
 import { getBooking, receiptUrl } from "@/src/lib/api";
-import { formatDate, formatTime, inr, useStoredString } from "@/src/lib/booking";
+import { airportFareNote, formatDate, formatTime, inr, useStoredString, type AirportFareInfo } from "@/src/lib/booking";
 
 type Confirmed = {
   bookingId: string;
@@ -22,6 +22,7 @@ type Confirmed = {
   statusHistory?: { status: string; at: string }[];
   cancelReason?: string;
   driver?: { name: string; phone: string; vehicleNumber: string; vehicleModel?: string } | null;
+  airportPricing?: AirportFareInfo;
 };
 
 const STEPS = [
@@ -237,6 +238,9 @@ export default function BookingPage({ params }: { params: Promise<{ id: string }
           <div className="p-5 text-sm text-gray-700 space-y-2 border-b border-gray-100">
             <p className="text-xs font-bold uppercase tracking-wide text-gray-400">Fare breakdown</p>
             <div className="flex justify-between"><span>Base Fare</span><span>{inr(b.fare.baseFare)}</span></div>
+            {airportFareNote(b.airportPricing, b.trip.distanceKm) && (
+              <p className="text-xs text-gray-500 -mt-1">{airportFareNote(b.airportPricing, b.trip.distanceKm)}</p>
+            )}
             {!!b.fare.extraKmFare && <div className="flex justify-between"><span>Extra Km Charges</span><span>{inr(b.fare.extraKmFare)}</span></div>}
             <div className="flex justify-between"><span>Driver Allowance</span><span>{inr(b.fare.driverAllowance)}</span></div>
             {b.fare.addons?.map((a) => (
