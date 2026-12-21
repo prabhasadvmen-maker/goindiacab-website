@@ -19,7 +19,9 @@ export type GTPage = {
   metaDescription: string
   h1: string
   intro: string[]
-  image: { src: string; alt: string }
+  image: { src: string; alt: string; photo?: boolean }
+  /** Photos placed inside the section whose heading matches `section` */
+  photos?: { section: string; src: string; alt: string; width: number; height: number; caption: string }[]
   facts: [string, string][]
   sections: Section[]
   faqs: { question: string; answer: string }[]

@@ -108,8 +108,8 @@ export function BlockView({ b, k }: { b: Block; k: string }) {
         <div className="mb-4">
           <p className="font-semibold text-gray-900 mb-3">{b.title}</p>
           <ol className="relative border-l-2 border-primary-100 ml-3 space-y-4">
-            {b.stops.map((s) => (
-              <li key={s.name} className="ml-5">
+            {b.stops.map((s, i) => (
+              <li key={`${i}-${s.name}`} className="ml-5">
                 <span className="absolute -left-[9px] w-4 h-4 rounded-full bg-primary border-2 border-white" aria-hidden="true" />
                 <p className="font-semibold text-gray-900">{s.name} <span className="text-xs font-medium text-primary">· {s.km}</span></p>
                 <p className="text-sm text-gray-600">{s.note}</p>

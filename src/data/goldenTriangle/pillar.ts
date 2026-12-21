@@ -15,7 +15,7 @@ export const pillarPage: GTPage = {
   slug: "golden-triangle-taxi",
   group: "pillar",
   keyword: "golden triangle taxi",
-  secondary: [
+  secondary: ["India Gate Delhi sightseeing taxi", "Delhi to Agra Taj Mahal taxi", "Amber Fort Jaipur taxi", 
     "golden triangle taxi service",
     "golden triangle cab service",
     "delhi agra jaipur taxi",
@@ -34,7 +34,12 @@ export const pillarPage: GTPage = {
     "A **Golden Triangle taxi** is a private car with a driver that takes you from Delhi to Agra, on to Jaipur and back to Delhi, about 750 km of driving plus local sightseeing. **Go India Cab** runs it in a sedan, Ertiga or Innova Crysta, usually over 3 to 6 days, at ₹11 to ₹16 per km with the extras listed in a written quote.",
     "The same car and driver stay with you for the whole trip, so you set the start time each morning, stop where you want and carry your luggage with you from hotel to hotel.",
   ],
-  image: GT_IMG.agra,
+  image: { src: "/popular-outstation/golden-triangle-amber-fort-tour-group.jpg", alt: "Tourist group at Amber Fort, Jaipur on a Golden Triangle tour of Delhi, Agra and Jaipur", photo: true },
+  photos: [
+    { section: "Agra to Jaipur Taxi Service", src: "/popular-outstation/golden-triangle-amber-fort-jaipur-family.jpg", alt: "Family at Amber Fort, Jaipur after an Agra to Jaipur taxi ride", width: 576, height: 720, caption: "Amber Fort, Jaipur: the end of the Agra to Jaipur leg" },
+    { section: "The Golden Triangle Route: Delhi, Agra and Jaipur", src: "/popular-outstation/golden-triangle-india-gate-delhi.jpg", alt: "Tourists at India Gate, Delhi, the starting point of a Golden Triangle taxi tour", width: 576, height: 660, caption: "India Gate, Delhi: where the circuit usually starts" },
+    { section: "Delhi to Agra Cab Service", src: "/popular-outstation/golden-triangle-taj-mahal-agra.jpg", alt: "Visitor looking at the Taj Mahal and its reflection in Agra on a Delhi to Agra taxi trip", width: 736, height: 736, caption: "Taj Mahal, Agra: the first stop after Delhi" },
+  ],
   facts: [
     ["Circuit", "Delhi → Agra → Jaipur → Delhi"],
     ["Total driving", "≈750 km + local"],

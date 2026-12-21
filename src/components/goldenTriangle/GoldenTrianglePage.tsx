@@ -33,7 +33,7 @@ export function goldenTriangleMetadata(slug: string): Metadata {
       siteName: siteConfig.fullName,
       type: "website",
       locale: "en_IN",
-      images: [{ url: `${siteConfig.url}${p.image.src}`, alt: p.image.alt }],
+      images: [p.image, ...(p.photos ?? [])].map((i) => ({ url: `${siteConfig.url}${i.src}`, alt: i.alt })),
     },
     twitter: { card: "summary_large_image", title: p.metaTitle, description: p.metaDescription },
   }
@@ -190,7 +190,7 @@ export function GoldenTrianglePage({ slug }: { slug: string }) {
             </div>
             {/* Banner images are 3:2 with text in them: show the whole image, never crop */}
             <div className="lg:col-span-5 relative w-full aspect-[3/2] rounded-2xl overflow-hidden border border-gray-200 bg-white">
-              <Image src={p.image.src} alt={p.image.alt} fill sizes="(max-width: 1024px) 100vw, 40vw" className="object-contain" priority />
+              <Image src={p.image.src} alt={p.image.alt} fill sizes="(max-width: 1024px) 100vw, 40vw" className={p.image.photo ? "object-cover" : "object-contain"} priority />
             </div>
           </div>
           <dl className="grid grid-cols-2 md:grid-cols-4 gap-3 mt-8">
@@ -208,9 +208,15 @@ export function GoldenTrianglePage({ slug }: { slug: string }) {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-10 lg:gap-12">
           <article className="lg:col-span-2 text-gray-700 leading-relaxed">
             {p.sections.map((s, si) => (
-              <section key={s.h2} id={s.id} className={`mb-12 scroll-mt-24${si === 0 ? " quick-answer" : ""}`}>
+              <section key={s.h2} id={s.id} className={`mb-12 flow-root scroll-mt-24${si === 0 ? " quick-answer" : ""}`}>
                 <h2 className="text-2xl font-extrabold text-gray-900 mb-4">{s.h2}</h2>
-                {s.blocks.map((b, bi) => <BlockView key={bi} b={b} k={`s${si}b${bi}`} />)}
+                {p.photos?.filter((f) => f.section === s.h2).map((f) => (
+                  <figure key={f.src} className="mb-4 sm:float-right sm:ml-6 sm:w-64">
+                    <Image src={f.src} alt={f.alt} title={f.caption} width={f.width} height={f.height} sizes="(max-width: 640px) 100vw, 256px" className="w-full h-auto rounded-2xl border border-gray-200" />
+                    <figcaption className="text-xs font-semibold text-gray-500 text-center mt-2">{f.caption}</figcaption>
+                  </figure>
+                ))}
+                {s.blocks.map((b, bi) => <BlockView key={bi} b={slug === "golden-triangle-taxi" && b.t === "ul" ? { ...b, t: "ol" } : b} k={`s${si}b${bi}`} />)}
               </section>
             ))}
 
