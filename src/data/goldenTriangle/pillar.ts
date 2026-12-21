@@ -32,7 +32,7 @@ export const pillarPage: GTPage = {
   h1: "Golden Triangle Taxi Service – Delhi, Agra & Jaipur Private Cab",
   intro: [
     "A **Golden Triangle taxi** is a private car with a driver that takes you from Delhi to Agra, on to Jaipur and back to Delhi, about 750 km of driving plus local sightseeing. **Go India Cab** runs it in a sedan, Ertiga or Innova Crysta, usually over 3 to 6 days, at ₹11 to ₹16 per km with the extras listed in a written quote.",
-    "The same car and driver stay with you for the whole trip, so you set the start time each morning, stop where you want and carry your luggage with you from hotel to hotel.",
+    "The same car and driver stay with you for the whole trip, so you decide when each day begins, halt wherever something catches your eye and leave your bags in the boot between hotels.",
   ],
   image: { src: "/popular-outstation/golden-triangle-amber-fort-tour-group.jpg", alt: "Tourist group at Amber Fort, Jaipur on a Golden Triangle tour of Delhi, Agra and Jaipur", photo: true },
   photos: [
@@ -54,7 +54,7 @@ export const pillarPage: GTPage = {
       blocks: [
         {
           t: "p",
-          text: "The Golden Triangle is the road circuit joining **Delhi, Agra and Jaipur**, India's most travelled first-time route. By private taxi it is roughly 230 km from Delhi to Agra, 240 km from Agra to Jaipur and 270–290 km from Jaipur back to Delhi. Most travellers take three to five days; six days leaves time for Fatehpur Sikri, the Abhaneri stepwell and a slower Jaipur.",
+          text: "The Golden Triangle is the road circuit joining **Delhi, Agra and Jaipur**, India's most travelled first-time route. Its three road legs measure about 230 km (Delhi–Agra), 240 km (Agra–Jaipur) and 270–290 km (the return from Jaipur). Most travellers take three to five days; six days leaves time for Fatehpur Sikri, the Abhaneri stepwell and a slower Jaipur.",
         },
         {
           t: "p",
@@ -104,10 +104,10 @@ export const pillarPage: GTPage = {
           title: "The circuit in driving order",
           stops: [
             { name: "Delhi", km: "start", note: "Pickup from your hotel, home or the airport. A sightseeing day is usually spent here before or after the circuit." },
-            { name: "Agra", km: "≈230 km", note: "Taj Mahal, Agra Fort, Mehtab Bagh. Reached in about 3.5–4 hours on the Yamuna Expressway." },
+            { name: "Agra", km: "≈230 km", note: "Home of the Taj, with Agra's red fort and the Mehtab Bagh gardens. Allow 3.5–4 hours by expressway." },
             { name: "Fatehpur Sikri", km: "≈40 km past Agra", note: "Mughal capital on the road to Jaipur; most people stop for 1.5–2 hours." },
             { name: "Abhaneri (Chand Baori)", km: "≈8 km off NH-21", note: "Deep stepwell about 90–95 km before Jaipur; an optional 1-hour detour." },
-            { name: "Jaipur", km: "≈240 km from Agra", note: "Amber Fort, City Palace, Hawa Mahal, Jantar Mantar, Nahargarh." },
+            { name: "Jaipur", km: "≈240 km from Agra", note: "Hilltop forts at Amber and Nahargarh, plus the palace and observatory quarter of the old city." },
             { name: "Delhi", km: "≈270–290 km", note: "Drop at your hotel, home or Delhi Airport for an onward flight." },
           ],
         },
@@ -120,7 +120,7 @@ export const pillarPage: GTPage = {
       blocks: [
         {
           t: "p",
-          text: `The first leg runs from Delhi to Agra on the Yamuna Expressway: about 230 km and 3.5–4 hours. The car toll across the expressway's three plazas is about ₹${YAMUNA_TOLL}. Leave by 6 or 7 AM and you reach Agra in time for the Taj Mahal in the softer morning light, with Agra Fort after lunch.`,
+          text: `You begin on the Yamuna Expressway, which covers the roughly 230 km to Agra in 3.5–4 hours. The car toll across the expressway's three plazas is about ₹${YAMUNA_TOLL}. Set off around 6 or 7 AM to see the Taj while the light is still gentle, and keep the fort for the afternoon.`,
         },
         {
           t: "p",
@@ -204,7 +204,7 @@ export const pillarPage: GTPage = {
         {
           t: "ul",
           items: [
-            `**[Sedan](${VEHICLE.sedan.href})** – up to 4 passengers with ${VEHICLE.sedan.bags}; the lowest fare for couples and small families.`,
+            `**[Sedan](${VEHICLE.sedan.href})** – up to 4 passengers with ${VEHICLE.sedan.bags}; our cheapest choice when two to four people are travelling light.`,
             `**[Ertiga](${VEHICLE.ertiga.href})** – up to 6 passengers; with the third row folded it carries more luggage for 3–4 people.`,
             `**[Innova Crysta](${VEHICLE.crysta.href})** – up to 6–7 passengers with ${VEHICLE.crysta.bags}, more legroom and a smoother ride on long days.`,
           ],
@@ -217,7 +217,7 @@ export const pillarPage: GTPage = {
       blocks: [
         {
           t: "p",
-          text: "Your driver knows the expressways, hotel areas and parking at each monument. The driver drops you at the entry or parking point, waits while you visit and picks you up when you call. Overnight the driver arranges their own stay; the driver allowance in your quote covers it.",
+          text: "Your driver knows the expressways, hotel areas and parking at each monument. At each sight you get out near the gate or car park and phone when you are ready to leave. You do not book a room for the driver: the allowance on your quote pays for their night.",
         },
         {
           t: "ul",
@@ -256,9 +256,9 @@ export const pillarPage: GTPage = {
         { t: "h3", text: "Delhi" },
         { t: "p", text: "Red Fort (open on all days since February 2026), Jama Masjid and Chandni Chowk in Old Delhi; Humayun's Tomb, Qutub Minar, India Gate, the Lotus Temple and Akshardham in New Delhi. A full day by car covers four or five of these." },
         { t: "h3", text: "Agra" },
-        { t: "p", text: "The Taj Mahal at sunrise or in the afternoon, Agra Fort, the Itimad-ud-Daulah tomb (the \"Baby Taj\") and Mehtab Bagh across the Yamuna for the sunset view of the Taj. Fatehpur Sikri is on the way out towards Jaipur." },
+        { t: "p", text: "Visit the Taj early or late in the day, then give a few hours to the fort. The small marble tomb of Itimad-ud-Daulah, often called the \"Baby Taj\", is worth the stop, and at dusk you can look back at the Taj from the Mehtab Bagh gardens over the river. Keep Fatehpur Sikri for the morning you leave for Jaipur." },
         { t: "h3", text: "Jaipur" },
-        { t: "p", text: "Amber Fort, about 11–13 km north of the city, is best visited early. In the old city: City Palace, Jantar Mantar and the Hawa Mahal façade. Jal Mahal is seen from the roadside; Nahargarh Fort gives the best evening view over Jaipur." },
+        { t: "p", text: "Amber Fort, about 11–13 km north of the city, is best visited early. The old city holds the royal residence (City Palace), the stone instruments of Jantar Mantar and the many-windowed front of Hawa Mahal. You can photograph the lake palace, Jal Mahal, from the road, and end the day above the city at Nahargarh." },
         { t: "note", text: "Monument timings and closing days change from time to time. Check the official site of each monument before you fix your plan, especially for the Taj Mahal (closed on Fridays)." },
       ],
     },
@@ -290,7 +290,7 @@ export const pillarPage: GTPage = {
     },
     {
       question: "How many days do you need for the Golden Triangle by car?",
-      answer: "Three days is the minimum and feels rushed. Four days is the most popular choice; five or six days allow two nights in Jaipur and stops at Fatehpur Sikri and Abhaneri.",
+      answer: "You can do it in three, though it is hurried. Four gives a comfortable pace, and a fifth or sixth day buys a second night in Jaipur plus the halts at Sikri and Abhaneri.",
     },
     {
       question: "Does the same car and driver stay with us for the whole trip?",
@@ -306,11 +306,11 @@ export const pillarPage: GTPage = {
     },
     {
       question: "Which day should we avoid in Agra?",
-      answer: "Friday, because the Taj Mahal is closed to general visitors. If your trip covers a Friday, plan Agra for another day or drive the circuit anticlockwise.",
+      answer: "Avoid being in Agra on a Friday, when tourists cannot enter the Taj. Shift your Agra day, or run the route in reverse through Jaipur first.",
     },
     {
       question: "Can we stop at Fatehpur Sikri on the way to Jaipur?",
-      answer: "Yes. It is about 40 km from Agra, right on the road to Jaipur, and most people spend 1.5–2 hours there. The Abhaneri stepwell is another optional stop closer to Jaipur.",
+      answer: "Yes, it needs no real detour, as it lies some 40 km out of Agra on your way west. Allow one and a half to two hours. If you have time to spare, add the old stepwell at Abhaneri nearer Jaipur.",
     },
     {
       question: "How do we pay for the Golden Triangle taxi?",

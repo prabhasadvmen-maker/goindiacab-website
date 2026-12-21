@@ -14,6 +14,9 @@ import {
   internationalPages, getInternationalPage, internationalHref, DEFAULT_UI,
   type PageBlock, type PageSection, type SectionKind,
 } from "@/src/data/internationalPages";
+import { guestPhotos, type GuestPhoto } from "@/src/data/intlPhotos";
+import { GuestPhotoFigure } from "@/src/components/common/GuestPhotoFigure";
+import { photosForSections } from "@/src/data/placePhotos";
 import { inline } from "@/src/components/agra/AgraClusterPage";
 import { GoldenTriangleIntlLinks } from "@/src/components/goldenTriangle/GoldenTriangleIntlLinks";
 
@@ -55,6 +58,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       siteName: siteConfig.fullName,
       locale: page.locale.replace("-", "_"),
       type: "website",
+      images: photosFor(page).map((p) => ({ url: `${siteConfig.url}${p.src}`, width: p.width, height: p.height, alt: p.alt })),
     },
     other: page.lang ? { "content-language": page.locale } : {},
   };
@@ -171,17 +175,32 @@ function Blocks({ blocks, kind }: { blocks: PageBlock[]; kind: SectionKind }) {
   );
 }
 
-function Section({ s, autoLinks }: { s: PageSection; autoLinks: boolean }) {
+const photosFor = (page: { locale: string; lang?: string; h1: string }) =>
+  guestPhotos(internationalPages.findIndex((p) => p.locale === page.locale), page.lang || "en", page.h1);
+
+/** Puts each photo beside the section it belongs to: airport, city (Agra), then outstation (Jaipur, Rajasthan). */
+function placePhotos(sections: PageSection[], photos: GuestPhoto[]) {
+  const taken = new Map<number, GuestPhoto>();
+  (["airport", "city", "outstation"] as const).forEach((kind, i) => {
+    let at = sections.findIndex((s, n) => s.kind === kind && !taken.has(n));
+    if (at < 0) at = sections.findIndex((_, n) => !taken.has(n));
+    if (at >= 0) taken.set(at, photos[i]);
+  });
+  return taken;
+}
+
+function Section({ s, autoLinks, photo }: { s: PageSection; autoLinks: boolean; photo?: GuestPhoto }) {
   const Icon = SECTION_ICON[s.kind];
   const links = autoLinks ? SECTION_LINKS[s.kind] : undefined;
   return (
-    <section>
+    <section className="flow-root">
       {s.heading && (
         <div className="flex items-start gap-3 mb-4">
           {Icon && <Icon className="w-7 h-7 text-primary mt-1 shrink-0" />}
           <h2 className="text-2xl md:text-3xl font-bold text-dark">{s.heading}</h2>
         </div>
       )}
+      {photo && <GuestPhotoFigure photo={photo} />}
       <Blocks blocks={s.blocks} kind={s.kind} />
       {links && (
         <p className="mt-5 flex flex-wrap gap-x-5 gap-y-2">
@@ -209,6 +228,14 @@ export default async function InternationalCountryPage({ params }: { params: Pro
     ? page.related.map((l) => getInternationalPage(l)).filter((p): p is NonNullable<typeof p> => Boolean(p))
     : internationalPages.filter((p) => p.locale !== page.locale);
   const ui = { ...DEFAULT_UI, ...page.ui };
+  const photos = photosFor(page);
+  const placed = placePhotos(body, photos);
+  // Destination photos go beside the other sections; tables need the full width, so those are skipped.
+  const free = body.map((s, at) => ({ at, s })).filter(({ s, at }) => !placed.has(at) && !s.blocks.some((b) => b.t === "table"));
+  const scenes = photosForSections(
+    free.map(({ at, s }) => ({ at, text: JSON.stringify(s) })),
+    internationalPages.findIndex((p) => p.locale === page.locale), page.lang || "en", page.h1,
+  );
 
   const title = page.metaTitle || `${page.h1} | GoIndiaCab`;
   const description = page.metaDescription || `Safe, reliable cab service in India for ${page.short} travellers.`;
@@ -247,6 +274,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
     inLanguage: page.locale,
     isPartOf: { "@type": "WebSite", name: siteConfig.fullName, url: siteConfig.url },
     about: { "@type": "Service", name: page.h1 },
+    image: photos.map((p) => ({ "@type": "ImageObject", contentUrl: `${siteConfig.url}${p.src}`, caption: p.alt, width: p.width, height: p.height })),
   };
 
   const faqSchema = {
@@ -307,7 +335,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
 
       <Container className="py-14 md:py-20">
         <div className="max-w-4xl mx-auto space-y-16">
-          {body.map((s, i) => <Section key={`${s.kind}-${i}`} s={s} autoLinks={!page.inlineLinks} />)}
+          {body.map((s, i) => <Section key={`${s.kind}-${i}`} s={s} autoLinks={!page.inlineLinks} photo={placed.get(i) ?? scenes.get(i)} />)}
 
           {/* Golden Triangle cluster: heading and intro in the page language, links to the English pages */}
           <GoldenTriangleIntlLinks locale={page.locale} lang={page.lang} />

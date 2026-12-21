@@ -1,5 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
+import { galleryPhotos } from "@/src/data/placePhotos";
+import { guestPhotos } from "@/src/data/intlPhotos";
+import { GuestPhotoFigure } from "@/src/components/common/GuestPhotoFigure";
 import { ArrowRight, Plane, ShieldCheck, Headphones, MapPinned } from "lucide-react";
 import { siteConfig } from "@/src/config/site";
 import { Container } from "@/src/components/common/Container";
@@ -38,6 +42,8 @@ const perks = [
   { icon: MapPinned, text: "GPS-tracked cars and clear pricing" },
   { icon: Headphones, text: "24/7 customer support" },
 ];
+
+const PHOTOS = guestPhotos(0, "en", "private car with driver in India for international travellers");
 
 export default function InternationalHubPage() {
   const collectionPageSchema = {
@@ -180,7 +186,8 @@ export default function InternationalHubPage() {
         </ul>
 
         {/* SEO content block */}
-        <div className="max-w-4xl mb-14 space-y-4">
+        <div className="max-w-4xl mb-14 space-y-4 flow-root">
+          <GuestPhotoFigure photo={PHOTOS[0]} />
           <h2 className="text-2xl md:text-3xl font-bold text-dark">
             Why International Travellers Choose GoIndiaCab
           </h2>
@@ -230,7 +237,22 @@ export default function InternationalHubPage() {
           ))}
         </div>
 
-        <div className="mt-16">
+        {/* Agra and Jaipur, beside the Golden Triangle links */}
+        <div className="mt-16 flex flex-col sm:flex-row items-center sm:items-start justify-center gap-4 [&>figure]:float-none [&>figure]:ms-0">
+          <GuestPhotoFigure photo={PHOTOS[1]} />
+          <GuestPhotoFigure photo={PHOTOS[2]} />
+        </div>
+
+        <div className="mt-10 grid grid-cols-2 md:grid-cols-4 gap-4">
+          {galleryPhotos("en", "places our international travellers visit").slice(0, 12).map((p) => (
+            <figure key={p.src}>
+              <Image src={p.src} alt={p.alt} title={p.caption} width={p.width} height={p.height} sizes="(max-width: 768px) 50vw, 300px" className="w-full aspect-[4/3] object-cover rounded-2xl border border-border" />
+              <figcaption className="text-xs font-semibold text-gray-500 text-center mt-2">{p.caption}</figcaption>
+            </figure>
+          ))}
+        </div>
+
+        <div className="mt-8">
           <GoldenTriangleIntlLinks locale="en" />
         </div>
 

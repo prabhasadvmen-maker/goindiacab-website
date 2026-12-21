@@ -23,7 +23,7 @@ export const cityPages: CityPage[] = [
     metaTitle: "Delhi to Agra Cab Service | One-Way & Round-Trip Taxi – Go India Cab",
     metaDescription: "Book a Delhi to Agra cab for one-way trips, round trips and airport or railway station pickups. Compare vehicle options and request a clear fare from Go India Cab.",
     h1: "Delhi to Agra Cab Service",
-    description: "Book a Delhi to Agra cab with Go India Cab for a comfortable intercity journey via the Yamuna Expressway. Choose a one-way drop, round trip or a pickup from Delhi Airport or New Delhi Railway Station. Share your travel date, pickup point, destination and passenger count to request a suitable vehicle and a clear fare.",
+    description: "Book a Delhi to Agra cab with Go India Cab for a comfortable intercity journey via the Yamuna Expressway. Hire a car for a single drop or a return journey, with pickup from your home, hotel, IGI Airport or New Delhi station. Tell us when you travel, where to collect you and how many people are coming, and we will suggest the right car with its fare.",
     distance: "230–235 km",
     duration: "3.5–4 Hours",
     fare: "Starting ₹2,800",
@@ -53,7 +53,7 @@ export const cityPages: CityPage[] = [
           },
           {
             title: "Round-Trip Delhi to Agra Taxi",
-            content: "Choose a round trip for a same-day Agra visit or a longer stay. Share your return date, expected waiting time in Agra and any sightseeing stops so the quote covers the full itinerary. Confirm total hours included, extra-hour rate, driver allowance and overnight charges if applicable."
+            content: "Choose a round trip for a same-day Agra visit or a longer stay. Share your return date, expected waiting time in Agra and any sightseeing stops so the quote covers the full itinerary. Ask how many hours your fare covers, what each additional hour costs, and what you pay towards the driver if the car stays out overnight."
           },
           {
             title: "Agra Same-Day Tour from Delhi",
@@ -63,7 +63,7 @@ export const cityPages: CityPage[] = [
       },
       {
         title: "Delhi to Agra Taxi Fare",
-        content: "The starting fare for a Delhi to Agra cab is ₹2,800 for a sedan on a one-way trip. Before confirming your booking, request a written fare breakdown that clearly states:\n\n• Vehicle category and model (sedan, SUV or premium SUV)\n• Trip type: one-way or round-trip\n• Yamuna Expressway toll charges — included or payable separately\n• Driver allowance\n• Parking charges at Agra monuments\n• Waiting time charges per hour\n• Night charges if applicable\n• GST and state taxes\n• Cancellation and refund terms\n\nDo not assume any charge is included unless the written quote explicitly states so. Monument entry tickets for the Taj Mahal, Agra Fort and other sites are always separate and not part of the cab fare."
+        content: "The starting fare for a Delhi to Agra cab is ₹2,800 for a sedan on a one-way trip. Before confirming your booking, request a written fare breakdown that clearly states:\n\n• Vehicle category and model (sedan, SUV or premium SUV)\n• Trip type: one-way or round-trip\n• Yamuna Expressway toll charges — included or payable separately\n• Driver allowance\n• Parking charges at Agra monuments\n• Waiting time charges per hour\n• Night charges if applicable\n• GST and state taxes\n• Cancellation and refund terms\n\nDo not assume any charge is included unless the written quote explicitly states so. Your cab fare pays for the car and driver only, so buy tickets for the Taj Mahal and Agra's other monuments yourself."
       },
       {
         title: "Cab Options for Your Delhi to Agra Journey",
@@ -123,12 +123,12 @@ export const cityPages: CityPage[] = [
         answer: "The starting fare is ₹2,800 for a sedan on a one-way trip. Final fare depends on vehicle category, trip type, pickup zone and inclusions. Request a written quote for your exact route and date."
       },
       {
-        question: "Is Yamuna Expressway toll included in the Delhi to Agra taxi fare?",
-        answer: "Toll inclusion varies by quote. Confirm whether Yamuna Expressway tolls are included or payable separately before booking. Always ask for a written fare breakdown."
+        question: "Will I pay Yamuna Expressway toll on top of the cab fare?",
+        answer: "That depends on your quote: some fares cover the toll and others add it at actuals. Ask us to show the toll as its own line in the written fare before you confirm."
       },
       {
-        question: "Can I book a one-way taxi from Delhi to Agra?",
-        answer: "Yes, one-way Delhi to Agra taxi bookings are available. Confirm the vehicle, fare and any minimum kilometre billing for one-way trips before booking."
+        question: "Do you offer a one-way drop to Agra, without a return?",
+        answer: "Yes. You can travel to Agra and finish your trip there. Check which car is assigned, the total price and whether a minimum distance is billed on one-way journeys."
       },
       {
         question: "Can I book a same-day return cab from Delhi to Agra?",
@@ -152,7 +152,7 @@ export const cityPages: CityPage[] = [
       },
       {
         question: "Are monument entry fees included in the cab fare?",
-        answer: "No. Monument entry tickets for the Taj Mahal, Agra Fort, Fatehpur Sikri and other sites are always separate and not included in the cab fare."
+        answer: "No. You buy entry tickets separately at the Taj Mahal, Agra Fort, Fatehpur Sikri or any other monument; the cab price does not cover them."
       },
       {
         question: "Can I book a Delhi NCR to Agra cab from Noida or Gurgaon?",
