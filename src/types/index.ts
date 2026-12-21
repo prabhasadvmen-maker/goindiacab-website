@@ -138,6 +138,10 @@ export interface CityPage {
   slug: string
   city: string
   image: string
+  imageAlt?: string
+  imageWidth?: number
+  imageHeight?: number
+  keywords?: string[]
   metaTitle: string
   metaDescription: string
   h1: string

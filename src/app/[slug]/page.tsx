@@ -10,6 +10,8 @@ import { cityPages } from "@/src/data/cityPages";
 import { LEGACY_ROOT_SLUGS } from "@/src/lib/knownPlaces";
 import { ShieldCheck, Car, Clock, Phone, CheckCircle2, Star, MapPin, Award, Headphones } from "lucide-react";
 import Image from "next/image";
+import { AgraClusterLinks } from "@/src/components/agra/AgraClusterPage";
+import { AgraRateList, getAgraRates } from "@/src/components/route/AgraRateList";
 import Link from "next/link";
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget";
 
@@ -17,7 +19,31 @@ export function generateStaticParams() {
   return cityPages.map((p) => ({ slug: p.slug }));
 }
 
-function renderContent(content: string) {
+function NumberBadge({ n }: { n: number }) {
+  return (
+    <span className="w-6 h-6 rounded-full bg-primary text-white text-xs font-bold flex items-center justify-center flex-shrink-0">
+      {n}
+    </span>
+  );
+}
+
+// `numbered` shows bullet lists as 1, 2, 3 instead of tick marks.
+function InlineLinks({ intro, links }: { intro: string; links: [href: string, label: string][] }) {
+  return (
+    <p className="mt-3 text-sm text-gray-text leading-relaxed">
+      {intro}{" "}
+      {links.map(([href, label], i) => (
+        <span key={href}>
+          {i > 0 && (i === links.length - 1 ? " and " : ", ")}
+          <Link href={href} className="font-bold text-primary hover:underline">{label}</Link>
+        </span>
+      ))}
+      .
+    </p>
+  );
+}
+
+function renderContent(content: string, numbered = false) {
   const lines = content.split("\n").filter((l) => l.trim() !== "");
   const elements: React.ReactNode[] = [];
   let listItems: string[] = [];
@@ -28,7 +54,7 @@ function renderContent(content: string) {
         <ul key={key} className="space-y-2 my-3">
           {listItems.map((item, i) => (
             <li key={i} className="flex items-start gap-2 text-gray-text">
-              <CheckCircle2 className="w-4 h-4 text-primary mt-1 flex-shrink-0" />
+              {numbered ? <NumberBadge n={i + 1} /> : <CheckCircle2 className="w-4 h-4 text-primary mt-1 flex-shrink-0" />}
               <span>{item.replace(/^[•\-]\s*/, "")}</span>
             </li>
           ))}
@@ -76,11 +102,22 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     return {
       title: cityPage.metaTitle,
       description: cityPage.metaDescription,
+      keywords: cityPage.keywords,
       alternates: { canonical: `${siteConfig.url}/${slug}` },
       openGraph: {
+        type: "website",
+        siteName: "Go India Cab",
+        locale: "en_IN",
+        url: `${siteConfig.url}/${slug}`,
         title: cityPage.metaTitle,
         description: cityPage.metaDescription,
-        images: [{ url: cityPage.image }],
+        images: [{ url: `${siteConfig.url}${cityPage.image}`, width: cityPage.imageWidth, height: cityPage.imageHeight, alt: cityPage.imageAlt ?? cityPage.h1 }],
+      },
+      twitter: {
+        card: "summary_large_image",
+        title: cityPage.metaTitle,
+        description: cityPage.metaDescription,
+        images: [`${siteConfig.url}${cityPage.image}`],
       },
     };
   }
@@ -101,8 +138,36 @@ export default async function GenericCityServicePage({ params }: { params: Promi
 
   // ── Rich City Page ──────────────────────────────────────────────────────────
   if (cityPage) {
+    // Extras for the Delhi to Agra page: vehicle photos, numbered lists and the route map.
+    const isAgra = slug === "delhi-to-agra-cab-service";
+    const rates = isAgra ? await getAgraRates() : null;
+    const pageUrl = `${siteConfig.url}/${slug}`;
+    const jsonLd = {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          name: cityPage.h1,
+          serviceType: "Taxi service",
+          description: cityPage.metaDescription,
+          url: pageUrl,
+          image: `${siteConfig.url}${cityPage.image}`,
+          provider: { "@type": "Organization", name: "Go India Cab", url: siteConfig.url, telephone: siteConfig.phone.booking1 },
+          areaServed: cityPage.city,
+        },
+        {
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Home", item: siteConfig.url },
+            { "@type": "ListItem", position: 2, name: cityPage.h1, item: pageUrl },
+          ],
+        },
+      ],
+    };
+
     return (
       <div className="bg-white min-h-screen">
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
         <CabSearchWidget />
 
         {/* Hero */}
@@ -153,7 +218,8 @@ export default async function GenericCityServicePage({ params }: { params: Promi
               <div className="lg:col-span-5 relative h-[280px] md:h-[380px] rounded-2xl overflow-hidden shadow-2xl">
                 <Image
                   src={cityPage.image}
-                  alt={`Cab Service in ${cityPage.city} – Go India Cab`}
+                  alt={cityPage.imageAlt ?? `Cab Service in ${cityPage.city} – Go India Cab`}
+                  title={cityPage.imageAlt ? cityPage.h1 : undefined}
                   fill
                   sizes="(max-width: 768px) 100vw, 42vw"
                   className="object-cover"
@@ -170,19 +236,24 @@ export default async function GenericCityServicePage({ params }: { params: Promi
             <h2 className="text-xl font-black text-dark mb-6">Vehicle Options for {cityPage.city}</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
               {[
-                { badge: "Economy / Executive", badgeColor: "bg-primary-100 text-primary", btnColor: "bg-primary hover:bg-primary-dark text-white", title: "Sedan Cab", sub: "Dzire, Etios or equivalent", specs: ["4 Passengers", "2 Luggage Bags", "Full AC"] },
-                { badge: "Family / Spacious", badgeColor: "bg-accent-100 text-accent-ink", btnColor: "bg-accent hover:bg-accent-dark text-white", title: "SUV / Ertiga", sub: "Ertiga, Carens or equivalent", specs: ["6 Passengers", "4 Luggage Bags", "Dual AC"] },
-                { badge: "Premium / Group", badgeColor: "bg-primary-100 text-primary-dark", btnColor: "bg-primary-dark hover:bg-primary text-white", title: "Innova Crysta / Tempo", sub: "Innova Crysta, 12–26 Seater Tempo", specs: ["7–26 Passengers", "Extra Luggage", "Luxury Seats"] },
+                { badge: "Economy / Executive", badgeColor: "bg-primary-100 text-primary", btnColor: "bg-primary hover:bg-primary-dark text-white", photo: "/vehicles/sedan.png", zoom: "", more: { href: "/delhi-to-agra-sedan-taxi", label: "Delhi to Agra sedan taxi" }, title: "Sedan Cab", sub: "Dzire, Etios or equivalent", specs: ["4 Passengers", "2 Luggage Bags", "Full AC"] },
+                { badge: "Family / Spacious", badgeColor: "bg-accent-100 text-accent-ink", btnColor: "bg-accent hover:bg-accent-dark text-white", photo: "/vehicles/ertiga.png", zoom: "scale-150", more: { href: "/delhi-to-agra-ertiga-taxi", label: "Delhi to Agra Ertiga taxi" }, title: "SUV / Ertiga", sub: "Ertiga, Carens or equivalent", specs: ["6 Passengers", "4 Luggage Bags", "Dual AC"] },
+                { badge: "Premium / Group", badgeColor: "bg-primary-100 text-primary-dark", btnColor: "bg-primary-dark hover:bg-primary text-white", photo: "/vehicles/innova-crysta-cab.png", zoom: "", more: { href: "/delhi-to-agra-innova-crysta-taxi", label: "Delhi to Agra Innova Crysta taxi" }, title: "Innova Crysta", sub: "Innova Crysta", specs: ["7 Passengers", "Extra Luggage", "Luxury Seats"] },
               ].map((car, i) => (
                 <div key={i} className="bg-white rounded-2xl border border-border p-5 shadow-sm space-y-3 flex flex-col justify-between">
                   <div>
                     <span className={`${car.badgeColor} text-[10px] font-black px-2.5 py-1 rounded-full uppercase`}>{car.badge}</span>
+                    {isAgra && (
+                      <div className="relative h-36 mt-3">
+                        <Image src={car.photo} alt={`${car.title} for Delhi to Agra trip`} fill sizes="(max-width: 768px) 90vw, 30vw" className={`object-contain ${car.zoom}`} />
+                      </div>
+                    )}
                     <h3 className="text-base font-black text-dark mt-2">{car.title}</h3>
                     <p className="text-xs text-gray-text font-medium">{car.sub}</p>
                     <ul className="mt-3 space-y-1.5 text-xs text-dark">
                       {car.specs.map((s, si) => (
                         <li key={si} className="flex items-center gap-2 font-bold">
-                          <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500" /> {s}
+                          {isAgra ? <NumberBadge n={si + 1} /> : <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500" />} {s}
                         </li>
                       ))}
                     </ul>
@@ -190,6 +261,11 @@ export default async function GenericCityServicePage({ params }: { params: Promi
                   <a href={`tel:${siteConfig.phone.booking1}`} className={`w-full py-2.5 ${car.btnColor} font-extrabold text-xs text-center rounded-xl transition block`}>
                     Book {car.title}
                   </a>
+                  {isAgra && (
+                    <Link href={car.more.href} className="block text-center text-xs font-bold text-primary hover:underline">
+                      {car.more.label} →
+                    </Link>
+                  )}
                 </div>
               ))}
             </div>
@@ -201,13 +277,52 @@ export default async function GenericCityServicePage({ params }: { params: Promi
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
 
             <div className="lg:col-span-2 space-y-12">
+              {isAgra && (
+                <section className="scroll-mt-20">
+                  <h2 className="text-2xl sm:text-3xl font-black text-dark mb-5">Delhi to Agra Route Map</h2>
+                  <div className="h-[320px] sm:h-[420px] rounded-2xl overflow-hidden border border-border">
+                    <iframe
+                      title="Driving route from Delhi to Agra on Google Maps"
+                      src="https://maps.google.com/maps?saddr=New+Delhi,+Delhi&daddr=Agra,+Uttar+Pradesh&dirflg=d&output=embed"
+                      className="w-full h-full"
+                      loading="lazy"
+                      referrerPolicy="no-referrer-when-downgrade"
+                    />
+                  </div>
+                  <a
+                    href="https://www.google.com/maps/dir/?api=1&origin=New+Delhi,+Delhi&destination=Agra,+Uttar+Pradesh&travelmode=driving"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 mt-3 text-sm font-bold text-primary hover:underline"
+                  >
+                    <MapPin className="w-4 h-4" /> Open route in Google Maps
+                  </a>
+                  <InlineLinks
+                    intro="Planning the drive? Read about the"
+                    links={[["/delhi-to-agra-route-map", "Delhi to Agra route"], ["/delhi-to-agra-distance", "Delhi to Agra distance"], ["/delhi-to-agra-toll-charges", "Yamuna Expressway toll charges"]]}
+                  />
+                </section>
+              )}
+              {rates && <AgraRateList rates={rates} />}
+              {isAgra && (
+                <div className="!mt-4">
+                  <InlineLinks
+                    intro="Compare trip types:"
+                    links={[["/delhi-to-agra-taxi-fare", "Delhi to Agra taxi fare"], ["/delhi-to-agra-one-way-taxi", "one way taxi"], ["/delhi-to-agra-round-trip-taxi", "round trip taxi"], ["/delhi-to-agra-same-day-return-taxi", "same day return taxi"]]}
+                  />
+                  <InlineLinks
+                    intro="Travelling from elsewhere in NCR? See"
+                    links={[["/delhi-airport-to-agra-taxi", "Delhi Airport to Agra taxi"], ["/noida-to-agra-taxi", "Noida to Agra"], ["/gurgaon-to-agra-taxi", "Gurgaon to Agra"], ["/ghaziabad-to-agra-taxi", "Ghaziabad to Agra"], ["/faridabad-to-agra-taxi", "Faridabad to Agra"], ["/agra-to-delhi-taxi", "Agra to Delhi taxi"]]}
+                  />
+                </div>
+              )}
               {cityPage.contentSections && cityPage.contentSections.map((section, index) => (
                 <section key={index} className="scroll-mt-20">
                   <h2 className="text-2xl sm:text-3xl font-black text-dark mb-5">{section.title}</h2>
 
                   {section.content && (
                     <div className="text-base max-w-none">
-                      {renderContent(section.content)}
+                      {renderContent(section.content, isAgra)}
                     </div>
                   )}
 
@@ -218,7 +333,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
                           <h3 className="text-xl font-black text-dark mb-3">{subsection.title}</h3>
                           {subsection.content && (
                             <div className="text-sm">
-                              {renderContent(subsection.content)}
+                              {renderContent(subsection.content, isAgra)}
                             </div>
                           )}
                         </div>
@@ -335,6 +450,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
                 </div>
               )}
 
+              {isAgra && <AgraClusterLinks />}
               {cityPage.faqs && cityPage.faqs.length > 0 && (
                 <div className="pt-8 border-t border-border">
                   <FAQSection
@@ -347,7 +463,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
             </div>
 
             <div className="lg:col-span-1" id="book">
-              <div className="sticky top-28 space-y-6">
+              <div className="lg:sticky lg:top-28 lg:max-h-[calc(100vh-8rem)] lg:overflow-y-auto lg:[scrollbar-width:thin] space-y-6">
                 <BookingForm variant="sidebar" />
                 <div className="bg-gradient-to-br from-primary to-primary rounded-2xl p-6 text-white text-center space-y-4">
                   <div className="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center mx-auto">
@@ -364,7 +480,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
                   <ul className="space-y-2 text-xs text-dark font-semibold">
                     {["Instant WhatsApp & Call Booking", "Multiple payment options (Cash/UPI/Cards)", "Clean & sanitized AC vehicles", "Doorstep pickup & drop-off"].map((item, i) => (
                       <li key={i} className="flex items-center gap-2">
-                        <CheckCircle2 className="w-4 h-4 text-emerald-500 flex-shrink-0" />
+                        {isAgra ? <NumberBadge n={i + 1} /> : <CheckCircle2 className="w-4 h-4 text-emerald-500 flex-shrink-0" />}
                         <span>{item}</span>
                       </li>
                     ))}
@@ -495,7 +611,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
                 {[
                   { badge: "Economy / Executive", badgeColor: "bg-primary-100 text-primary", btnColor: "bg-primary hover:bg-primary-dark text-white", title: "Sedan Cab", sub: "Dzire, Etios or equivalent", specs: ["4 Passengers", "2 Luggage Bags", "Full AC Comfort"] },
                   { badge: "Family / Spacious", badgeColor: "bg-accent-100 text-accent-ink", btnColor: "bg-accent hover:bg-accent-dark text-white", title: "SUV / Ertiga", sub: "Ertiga, Carens or equivalent", specs: ["6 Passengers", "4 Luggage Bags", "Dual AC Comfort"] },
-                  { badge: "Premium / Group", badgeColor: "bg-primary-100 text-primary-dark", btnColor: "bg-primary-dark hover:bg-primary text-white", title: "Innova Crysta / Tempo", sub: "Innova Crysta, 12–26 Seater Tempo", specs: ["7–26 Passengers", "Extra Luggage Space", "Luxury Seats"] },
+                  { badge: "Premium / Group", badgeColor: "bg-primary-100 text-primary-dark", btnColor: "bg-primary-dark hover:bg-primary text-white", title: "Innova Crysta", sub: "Innova Crysta, 12–26 Seater Tempo", specs: ["7–26 Passengers", "Extra Luggage Space", "Luxury Seats"] },
                 ].map((car, i) => (
                   <div key={i} className="bg-white rounded-2xl border border-gray-200 p-5 shadow-sm space-y-3 flex flex-col justify-between">
                     <div>

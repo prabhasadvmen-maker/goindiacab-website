@@ -41,7 +41,8 @@ const nextConfig: NextConfig = {
       { source: '/mini-bus-in-:slug', destination: '/services/mini-bus/:slug' },
       { source: '/cab-service-in-:slug', destination: '/services/cab-service/:slug' },
       { source: '/taxi-service-in-:slug', destination: '/services/taxi-service/:slug' },
-      { source: '/delhi-to-:slug', destination: '/services/delhi-to/:slug' },
+      // The Agra and Nainital URLs have their own pages in cityPages; without this exclusion `next dev` shows the generic route page for it.
+      { source: '/delhi-to-:slug((?!agra-cab-service$).*)', destination: '/services/delhi-to/:slug' },
     ];
   },
 };
