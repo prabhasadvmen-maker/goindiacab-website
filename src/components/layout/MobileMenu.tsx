@@ -97,8 +97,10 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
 
             {/* Download App Link */}
             <div className="bg-white rounded-xl border border-gray-100 overflow-hidden shadow-xs hover:shadow-md transition-shadow">
-              <Link
-                href="/download-app"
+              <a
+                href="https://play.google.com/store/apps/details?id=com.goindiacab.customer&pcampaignid=web_share"
+                target="_blank"
+                rel="noopener noreferrer"
                 onClick={onClose}
                 className="flex items-center space-x-3 p-3 font-bold text-sm text-gray-700 hover:text-primary transition-colors"
               >
@@ -106,7 +108,7 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
                   <Smartphone className="w-4 h-4" />
                 </div>
                 <span>Download App</span>
-              </Link>
+              </a>
             </div>
 
             {/* Login Link */}

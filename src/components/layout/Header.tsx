@@ -80,13 +80,15 @@ export default function Header() {
             Contact Us
           </Link>
 
-          <Link
-            href="/download-app"
+          <a
+            href="https://play.google.com/store/apps/details?id=com.goindiacab.customer&pcampaignid=web_share"
+            target="_blank"
+            rel="noopener noreferrer"
             className="hidden lg:inline-flex whitespace-nowrap items-center gap-1.5 px-3 py-1.5 rounded-lg border border-gray-300 hover:border-primary text-gray-700 hover:text-primary font-bold text-xs transition-all shadow-sm"
           >
             <Smartphone className="w-3.5 h-3.5 text-primary" />
             <span>Download App</span>
-          </Link>
+          </a>
 
           {isLoggedIn ? (
             <button

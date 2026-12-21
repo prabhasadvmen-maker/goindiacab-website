@@ -3,8 +3,11 @@
 import { useState } from "react";
 import { Breadcrumb } from "@/src/components/common/Breadcrumb";
 import { siteConfig } from "@/src/config/site";
-import { Smartphone, CheckCircle2, Star, ShieldCheck, Download, Apple, QrCode, Send } from "lucide-react";
+import { CheckCircle2, Star, ShieldCheck, Download, Apple, QrCode, Send, Car, ArrowRight, Tag } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
+
+const PLAY_STORE_URL = "https://play.google.com/store/apps/details?id=com.goindiacab.customer&pcampaignid=web_share";
 
 export default function DownloadAppPage() {
   const [mobileNum, setMobileNum] = useState("");
@@ -35,30 +38,111 @@ export default function DownloadAppPage() {
       <div className="max-w-[1380px] mx-auto px-4 sm:px-6 pt-8">
         
         {/* Main Banner Hero */}
-        <div className="bg-white border border-primary-100 rounded-3xl p-6 sm:p-12 text-gray-900 relative overflow-hidden mb-12">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            
-            <div className="lg:col-span-7 space-y-6">
-              <span className="inline-flex items-center gap-2 bg-primary-50 border border-primary-100 text-primary text-xs font-black uppercase tracking-wider px-3 py-1.5 rounded-full">
-                <Smartphone className="w-4 h-4" />
-                GoIndiaCab Mobile App
-              </span>
-              
-              <h1 className="text-3xl sm:text-5xl font-black leading-tight text-gray-900">
-                Book Cabs Faster & Travel Hassle-Free with <span className="text-primary">GoIndiaCab</span>
-              </h1>
+        <div className="bg-white border border-primary-100 rounded-3xl overflow-hidden mb-8 relative flex flex-col lg:block">
+          {/* Photo: behind the right side on desktop, below the text on phones */}
+          <div className="order-last relative aspect-[4/5] sm:aspect-[4/3] lg:aspect-auto lg:absolute lg:inset-y-0 lg:right-0 lg:w-[46%]">
+            <Image
+              src="/download-app-banner.svg"
+              alt="GoIndiaCab cab on a hill road with signboards for Delhi, Agra, Jaipur, Shimla, Nainital and Haridwar"
+              fill
+              unoptimized
+              loading="eager"
+              className="object-cover object-right-bottom"
+            />
+          </div>
 
-              <p className="text-gray-600 text-sm sm:text-base font-medium leading-relaxed max-w-xl">
-                Get exclusive app-only discounts, real-time driver tracking, instant invoice downloads, and 24/7 dedicated customer support right at your fingertips.
-              </p>
+          <div className="relative p-6 sm:p-10 space-y-5 lg:w-[60%]">
+            <span className="inline-flex items-center gap-2 bg-primary-50 border border-primary-100 text-primary text-xs font-black uppercase tracking-wider px-3 py-1.5 rounded-full">
+              <ArrowRight className="w-4 h-4" />
+              One-Way Outstation Cab Service
+            </span>
+
+            <h1 className="text-3xl sm:text-4xl xl:text-5xl font-black leading-tight text-gray-900">
+              Book One-Way Outstation Cabs & Travel Your Way with <span className="text-primary">GoIndiaCab</span>
+            </h1>
+
+            <p className="text-gray-600 text-sm sm:text-base font-medium leading-relaxed max-w-xl">
+              Travel from one city to another without paying for a round trip. Book a private one-way cab for comfortable, convenient, and hassle-free intercity travel across India.
+            </p>
+
+            <div className="grid grid-cols-3 gap-3 max-w-xl">
+              <div className="bg-white/95 border border-primary-100 rounded-2xl p-3 sm:p-4 text-center shadow-sm">
+                <ArrowRight className="w-8 h-8 text-primary mx-auto mb-2" />
+                <div className="text-xs sm:text-sm font-black text-gray-900">One-Way Trips</div>
+                <div className="text-[10px] sm:text-xs text-gray-500 font-medium">Pay for one-way travel</div>
+              </div>
+              <div className="bg-white/95 border border-primary-100 rounded-2xl p-3 sm:p-4 text-center shadow-sm">
+                <Car className="w-8 h-8 text-primary mx-auto mb-2" />
+                <div className="text-xs sm:text-sm font-black text-gray-900">Private Cabs</div>
+                <div className="text-[10px] sm:text-xs text-gray-500 font-medium">Sedan, SUV &amp; Tempo Traveller</div>
+              </div>
+              <div className="bg-white/95 border border-primary-100 rounded-2xl p-3 sm:p-4 text-center shadow-sm">
+                <ShieldCheck className="w-8 h-8 text-primary mx-auto mb-2" />
+                <div className="text-xs sm:text-sm font-black text-gray-900">Reliable Travel</div>
+                <div className="text-[10px] sm:text-xs text-gray-500 font-medium">Professional and experienced drivers</div>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap gap-4 pt-1">
+              <a
+                href={PLAY_STORE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-accent hover:bg-accent-dark text-white font-black text-sm px-6 py-3.5 rounded-2xl flex items-center gap-2 shadow-lg shadow-accent/30 transition"
+              >
+                <Download className="w-5 h-5" />
+                Download App
+                <ArrowRight className="w-4 h-4" />
+              </a>
+              <Link
+                href="/contact-us"
+                className="bg-white border border-gray-300 hover:border-primary text-gray-900 font-black text-sm px-6 py-3.5 rounded-2xl flex items-center gap-2 transition"
+              >
+                <Tag className="w-5 h-5 text-primary" />
+                Get a Free Quote
+              </Link>
+            </div>
+          </div>
+        </div>
+
+        {/* Install: store buttons and QR code */}
+        <div className="bg-white border border-primary-100 rounded-3xl p-6 sm:p-10 mb-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div className="lg:col-span-7 space-y-5">
+            <h2 className="text-2xl sm:text-3xl font-black text-gray-900">Get the GoIndiaCab App</h2>
+
+            <div className="flex flex-wrap gap-4">
+              <a
+                href={PLAY_STORE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-white border border-gray-300 text-gray-900 font-extrabold px-6 py-3.5 rounded-2xl flex items-center gap-3 hover:bg-gray-50 transition"
+              >
+                <Download className="w-6 h-6 text-primary" />
+                <div className="text-left">
+                  <div className="text-[10px] uppercase font-bold text-gray-500 leading-none">GET IT ON</div>
+                  <div className="text-sm font-black leading-tight">Google Play</div>
+                </div>
+              </a>
+
+              <div
+                aria-disabled="true"
+                className="bg-gray-900 text-white font-extrabold px-6 py-3.5 rounded-2xl flex items-center gap-3 opacity-70 cursor-default select-none"
+              >
+                <Apple className="w-6 h-6 text-white" />
+                <div className="text-left">
+                  <div className="text-[10px] uppercase font-bold text-gray-300 leading-none">App Store</div>
+                  <div className="text-sm font-black leading-tight">Coming Soon</div>
+                </div>
+              </div>
+            </div>
 
               {/* Badges */}
               <div className="flex flex-wrap gap-4 pt-2">
                 <div className="flex items-center gap-2 bg-primary-50 px-4 py-2 rounded-xl border border-primary-100">
                   <Star className="w-5 h-5 text-accent fill-accent" />
                   <div>
-                    <div className="text-xs font-bold text-gray-900">4.8 / 5 Rating</div>
-                    <div className="text-[10px] text-gray-500">50K+ Active Users</div>
+                    <div className="text-xs font-bold text-gray-900">4.9 / 5 Rating</div>
+                    <div className="text-[10px] text-gray-500">10K+ Active Users</div>
                   </div>
                 </div>
 
@@ -70,51 +154,24 @@ export default function DownloadAppPage() {
                   </div>
                 </div>
               </div>
+          </div>
 
-              {/* App Buttons */}
-              <div className="flex flex-wrap gap-4 pt-4">
-                <a
-                  href="#"
-                  onClick={(e) => { e.preventDefault(); alert("Redirecting to Google Play Store..."); }}
-                  className="bg-white border border-gray-300 text-gray-900 font-extrabold px-6 py-3.5 rounded-2xl flex items-center gap-3 hover:bg-gray-50 transition cursor-pointer"
-                >
-                  <Download className="w-6 h-6 text-primary" />
-                  <div className="text-left">
-                    <div className="text-[10px] uppercase font-bold text-gray-500 leading-none">GET IT ON</div>
-                    <div className="text-sm font-black leading-tight">Google Play</div>
-                  </div>
-                </a>
-
-                <a
-                  href="#"
-                  onClick={(e) => { e.preventDefault(); alert("Redirecting to Apple App Store..."); }}
-                  className="bg-gray-900 border border-gray-900 text-white font-extrabold px-6 py-3.5 rounded-2xl flex items-center gap-3 hover:bg-gray-800 transition cursor-pointer"
-                >
-                  <Apple className="w-6 h-6 text-white" />
-                  <div className="text-left">
-                    <div className="text-[10px] uppercase font-bold text-gray-300 leading-none">DOWNLOAD ON THE</div>
-                    <div className="text-sm font-black leading-tight">App Store</div>
-                  </div>
-                </a>
-              </div>
-            </div>
-
-            {/* Right: App Preview Mockup / QR Code */}
-            <div className="lg:col-span-5 flex flex-col items-center justify-center">
-              <div className="bg-primary-50 p-6 rounded-3xl border border-primary-100 text-center max-w-sm w-full">
+          <div className="lg:col-span-5">
+              <div className="bg-primary-50 p-6 rounded-3xl border border-primary-100 text-center max-w-sm w-full mx-auto">
                 <div className="w-16 h-16 bg-primary text-white rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg">
                   <QrCode className="w-9 h-9" />
                 </div>
                 <h3 className="text-xl font-black text-gray-900 mb-1">Scan to Install</h3>
-                <p className="text-xs text-gray-600 mb-4">Point your camera at the QR code to install GoIndiaCab instantly.</p>
+                <p className="text-xs text-gray-600 mb-4">Point your phone camera at the QR code to install GoIndiaCab from Google Play.</p>
                 
                 <div className="bg-white p-4 rounded-2xl inline-block shadow-inner mb-4">
                   <Image
-                    src="/Goindia-services.png.webp"
-                    alt="GoIndiaCab App QR"
+                    src="/app-qr-playstore.svg"
+                    alt="QR code to install the GoIndiaCab app from Google Play"
+                    unoptimized
                     width={160}
                     height={160}
-                    className="w-40 h-40 object-contain mx-auto"
+                    className="w-44 h-44 object-contain mx-auto"
                   />
                 </div>
 
@@ -145,8 +202,6 @@ export default function DownloadAppPage() {
                   )}
                 </form>
               </div>
-            </div>
-
           </div>
         </div>
 
