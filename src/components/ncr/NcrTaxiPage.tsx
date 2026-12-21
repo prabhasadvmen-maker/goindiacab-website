@@ -150,7 +150,7 @@ export function NcrTaxiPage({ slug }: { slug: string }) {
                   </a>
                 ))}
               </div>
-              <Link href="/best-cab-service-in-delhi" className="mt-4 flex items-center justify-between text-sm font-semibold text-primary hover:underline">
+              <Link href="/cab-service-in-delhi" className="mt-4 flex items-center justify-between text-sm font-semibold text-primary hover:underline">
                 Why travellers choose Go India Cab <ArrowRight className="w-4 h-4" aria-hidden="true" />
               </Link>
             </div>

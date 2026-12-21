@@ -3,6 +3,9 @@ import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { siteConfig } from "@/src/config/site";
+import { AgraRateList, getAgraRates } from "@/src/components/route/AgraRateList";
+import { DelhiCabLinks } from "@/src/components/delhi/DelhiCabLinks";
+import { DelhiCabGuide } from "@/src/components/delhi/DelhiCabGuide";
 import { Container } from "@/src/components/common/Container";
 import { Breadcrumb } from "@/src/components/common/Breadcrumb";
 import { BookingForm } from "@/src/components/booking/BookingForm";
@@ -815,7 +818,23 @@ function JaipurCabServicePage({ locality }: { locality: (typeof cabServiceLocali
 }
 
 // Delhi-specific rich content page
-function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceLocalities)[0] }) {
+const DELHI_PHOTOS = [
+  { src: "/popular-outstation/delhi-airport-pickup-welcome.jpg", alt: "Go India Cab airport pickup at Delhi IGI Airport with a welcome placard and flowers", caption: "Delhi Airport pickup" },
+  { src: "/popular-outstation/delhi-airport-innova-crysta-guests.jpg", alt: "Guests with luggage beside a Go India Cab Innova in Delhi", caption: "Innova cab with room for luggage" },
+  { src: "/popular-outstation/delhi-india-gate-tourists.jpg", alt: "Tourists near India Gate on a Delhi sightseeing cab trip", caption: "Delhi sightseeing at India Gate" },
+];
+
+function DelhiPhoto({ n, priority }: { n: number; priority?: boolean }) {
+  const p = DELHI_PHOTOS[n];
+  return (
+    <figure className="mb-4 sm:float-right sm:ml-6 sm:w-56">
+      <Image src={p.src} alt={p.alt} title={p.caption} width={960} height={1200} sizes="(max-width: 640px) 100vw, 224px" priority={priority} className="w-full h-auto rounded-2xl border border-gray-200" />
+      <figcaption className="text-xs font-semibold text-gray-500 text-center mt-2">{p.caption}</figcaption>
+    </figure>
+  );
+}
+
+async function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceLocalities)[0] }) {
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -845,6 +864,8 @@ function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceLocalit
     ]
   };
 
+  const rates = await getAgraRates();
+
   const routes = [
     { title: "Delhi to Agra Cab", href: "/delhi-to-agra-cab-service" },
     { title: "Delhi to Uttarakhand Taxi Service", href: "/taxi/uttarakhand-taxi-service-from-delhi" },
@@ -868,19 +889,27 @@ function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceLocalit
       <div className="bg-gray-50 py-12 md:py-16 border-b border-gray-200">
         <Container>
           <Breadcrumb items={[{ label: "Cab Service in Delhi" }]} />
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mt-4 leading-tight">
-            Cab Service in Delhi for Local, Airport &amp; Outstation Travel
-          </h1>
-          <p className="text-gray-600 mt-4 max-w-3xl text-lg leading-relaxed">
-            Need a dependable cab service in Delhi for a city ride, airport transfer or an outstation journey? Go India Cab helps you request a taxi for different travel needs. Share your pickup point, destination and travel date to check available cab options and review the fare before confirming.
-          </p>
-          <div className="flex flex-wrap gap-3 mt-6">
-            <a
-              href={`tel:${siteConfig.phone.booking1}`}
-              className="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-bold px-6 py-3 rounded-xl transition-all"
-            >
-              Call {siteConfig.phone.booking1}
-            </a>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center mt-2">
+            <div className="lg:col-span-7">
+              <h1 className="text-3xl md:text-4xl lg:text-[2.75rem] font-bold text-gray-900 mt-4 leading-tight">
+                Cab Service in Delhi for Local, Airport &amp; Outstation Travel
+              </h1>
+              <p className="text-gray-600 mt-4 text-lg leading-relaxed">
+                Need a dependable cab service in Delhi for a city ride, airport transfer or an outstation journey? Go India Cab helps you request a taxi for different travel needs. Share your pickup point, destination and travel date to check available cab options and review the fare before confirming.
+              </p>
+              <div className="flex flex-wrap gap-3 mt-6">
+                <a
+                  href={`tel:${siteConfig.phone.booking1}`}
+                  className="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-bold px-6 py-3 rounded-xl transition-all"
+                >
+                  Call {siteConfig.phone.booking1}
+                </a>
+              </div>
+            </div>
+            <figure className="lg:col-span-5 w-full max-w-md mx-auto">
+              <Image src="/popular-outstation/delhi-to-agra-taj-gate-tour-group.jpg" alt="Tour group at the Taj Mahal gate in Agra on a cab trip from Delhi" width={1600} height={1200} sizes="(max-width: 480px) 100vw, 448px" priority className="w-full h-auto rounded-2xl border border-gray-200 shadow-sm" />
+              <figcaption className="text-sm font-semibold text-gray-600 text-center mt-2">Our guests at the Taj Mahal gate, Agra: a popular day trip from Delhi</figcaption>
+            </figure>
           </div>
         </Container>
       </div>
@@ -892,10 +921,11 @@ function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceLocalit
           <div className="lg:col-span-2 space-y-14">
 
             {/* Section 1: Reliable Taxi */}
-            <section>
+            <section className="flow-root">
               <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
                 Reliable Taxi Service in Delhi for Every Journey
               </h2>
+              <DelhiPhoto n={2} />
               <p className="text-gray-600 leading-relaxed mb-4">
                 Delhi travel needs can vary from a quick local transfer to a full-day booking or an intercity road trip. Go India Cab offers booking options for local cab requirements, airport transfers, outstation travel and corporate journeys, subject to service availability. Share your itinerary before booking so the team can help identify the suitable trip type and vehicle.
               </p>
@@ -920,7 +950,8 @@ function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceLocalit
                   </p>
                 </div>
 
-                <div className="p-6 rounded-2xl border border-gray-100 bg-gray-50">
+                <div className="p-6 rounded-2xl border border-gray-100 bg-gray-50 flow-root">
+                  <DelhiPhoto n={0} />
                   <h3 className="text-xl font-bold text-gray-900 mb-2 flex items-center gap-2">
                     <Plane className="w-5 h-5 text-primary" /> Delhi Airport Taxi Service
                   </h3>
@@ -954,6 +985,7 @@ function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceLocalit
               <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
                 Best Cab Service in Delhi for Outstation Travel
               </h2>
+              <DelhiPhoto n={1} />
               <p className="text-gray-600 leading-relaxed mb-4">
                 If you are comparing options for the best cab service in Delhi for outstation travel, look beyond the starting fare. Check the vehicle category, route coverage, driver allowance, tolls, state taxes, parking, night charges, waiting time and cancellation terms. Ask for a written fare breakup before confirming the trip.
               </p>
@@ -961,7 +993,7 @@ function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceLocalit
                 Go India Cab can help you request a one-way or round-trip taxi for supported destinations from Delhi. Confirm whether sightseeing stops, route changes or additional halts are included or charged separately.
               </p>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div className="clear-both grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div className="p-5 rounded-xl border border-gray-200 bg-white">
                   <h3 className="font-bold text-gray-900 mb-2">One-Way Cab from Delhi</h3>
                   <p className="text-sm text-gray-600 leading-relaxed">
@@ -1027,6 +1059,10 @@ function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceLocalit
               </div>
             </section>
 
+            {rates && <AgraRateList rates={rates} />}
+            <DelhiCabGuide />
+            <DelhiCabLinks />
+
             {/* Section 6: Areas */}
             <section>
               <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
@@ -1074,9 +1110,9 @@ function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceLocalit
                   "Fare details shared for review before booking confirmation.",
                   "Published phone contact for booking support.",
                   "Route and trip requirements can be discussed before confirmation.",
-                ].map((point) => (
+                ].map((point, i) => (
                   <li key={point} className="flex items-start gap-3 text-gray-600">
-                    <Check className="w-5 h-5 text-green-500 shrink-0 mt-0.5" />
+                    <span className="w-6 h-6 rounded-full bg-primary text-white text-xs font-bold flex items-center justify-center shrink-0">{i + 1}</span>
                     <span>{point}</span>
                   </li>
                 ))}

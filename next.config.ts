@@ -30,6 +30,10 @@ const nextConfig: NextConfig = {
     maxInactiveAge: 60 * 1000,
     pagesBufferLength: 5,
   },
+  async redirects() {
+    // Two pages competed for the same search; the older one now lives at the main Delhi page.
+    return [{ source: '/best-cab-service-in-delhi', destination: '/cab-service-in-delhi', permanent: true }];
+  },
   async rewrites() {
     return [
       { source: '/car-rental-in-:slug', destination: '/services/car-rental/:slug' },

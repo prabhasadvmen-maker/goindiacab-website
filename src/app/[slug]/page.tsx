@@ -312,7 +312,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
                   />
                   <InlineLinks
                     intro="Travelling from elsewhere in NCR? See"
-                    links={[["/delhi-airport-to-agra-taxi", "Delhi Airport to Agra taxi"], ["/noida-to-agra-taxi", "Noida to Agra"], ["/gurgaon-to-agra-taxi", "Gurgaon to Agra"], ["/ghaziabad-to-agra-taxi", "Ghaziabad to Agra"], ["/faridabad-to-agra-taxi", "Faridabad to Agra"], ["/agra-to-delhi-taxi", "Agra to Delhi taxi"]]}
+                    links={[["/delhi-airport-to-agra-taxi", "Delhi Airport to Agra taxi"], ["/noida-to-agra-taxi", "Noida to Agra"], ["/gurgaon-to-agra-taxi", "Gurgaon to Agra"], ["/ghaziabad-to-agra-taxi", "Ghaziabad to Agra"], ["/faridabad-to-agra-taxi", "Faridabad to Agra"], ["/agra-to-delhi-taxi", "Agra to Delhi taxi"], ["/cab-service-in-delhi", "cab service in Delhi"]]}
                   />
                 </div>
               )}

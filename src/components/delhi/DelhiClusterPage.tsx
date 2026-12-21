@@ -131,6 +131,7 @@ export function DelhiClusterPage({ slug }: { slug: string }) {
             <section className="mb-12">
               <h2 className="text-2xl font-extrabold text-gray-900 mb-4">Summary</h2>
               <p>{inline(p.conclusion, "concl")}</p>
+              <p className="mt-3">{inline("For local rides, airport transfers and other trips from the capital, see our [cab service in Delhi](/cab-service-in-delhi).", "delhi-hub")}</p>
             </section>
 
             <section className="rounded-2xl border border-primary-100 bg-primary-50 p-6 sm:p-8 text-center">
@@ -207,6 +208,10 @@ export function DelhiClusterLinks({ group, title }: { group: "tempo" | "car"; ti
           </li>
         ))}
       </ul>
+      <p className="mt-4 text-sm text-gray-600">
+        For local, airport and outstation trips, see our{" "}
+        <Link href="/cab-service-in-delhi" className="font-bold text-primary hover:underline">cab service in Delhi</Link>.
+      </p>
     </section>
   )
 }

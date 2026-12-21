@@ -10,7 +10,7 @@
 - [Home and cab booking](https://www.goindiacab.com/): search fares and book a cab (outstation, airport, hourly rental)
 - [About Go India Cab](https://www.goindiacab.com/about-us): company background and service standards
 - [Contact Us](https://www.goindiacab.com/contact-us): phone, WhatsApp, email and enquiry form
-- [Best Cab Service in Delhi](https://www.goindiacab.com/best-cab-service-in-delhi): local packages, airport and outstation cabs from Delhi
+- [Best Cab Service in Delhi](https://www.goindiacab.com/cab-service-in-delhi): local packages, airport and outstation cabs from Delhi
 - [Taxi Service in Gurgaon](https://www.goindiacab.com/taxi-service-in-gurgaon): local and airport cabs in Gurugram
 - [Char Dham Yatra Taxi Service](https://www.goindiacab.com/char-dham-yatra-taxi-service): Yamunotri, Gangotri, Kedarnath and Badrinath taxis
 - [Delhi to Agra Taxi Fare](https://www.goindiacab.com/delhi-to-agra-taxi-fare): fares by vehicle for the Delhi–Agra route
@@ -125,7 +125,7 @@ Booking channels:
 ## 6. KEY PAGES — LOCAL CITY INTENT (people already in the city)
 
 ### Best Cab Service in Delhi
-URL: https://www.goindiacab.com/best-cab-service-in-delhi
+URL: https://www.goindiacab.com/cab-service-in-delhi
 Primary keyword: Best Cab Service in Delhi
 Intent: LOCAL + COMMERCIAL — people comparing cab operators in Delhi
 Local packages (8 hrs / 80 km): Wagon-R ₹1,600, Dzire ₹2,000, Ertiga ₹2,500,
