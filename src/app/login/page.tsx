@@ -4,6 +4,8 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
+import PhoneInput, { isValidPhoneNumber } from "react-phone-number-input";
+import "react-phone-number-input/style.css";
 import { siteConfig } from "@/src/config/site";
 import { ArrowRight, ShieldCheck, Lock, CheckCircle2, Car } from "lucide-react";
 import { Breadcrumb } from "@/src/components/common/Breadcrumb";
@@ -21,8 +23,11 @@ async function apiPost<T>(path: string, body: object): Promise<T> {
   return json as T;
 }
 
+// Indian numbers keep going to the server as the 10 digits they always were; any other country goes as "+<code><number>".
+const apiPhone = (v: string) => (/^\+91\d{10}$/.test(v) ? v.slice(3) : v);
+
 export default function LoginPage() {
-  const [role, setRole] = useState<"customer" | "driver">("customer");
+  // Full international number from the country picker, e.g. "+919876543210" or "+447385955200".
   const [mobile, setMobile] = useState("");
   const [step, setStep] = useState<"mobile" | "otp">("mobile");
   const [otp, setOtp] = useState(["", "", "", "", "", ""]);
@@ -34,10 +39,10 @@ export default function LoginPage() {
 
   const handleSendOtp = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (mobile.length !== 10) { setError("Please enter a valid 10-digit mobile number"); return; }
+    if (!mobile || !isValidPhoneNumber(mobile)) { setError("Please enter a valid mobile number for the selected country"); return; }
     setError(""); setLoading(true);
     try {
-      await apiPost("/api/v1/user/auth/send-otp", { phone: mobile });
+      await apiPost("/api/v1/user/auth/send-otp", { phone: apiPhone(mobile) });
       setStep("otp");
     } catch (err: unknown) {
       setError(err instanceof Error ? err.message : "Failed to send OTP");
@@ -54,7 +59,7 @@ export default function LoginPage() {
     try {
       const res = await apiPost<{ accessToken: string; refreshToken: string; user: { name: string } }>(
         "/api/v1/user/auth/verify-otp",
-        { phone: mobile, otp: enteredOtp }
+        { phone: apiPhone(mobile), otp: enteredOtp }
       );
       localStorage.setItem("user_token", res.accessToken);
       localStorage.setItem("user_refresh", res.refreshToken);
@@ -72,7 +77,7 @@ export default function LoginPage() {
   const handleResendOtp = async () => {
     setError(""); setLoading(true);
     try {
-      await apiPost("/api/v1/user/auth/resend-otp", { phone: mobile });
+      await apiPost("/api/v1/user/auth/resend-otp", { phone: apiPhone(mobile) });
     } catch (err: unknown) {
       setError(err instanceof Error ? err.message : "Failed to resend OTP");
     } finally {
@@ -133,33 +138,6 @@ export default function LoginPage() {
           {/* Right Form Area */}
           <div className="lg:col-span-7 p-6 sm:p-12 flex flex-col justify-center">
             
-            {/* Role Switcher */}
-            <div className="flex items-center bg-gray-100 p-1 rounded-2xl mb-8 max-w-sm">
-              <button
-                type="button"
-                onClick={() => { setRole("customer"); setStep("mobile"); setIsSuccess(false); setError(""); setOtp(["","","","","",""]); }}
-                className={`flex-1 py-2.5 text-xs font-black rounded-xl transition-all cursor-pointer ${
-                  role === "customer"
-                    ? "bg-white text-primary shadow-sm"
-                    : "text-gray-500 hover:text-gray-900"
-                }`}
-              >
-                Customer Login
-              </button>
-
-              <button
-                type="button"
-                onClick={() => { setRole("driver"); setStep("mobile"); setIsSuccess(false); setError(""); setOtp(["","","","","",""]); }}
-                className={`flex-1 py-2.5 text-xs font-black rounded-xl transition-all cursor-pointer ${
-                  role === "driver"
-                    ? "bg-white text-primary shadow-sm"
-                    : "text-gray-500 hover:text-gray-900"
-                }`}
-              >
-                Driver Portal
-              </button>
-            </div>
-
             {isSuccess ? (
               <div className="text-center py-8 space-y-4">
                 <div className="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mx-auto shadow-md">
@@ -167,7 +145,7 @@ export default function LoginPage() {
                 </div>
                 <h3 className="text-2xl font-black text-gray-900">Successfully Logged In!</h3>
                 <p className="text-sm font-bold text-gray-600">
-                  Welcome{userName ? `, ${userName}` : ""}! You are now logged in to GoIndiaCab {role === "driver" ? "Driver Portal" : "Customer Portal"}.
+                  Welcome{userName ? `, ${userName}` : ""}! You are now logged in to GoIndiaCab.
                 </p>
                 <Link
                   href="/"
@@ -180,10 +158,10 @@ export default function LoginPage() {
               <form onSubmit={handleSendOtp} className="space-y-6">
                 <div>
                   <h3 className="text-2xl font-black text-gray-900">
-                    {role === "customer" ? "Customer Login / Sign Up" : "Driver Partner Login"}
+                    Customer Login / Sign Up
                   </h3>
                   <p className="text-xs font-bold text-gray-500 mt-1">
-                    Enter your registered 10-digit mobile number to receive OTP.
+                    Select your country and enter your mobile number to receive OTP.
                   </p>
                 </div>
 
@@ -191,17 +169,15 @@ export default function LoginPage() {
                   <label className="block text-xs font-black text-gray-700 uppercase tracking-wider mb-2">
                     Mobile Number
                   </label>
-                  <div className="relative">
-                    <span className="absolute left-4 top-1/2 -translate-y-1/2 font-black text-gray-500 text-sm">
-                      +91
-                    </span>
-                    <input
-                      type="tel"
+                  <div className="w-full px-4 py-3.5 bg-gray-50 border border-gray-300 rounded-2xl text-base focus-within:border-primary focus-within:bg-white transition">
+                    <PhoneInput
+                      aria-label="Mobile Number"
+                      international
+                      defaultCountry="IN"
                       value={mobile}
-                      onChange={(e) => setMobile(e.target.value.replace(/\D/g, "").slice(0, 10))}
-                      placeholder="9876543210"
-                      required
-                      className="w-full pl-14 pr-4 py-3.5 bg-gray-50 border border-gray-300 rounded-2xl text-base font-black text-gray-900 focus:outline-none focus:border-primary focus:bg-white transition"
+                      onChange={(v) => { setMobile(v ?? ""); if (error) setError(""); }}
+                      placeholder="Mobile number"
+                      className="phone-input-field"
                     />
                   </div>
                 </div>
@@ -227,7 +203,7 @@ export default function LoginPage() {
                 <div>
                   <h3 className="text-2xl font-black text-gray-900">Enter Verification Code</h3>
                   <p className="text-xs font-bold text-gray-500 mt-1">
-                    OTP sent to <span className="text-gray-900 font-black">+91 {mobile}</span>.{" "}
+                    OTP sent to <span className="text-gray-900 font-black">{mobile}</span>.{" "}
                     <button type="button" onClick={() => { setStep("mobile"); setError(""); setOtp(["","","","","",""]); }} className="text-primary underline cursor-pointer">
                       Edit Number
                     </button>
