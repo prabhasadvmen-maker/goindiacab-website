@@ -1,6 +1,8 @@
 "use client";
 
 import { useState } from "react";
+import PhoneInput, { isValidPhoneNumber } from "react-phone-number-input";
+import "react-phone-number-input/style.css";
 import { Button } from "@/src/components/common/Button";
 import { CheckCircle, Shield, CreditCard, Lock, Loader2 } from "lucide-react";
 
@@ -29,15 +31,23 @@ const BASE = process.env.NEXT_PUBLIC_API_URL || "";
 export default function PayNowForm() {
   const [status, setStatus] = useState<Status>("idle");
   const [errorMsg, setErrorMsg] = useState("");
+  // Full international number (E.164, e.g. "+919876543210" or "+447385955200"): the country comes from the picker.
+  const [phone, setPhone] = useState("");
+  const [phoneError, setPhoneError] = useState("");
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    setStatus("processing");
     setErrorMsg("");
+
+    if (!phone || !isValidPhoneNumber(phone)) {
+      setPhoneError("Enter a valid phone number for the selected country");
+      return;
+    }
+    setPhoneError("");
+    setStatus("processing");
 
     const form = e.currentTarget;
     const name = (form.elements.namedItem("pay_name") as HTMLInputElement).value.trim();
-    const phone = (form.elements.namedItem("pay_phone") as HTMLInputElement).value.trim();
     const email = (form.elements.namedItem("pay_email") as HTMLInputElement).value.trim();
     const amount = Number((form.elements.namedItem("pay_amount") as HTMLInputElement).value);
 
@@ -67,7 +77,7 @@ export default function PayNowForm() {
         order_id: orderData.orderId,
         name: "GoIndiaCab",
         description: "Cab Booking Payment",
-        prefill: { name, contact: "+91" + phone, email },
+        prefill: { name, contact: phone, email },
         theme: { color: "#4054B8" },
         handler: () => {
           setStatus("success");
@@ -125,7 +135,19 @@ export default function PayNowForm() {
           </div>
           <div>
             <label htmlFor="pay_phone" className="block text-sm font-medium text-dark mb-2">Phone Number *</label>
-            <input type="tel" id="pay_phone" required pattern="[6-9][0-9]{9}" className="w-full px-4 py-3 rounded-xl border border-border focus:ring-2 focus:ring-primary outline-none bg-gray-50" placeholder="9876543210" />
+            <div className={`w-full px-4 py-3 rounded-xl border bg-gray-50 focus-within:ring-2 focus-within:ring-primary ${phoneError ? "border-red-400" : "border-border"}`}>
+              <PhoneInput
+                id="pay_phone"
+                aria-label="Phone Number"
+                international
+                defaultCountry="IN"
+                value={phone}
+                onChange={(v) => { setPhone(v ?? ""); if (phoneError) setPhoneError(""); }}
+                className="phone-input-field"
+                placeholder="Phone number"
+              />
+            </div>
+            {phoneError && <p className="mt-1.5 text-sm text-red-600">{phoneError}</p>}
           </div>
         </div>
         <div>
