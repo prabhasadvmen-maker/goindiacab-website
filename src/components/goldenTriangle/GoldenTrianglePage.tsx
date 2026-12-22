@@ -10,11 +10,19 @@ import { FAQSection } from "@/src/components/faq/FAQSection"
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget"
 import { BlockView, inline } from "@/src/components/agra/AgraClusterPage"
 import { GoldenTriangleEnquiry } from "@/src/components/goldenTriangle/GoldenTriangleEnquiry"
-import { GOLDEN_TRIANGLE, GT_GROUPS, GT_LINKS, gtHref } from "@/src/data/goldenTriangle"
+import { GOLDEN_TRIANGLE, GOLDEN_TRIANGLE_SLUGS, GT_GROUPS, GT_LINKS, gtHref } from "@/src/data/goldenTriangle"
 import { PILLAR, RATE, WA } from "@/src/data/goldenTriangle/shared"
 import type { GTGroup, GTPage as Page } from "@/src/data/goldenTriangle/types"
 
 const GROUP_ICON: Record<GTGroup, typeof Map> = { pillar: Landmark, route: Route, itinerary: Map, airport: Plane, vehicle: Car, international: Globe2 }
+
+const BOOK_NOTE: ((label: string) => string)[] = [
+  (l) => `To book the ${l}, tell us where you start and finish, your dates, how many people travel and the car you like. Our quote then splits the price into distance fare, driver allowance, tolls, parking and taxes, so every line is visible before you agree. Our cancellation rules are in the`,
+  (l) => `Planning ${l}? Share your route, travel dates, group size and preferred car. Before you confirm anything, you get a quote showing the km rate, the likely distance and each extra charge on its own line. You can read the cancellation policy in our`,
+  (l) => `For ${l} bookings, send the pickup point, the drop, the dates, the number of travellers and the car you want. We reply with a written fare split into the per-km charge, estimated distance, driver allowance, tolls and parking, and you decide after reading it. For refunds and changes, see the`,
+  (l) => `Ready to arrange ${l}? Give us your pickup and drop, the days you travel, how many of you there are and your choice of car. The quote we send names every charge separately, from the per-km fare to tolls, parking and tax. The cancellation terms sit in our`,
+  (l) => `Want a price for ${l}? Message us the start and end points, your travel days, the party size and the vehicle you prefer, and an itemised quote comes back before any payment is asked for. Details on changes and cancellations are in the`,
+]
 
 export function goldenTriangleMetadata(slug: string): Metadata {
   const p = GOLDEN_TRIANGLE[slug]
@@ -190,7 +198,7 @@ export function GoldenTrianglePage({ slug }: { slug: string }) {
             </div>
             {/* Banner images are 3:2 with text in them: show the whole image, never crop */}
             <div className="lg:col-span-5 relative w-full aspect-[3/2] rounded-2xl overflow-hidden border border-gray-200 bg-white">
-              <Image src={p.image.src} alt={p.image.alt} fill sizes="(max-width: 1024px) 100vw, 40vw" className={p.image.photo ? "object-cover" : "object-contain"} priority />
+              <Image src={p.image.src} alt={p.image.alt} fill sizes="(max-width: 1024px) 100vw, 40vw" className={p.image.photo ? "object-cover" : "object-contain"} style={p.image.position ? { objectPosition: p.image.position } : undefined} priority />
             </div>
           </div>
           <dl className="grid grid-cols-2 md:grid-cols-4 gap-3 mt-8">
@@ -210,13 +218,36 @@ export function GoldenTrianglePage({ slug }: { slug: string }) {
             {p.sections.map((s, si) => (
               <section key={s.h2} id={s.id} className={`mb-12 flow-root scroll-mt-24${si === 0 ? " quick-answer" : ""}`}>
                 <h2 className="text-2xl font-extrabold text-gray-900 mb-4">{s.h2}</h2>
-                {p.photos?.filter((f) => f.section === s.h2).map((f) => (
-                  <figure key={f.src} className="mb-4 sm:float-right sm:ml-6 sm:w-64">
-                    <Image src={f.src} alt={f.alt} title={f.caption} width={f.width} height={f.height} sizes="(max-width: 640px) 100vw, 256px" className="w-full h-auto rounded-2xl border border-gray-200" />
-                    <figcaption className="text-xs font-semibold text-gray-500 text-center mt-2">{f.caption}</figcaption>
-                  </figure>
-                ))}
-                {s.blocks.map((b, bi) => <BlockView key={bi} b={slug === "golden-triangle-taxi" && b.t === "ul" ? { ...b, t: "ol" } : b} k={`s${si}b${bi}`} />)}
+                {(() => {
+                  const ph = p.photos?.filter((f) => f.section === s.h2) ?? []
+                  if (ph.length > 1) {
+                    return (
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+                        {ph.map((f) => (
+                          <figure key={f.src}>
+                            <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-gray-200">
+                              <Image src={f.src} alt={f.alt} title={f.caption} fill sizes="(max-width: 640px) 100vw, 320px" className="object-cover" style={{ objectPosition: f.height > f.width ? "50% 55%" : "50% 50%" }} />
+                            </div>
+                            <figcaption className="text-xs font-semibold text-gray-500 text-center mt-2">{f.caption}</figcaption>
+                          </figure>
+                        ))}
+                      </div>
+                    )
+                  }
+                  return ph.map((f) => (
+                    <figure key={f.src} className="mb-4 sm:float-right sm:ml-6 sm:w-64">
+                      {f.height > f.width * 1.3 ? (
+                        <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border border-gray-200">
+                          <Image src={f.src} alt={f.alt} title={f.caption} fill sizes="(max-width: 640px) 100vw, 256px" className="object-cover" style={{ objectPosition: "50% 55%" }} />
+                        </div>
+                      ) : (
+                        <Image src={f.src} alt={f.alt} title={f.caption} width={f.width} height={f.height} sizes="(max-width: 640px) 100vw, 256px" className="w-full h-auto rounded-2xl border border-gray-200" />
+                      )}
+                      <figcaption className="text-xs font-semibold text-gray-500 text-center mt-2">{f.caption}</figcaption>
+                    </figure>
+                  ))
+                })()}
+                {s.blocks.map((b, bi) => <BlockView key={bi} b={b.t === "ul" ? { ...b, t: "ol" } : b} k={`s${si}b${bi}`} />)}
               </section>
             ))}
 
@@ -231,9 +262,8 @@ export function GoldenTrianglePage({ slug }: { slug: string }) {
             <section className="rounded-2xl border border-primary-100 bg-primary-50 p-6 sm:p-8">
               <h2 className="text-2xl font-extrabold text-gray-900 text-center">Book Your Golden Triangle Taxi</h2>
               <p className="text-gray-600 mt-2 max-w-xl mx-auto text-center">
-                Send your pickup and drop points, dates, number of passengers and the car you prefer. The written quote lists
-                the per-km fare, estimated km, driver allowance, tolls, parking and taxes separately before you confirm.
-                Cancellation terms are in our <Link href="/terms-conditions" className="text-primary font-semibold hover:underline">Terms &amp; Conditions</Link>.
+                {BOOK_NOTE[Math.max(0, GOLDEN_TRIANGLE_SLUGS.indexOf(slug)) % BOOK_NOTE.length](p.label)}{" "}
+                <Link href="/terms-conditions" className="text-primary font-semibold hover:underline">Terms &amp; Conditions</Link>.
               </p>
               <div className="flex flex-col sm:flex-row gap-3 justify-center mt-5">
                 <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center justify-center gap-2 bg-primary hover:bg-primary-dark text-white font-bold px-6 py-3 rounded-xl transition">

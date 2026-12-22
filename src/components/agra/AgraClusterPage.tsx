@@ -90,7 +90,7 @@ export function BlockView({ b, k }: { b: Block; k: string }) {
       )
     case "map": {
       const q = new URLSearchParams({ saddr: b.origin, daddr: b.via ? `${b.via} to:${b.destination}` : b.destination, output: "embed" })
-      const open = new URLSearchParams({ api: "1", origin: b.origin, destination: b.destination, travelmode: "driving", ...(b.via ? { waypoints: b.via } : {}) })
+      const open = new URLSearchParams({ api: "1", origin: b.origin, destination: b.destination, travelmode: "driving", ...(b.via ? { waypoints: b.via.replace(/ to:/g, "|") } : {}) })
       return (
         <figure className="mb-4">
           <div className="aspect-[4/3] sm:aspect-[16/9] w-full overflow-hidden rounded-2xl border border-gray-200 bg-gray-50">
@@ -197,7 +197,7 @@ export function AgraClusterPage({ slug }: { slug: string }) {
         <Container>
           <Breadcrumb items={[{ label: "Home", href: "/" }, { label: MAIN.label, href: MAIN.href }, { label: p.label }]} />
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mt-6">
-            <div className={slug === "delhi-airport-to-agra-taxi" ? "lg:col-span-12 space-y-4" : "lg:col-span-7 space-y-4"}>
+            <div className="lg:col-span-7 space-y-4">
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-tight">{p.h1}</h1>
               {p.intro.map((t, i) => <p key={i} className="text-gray-600 text-base sm:text-lg leading-relaxed">{inline(t, `intro${i}`)}</p>)}
               <div className="flex flex-wrap gap-3 pt-1">
@@ -209,11 +209,9 @@ export function AgraClusterPage({ slug }: { slug: string }) {
                 </a>
               </div>
             </div>
-            {slug !== "delhi-airport-to-agra-taxi" && (
-              <div className="lg:col-span-5 relative h-[220px] sm:h-[300px] rounded-2xl overflow-hidden border border-gray-200">
-                <Image src={p.image.src} alt={p.image.alt} fill sizes="(max-width: 1024px) 100vw, 40vw" className="object-cover" priority />
-              </div>
-            )}
+            <div className="lg:col-span-5 relative h-[220px] sm:h-[300px] rounded-2xl overflow-hidden border border-gray-200">
+              <Image src={p.image.src} alt={p.image.alt} fill sizes="(max-width: 1024px) 100vw, 40vw" className="object-cover" style={p.image.position ? { objectPosition: p.image.position } : undefined} priority />
+            </div>
           </div>
           <dl className="grid grid-cols-2 md:grid-cols-4 gap-3 mt-8">
             {p.facts.map(([k, v]) => (

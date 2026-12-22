@@ -7,7 +7,7 @@ export const GT_IMG = {
   rajasthan: { src: "/outstation-images/Rajasthan-Taxi-Services.jpg.webp", alt: "Travellers with suitcases beside a white Innova Crysta taxi for a Rajasthan road trip" },
   delhi: { src: "/all-tabs-image/Delhi-One-Day-Tour.jpg.webp", alt: "Lotus Temple in Delhi, a stop on the Delhi sightseeing day of the Golden Triangle" },
   up: { src: "/outstation-images/Uttar-Pradesh-Taxi-Services.jpg.webp", alt: "Taxi travelling between Agra and Delhi in Uttar Pradesh" },
-  airport: { src: "/offer_airplane.webp", alt: "Plane landing at Delhi Airport before a private taxi transfer" },
+  airport: { src: "/guest-photos/delhi-airport-welcome-sign-guests-with-driver.jpg", alt: "Go India Cab driver welcoming guests with a name sign at Delhi Airport before a private taxi transfer", photo: true, position: "50% 18%" },
   sedan: { src: "/hero_white_sedan.webp", alt: "White sedan taxi used for Golden Triangle trips" },
 }
 

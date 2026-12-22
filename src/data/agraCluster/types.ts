@@ -26,7 +26,7 @@ export type ClusterPage = {
   metaDescription: string
   h1: string
   intro: string[]
-  image: { src: string; alt: string }
+  image: { src: string; alt: string; position?: string }
   facts: [string, string][]
   sections: Section[]
   faqs: { question: string; answer: string }[]

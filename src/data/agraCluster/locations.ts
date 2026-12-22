@@ -10,13 +10,13 @@ export const locationPages: ClusterPage[] = [
     kind: "location",
     keyword: "delhi airport to agra taxi",
     label: "Delhi Airport to Agra Taxi",
-    metaTitle: "Delhi Airport to Agra Taxi – IGI T1, T2, T3 Pickup",
-    metaDescription: "Taxi from Delhi Airport (IGI T1, T2, T3) straight to Agra. Flight tracking, meet at arrivals, luggage help, 24x7 pickups. Sedan, Ertiga, Innova Crysta and Tempo Traveller.",
-    h1: "Delhi Airport to Agra Taxi",
+    metaTitle: "Delhi Airport to Agra Taxi – Flight-Tracked IGI Pickup",
+    metaDescription: "Book a Delhi Airport to Agra taxi from IGI T1, T2 or T3. The driver tracks your flight and meets you at arrivals; 240 km in about 4 hours. Open 24x7.",
+    h1: "Delhi Airport to Agra Taxi: Direct Transfer from IGI",
     intro: [
       "Land at Indira Gandhi International Airport and head straight to Agra without going into central Delhi. The driver tracks your flight, meets you at arrivals and drives about 240 km to your Agra hotel, usually in four to four and a half hours.",
     ],
-    image: { src: "/offer_airplane.webp", alt: "Flight arriving at Delhi Airport before a taxi transfer to Agra" },
+    image: { src: "/guest-photos/delhi-airport-welcome-sign-guests-with-driver.jpg", alt: "Go India Cab driver welcoming guests with a name sign at Delhi Airport before the transfer to Agra", position: "50% 18%" },
     facts: [
       ["Pickup", "IGI T1 / T2 / T3"],
       ["Distance", "≈ 235–250 km"],
