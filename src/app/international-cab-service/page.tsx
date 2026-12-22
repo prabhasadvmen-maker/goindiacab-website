@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
-import { galleryPhotos } from "@/src/data/placePhotos";
 import { guestPhotos } from "@/src/data/intlPhotos";
 import { GuestPhotoFigure } from "@/src/components/common/GuestPhotoFigure";
 import { ArrowRight, Plane, ShieldCheck, Headphones, MapPinned } from "lucide-react";
@@ -237,22 +235,7 @@ export default function InternationalHubPage() {
           ))}
         </div>
 
-        {/* Agra and Jaipur, beside the Golden Triangle links */}
-        <div className="mt-16 flex flex-col sm:flex-row items-center sm:items-start justify-center gap-4 [&>figure]:float-none [&>figure]:ms-0">
-          <GuestPhotoFigure photo={PHOTOS[1]} />
-          <GuestPhotoFigure photo={PHOTOS[2]} />
-        </div>
-
-        <div className="mt-10 grid grid-cols-2 md:grid-cols-4 gap-4">
-          {galleryPhotos("en", "places our international travellers visit").slice(0, 12).map((p) => (
-            <figure key={p.src}>
-              <Image src={p.src} alt={p.alt} title={p.caption} width={p.width} height={p.height} sizes="(max-width: 768px) 50vw, 300px" className="w-full aspect-[4/3] object-cover rounded-2xl border border-border" />
-              <figcaption className="text-xs font-semibold text-gray-500 text-center mt-2">{p.caption}</figcaption>
-            </figure>
-          ))}
-        </div>
-
-        <div className="mt-8">
+        <div className="mt-16">
           <GoldenTriangleIntlLinks locale="en" />
         </div>
 
