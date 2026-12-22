@@ -1,0 +1,44 @@
+import { CP, routePage } from "./route"
+import { p, ol } from "@/src/data/enUsCluster/types"
+
+export const TO_MUSSOORIE = routePage({
+  slug: "chandigarh-to-mussoorie-cab-service", h1: "Chandigarh to Mussoorie by Cab: The Hill Climb Made Easy", dest: "Mussoorie", km: 205, hours: "5 to 6 hours", mapTo: "Mussoorie", variant: 2,
+  tagline: "The Queen of the Hills by Road",
+  metaTitle: "Chandigarh to Mussoorie Cab: Route, Time & Fares",
+  metaDescription: "Book a Chandigarh to Mussoorie cab via Dehradun for Kempty Falls and Mall Road. See route, drive time, best car and an indicative fare table before you book.",
+  keywords: ["chandigarh to mussoorie cab service", "chandigarh to mussoorie taxi", "chandigarh to mussoorie distance", "chandigarh to mussoorie taxi fare", "chandigarh to mussoorie one way cab"],
+  intro: "Mussoorie sits on a ridge above the Doon valley at about 2,000 meters, with a long Mall Road, waterfalls in the forest and views of the plains on a clear day. From Chandigarh the town is about 205 km, and the drive splits into two parts: a quick run to Dehradun and a winding climb of about 35 km to the ridge. Because the final stretch is steep and often busy, the choice of car, the hour of arrival and the day of the week matter more than the distance suggests. This page explains the route, the climb, parking rules and how to plan a stay.",
+  quickA: "Mussoorie is about **205 km** from Chandigarh, and the drive takes **5 to 6 hours** via Dehradun, including the last **35 km** of hill road. An **Innova Crysta** or **Ertiga** suits the climb, and a **sedan** works for light luggage.",
+  links: ["chandigarh-to-dehradun-cab-service", "chandigarh-to-rishikesh-cab-service", "chandigarh-to-haridwar-cab-service", "chandigarh-to-shimla-cab-service", "family-tour-cab-in-chandigarh", "innova-crysta-on-rent-in-chandigarh"],
+  photos: { 3: CP.seatsCream, 6: CP.vanSunset },
+  overview: {
+    heading: "The route from Chandigarh to Mussoorie",
+    p1: "The road first reaches Dehradun, either by the Paonta Sahib foothill route or through Saharanpur. From Dehradun the Mussoorie road climbs through Rajpur and Jharipani, with views over the valley on the way up. The last stretch is narrow and steep, with traffic on weekends and in the tourist season.",
+    stretches: [["Panchkula and Naraingarh", "about 20 to 55 km", "Foothill road begins"], ["Paonta Sahib", "about 115 to 120 km", "A Yamuna crossing"], ["Dehradun", "about 170 km", "The valley city and the start of the climb"], ["Rajpur", "about 185 km", "The foot of the Mussoorie road"], ["Mussoorie", "about 205 km", "The Mall Road area has limited parking"]],
+    p2: "A common pattern is to reach Dehradun for lunch and complete the climb in the afternoon.",
+  },
+  fareNote: "Fares depend on the car, the date and whether you go one way or round trip. The table shows the indicative base distance charge for a round trip, calculated as twice the route distance at the published per-kilometer rate. Driver allowance, tolls, parking and state taxes are listed separately, and Uttarakhand entry charges can apply.",
+  timing: { heading: "Timing the climb", paras: ["The plains part of the trip is quick, and the climb adds about an hour and a half. A start at seven in the morning reaches the ridge in the early afternoon. On weekends and holidays, the last 10 km can take another hour because of the queue of cars.", "Try to avoid arriving after dark. The road is steep, lighting is limited and fog is common in the monsoon and winter."],
+    table: { head: ["Plan", "Leave Chandigarh", "Reach Mussoorie"], rows: [["Standard", "7 AM", "1 to 2 PM"], ["Early", "5 to 6 AM", "11 AM to noon"], ["Weekend peak", "6 AM", "1 to 3 PM"]], caption: "Typical timings; weekends add delay." } },
+  car: { heading: "Choosing a car for Mussoorie", rows: [["Sedan", "1 to 3 people", "Easy to park; the climb is steep but short"], ["Ertiga or Carens", "A family of up to 6", "Good space for luggage"], ["Innova Crysta", "Elders and children", "Higher seats and a steady climb"], ["Tempo Traveller", "Groups of 9 to 12", "The ridge road is narrow; confirm the stop point"]], para: "A smaller car is easier on narrow lanes and in crowded parking. For a larger family, an Ertiga is a good balance." },
+  sights: { heading: "What to see in Mussoorie", head: ["Place", "Where", "Good for"], rows: [["Mall Road", "Centre", "A long evening walk, shops and cafes"], ["Kempty Falls", "About 15 km", "A waterfall that is crowded in summer"], ["Gun Hill", "Near the Mall", "A ropeway and mountain views"], ["Lal Tibba", "Landour", "The highest point with a telescope"], ["Company Garden", "About 3 km", "A small garden and a pond"], ["Landour Bazaar", "Landour", "A quiet area with old cafes"]], paras: ["Mussoorie is best explored on foot. The Mall Road is a pedestrian zone in the evening, and parking is limited near the centre.", "Some sights have local taxi arrangements. We explain how they apply on your dates when you book."] },
+  extra: [
+    { heading: "Parking and vehicle rules on the ridge", blocks: [p("Mussoorie limits traffic during peak hours, and vehicles from outside may need to pay an entry fee or park at designated lots. The Mall Road itself is closed to most cars in the evening. Your driver will drop you near your hotel if the road allows, or at the closest permitted point."), p("Book a hotel with parking if you can. Call ahead to confirm access, because some properties lie on steep lanes where larger vehicles cannot go.")] },
+    { heading: "Mussoorie with Dehradun, Rishikesh and Haridwar", blocks: [p("Mussoorie fits neatly into a loop through Uttarakhand. A typical plan is Chandigarh, Mussoorie, Rishikesh, Haridwar and back. See our [Chandigarh to Rishikesh cab service](/chandigarh-to-rishikesh-cab-service) page for the river leg.")] },
+  ],
+  season: { rows: [["March to June", "Pleasant, the main tourist season", "Book early; expect traffic on weekends"], ["July to September", "Monsoon, fog and landslides", "Allow extra time; avoid night driving"], ["October to November", "Clear skies and views", "A quieter time"], ["December to February", "Cold, occasional snow", "Check road status; carry warm clothes"]], para: "Snow is possible in January and February, and it can close the upper road for a short time." },
+  itinerary: { heading: "Sample plans", items: ["**Two days:** Drive up, evening on the Mall, Kempty Falls and Gun Hill the next morning, return.", "**Three days:** Add Landour and Lal Tibba.", "**Four days:** Add Dehradun and Sahastradhara.", "**Six days:** Add Rishikesh and Haridwar."], para: "A round trip is the natural choice, because the same car and driver stay with you." },
+  tips: { heading: "Tips for a smooth trip", items: ["Start early, especially on weekends.", "Carry a jacket; evenings are cool even in summer.", "Keep cash for parking and small purchases.", "Avoid driving the climb in heavy rain or fog.", "Share the driver's details with someone at home."] },
+  faqs: [
+    { question: "How far is Mussoorie from Chandigarh?", answer: "About 205 km by road via Dehradun. The drive takes five to six hours, including the hill climb." },
+    { question: "What is the taxi fare from Chandigarh to Mussoorie?", answer: "It depends on the car, the date and whether you go one way or round trip. The indicative base distance charge is on this page, and the exact quote appears before you pay." },
+    { question: "Which car is best for Mussoorie?", answer: "An Innova Crysta or Ertiga gives a steady ride on the climb. A sedan is easy to park and suits up to three people." },
+    { question: "Can cars go to the Mall Road?", answer: "The Mall Road is largely closed to cars in the evening. The driver drops you near your hotel or at the nearest permitted point." },
+    { question: "Is a one-way cab available?", answer: "It depends on the date. Enter the route in the search box, and the one-way option appears with its fare if it is available." },
+    { question: "Is the road safe in the monsoon?", answer: "Fog and landslides can slow the climb. Allow extra time, avoid night driving and check the status before you go." },
+    { question: "Can I combine Mussoorie with Rishikesh?", answer: "Yes. Mention both when you book, so that the quote includes the extra distance." },
+    { question: "Are tolls and state taxes included?", answer: "They are shown as separate lines at current rates. A state tax appears where your route enters Uttarakhand." },
+    { question: "How many days should I plan?", answer: "Two to three days suit Mussoorie. A longer plan can include Dehradun, Rishikesh and Haridwar." },
+    { question: "Can I book a Tempo Traveller for a group?", answer: "Yes, but the ridge road is narrow. A Tempo Traveller seats up to twelve, and we confirm the stop point for your date." },
+  ],
+})

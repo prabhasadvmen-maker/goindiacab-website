@@ -70,7 +70,7 @@ function RoadChips({ road }: { road: string }) {
   )
 }
 
-export function RichText({ content, linker, keyBase }: { content: string; linker: Linker; keyBase: string }) {
+export function RichText({ content, linker, keyBase, numbered = false }: { content: string; linker: Linker; keyBase: string; numbered?: boolean }) {
   return (
     <>
       {content.split(/\n{2,}/).map((block, bi) => {
@@ -90,7 +90,11 @@ export function RichText({ content, linker, keyBase }: { content: string; linker
             <ul key={bi} className="space-y-2 my-4">
               {bullets.map((l, li) => (
                 <li key={li} className="flex items-start gap-2 text-gray-600 leading-relaxed">
-                  <Check className="w-5 h-5 text-primary shrink-0 mt-0.5" aria-hidden />
+                  {numbered ? (
+                    <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary text-xs font-bold text-white mt-0.5" aria-hidden>{li + 1}</span>
+                  ) : (
+                    <Check className="w-5 h-5 text-primary shrink-0 mt-0.5" aria-hidden />
+                  )}
                   <span>{renderInline(l.slice(2), linker, `${keyBase}-${bi}-${li}`)}</span>
                 </li>
               ))}

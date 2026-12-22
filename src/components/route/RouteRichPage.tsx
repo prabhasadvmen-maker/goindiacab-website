@@ -244,8 +244,31 @@ export async function RouteRichPage({ slug }: { slug: string }) {
               </p>
             </section>
 
+            {dest === "Chandigarh" && (
+              <section className="scroll-mt-20">
+                <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Delhi to Chandigarh Route Map</h2>
+                <div className="h-[320px] sm:h-[420px] rounded-2xl overflow-hidden border border-gray-200">
+                  <iframe
+                    title="Driving route from Delhi to Chandigarh on Google Maps"
+                    src="https://maps.google.com/maps?saddr=New+Delhi,+Delhi&daddr=Chandigarh&dirflg=d&output=embed"
+                    className="w-full h-full"
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                  />
+                </div>
+                <a
+                  href="https://www.google.com/maps/dir/?api=1&origin=New+Delhi,+Delhi&destination=Chandigarh&travelmode=driving"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 mt-3 text-sm font-bold text-primary hover:underline"
+                >
+                  <MapPin className="w-4 h-4" aria-hidden /> Open route in Google Maps
+                </a>
+              </section>
+            )}
+
             <section>
-              <RichText content={doc.intro} linker={linker} keyBase="intro" />
+              <RichText content={doc.intro} linker={linker} keyBase="intro" numbered={dest === "Chandigarh"} />
             </section>
 
             {/* Doc sections, with the fare table under its heading */}
@@ -256,7 +279,7 @@ export async function RouteRichPage({ slug }: { slug: string }) {
                   <Heading className={section.level === 2 ? "text-2xl md:text-3xl font-bold text-gray-900 mb-4" : "text-xl font-bold text-gray-900 mb-3"}>
                     {section.title}
                   </Heading>
-                  {section.content && <RichText content={section.content} linker={linker} keyBase={`s${si}`} />}
+                  {section.content && <RichText content={section.content} linker={linker} keyBase={`s${si}`} numbered={dest === "Chandigarh"} />}
                   {section.fareTable && <FareTable slug={slug} />}
                 </section>
               )

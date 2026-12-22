@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { guestPhotos } from "@/src/data/intlPhotos";
+import Image from "next/image";
+import type { GuestPhoto } from "@/src/data/intlPhotos";
 import { GuestPhotoFigure } from "@/src/components/common/GuestPhotoFigure";
-import { ArrowRight, Plane, ShieldCheck, Headphones, MapPinned } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { siteConfig } from "@/src/config/site";
 import { Container } from "@/src/components/common/Container";
 import { Breadcrumb } from "@/src/components/common/Breadcrumb";
@@ -35,13 +36,20 @@ export const metadata: Metadata = {
 };
 
 const perks = [
-  { icon: Plane, text: "Airport pickup with flight tracking" },
-  { icon: ShieldCheck, text: "Background-checked, English-speaking drivers" },
-  { icon: MapPinned, text: "GPS-tracked cars and clear pricing" },
-  { icon: Headphones, text: "24/7 customer support" },
+  { text: "Airport pickup with flight tracking" },
+  { text: "Background-checked, English-speaking drivers" },
+  { text: "GPS-tracked cars and clear pricing" },
+  { text: "24/7 customer support" },
 ];
 
-const PHOTOS = guestPhotos(0, "en", "private car with driver in India for international travellers");
+const HERO_PHOTO: GuestPhoto = {
+  src: "/guest-photos/taj-mahal-agra-international-tour-group.jpg", width: 1200, height: 900,
+  caption: "Guests at the Taj Mahal, Agra", alt: "International tour group at the Taj Mahal, Agra – private car with driver in India",
+};
+const WHY_PHOTO: GuestPhoto = {
+  src: "/guest-photos/india-gate-delhi-international-guests.jpg", width: 1200, height: 900,
+  caption: "Guests at India Gate, Delhi", alt: "International guests at India Gate, Delhi – chauffeur service for foreign visitors",
+};
 
 export default function InternationalHubPage() {
   const collectionPageSchema = {
@@ -159,6 +167,8 @@ export default function InternationalHubPage() {
       <div className="bg-gray-light py-10 md:py-14 border-b border-border">
         <Container>
           <Breadcrumb items={[{ label: "International Travellers" }]} />
+          <div className="grid lg:grid-cols-12 gap-8 items-center">
+          <div className="lg:col-span-7">
           <h1 className="text-3xl md:text-5xl font-bold text-dark leading-tight max-w-4xl">
             International Cab Service in India –{" "}
             <span className="text-primary">Private Car with Driver for Global Visitors</span>
@@ -168,24 +178,28 @@ export default function InternationalHubPage() {
             private car rental with professional English-speaking drivers for Delhi airport transfers,
             city sightseeing, and outstation travel across India. Select your country below or search above to book instantly.
           </p>
+          </div>
+          <figure className="lg:col-span-5 max-w-md w-full mx-auto lg:ms-auto">
+            <Image src={HERO_PHOTO.src} alt={HERO_PHOTO.alt} title={HERO_PHOTO.caption} width={HERO_PHOTO.width} height={HERO_PHOTO.height} priority sizes="(max-width: 1024px) 100vw, 440px" className="w-full h-auto rounded-2xl border border-border shadow-md" />
+            <figcaption className="text-xs font-semibold text-gray-500 text-center mt-2">{HERO_PHOTO.caption}</figcaption>
+          </figure>
+          </div>
         </Container>
       </div>
 
       <Container className="py-14 md:py-20">
-        <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-14">
-          {perks.map(({ icon: Icon, text }) => (
+        <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-14">
+          {perks.map(({ text }, n) => (
             <li key={text} className="flex items-start gap-3 rounded-xl border border-border p-4 shadow-sm">
-              <span className="w-10 h-10 rounded-lg bg-primary/10 text-primary flex items-center justify-center shrink-0">
-                <Icon className="w-5 h-5" />
-              </span>
+              <span className="w-8 h-8 rounded-full bg-primary text-white text-sm font-bold flex items-center justify-center shrink-0">{n + 1}</span>
               <span className="text-dark font-medium leading-snug">{text}</span>
             </li>
           ))}
-        </ul>
+        </ol>
 
         {/* SEO content block */}
         <div className="max-w-4xl mb-14 space-y-4 flow-root">
-          <GuestPhotoFigure photo={PHOTOS[0]} />
+          <GuestPhotoFigure photo={WHY_PHOTO} />
           <h2 className="text-2xl md:text-3xl font-bold text-dark">
             Why International Travellers Choose GoIndiaCab
           </h2>
@@ -199,7 +213,7 @@ export default function InternationalHubPage() {
             Every booking includes transparent pricing with no hidden charges, real-time GPS tracking, and
             24/7 customer support — so you travel with complete peace of mind from the moment you land.
           </p>
-          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-2">
+          <ol className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-2">
             {[
               "Private car with driver in Delhi India",
               "International car rental India",
@@ -207,12 +221,12 @@ export default function InternationalHubPage() {
               "Chauffeur service India – English-speaking drivers",
               "Outstation cab service from Delhi",
               "India private driver service for NRIs",
-            ].map((item) => (
-              <li key={item} className="flex items-start gap-2 text-dark font-medium">
-                <span className="text-primary mt-1">✓</span> {item}
+            ].map((item, n) => (
+              <li key={item} className="flex items-start gap-3 text-dark font-medium">
+                <span className="w-6 h-6 rounded-full bg-primary text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">{n + 1}</span> {item}
               </li>
             ))}
-          </ul>
+          </ol>
         </div>
 
         <h2 className="text-2xl md:text-3xl font-bold text-dark mb-6">Choose your country</h2>

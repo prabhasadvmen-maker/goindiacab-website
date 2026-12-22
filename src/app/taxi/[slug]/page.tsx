@@ -13,6 +13,8 @@ import Link from "next/link";
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget";
 import { HUB_DESTINATIONS, hubDestinations } from "@/src/lib/routePages";
 import { getFareZones, zonedFareText } from "@/src/lib/fareZones";
+import { TAXI_RICH } from "@/src/data/taxiRich";
+import { TaxiRichContent } from "@/src/components/taxi/TaxiRichContent";
 
 // Hub cards show fares to fare-zone places (e.g. the Char Dhams) with the admin's surcharge; re-read hourly.
 export const revalidate = 3600;
@@ -31,8 +33,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     return { title: "Route Not Found" };
   }
 
-  const title = route.metaTitle ?? `Delhi to ${route.to} Taxi Service | Cab Booking – Go India Cab`;
-  const description = route.metaDescription ?? route.description;
+  const rich = TAXI_RICH[route.slug];
+  const title = rich?.metaTitle ?? route.metaTitle ?? `Delhi to ${route.to} Taxi Service | Cab Booking – Go India Cab`;
+  const description = rich?.metaDescription ?? route.metaDescription ?? route.description;
   const canonical = `${siteConfig.url}/taxi/${route.slug}`;
 
   return {
@@ -57,6 +60,8 @@ export default async function OutstationRoutePage({ params }: { params: Promise<
   }
 
   const h1 = route.h1 ?? `Taxi Service from ${route.from} to ${route.to}`;
+  const rich = TAXI_RICH[route.slug];
+  const heroText = rich?.description ?? route.description;
   const breadcrumbLabel = route.breadcrumb ?? `${route.from} to ${route.to}`;
 
   return (
@@ -75,7 +80,7 @@ export default async function OutstationRoutePage({ params }: { params: Promise<
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center mt-4">
             <div>
               <h1 className="text-4xl md:text-5xl font-bold text-dark mb-6">{h1}</h1>
-              <p className="text-gray-text text-lg leading-relaxed mb-6">{route.description}</p>
+              <p className="text-gray-text text-lg leading-relaxed mb-6">{heroText}</p>
 
               <div className="grid grid-cols-2 gap-4 mb-8">
                 <div className="bg-white p-4 rounded-xl border border-border flex items-center">
@@ -155,7 +160,11 @@ export default async function OutstationRoutePage({ params }: { params: Promise<
               </section>
             )}
 
-            {route.contentSections ? (
+            {rich ? (
+              <div className="space-y-12">
+                <TaxiRichContent rich={rich} url={`${siteConfig.url}/taxi/${route.slug}`} zones={zones} h1={h1} />
+              </div>
+            ) : route.contentSections ? (
               <div className="space-y-12">
                 {route.contentSections.map((section, index) => (
                   <section key={index} className="scroll-mt-20">
@@ -221,7 +230,7 @@ export default async function OutstationRoutePage({ params }: { params: Promise<
               </>
             )}
 
-            {route.faqs && route.faqs.length > 0 && (
+            {!rich && route.faqs && route.faqs.length > 0 && (
               <div className="pt-8 border-t border-border">
                 <FAQSection
                   faqs={route.faqs}

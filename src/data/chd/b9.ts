@@ -1,0 +1,44 @@
+import { CP, routePage } from "./route"
+import { p, ol } from "@/src/data/enUsCluster/types"
+
+export const TO_DEHRADUN = routePage({
+  slug: "chandigarh-to-dehradun-cab-service", h1: "Chandigarh to Dehradun by Cab: Two Routes, One Easy Drive", dest: "Dehradun", km: 170, hours: "4 to 5 hours", mapTo: "Dehradun", variant: 2,
+  tagline: "Doon Valley by Road",
+  metaTitle: "Chandigarh to Dehradun Cab: Route, Time & Fares",
+  metaDescription: "Book a Chandigarh to Dehradun cab via Paonta Sahib or Saharanpur. See the route, drive time, the best car and an indicative fare table before you confirm.",
+  keywords: ["chandigarh to dehradun cab service", "chandigarh to dehradun taxi", "chandigarh to dehradun distance", "chandigarh to dehradun taxi fare", "chandigarh to dehradun one way cab"],
+  intro: "Dehradun is the capital of Uttarakhand and the gateway to Mussoorie, Rishikesh and the higher Himalaya. From Chandigarh it is about 170 km, one of the easier long drives in the region, with a choice of two roads: a quicker one through Paonta Sahib and the Shivalik foothills, and a longer one through Saharanpur on the plains. People travel this way for school and college, for work, for family visits and for the hills. This page explains both routes, what the drive is like, and how to plan stops and a stay.",
+  quickA: "Dehradun is about **170 km** from Chandigarh, and the drive takes **4 to 5 hours**. A **sedan** is enough for most trips, and an **Ertiga** or **Innova Crysta** suits a family or a longer stay with luggage.",
+  links: ["chandigarh-to-mussoorie-cab-service", "chandigarh-to-rishikesh-cab-service", "chandigarh-to-haridwar-cab-service", "one-way-taxi-service-in-chandigarh", "sedan-taxi-in-chandigarh", "chandigarh-to-himachal-taxi-tour"],
+  photos: { 3: CP.seatsTan, 6: CP.vanFront },
+  overview: {
+    heading: "The two routes from Chandigarh to Dehradun",
+    p1: "The most common route leaves Chandigarh through Panchkula and Naraingarh, crosses the Yamuna at Paonta Sahib and enters Uttarakhand near Herbertpur before reaching Dehradun. It is the shorter route, and it passes through foothill country with some winding sections. The alternative route runs through Ambala, Saharanpur and the Mohand pass, which is longer but wider.",
+    stretches: [["Panchkula", "about 20 km", "The start of the foothill road"], ["Naraingarh", "about 55 km", "A small town on the hill road"], ["Paonta Sahib", "about 115 to 120 km", "A major gurdwara on the Yamuna"], ["Herbertpur", "about 145 km", "Entry into Uttarakhand"], ["Dehradun", "about 170 km", "The city sits in the Doon valley"]],
+    p2: "The driver chooses between the two routes depending on traffic, road works and the weather on your day.",
+  },
+  fareNote: "Fares depend on the car, the date and whether you go one way or round trip. The table shows the indicative base distance charge for a round trip, calculated as twice the route distance at the published per-kilometer rate. Driver allowance, tolls, parking and state taxes are listed separately, and Uttarakhand entry charges can apply.",
+  timing: { heading: "How long it takes and when to leave", paras: ["Four to five hours is a fair estimate, though the shorter foothill road has bends that slow the pace. A morning start reaches Dehradun by lunch, and an evening start is not advisable on the foothill road.", "If you plan to continue to Mussoorie, add another hour and a half. In the monsoon, landslides near the Yamuna crossing can slow the road."],
+    table: { head: ["Plan", "Leave Chandigarh", "Reach Dehradun"], rows: [["Standard", "7 to 8 AM", "12 to 1 PM"], ["Early", "5 to 6 AM", "10 to 11 AM"], ["With Paonta Sahib stop", "7 AM", "2 PM"]], caption: "Typical timings for the drive." } },
+  car: { heading: "Choosing a car for Dehradun", rows: [["Sedan", "1 to 3 people", "Comfortable on both routes"], ["Ertiga or Carens", "A family of up to 6", "Room for luggage on a longer stay"], ["Innova Crysta", "Elders and students with luggage", "Steady ride on the foothill bends"], ["Tempo Traveller", "Groups of 9 to 12", "School and family trips"]], para: "Students often travel with several bags. Tell us the number of suitcases when you book, so that we assign the right car." },
+  sights: { heading: "What to see in and around Dehradun", head: ["Place", "Where", "Good for"], rows: [["Robber's Cave (Guchhupani)", "About 8 km from the city", "A river cave and a short walk"], ["Sahastradhara", "About 11 km", "A sulphur spring and a waterfall"], ["Forest Research Institute", "Near the centre", "A colonial building and gardens"], ["Tapkeshwar temple", "About 6 km", "A cave temple"], ["Mindrolling Monastery", "Clement Town", "A large Tibetan monastery"], ["Mussoorie", "About 35 km", "A hill town above Dehradun"]], paras: ["Dehradun is a green valley city that works as a base. Many travelers use it as a stop on the way to Mussoorie, Rishikesh or Haridwar.", "Parking is limited at some of the sights, so the driver may drop you at the entrance and wait nearby."] },
+  extra: [
+    { heading: "Dehradun for students, patients and families", blocks: [p("Dehradun is a major education hub, with schools, colleges and military academies. Many families from Chandigarh and Punjab travel this way at the start and end of terms. A one-way drop with a driver who waits during loading is easier than several trains and buses."), p("The city also has hospitals and clinics that draw patients from neighbouring states. Tell us if the passenger needs help, and we will assign a vehicle with easy steps.")] },
+    { heading: "Continuing to Mussoorie and Rishikesh", blocks: [p("Mussoorie is about an hour and a half from Dehradun, and Rishikesh is about an hour. Both are common extensions. If you plan a loop, a good route is Chandigarh, Dehradun, Mussoorie, Rishikesh, Haridwar and back to Chandigarh."), p("See our [Chandigarh to Mussoorie cab service](/chandigarh-to-mussoorie-cab-service) page for the hill leg.")] },
+  ],
+  season: { rows: [["October to March", "Pleasant, clear views", "Fog on the plains in December and January"], ["April to June", "Warm in the valley", "Good for Mussoorie; start early"], ["July to September", "Monsoon", "Landslides can slow the foothill road"], ["November", "Cool and bright", "A quiet time for sightseeing"]], para: "If you travel in the monsoon, check the road status near Paonta Sahib and keep a flexible schedule." },
+  itinerary: { heading: "Sample plans", items: ["**Two days:** Drive to Dehradun, see Robber's Cave and Sahastradhara, return.", "**Three days:** Add Mussoorie for a night.", "**Four days:** Add Rishikesh.", "**Five days:** Add Haridwar and the Ganga aarti."], para: "A round trip keeps the same car with you for the whole plan." },
+  tips: { heading: "Tips for the drive", items: ["Stop at Paonta Sahib for a short visit if you have time.", "Carry a jacket for the evening.", "Keep ID handy for any checks at the state border.", "Avoid the foothill road after dark.", "Share the driver's details with someone at home."] },
+  faqs: [
+    { question: "How far is Dehradun from Chandigarh?", answer: "About 170 km by road. The drive takes four to five hours, depending on the route and the traffic." },
+    { question: "What is the taxi fare from Chandigarh to Dehradun?", answer: "It depends on the car, the date and whether you go one way or round trip. The indicative base distance charge is on this page, and the exact quote appears before you pay." },
+    { question: "Which route do drivers take?", answer: "Usually the shorter foothill route through Paonta Sahib. The driver chooses based on traffic, road works and the weather on your day." },
+    { question: "Can I book a one-way taxi to Dehradun for a student move?", answer: "Yes. Tell us the number of suitcases, and we assign a car with enough space. The driver can wait while you load the bags." },
+    { question: "Which car is best for Dehradun?", answer: "A sedan is enough for one to three people. An Ertiga or Innova Crysta suits a family or heavy luggage." },
+    { question: "Can I add Mussoorie to the trip?", answer: "Yes. Mussoorie is about 35 km from Dehradun. Mention it when you book, so that the quote includes it." },
+    { question: "Are tolls and state taxes included?", answer: "They are shown as separate lines at current rates. A state tax appears where your route crosses into Uttarakhand." },
+    { question: "Is the road safe in the monsoon?", answer: "Landslides can slow the foothill road. Allow extra time, avoid night driving and check the status before you go." },
+    { question: "How many days should I plan?", answer: "Two to three days suit Dehradun and Mussoorie. A longer plan can include Rishikesh and Haridwar." },
+    { question: "Can I book a Tempo Traveller for a group?", answer: "Yes. A Tempo Traveller seats up to twelve. Send the number of people and the dates, and we confirm the vehicle." },
+  ],
+})

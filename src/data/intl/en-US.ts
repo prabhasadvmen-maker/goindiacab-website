@@ -187,6 +187,25 @@ export const enUS: InternationalPage = {
       ],
     },
     {
+      kind: "other",
+      heading: "Guides for travelers from the USA",
+      blocks: [
+        p("Each guide below goes deeper into one part of the trip, with drive times, tickets, costs and tips written for American visitors."),
+        ol(
+          "[Delhi airport taxi for US travelers](/en-us/delhi-airport-taxi-for-us-travelers) – Terminal 3 pickup and late-night arrivals.",
+          "[Delhi to Taj Mahal day trip](/en-us/delhi-to-taj-mahal-day-trip-for-us-travelers) – a one-day timetable, tickets and Fridays.",
+          "[Golden Triangle private driver](/en-us/golden-triangle-private-driver-for-us-travelers) – a six-day Delhi, Agra and Jaipur loop.",
+          "[Rajasthan road trip with a driver](/en-us/rajasthan-road-trip-with-driver-for-us-travelers) – Jaipur, Jodhpur, Jaisalmer and Udaipur.",
+          "[Family visits and weddings in India](/en-us/indian-american-family-wedding-trips-with-driver) – cars for relatives and wedding events.",
+          "[Business travel in Delhi NCR](/en-us/delhi-ncr-business-travel-driver-for-us-visitors) – Gurgaon, Noida and central Delhi.",
+          "[Rishikesh, Haridwar and Varanasi](/en-us/rishikesh-haridwar-varanasi-trip-for-us-travelers) – yoga, Ganga Aarti and the ghats.",
+          "[Private driver cost and payment](/en-us/private-driver-in-india-cost-for-us-travelers) – rates, inclusions and US cards.",
+          "[First trip to India: a guide for Americans](/en-us/first-trip-to-india-guide-for-americans) – visa, jet lag, money and customs.",
+          "[Sedan, Innova or Tempo Traveller](/en-us/sedan-innova-or-tempo-traveller-for-us-groups-in-india) – which vehicle fits your group."
+        ),
+      ],
+    },
+    {
       kind: "book",
       heading: "Book your private car and driver",
       blocks: [

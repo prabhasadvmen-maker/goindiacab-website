@@ -32,7 +32,21 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     // Two pages competed for the same search; the older one now lives at the main Delhi page.
-    return [{ source: '/best-cab-service-in-delhi', destination: '/cab-service-in-delhi', permanent: true }];
+    // These country pages used to live at English /en-xx/ URLs that Google still lists. They are now
+    // written in each market's language, so the old addresses go to the new ones (301 keeps their ranking).
+    const moved: [string, string][] = [
+      ['en-at', 'de-at'], ['en-de', 'de-de'], ['en-ch', 'de-ch'], ['en-fr', 'fr-fr'], ['en-be', 'nl-be'],
+      ['en-mu', 'fr-mu'], ['en-it', 'it-it'], ['en-es', 'es-es'], ['en-nl', 'nl-nl'], ['en-pl', 'pl-pl'],
+      ['en-se', 'sv-se'], ['en-jp', 'ja-jp'], ['en-ae', 'ar-ae'],
+    ];
+    return [
+      { source: '/best-cab-service-in-delhi', destination: '/cab-service-in-delhi', permanent: true },
+      ...moved.map(([from, to]) => ({
+        source: `/${from}/private-car-with-driver-delhi-india`,
+        destination: `/${to}/private-car-with-driver-delhi-india`,
+        permanent: true,
+      })),
+    ];
   },
   async rewrites() {
     return [

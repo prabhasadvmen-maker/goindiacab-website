@@ -1,9 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import { notFound } from "next/navigation";
-import {
-  ShieldCheck, Plane, Building2, Route as RouteIcon, Briefcase, Check, Phone, ArrowRight, Globe2, Sparkles,
-} from "lucide-react";
+import { Phone, ArrowRight, Globe2, Sparkles } from "lucide-react";
 import { siteConfig } from "@/src/config/site";
 import { Container } from "@/src/components/common/Container";
 import { Breadcrumb } from "@/src/components/common/Breadcrumb";
@@ -71,14 +70,6 @@ const CITY_LINKS: Record<string, string> = {
   Ayodhya: "/popular-routes/cab-service-in-ayodhya",
   Delhi: "/cab-service-in-delhi",
   Punjab: "/taxi/punjab-taxi-service-from-delhi",
-};
-
-const SECTION_ICON: Partial<Record<SectionKind, typeof Plane>> = {
-  why: ShieldCheck,
-  airport: Plane,
-  city: Building2,
-  outstation: RouteIcon,
-  corporate: Briefcase,
 };
 
 const SECTION_LINKS: Partial<Record<SectionKind, { label: string; href: string }[]>> = {
@@ -149,34 +140,58 @@ function Blocks({ blocks, kind }: { blocks: PageBlock[]; kind: SectionKind }) {
             </div>
           );
         }
+        // Numbered, so a reader (or an answer engine) sees an ordered list of reasons, not decorative ticks.
         if (kind === "why") {
           return (
-            <ul key={i} className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-5">
-              {b.items.map((item) => (
+            <ol key={i} className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-5">
+              {b.items.map((item, j) => (
                 <li key={item} className="flex items-start gap-3 rounded-xl border border-border bg-white p-4 shadow-sm">
-                  <span className="w-9 h-9 rounded-lg bg-primary/10 text-primary flex items-center justify-center shrink-0"><Check className="w-5 h-5" /></span>
-                  <span className="text-dark font-medium leading-snug">{inline(item, `w${i}-${item.length}`)}</span>
+                  <span className="w-8 h-8 rounded-full bg-primary text-white text-sm font-bold flex items-center justify-center shrink-0">{j + 1}</span>
+                  <span className="text-dark font-medium leading-snug pt-1">{inline(item, `w${i}-${item.length}`)}</span>
                 </li>
               ))}
-            </ul>
+            </ol>
           );
         }
         return (
-          <ul key={i} className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-4">
-            {b.items.map((item) => (
+          <ol key={i} className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-4">
+            {b.items.map((item, j) => (
               <li key={item} className="flex items-start gap-3 text-dark font-medium">
-                <Check className="w-5 h-5 text-accent mt-0.5 shrink-0" /><span>{inline(item, `u${i}-${item.length}`)}</span>
+                <span className="w-6 h-6 rounded-full bg-primary text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">{j + 1}</span><span>{inline(item, `u${i}-${item.length}`)}</span>
               </li>
             ))}
-          </ul>
+          </ol>
         );
       })}
     </>
   );
 }
 
-const photosFor = (page: { locale: string; lang?: string; h1: string }) =>
-  guestPhotos(internationalPages.findIndex((p) => p.locale === page.locale), page.lang || "en", page.h1);
+// Hand-picked photos for single pages: a hero photo beside the title and the airport section photo.
+const PAGE_PHOTOS: Record<string, { hero?: GuestPhoto; airport?: GuestPhoto; section?: { heading: string; photo: GuestPhoto } }> = {
+  "en-CA": {
+    hero: { src: "/guest-photos/taj-mahal-agra-family-and-friends-group.jpg", width: 1200, height: 900, caption: "Guests at the Taj Mahal, Agra", alt: "Group of travellers at the Taj Mahal, Agra – private car with driver in India for travellers from Canada" },
+    section: { heading: "From Canada to India", photo: { src: "/guest-photos/travellers-selfie-red-sandstone-monument-india.jpg", width: 1024, height: 792, caption: "Travellers sightseeing in India", alt: "Group selfie of travellers in front of a red sandstone monument in India with their driver" } },
+  },
+  "en-AU": {
+    hero: { src: "/guest-photos/fatehpur-sikri-panch-mahal-tour-group.jpg", width: 900, height: 1200, caption: "Guests at Fatehpur Sikri, near Agra", alt: "Group of travellers with their guide at the Panch Mahal, Fatehpur Sikri – private driver in India for Australian travellers" },
+    section: { heading: "North India by car", photo: { src: "/guest-photos/varanasi-ghats-boats-on-the-ganges.jpg", width: 720, height: 479, caption: "Boats and ghats on the Ganges, Varanasi", alt: "Boats along the ghats of the Ganges at Varanasi in golden light – private driver for North India" } },
+  },
+  "en-GB": {
+    hero: { src: "/guest-photos/taj-mahal-agra-guests-in-sarees-namaste.jpg", width: 1200, height: 900, caption: "Guests at the Taj Mahal, Agra", alt: "Guests in colourful sarees greeting with namaste at the Taj Mahal, Agra – car and driver in India for UK travellers" },
+    section: { heading: "India by road", photo: { src: "/guest-photos/travellers-smiling-together-in-india.jpg", width: 335, height: 597, caption: "Travellers enjoying their trip in India", alt: "Two smiling travellers sightseeing in India – car with a professional driver" } },
+  },
+  "en-US": {
+    hero: { src: "/guest-photos/us-guests-rajasthan-turbans-garlands.jpg", width: 1200, height: 900, caption: "Guests enjoying a Rajasthan welcome", alt: "Travelers from the USA in turbans and marigold garlands in Rajasthan – private car with driver in India" },
+    airport: { src: "/guest-photos/delhi-airport-arrival-guests-with-goindiacab-sign.jpg", width: 946, height: 946, caption: "Guests arriving at Delhi Airport", alt: "Guests arriving at Delhi Airport with the GoIndiaCab pickup sign – airport transfer for US travelers" },
+  },
+};
+
+const photosFor = (page: { locale: string; lang?: string; h1: string }) => {
+  const list = guestPhotos(internationalPages.findIndex((p) => p.locale === page.locale), page.lang || "en", page.h1);
+  const own = PAGE_PHOTOS[page.locale];
+  return own?.airport ? [own.airport, ...list.slice(1)] : list;
+};
 
 /** Puts each photo beside the section it belongs to: airport, city (Agra), then outstation (Jaipur, Rajasthan). */
 function placePhotos(sections: PageSection[], photos: GuestPhoto[]) {
@@ -190,15 +205,11 @@ function placePhotos(sections: PageSection[], photos: GuestPhoto[]) {
 }
 
 function Section({ s, autoLinks, photo }: { s: PageSection; autoLinks: boolean; photo?: GuestPhoto }) {
-  const Icon = SECTION_ICON[s.kind];
   const links = autoLinks ? SECTION_LINKS[s.kind] : undefined;
   return (
     <section className="flow-root">
       {s.heading && (
-        <div className="flex items-start gap-3 mb-4">
-          {Icon && <Icon className="w-7 h-7 text-primary mt-1 shrink-0" />}
-          <h2 className="text-2xl md:text-3xl font-bold text-dark">{s.heading}</h2>
-        </div>
+        <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">{s.heading}</h2>
       )}
       {photo && <GuestPhotoFigure photo={photo} />}
       <Blocks blocks={s.blocks} kind={s.kind} />
@@ -229,6 +240,8 @@ export default async function InternationalCountryPage({ params }: { params: Pro
     : internationalPages.filter((p) => p.locale !== page.locale);
   const ui = { ...DEFAULT_UI, ...page.ui };
   const photos = photosFor(page);
+  const own = PAGE_PHOTOS[page.locale];
+  const hero = own?.hero;
   const placed = placePhotos(body, photos);
   // Destination photos go beside the other sections; tables need the full width, so those are skipped.
   const free = body.map((s, at) => ({ at, s })).filter(({ s, at }) => !placed.has(at) && !s.blocks.some((b) => b.t === "table"));
@@ -323,6 +336,8 @@ export default async function InternationalCountryPage({ params }: { params: Pro
               { label: page.h1 },
             ]}
           />
+          <div className={hero ? "grid lg:grid-cols-12 gap-8 items-center" : undefined}>
+          <div className={hero ? "lg:col-span-7" : undefined}>
           <h1 className="text-3xl md:text-5xl font-bold text-dark leading-tight max-w-4xl">
             {page.h1}
             {page.h1Tagline && <> – <span className="text-primary">{page.h1Tagline}</span></>}
@@ -330,12 +345,20 @@ export default async function InternationalCountryPage({ params }: { params: Pro
           <p className="text-gray-text text-lg mt-4 max-w-3xl leading-relaxed">
             {page.intro ? inline(page.intro, "intro") : "Enter your pickup and drop in the search box above to see fares for a private car with driver in Delhi and across India."}
           </p>
+          </div>
+          {hero && (
+            <figure className={`lg:col-span-5 w-full mx-auto lg:ms-auto ${hero.height > hero.width ? "max-w-xs" : "max-w-md"}`}>
+              <Image src={hero.src} alt={hero.alt} title={hero.caption} width={hero.width} height={hero.height} priority sizes="(max-width: 1024px) 100vw, 440px" className="w-full h-auto rounded-2xl border border-border shadow-md" />
+              <figcaption className="text-xs font-semibold text-gray-500 text-center mt-2">{hero.caption}</figcaption>
+            </figure>
+          )}
+          </div>
         </Container>
       </div>
 
       <Container className="py-14 md:py-20">
         <div className="max-w-4xl mx-auto space-y-16">
-          {body.map((s, i) => <Section key={`${s.kind}-${i}`} s={s} autoLinks={!page.inlineLinks} photo={placed.get(i) ?? scenes.get(i)} />)}
+          {body.map((s, i) => <Section key={`${s.kind}-${i}`} s={s} autoLinks={!page.inlineLinks} photo={(own?.section && s.heading.startsWith(own.section.heading) ? own.section.photo : undefined) ?? placed.get(i) ?? scenes.get(i)} />)}
 
           {/* Golden Triangle cluster: heading and intro in the page language, links to the English pages */}
           <GoldenTriangleIntlLinks locale={page.locale} lang={page.lang} />

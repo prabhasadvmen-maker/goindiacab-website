@@ -558,7 +558,7 @@ In the monsoon, both routes can have slow patches after heavy rain. The driver c
     state: "Punjab",
     region: "Chandigarh",
     tagline: "One Way & Round Trip Taxi to the City Beautiful",
-    intro: `Chandigarh is one of the smoothest long drives out of Delhi: about 250 km of divided highway on NH-44 through Sonipat, Panipat, Karnal and Ambala, then a short run via Zirakpur into the city's planned sectors. Most trips take four and a half to five and a half hours. **Go India Cab** runs Delhi to Chandigarh taxis in sedans, SUVs, the Innova Crysta and Tempo Travellers, for business meetings, family visits, airport connections and weekend breaks.
+    intro: `Chandigarh sits at the end of an easy road journey from the capital. You head north on the old Grand Trunk Road corridor, roughly 250 km of wide, well-surfaced carriageway, and leave it only near Zirakpur, where a short link road brings you into the city's numbered sectors. Plan on four and a half to five and a half hours behind the wheel. **Go India Cab** runs Delhi to Chandigarh taxis in sedans, SUVs, the Innova Crysta and Tempo Travellers, for business meetings, family visits, airport connections and weekend breaks.
 
 This page covers the route and travel time, the fare for each vehicle, where to stop on the way, how drops work across Chandigarh, Mohali, Panchkula and Zirakpur, and how to carry on from Chandigarh to the hills or to Punjab.`,
     distance: "250 km",
@@ -574,7 +574,7 @@ This page covers the route and travel time, the fare for each vehicle, where to 
 • **Driving time:** 4.5–5.5 hours with one short break. Leaving Delhi in office hours, or arriving on a Friday evening, can add an hour.
 • **Main route:** Delhi → Sonipat (Murthal) → Panipat → Karnal → Kurukshetra (Pipli) → Ambala → Zirakpur → Chandigarh.
 
-Almost the whole drive is on NH-44, the old Grand Trunk Road, now a wide divided highway with service lanes. At Ambala the Chandigarh traffic leaves NH-44 for the Ambala–Zirakpur highway, and from Zirakpur the road enters the city through the southern sectors. The slowest parts are usually getting out of Delhi to the Singhu border and the last few kilometres around Zirakpur, where traffic for Chandigarh, Mohali, Panchkula and the hills meets.`,
+For nearly the whole distance you stay on NH-44, which follows the historic Grand Trunk Road and is now a divided highway with service lanes on both sides. Near Ambala, vehicles bound for Chandigarh peel off onto the Ambala–Zirakpur stretch, and the road reaches the city from the south. Two places eat most of the delay: the exit from Delhi towards the Singhu border, and the last few kilometres at Zirakpur, where traffic for Mohali, Panchkula, the airport and the hills all squeezes together.`,
       },
       {
         title: "Best Time to Leave Delhi",
@@ -584,7 +584,7 @@ Almost the whole drive is on NH-44, the old Grand Trunk Road, now a wide divided
       {
         title: "Pickup from Gurgaon, Noida or Delhi Airport",
         level: 3,
-        content: `We pick up anywhere in Delhi NCR. From [Gurgaon](/taxi-service-in-gurgaon) the driver usually takes the KMP Expressway to join NH-44 near Kundli, which avoids central Delhi; the trip is about 270 km. From Noida and [Ghaziabad](/taxi-service-in-ghaziabad) the Eastern Peripheral Expressway reaches NH-44 the same way. For airport pickups at IGI, share your flight number so the pickup is planned around your arrival, and hotels in [Aerocity](/cab-service-in-aerocity) are an easy start for early departures.`,
+        content: `Pickups are available across Delhi NCR. A car leaving [Gurgaon](/taxi-service-in-gurgaon) normally uses the KMP Expressway and meets the highway at the northern edge of Delhi, so the city centre is skipped altogether, and the run is close to 270 km. Passengers starting in Noida or [Ghaziabad](/taxi-service-in-ghaziabad) can use the Eastern Peripheral Expressway for the same bypass. For airport pickups at IGI, share your flight number so the pickup is planned around your arrival, and hotels in [Aerocity](/cab-service-in-aerocity) are an easy start for early departures.`,
       },
       {
         title: "Delhi to Chandigarh Taxi Fare",
@@ -600,7 +600,7 @@ Almost the whole drive is on NH-44, the old Grand Trunk Road, now a wide divided
       {
         title: "How the Round-Trip Fare Is Worked Out",
         level: 3,
-        content: `The round-trip figures cover the basic Delhi–Chandigarh–Delhi distance of about 500 km at the per-km rate: sedan ₹11, SUV ₹14, Innova Crysta ₹16 and 12 seater Tempo Traveller ₹26. Local driving and side trips add kilometres. Pinjore Gardens is about 20–25 km from the city centre, Morni Hills about 40–45 km and Kasauli about 60 km.
+        content: `The round-trip figures cover the basic Delhi–Chandigarh–Delhi distance of about 500 km at the per-km rate: sedan ₹11, SUV ₹14, Innova Crysta ₹16 and 12 seater Tempo Traveller ₹26. Local driving and side trips add kilometres. Pinjore Gardens lies a little over 20 km out, Morni Hills roughly twice that, and Kasauli around 60 km, so decide early which of them you want and we can price the extra distance.
 
 Driver allowance per day, tolls, parking and any state taxes are shown separately in the quote, and driving between 10 pm and 6 am carries a night charge. Example: a 2-day trip with local sightseeing and Pinjore, about 560 km in all, comes to about ₹6,160 in a sedan or ₹7,840 in an SUV for kilometres.`,
       },
@@ -660,7 +660,7 @@ For a full day of city travel, see our [local cab service in Chandigarh](/popula
         level: 2,
         content: `• **Pinjore Gardens (Yadavindra Gardens):** a terraced Mughal-style garden on the Kalka road, about 20–25 km away; easy to add on the way to or from the hills.
 • **Mansa Devi Temple and Gurudwara Nada Sahib, Panchkula:** two of the region's best-known places of worship, both within a short drive of the city.
-• **Morni Hills:** Haryana's only hill station, about 40–45 km away, with lakes and forest viewpoints; a good half-day drive.`,
+• **Morni Hills:** a forested ridge above Panchkula, some 40 km from the city, with small lakes and lookout points. It suits a relaxed half-day outing.`,
       },
       {
         title: "Suggested 2-Day Delhi–Chandigarh Trip",
@@ -673,14 +673,14 @@ With a third day, add Kasauli or Morni Hills. The car stays with you throughout,
       {
         title: "Going Beyond Chandigarh: Hills and Punjab",
         level: 2,
-        content: `Chandigarh is the gateway to Himachal Pradesh and Punjab, so many travellers use it as the first night of a longer trip:
+        content: `Because Chandigarh opens onto both Himachal Pradesh and Punjab, many visitors treat it as the first halt of a bigger journey. Onward options include:
 
-• **Kasauli:** about 60 km, a quiet cantonment town above Dharampur.
-• **Shimla:** about 115 km; see [Delhi to Shimla cab](/delhi-to-shimla-cab).
-• **Manali:** about 300 km via Bilaspur and Mandi; see [Delhi to Manali cab](/delhi-to-manali-cab).
+• **Kasauli:** a calm cantonment town on the hill above Dharampur, around an hour and a half from Chandigarh.
+• **Shimla:** the state capital of Himachal, a little over 100 km uphill; see [Delhi to Shimla cab](/delhi-to-shimla-cab).
+• **Manali:** a long mountain drive of about 300 km through Bilaspur and Mandi; see [Delhi to Manali cab](/delhi-to-manali-cab).
 • **Dharamshala:** about 240 km; see [Delhi to Dharamshala cab](/delhi-to-dharamshala-cab-service).
 • **Ludhiana and Amritsar:** about 100 km and 230 km; see [Delhi to Ludhiana cab](/delhi-to-ludhiana-cab-service) and [Delhi to Amritsar cab](/delhi-to-amritsar-cab-service).
-• **Anandpur Sahib:** about 85–90 km, a major Sikh pilgrimage town.
+• **Anandpur Sahib:** a major Sikh pilgrimage town, reached in under two hours.
 
 For every hill destination, see [Delhi to Himachal taxi service](/taxi/delhi-to-himachal-taxi-service); for Punjab cities, see [Punjab taxi service from Delhi](/taxi/punjab-taxi-service-from-delhi).`,
       },

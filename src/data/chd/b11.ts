@@ -1,0 +1,44 @@
+import { CP, routePage } from "./route"
+import { p, ol } from "@/src/data/enUsCluster/types"
+
+export const TO_RISHIKESH = routePage({
+  slug: "chandigarh-to-rishikesh-cab-service", h1: "Chandigarh to Rishikesh by Cab for Yoga, Rafting and the Ganga", dest: "Rishikesh", km: 215, hours: "5 to 6 hours", mapTo: "Rishikesh", variant: 1,
+  tagline: "Yoga, Rafting and the Ganga",
+  metaTitle: "Chandigarh to Rishikesh Cab: Route & Fares",
+  metaDescription: "Book a Chandigarh to Rishikesh cab for yoga, rafting and the Ganga aarti. See the route, drive time, car choice and an indicative fare table before you book.",
+  keywords: ["chandigarh to rishikesh cab service", "chandigarh to rishikesh taxi", "chandigarh to rishikesh distance", "chandigarh to rishikesh taxi fare", "chandigarh to rishikesh one way cab"],
+  intro: "Rishikesh is where the Ganga comes down from the hills, and it has become the world's yoga capital, a base for rafting and trekking, and a quieter alternative to Haridwar for pilgrims. From Chandigarh it is about 215 km, a drive of five to six hours on a route that mixes plains highway and foothill road. The trip suits a weekend, a yoga retreat or the start of a longer Uttarakhand journey. This page explains the route, what to expect on the road, the places to see, and how to plan around seasons and rafting rules.",
+  quickA: "Rishikesh is about **215 km** from Chandigarh, and the drive takes **5 to 6 hours**. A **sedan** is enough for most travelers, and an **Ertiga** or **Innova Crysta** suits a family or a group with luggage.",
+  links: ["chandigarh-to-haridwar-cab-service", "chandigarh-to-dehradun-cab-service", "chandigarh-to-mussoorie-cab-service", "family-tour-cab-in-chandigarh", "one-way-taxi-service-in-chandigarh", "ertiga-on-rent-in-chandigarh"],
+  photos: { 3: CP.vanFront, 6: CP.seatsTan },
+  overview: {
+    heading: "The route from Chandigarh to Rishikesh",
+    p1: "There are two main routes. The first runs through Ambala, Yamunanagar, Saharanpur and Haridwar, then continues north to Rishikesh. The second goes through Paonta Sahib and Dehradun, then reaches Rishikesh from the east. The driver chooses on the day, depending on the traffic and the condition of the roads.",
+    stretches: [["Zirakpur and Ambala", "about 14 to 45 km", "Divided highway"], ["Saharanpur", "about 125 to 140 km", "A busy market city"], ["Roorkee", "about 180 km", "Cantonment and university town"], ["Haridwar", "about 205 km", "Pilgrim traffic is heavy"], ["Rishikesh", "about 215 to 225 km", "The town sits along the river"]],
+    p2: "The last stretch from Haridwar to Rishikesh is short but can be slow in the pilgrim season.",
+  },
+  fareNote: "Fares depend on the car, the date and whether you go one way or round trip. The table shows the indicative base distance charge for a round trip, calculated as twice the route distance at the published per-kilometer rate. Driver allowance, tolls, parking and state taxes are listed separately, and a trip that crosses into Uttarakhand can add a state charge.",
+  timing: { heading: "Timing the trip", paras: ["Five to six hours is a fair estimate on a normal day. A start at seven in the morning reaches Rishikesh by early afternoon, in time for lunch by the river and an evening aarti at Triveni Ghat.", "If you plan to raft, aim to arrive the evening before. Rafting trips start in the morning from the rafting camps upriver, and the best conditions are in the cooler months."],
+    table: { head: ["Plan", "Leave Chandigarh", "Reach Rishikesh"], rows: [["Standard", "7 AM", "1 to 2 PM"], ["Early", "5 to 6 AM", "11 AM to noon"], ["With a Haridwar stop", "7 AM", "4 to 5 PM"]], caption: "Typical timings; allow for pilgrim traffic." } },
+  car: { heading: "Choosing a car for Rishikesh", rows: [["Sedan", "1 to 3 people", "Comfortable on the plains; limited bags"], ["Ertiga or Carens", "A family of up to 6", "Room for bags and yoga mats"], ["Innova Crysta", "Elders and a longer stay", "A steady ride and legroom"], ["Tempo Traveller", "Groups of 9 to 12", "Retreat groups; confirm the stop point near the river"]], para: "Parts of Rishikesh are pedestrian-only, so the car stops at the nearest permitted road, and you walk or take a rickshaw." },
+  sights: { heading: "What to see in Rishikesh", head: ["Place", "Where", "Good for"], rows: [["Laxman Jhula and Ram Jhula", "Along the river", "Iconic suspension bridges"], ["Triveni Ghat", "River bank", "The evening Ganga aarti"], ["Beatles Ashram", "Near Laxman Jhula", "A ruined ashram with murals"], ["Neelkanth Mahadev temple", "About 30 km", "A hilltop Shiva temple"], ["Shivpuri rafting stretch", "About 20 to 25 km upriver", "River rafting in season"], ["Parmarth Niketan", "Ram Jhula side", "A large ashram with a nightly aarti"]], paras: ["Rishikesh is a town for walking and sitting by the river. Most visitors spend two or three days.", "Rafting is seasonal and regulated. Rules about start points and seasons change, so check the current arrangements with your camp."] },
+  extra: [
+    { heading: "Yoga retreats and long stays", blocks: [p("Many visitors come for a week-long yoga or meditation programme. They often travel with bags and mats, and arrive tired. A one-way drop with a driver who waits while you check in saves time, and a pre-arranged pickup for the return avoids the scramble at the end."), p("If you plan to stay for a week or more, tell us the dates, and we will quote a one-way drop and a separate return.")] },
+    { heading: "Rishikesh and Haridwar in one trip", blocks: [p("Haridwar is only 25 km from Rishikesh, and the two together make a classic circuit. Haridwar offers the large ghats and the Har Ki Pauri aarti, and Rishikesh offers a quieter riverside. For the Haridwar leg, see our [Chandigarh to Haridwar cab service](/chandigarh-to-haridwar-cab-service) page.")] },
+  ],
+  season: { rows: [["October to March", "Cool and pleasant", "The main season; book early"], ["April to June", "Hot; rafting is at its busiest", "Start early; avoid midday travel"], ["July to September", "Monsoon", "Rafting is usually closed; roads can be slow"], ["Festival dates", "Maha Shivaratri and Kanwar Yatra", "Traffic and closures near Haridwar and Rishikesh"]], para: "The Kanwar Yatra in July can close roads near Haridwar and Rishikesh for days. Tell us your dates, and we will check the plan." },
+  itinerary: { heading: "Sample plans", items: ["**Two days:** Drive up, evening aarti, a morning by the river, drive back.", "**Three days:** Add rafting or a yoga class.", "**Four days:** Add Neelkanth Mahadev and Haridwar.", "**Six days:** Add Mussoorie or Dehradun."], para: "A round trip keeps the same car with you for the whole plan." },
+  tips: { heading: "Tips for a smooth trip", items: ["Dress modestly near temples and ghats.", "Do not drink alcohol or eat non-vegetarian food in the holy areas; the town is largely vegetarian.", "Book rafting with a licensed operator.", "Keep valuables safe near the river.", "Share the driver's details with someone at home."] },
+  faqs: [
+    { question: "How far is Rishikesh from Chandigarh?", answer: "About 215 km by road. The drive takes five to six hours, depending on the route and the traffic." },
+    { question: "What is the taxi fare from Chandigarh to Rishikesh?", answer: "It depends on the car, the date and whether you go one way or round trip. The indicative base distance charge is on this page, and the exact quote appears before you pay." },
+    { question: "Can I go to Rishikesh for the weekend?", answer: "Yes. Leave early on Saturday, spend the evening by the river and return on Sunday. A third day lets you relax more." },
+    { question: "Which car is best for Rishikesh?", answer: "A sedan is enough for one to three people. An Ertiga or Innova Crysta suits a family or a retreat group with bags." },
+    { question: "Is rafting available all year?", answer: "Rafting is seasonal and regulated, and it is usually closed in the monsoon. Check with your camp before you travel." },
+    { question: "Can I visit Haridwar and Rishikesh together?", answer: "Yes. They are about 25 km apart. Mention both when you book, so that the quote includes the extra distance." },
+    { question: "Is a one-way cab available?", answer: "It depends on the date. Enter the route in the search box, and the one-way option appears with its fare if it is available." },
+    { question: "Are tolls and state taxes included?", answer: "They are shown as separate lines at current rates. A state tax appears where your route enters Uttarakhand." },
+    { question: "Can cars enter Laxman Jhula?", answer: "No. The area near the bridges is pedestrian, so the driver drops you at the nearest point and waits." },
+    { question: "Can I book a Tempo Traveller for a group?", answer: "Yes. A Tempo Traveller seats up to twelve. Send the number of people and the dates, and we confirm the vehicle." },
+  ],
+})
