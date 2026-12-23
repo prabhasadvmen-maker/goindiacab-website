@@ -170,6 +170,10 @@ export interface RouteDocContent {
   tagline: string
   metaTitle?: string
   metaDescription?: string
+  /** Overrides the default "Delhi to X Cab Service" H1. */
+  h1?: string
+  /** Optional hero photo shown beside the headline. */
+  heroImage?: { src: string; alt: string; position?: string }
   intro: string
   distance: string
   travelTime: string
@@ -177,7 +181,7 @@ export interface RouteDocContent {
   roads: string[]
   /** level 2 = H2, level 3 = H3. Content: paragraphs split by blank lines,
    *  "• " bullets, **bold** lead-ins and [text](/internal-path) links. */
-  sections: { title: string; level: number; content: string; fareTable?: boolean }[]
+  sections: { title: string; level: number; content: string; fareTable?: boolean; photo?: { src: string; alt: string; caption: string; portrait?: boolean } }[]
   fareTable: RouteFareRow[]
   faqs: FAQ[]
 }

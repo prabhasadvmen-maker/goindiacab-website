@@ -109,7 +109,20 @@ export const DESTINATION_CITY_PAGES: Record<string, { label: string; href: strin
   Dehradun: { label: "Local Cab Service in Dehradun", href: "/popular-routes/cab-service-in-dehradun" },
   Jaipur: { label: "Local Cab Service in Jaipur", href: "/popular-routes/cab-service-in-jaipur" },
   Chandigarh: { label: "Local Cab Service in Chandigarh", href: "/popular-routes/cab-service-in-chandigarh" },
+  Ayodhya: { label: "Local Cab Service in Ayodhya", href: "/popular-routes/cab-service-in-ayodhya" },
+  Lucknow: { label: "Local Cab Service in Lucknow", href: "/cab-service-in-lucknow" },
 }
+
+/** Local cab pages inside Uttar Pradesh, linked from every Uttar Pradesh route page. */
+export const UP_CITY_PAGES: { label: string; href: string }[] = [
+  { label: "Cab Service in Varanasi", href: "/popular-routes/cab-service-in-varanasi" },
+  { label: "Cab Service in Agra", href: "/popular-routes/cab-service-in-agra" },
+  { label: "Cab Service in Ayodhya", href: "/popular-routes/cab-service-in-ayodhya" },
+  { label: "Cab Service in Lucknow", href: "/cab-service-in-lucknow" },
+  { label: "Cab Service in Kanpur", href: "/cab-service-in-kanpur" },
+  { label: "Cab Service in Azamgarh", href: "/cab-service-in-azamgarh" },
+  { label: "Best Cab Service in Noida", href: "/popular-routes/best-cab-service-in-noida" },
+]
 
 export const canonicalRouteSlug = (slug: string) => ROUTE_ALIASES[slug] ?? slug
 
@@ -151,9 +164,9 @@ export function routeMetadata(slug: string): Metadata | null {
   const dest = doc.destination
   const fare = startingFare(doc)
   const url = `${siteConfig.url}${routeHref(slug)}`
-  const title = `Delhi to ${dest} Cab – One Way & Round Trip Taxi${fare ? ` from ${fare}` : ""}`
+  const title = doc.metaTitle ?? `Delhi to ${dest} Cab – One Way & Round Trip Taxi${fare ? ` from ${fare}` : ""}`
   const via = doc.roads[0]?.split(/\s*→\s*/).slice(1, 3).join(", ")
-  const description =
+  const description = doc.metaDescription ??
     `Book a Delhi to ${dest} cab with Go India Cab${fare ? ` from ${fare} one way` : ""}. ` +
     `${doc.distance}, about ${doc.travelTime}${via ? ` via ${via}` : ""}. Sedan, SUV & Innova, doorstep pickup, 24×7. Call ${siteConfig.phone.booking1}.`
   return {

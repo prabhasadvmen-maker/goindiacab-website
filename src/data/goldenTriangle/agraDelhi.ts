@@ -150,6 +150,7 @@ export const agraToDelhi: GTPage = {
           "**Railway stations:** New Delhi, Old Delhi and Hazrat Nizamuddin are common drops for onward trains.",
         ] },
         { t: "p", text: "Share the exact hotel, station or terminal, not just the area. Delhi is large, and a precise address saves the last half hour." },
+        { t: "p", text: "Share the Delhi address when you book, and the driver will confirm the route, which differs for Noida, South Delhi and the airport terminals." },
       ],
     },
     {

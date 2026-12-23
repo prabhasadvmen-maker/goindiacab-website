@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { Phone, ArrowRight, Globe2, Sparkles } from "lucide-react";
+import { Phone, ArrowRight, Globe2, CalendarCheck, MessageCircle, Landmark } from "lucide-react";
 import { siteConfig } from "@/src/config/site";
 import { Container } from "@/src/components/common/Container";
 import { Breadcrumb } from "@/src/components/common/Breadcrumb";
@@ -17,6 +17,8 @@ import { guestPhotos, type GuestPhoto } from "@/src/data/intlPhotos";
 import { GuestPhotoFigure } from "@/src/components/common/GuestPhotoFigure";
 import { photosForSections } from "@/src/data/placePhotos";
 import { inline } from "@/src/components/agra/AgraClusterPage";
+import { GoldenTriangleEnquiry } from "@/src/components/goldenTriangle/GoldenTriangleEnquiry";
+import { enquiryText } from "@/src/components/goldenTriangle/enquiryText";
 import { GoldenTriangleIntlLinks } from "@/src/components/goldenTriangle/GoldenTriangleIntlLinks";
 
 export const dynamicParams = false;
@@ -182,7 +184,7 @@ const PAGE_PHOTOS: Record<string, { hero?: GuestPhoto; airport?: GuestPhoto; sec
     section: { heading: "India by road", photo: { src: "/guest-photos/travellers-smiling-together-in-india.jpg", width: 335, height: 597, caption: "Travellers enjoying their trip in India", alt: "Two smiling travellers sightseeing in India – car with a professional driver" } },
   },
   "en-US": {
-    hero: { src: "/guest-photos/us-guests-rajasthan-turbans-garlands.jpg", width: 1200, height: 900, caption: "Guests enjoying a Rajasthan welcome", alt: "Travelers from the USA in turbans and marigold garlands in Rajasthan – private car with driver in India" },
+    hero: { src: "/tour-photos/taj-mahal-agra-big-tour-group-in-the-gardens.jpg", width: 1280, height: 960, caption: "A group of travelers at the Taj Mahal, Agra", alt: "Large tour group posing together in the gardens in front of the Taj Mahal in Agra – private car with driver in India" },
     airport: { src: "/guest-photos/delhi-airport-arrival-guests-with-goindiacab-sign.jpg", width: 946, height: 946, caption: "Guests arriving at Delhi Airport", alt: "Guests arriving at Delhi Airport with the GoIndiaCab pickup sign – airport transfer for US travelers" },
   },
 };
@@ -199,7 +201,7 @@ function placePhotos(sections: PageSection[], photos: GuestPhoto[]) {
   (["airport", "city", "outstation"] as const).forEach((kind, i) => {
     let at = sections.findIndex((s, n) => s.kind === kind && !taken.has(n));
     if (at < 0) at = sections.findIndex((_, n) => !taken.has(n));
-    if (at >= 0) taken.set(at, photos[i]);
+    if (at >= 0 && photos[i]) taken.set(at, photos[i]);
   });
   return taken;
 }
@@ -207,9 +209,9 @@ function placePhotos(sections: PageSection[], photos: GuestPhoto[]) {
 function Section({ s, autoLinks, photo }: { s: PageSection; autoLinks: boolean; photo?: GuestPhoto }) {
   const links = autoLinks ? SECTION_LINKS[s.kind] : undefined;
   return (
-    <section className="flow-root">
+    <section className="mb-12 flow-root">
       {s.heading && (
-        <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">{s.heading}</h2>
+        <h2 className="text-2xl font-extrabold text-gray-900 mb-4">{s.heading}</h2>
       )}
       {photo && <GuestPhotoFigure photo={photo} />}
       <Blocks blocks={s.blocks} kind={s.kind} />
@@ -241,8 +243,8 @@ export default async function InternationalCountryPage({ params }: { params: Pro
   const ui = { ...DEFAULT_UI, ...page.ui };
   const photos = photosFor(page);
   const own = PAGE_PHOTOS[page.locale];
-  const hero = own?.hero;
-  const placed = placePhotos(body, photos);
+  const heroPhoto = own?.hero ?? photos[1];
+  const placed = placePhotos(body, own?.hero ? photos : [photos[0], undefined as unknown as GuestPhoto, photos[2]]);
   // Destination photos go beside the other sections; tables need the full width, so those are skipped.
   const free = body.map((s, at) => ({ at, s })).filter(({ s, at }) => !placed.has(at) && !s.blocks.some((b) => b.t === "table"));
   const scenes = photosForSections(
@@ -317,8 +319,17 @@ export default async function InternationalCountryPage({ params }: { params: Pro
     sameAs: Object.values(siteConfig.social),
   };
 
+  const isEn = !page.lang || page.lang.toLowerCase().startsWith("en");
+  const WA = "https://wa.me/919792000555";
+  const formText = enquiryText(page.lang);
+  const FACTS: [string, string][] = [
+    ["Google rating", "4.9, 500+ reviews"],
+    ["Booking advance", "15% to confirm"],
+    ["Cars", "Sedan, Ertiga, Innova Crysta, Tempo Traveller"],
+    ["Quote", "Written, on WhatsApp"],
+  ];
   return (
-    <div className="bg-white" lang={page.lang || "en"} dir={page.dir || "ltr"}>
+    <div className="bg-white min-h-screen" lang={page.lang || "en"} dir={page.dir || "ltr"}>
       <JsonLd data={serviceSchema} />
       <JsonLd data={webPageSchema} />
       <JsonLd data={faqSchema} />
@@ -328,7 +339,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
         <CabSearchWidget />
       </div>
 
-      <div className="bg-gray-light py-10 md:py-14 border-b border-border">
+      <section className="bg-white border-b border-gray-200 py-10 md:py-14">
         <Container>
           <Breadcrumb
             items={[
@@ -336,90 +347,128 @@ export default async function InternationalCountryPage({ params }: { params: Pro
               { label: page.h1 },
             ]}
           />
-          <div className={hero ? "grid lg:grid-cols-12 gap-8 items-center" : undefined}>
-          <div className={hero ? "lg:col-span-7" : undefined}>
-          <h1 className="text-3xl md:text-5xl font-bold text-dark leading-tight max-w-4xl">
-            {page.h1}
-            {page.h1Tagline && <> – <span className="text-primary">{page.h1Tagline}</span></>}
-          </h1>
-          <p className="text-gray-text text-lg mt-4 max-w-3xl leading-relaxed">
-            {page.intro ? inline(page.intro, "intro") : "Enter your pickup and drop in the search box above to see fares for a private car with driver in Delhi and across India."}
-          </p>
-          </div>
-          {hero && (
-            <figure className={`lg:col-span-5 w-full mx-auto lg:ms-auto ${hero.height > hero.width ? "max-w-xs" : "max-w-md"}`}>
-              <Image src={hero.src} alt={hero.alt} title={hero.caption} width={hero.width} height={hero.height} priority sizes="(max-width: 1024px) 100vw, 440px" className="w-full h-auto rounded-2xl border border-border shadow-md" />
-              <figcaption className="text-xs font-semibold text-gray-500 text-center mt-2">{hero.caption}</figcaption>
-            </figure>
-          )}
-          </div>
-        </Container>
-      </div>
-
-      <Container className="py-14 md:py-20">
-        <div className="max-w-4xl mx-auto space-y-16">
-          {body.map((s, i) => <Section key={`${s.kind}-${i}`} s={s} autoLinks={!page.inlineLinks} photo={(own?.section && s.heading.startsWith(own.section.heading) ? own.section.photo : undefined) ?? placed.get(i) ?? scenes.get(i)} />)}
-
-          {/* Golden Triangle cluster: heading and intro in the page language, links to the English pages */}
-          <GoldenTriangleIntlLinks locale={page.locale} lang={page.lang} />
-
-          {/* Keywords / secondary content block */}
-          {!page.inlineLinks && page.secondaryKeywords && page.secondaryKeywords.length > 0 && (
-            <section className="rounded-2xl bg-gray-light border border-border p-6">
-              <h2 className="text-lg font-bold text-dark mb-3">Related Services</h2>
-              <div className="flex flex-wrap gap-2">
-                {page.secondaryKeywords.map((kw) => (
-                  <span key={kw} className="rounded-full bg-white border border-border px-3.5 py-1.5 text-sm text-dark">
-                    {kw}
-                  </span>
-                ))}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mt-6">
+            <div className="lg:col-span-7 space-y-4">
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-tight">
+                {page.h1}
+                {page.h1Tagline && <> – <span className="text-primary">{page.h1Tagline}</span></>}
+              </h1>
+              <p className="text-gray-600 text-base sm:text-lg leading-relaxed">
+                {page.intro ? inline(page.intro, "intro") : "Enter your pickup and drop in the search box above to see fares for a private car with driver in Delhi and across India."}
+              </p>
+              <div className="flex flex-wrap gap-3 pt-1">
+                <a href="#top" className="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-bold px-5 py-3 rounded-xl transition">
+                  <CalendarCheck className="w-4 h-4" aria-hidden="true" /> {ui.searchBook}
+                </a>
+                <a href={WA} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-whatsapp hover:opacity-90 text-white font-bold px-5 py-3 rounded-xl transition">
+                  <MessageCircle className="w-4 h-4" aria-hidden="true" /> WhatsApp
+                </a>
+                <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center gap-2 bg-white border border-primary text-primary hover:bg-primary hover:text-white font-bold px-5 py-3 rounded-xl transition">
+                  <Phone className="w-4 h-4" aria-hidden="true" /> {siteConfig.phone.booking1}
+                </a>
               </div>
-            </section>
-          )}
-
-          {!page.inlineLinks && (
-          <section className="rounded-2xl bg-gray-light border border-border p-6 md:p-8">
-            <h2 className="text-xl md:text-2xl font-bold text-dark mb-4">{ui.moreWays}</h2>
-            <div className="flex flex-wrap gap-3">
-              {[
-                { label: "Tempo Traveller on Rent", href: "/tempo-traveller-on-rent-in-delhi" },
-                { label: "Bus Rental in Delhi", href: "/bus-rental-in-delhi" },
-                { label: "Delhi to Agra Cab", href: "/delhi-to-agra-cab-service" },
-                { label: "Delhi–Jaipur Same Day Tour", href: "/delhi-jaipur-same-day-tour" },
-                { label: "Golden Triangle Taxi", href: "/golden-triangle-taxi" },
-                { label: "Contact Us", href: "/contact-us" },
-              ].map((l) => (
-                <Link key={l.href} href={l.href} className="rounded-full bg-white border border-border px-4 py-2 text-sm font-semibold text-dark hover:border-primary hover:text-primary transition">
-                  {l.label}
-                </Link>
-              ))}
             </div>
-          </section>
+            <div className="lg:col-span-5 relative w-full aspect-[3/2] rounded-2xl overflow-hidden border border-gray-200 bg-gray-100">
+              <Image src={heroPhoto.src} alt={heroPhoto.alt} title={heroPhoto.caption} fill priority unoptimized sizes="(max-width: 1024px) 100vw, 640px" className="object-cover" style={{ objectPosition: heroPhoto.height > heroPhoto.width ? "50% 35%" : "50% 40%" }} />
+            </div>
+          </div>
+          {isEn && (
+            <dl className="grid grid-cols-2 md:grid-cols-4 gap-3 mt-8">
+              {FACTS.map(([k, v]) => (
+                <div key={k} className="rounded-xl border border-primary-100 bg-primary-50 px-4 py-3">
+                  <dt className="text-xs font-semibold text-gray-500 uppercase tracking-wide">{k}</dt>
+                  <dd className="text-sm sm:text-base font-bold text-gray-900 mt-0.5">{v}</dd>
+                </div>
+              ))}
+            </dl>
           )}
+        </Container>
+      </section>
+
+      <Container className="py-12 md:py-16">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-10 lg:gap-12">
+          <article className="lg:col-span-2 text-gray-700 leading-relaxed">
+            {body.map((s, i) => <Section key={`${s.kind}-${i}`} s={s} autoLinks={!page.inlineLinks} photo={(own?.section && s.heading.startsWith(own.section.heading) ? own.section.photo : undefined) ?? placed.get(i) ?? scenes.get(i)} />)}
+
+            {/* Golden Triangle cluster: heading and intro in the page language, links to the English pages */}
+            <div className="mb-12"><GoldenTriangleIntlLinks locale={page.locale} lang={page.lang} /></div>
+
+            {!page.inlineLinks && page.secondaryKeywords && page.secondaryKeywords.length > 0 && (
+              <section className="mb-12 rounded-2xl bg-gray-light border border-border p-6">
+                <h2 className="text-lg font-bold text-dark mb-3">Related Services</h2>
+                <div className="flex flex-wrap gap-2">
+                  {page.secondaryKeywords.map((kw) => (
+                    <span key={kw} className="rounded-full bg-white border border-border px-3.5 py-1.5 text-sm text-dark">{kw}</span>
+                  ))}
+                </div>
+              </section>
+            )}
+
+            {!page.inlineLinks && (
+              <section className="mb-12 rounded-2xl bg-gray-light border border-border p-6 md:p-8">
+                <h2 className="text-xl md:text-2xl font-bold text-dark mb-4">{ui.moreWays}</h2>
+                <div className="flex flex-wrap gap-3">
+                  {[
+                    { label: "Tempo Traveller on Rent", href: "/tempo-traveller-on-rent-in-delhi" },
+                    { label: "Bus Rental in Delhi", href: "/bus-rental-in-delhi" },
+                    { label: "Delhi to Agra Cab", href: "/delhi-to-agra-cab-service" },
+                    { label: "Delhi–Jaipur Same Day Tour", href: "/delhi-jaipur-same-day-tour" },
+                    { label: "Golden Triangle Taxi", href: "/golden-triangle-taxi" },
+                    { label: "Contact Us", href: "/contact-us" },
+                  ].map((l) => (
+                    <Link key={l.href} href={l.href} className="rounded-full bg-white border border-border px-4 py-2 text-sm font-semibold text-dark hover:border-primary hover:text-primary transition">
+                      {l.label}
+                    </Link>
+                  ))}
+                </div>
+              </section>
+            )}
+
+            <section className="rounded-2xl border border-primary-100 bg-primary-50 p-6 sm:p-8">
+              <h2 className="text-2xl font-extrabold text-gray-900 text-center">{bookSection?.heading || "Book Your Cab in India Today"}</h2>
+              <p className="text-gray-600 mt-2 max-w-xl mx-auto text-center">
+                {bookText && bookText.t === "p"
+                  ? bookText.text
+                  : "Book your private car with driver online, or talk to our team any time of day or night."}
+              </p>
+              <div className="flex flex-col sm:flex-row gap-3 justify-center mt-5">
+                <a href="#top" className="inline-flex items-center justify-center gap-2 bg-primary hover:bg-primary-dark text-white font-bold px-6 py-3 rounded-xl transition">{ui.searchBook}</a>
+                <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center justify-center gap-2 bg-white border border-primary text-primary hover:bg-primary hover:text-white font-bold px-6 py-3 rounded-xl transition">
+                  <Phone className="w-4 h-4" aria-hidden="true" /> {siteConfig.phone.booking1}
+                </a>
+              </div>
+              <p className="text-xs text-gray-500 text-center mt-4">
+                {siteConfig.fullName} · {siteConfig.url.replace(/^https?:\/\//, "")} · {siteConfig.email} · WZ-69, First Floor, Todapur Periphery Rd, Todapur, New Delhi 110012
+              </p>
+            </section>
+          </article>
+
+          <aside className="space-y-6 lg:sticky lg:top-24 self-start">
+            <div id="book" className="rounded-2xl border border-primary-100 bg-primary-50 p-6 scroll-mt-24">
+              <p className="text-lg font-bold text-gray-900">{formText.title}</p>
+              <p className="text-sm text-gray-600 mt-1 mb-4">{formText.sub}</p>
+              <GoldenTriangleEnquiry trip="Custom plan" topic={`${page.short} travellers`} lang={page.lang} />
+            </div>
+
+            <nav aria-label={ui.hub} className="rounded-2xl border border-gray-200 p-6">
+              <ul className="space-y-2 text-sm">
+                <li>
+                  <Link href="/international-cab-service" className="flex items-start gap-2 font-semibold text-primary hover:underline">
+                    <Landmark className="w-4 h-4 mt-0.5 shrink-0" aria-hidden="true" /> {ui.hub}
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/golden-triangle-taxi" className="flex items-start gap-2 text-gray-700 hover:text-primary">
+                    <ArrowRight className="w-4 h-4 text-primary mt-0.5 shrink-0" aria-hidden="true" /> Golden Triangle Taxi Service
+                  </Link>
+                </li>
+              </ul>
+            </nav>
+          </aside>
         </div>
       </Container>
 
       <FAQSection faqs={page.faqs.map((f) => ({ question: f.question, answer: f.answer }))} title={`${ui.faqTitle} – ${page.h1}`} />
-
-      <section className="bg-white border-t border-gray-200 py-12 md:py-16">
-        <Container>
-          <div className="max-w-3xl mx-auto text-center">
-            <Sparkles className="w-10 h-10 text-primary mx-auto mb-4" />
-            <h2 className="text-2xl md:text-3xl font-bold text-gray-900">{bookSection?.heading || "Book Your Cab in India Today"}</h2>
-            <p className="text-gray-600 mt-3">
-              {bookText && bookText.t === "p"
-                ? bookText.text
-                : "Book your private car with driver online, or talk to our team any time of day or night."}
-            </p>
-            <div className="flex flex-col sm:flex-row gap-3 justify-center mt-6">
-              <a href="#top" className="rounded-xl bg-accent hover:bg-accent-dark text-white font-bold px-6 py-3 transition">{ui.searchBook}</a>
-              <a href={`tel:${siteConfig.phone.booking1}`} className="rounded-xl border border-primary text-primary font-bold px-6 py-3 hover:bg-primary hover:text-white transition inline-flex items-center justify-center gap-2">
-                <Phone className="w-4 h-4" /> {siteConfig.phone.booking1}
-              </a>
-            </div>
-          </div>
-        </Container>
-      </section>
 
       <section className="bg-gray-light border-t border-border py-10">
         <Container>

@@ -1,5 +1,5 @@
 import { p, h3, ol, table, type ClusterPage } from "./types"
-import { PHOTO } from "./photos"
+import { PHOTO, TPH } from "./photos"
 import { WA, localRatesTable } from "./shared"
 
 export const pagesC: ClusterPage[] = [
@@ -18,8 +18,8 @@ export const pagesC: ClusterPage[] = [
       q: "How do I arrange cars for a wedding or family visit in India?",
       a: "Tell us the dates, the number of guests and the list of events. We suggest how many cars you need, assign **separate pickups for different flights**, keep cars on standby between wedding events and quote long hometown drives per kilometer. For groups over six, a **Tempo Traveller** or a bus is usually cheaper and easier than many sedans.",
     },
-    photos: [PHOTO.airportInnova, PHOTO.besideCar, PHOTO.tajFamily],
-    photoAt: [2, 5],
+    photos: [TPH.agraFortGroup, TPH.banglaSahib, TPH.langar],
+    photoAt: [4, 6],
     sections: [
       {
         heading: "A family trip is different from a holiday",
@@ -162,8 +162,8 @@ export const pagesC: ClusterPage[] = [
       q: "How do I get around Delhi NCR for business meetings?",
       a: "Book a **local package** so one car and driver stay with you all day: 8 hours and 80 km, or 10 hours and 100 km, with extra hours and kilometers charged at the rate in your quote. Plan **60 to 90 minutes** between Gurgaon and Noida in daytime traffic. A driver who waits between meetings is more reliable than ordering a new car for every trip.",
     },
-    photos: [PHOTO.indiaGateDriver, PHOTO.indiaGateIntl, PHOTO.fsGuide],
-    photoAt: [2, 6],
+    photos: [TPH.humayun, TPH.itimad, TPH.tajGardens],
+    photoAt: [4, 6],
     sections: [
       {
         heading: "How Delhi NCR is laid out",

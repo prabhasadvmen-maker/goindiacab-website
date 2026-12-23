@@ -6,8 +6,9 @@ import { itineraryPages } from "./itineraries"
 import { airportPages } from "./airport"
 import { vehiclePages } from "./vehicles"
 import { internationalPages } from "./international"
+import { extensionPages } from "./ext"
 
-const all: GTPage[] = [pillarPage, ...routePages, ...itineraryPages, ...airportPages, ...vehiclePages, ...internationalPages]
+const all: GTPage[] = [pillarPage, ...routePages, ...itineraryPages, ...airportPages, ...vehiclePages, ...internationalPages, ...extensionPages]
 
 export const GOLDEN_TRIANGLE: Record<string, GTPage> = Object.fromEntries(all.map((p) => [p.slug, p]))
 export const GOLDEN_TRIANGLE_SLUGS = all.map((p) => p.slug)
@@ -34,4 +35,5 @@ export const GT_GROUPS: { group: GTGroup; title: string; slugs: string[] }[] = [
   { group: "airport", title: "Airport Transfers", slugs: [EXISTING.airportAgra.slug, ...bySlugs("airport")] },
   { group: "vehicle", title: "Choose Your Car", slugs: bySlugs("vehicle") },
   { group: "international", title: "For International Travellers", slugs: bySlugs("international") },
+  { group: "extension", title: "Golden Triangle with Extra Destinations", slugs: bySlugs("extension") },
 ]

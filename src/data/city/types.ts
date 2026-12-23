@@ -20,7 +20,11 @@ export type CityPageData = {
   faqs: { question: string; answer: string }[]
   /** "route" uses the Delhi to Agra style layout: photo hero, vehicle cards, map, sticky booking form. */
   layout?: "route"
-  route?: { badge: string; cover: { src: string; alt: string; contain?: boolean }; mapFrom?: string; mapTo?: string; mapTitle?: string; moreHref: string; moreLabel: string; ctaLabel: string }
+  route?: { badge: string; cover: { src: string; alt: string; contain?: boolean; position?: string };
+    /** Pairs of places for the priced rate list, and the labels shown on it. */
+    rates?: { from: string; to: string; fromLabel: string; toLabel: string };
+    /** Use the newer vehicle photos and add a Tempo Traveller card. */
+    newFleet?: boolean; mapFrom?: string; mapTo?: string; mapTitle?: string; moreHref: string; moreLabel: string; ctaLabel: string }
   /** Optional wording overrides for pages whose name is not a city. */
   serviceName?: string
   crumb?: string

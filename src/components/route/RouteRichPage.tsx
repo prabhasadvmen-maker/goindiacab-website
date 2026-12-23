@@ -1,4 +1,7 @@
+import { Fragment } from "react"
+import Image from "next/image"
 import Link from "next/link"
+import { CityFares, NAINITAL_DESTS } from "@/src/components/route/CityFares"
 import { Clock, IndianRupee, MapPin, Navigation, Phone, Route as RouteIcon } from "lucide-react"
 import { siteConfig } from "@/src/config/site"
 import { Container } from "@/src/components/common/Container"
@@ -7,10 +10,13 @@ import { BookingForm } from "@/src/components/booking/BookingForm"
 import { Button } from "@/src/components/common/Button"
 import { FAQSection } from "@/src/components/faq/FAQSection"
 import { CharDhamRouteLinks } from "@/src/components/charDham/CharDhamLinks"
+import { UttarakhandRouteLinks } from "@/src/components/route/UttarakhandRouteLinks"
+import { UpCityLinks } from "@/src/components/route/UpCityLinks"
 import { GoldenTriangleRouteLinks } from "@/src/components/goldenTriangle/GoldenTriangleLinks"
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget"
 import {
   DESTINATION_CITY_PAGES,
+  UP_CITY_PAGES,
   STATE_HUBS,
   lowFare,
   canonicalRouteSlug,
@@ -72,6 +78,8 @@ function FareTable({ slug }: { slug: string }) {
 
 const hasPrice = (v: string) => /\d/.test(v)
 
+const MAP_DEST: Record<string, string> = { Chandigarh: "Chandigarh", Nainital: "Nainital,+Uttarakhand" }
+
 export async function RouteRichPage({ slug }: { slug: string }) {
   const zones = await getFareZones()
   const doc = routeDoc(slug)!
@@ -103,7 +111,7 @@ export async function RouteRichPage({ slug }: { slug: string }) {
     ],
   }
 
-  const h1 = `Delhi to ${dest} Cab Service`
+  const h1 = doc.h1 ?? `Delhi to ${dest} Cab Service`
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -202,7 +210,9 @@ export async function RouteRichPage({ slug }: { slug: string }) {
               { label: `Delhi to ${dest} Cab` },
             ]}
           />
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mt-4 leading-tight">{h1}</h1>
+          <div className={doc.heroImage ? "grid grid-cols-1 lg:grid-cols-5 gap-8 items-center" : undefined}>
+          <div className={doc.heroImage ? "lg:col-span-3 min-w-0" : undefined}>
+          <h1 className={`${doc.heroImage ? "text-3xl md:text-4xl" : "text-3xl md:text-4xl lg:text-5xl"} font-bold text-gray-900 mt-4 leading-tight`}>{h1}</h1>
           <p className="text-lg font-semibold text-primary mt-2">
             {doc.tagline}{fare ? ` – from ${fare}` : ""}
           </p>
@@ -225,6 +235,13 @@ export async function RouteRichPage({ slug }: { slug: string }) {
               {siteConfig.phone.booking2}
             </a>
           </div>
+          </div>
+          {doc.heroImage && (
+            <div className="lg:col-span-2 relative h-[260px] md:h-[340px] rounded-2xl overflow-hidden shadow-lg border border-white/20">
+              <Image src={doc.heroImage.src} alt={doc.heroImage.alt} fill unoptimized priority sizes="(max-width: 1024px) 100vw, 40vw" className="object-cover" style={{ objectPosition: doc.heroImage.position ?? "center" }} />
+            </div>
+          )}
+          </div>
         </Container>
       </div>
 
@@ -244,20 +261,20 @@ export async function RouteRichPage({ slug }: { slug: string }) {
               </p>
             </section>
 
-            {dest === "Chandigarh" && (
+            {MAP_DEST[dest] && (
               <section className="scroll-mt-20">
-                <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Delhi to Chandigarh Route Map</h2>
-                <div className="h-[320px] sm:h-[420px] rounded-2xl overflow-hidden border border-gray-200">
+                <h2 className="text-2xl sm:text-3xl font-black text-dark mb-5">Delhi to {dest} Route Map</h2>
+                <div className="h-[320px] sm:h-[420px] rounded-2xl overflow-hidden border border-border">
                   <iframe
-                    title="Driving route from Delhi to Chandigarh on Google Maps"
-                    src="https://maps.google.com/maps?saddr=New+Delhi,+Delhi&daddr=Chandigarh&dirflg=d&output=embed"
+                    title={`Driving route from Delhi to ${dest} on Google Maps`}
+                    src={`https://maps.google.com/maps?saddr=New+Delhi,+Delhi&daddr=${MAP_DEST[dest]}&dirflg=d&output=embed`}
                     className="w-full h-full"
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"
                   />
                 </div>
                 <a
-                  href="https://www.google.com/maps/dir/?api=1&origin=New+Delhi,+Delhi&destination=Chandigarh&travelmode=driving"
+                  href={`https://www.google.com/maps/dir/?api=1&origin=New+Delhi,+Delhi&destination=${MAP_DEST[dest]}&travelmode=driving`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 mt-3 text-sm font-bold text-primary hover:underline"
@@ -268,20 +285,33 @@ export async function RouteRichPage({ slug }: { slug: string }) {
             )}
 
             <section>
-              <RichText content={doc.intro} linker={linker} keyBase="intro" numbered={dest === "Chandigarh"} />
+              <RichText content={doc.intro} linker={linker} keyBase="intro" numbered={dest === "Chandigarh" || dest === "Nainital"} />
             </section>
 
             {/* Doc sections, with the fare table under its heading */}
             {doc.sections.map((section, si) => {
               const Heading = section.level === 2 ? "h2" : "h3"
               return (
-                <section key={si} className={section.level === 3 ? "-mt-4" : undefined}>
+                <Fragment key={si}>
+                <section className={section.level === 3 ? "-mt-4" : undefined}>
                   <Heading className={section.level === 2 ? "text-2xl md:text-3xl font-bold text-gray-900 mb-4" : "text-xl font-bold text-gray-900 mb-3"}>
                     {section.title}
                   </Heading>
-                  {section.content && <RichText content={section.content} linker={linker} keyBase={`s${si}`} numbered={dest === "Chandigarh"} />}
+                  <div className="flow-root">
+                    {section.photo && (
+                      <figure className="mb-4 sm:float-right sm:ml-6 sm:mb-2 sm:w-60">
+                        <div className={`relative overflow-hidden rounded-2xl ${section.photo.portrait ? "aspect-[4/5]" : "aspect-[4/3]"}`}>
+                          <Image src={section.photo.src} alt={section.photo.alt} title={section.photo.caption} fill unoptimized sizes="(max-width: 640px) 100vw, 240px" className="object-cover" style={{ objectPosition: section.photo.portrait ? "50% 40%" : "50% 50%" }} />
+                        </div>
+                        <figcaption className="mt-2 text-xs text-gray-500">{section.photo.caption}</figcaption>
+                      </figure>
+                    )}
+                    {section.content && <RichText content={section.content} linker={linker} keyBase={`s${si}`} numbered={dest === "Chandigarh" || dest === "Nainital"} />}
+                  </div>
                   {section.fareTable && <FareTable slug={slug} />}
                 </section>
+                {dest === "Nainital" && section.fareTable && <CityFares city="Delhi" from="New Delhi, Delhi" dests={NAINITAL_DESTS} heading="Delhi to Nainital and Kumaon Cab Rate List" vehicleHeading="Cabs Available for Delhi to Nainital Trips" />}
+                </Fragment>
               )
             })}
 
@@ -304,6 +334,10 @@ export async function RouteRichPage({ slug }: { slug: string }) {
                 )}
               </section>
             )}
+
+            {doc.state === "Uttar Pradesh" && <UpCityLinks self={cityPage?.href} />}
+
+            {doc.state === "Uttarakhand" && <UttarakhandRouteLinks self={dest} />}
 
             <CharDhamRouteLinks routeSlug={canonicalRouteSlug(slug)} />
             <GoldenTriangleRouteLinks routeSlug={canonicalRouteSlug(slug)} />
@@ -356,6 +390,9 @@ export async function RouteRichPage({ slug }: { slug: string }) {
                   )}
                   {related.slice(0, 6).map((r) => (
                     <li key={r.href}><Link href={r.href} className="text-sm text-gray-700 hover:text-primary hover:underline underline-offset-2">Delhi to {r.name} Cab</Link></li>
+                  ))}
+                  {doc.state === "Uttar Pradesh" && UP_CITY_PAGES.filter((u) => u.href !== cityPage?.href).map((u) => (
+                    <li key={u.href}><Link href={u.href} className="text-sm text-gray-700 hover:text-primary hover:underline underline-offset-2">{u.label}</Link></li>
                   ))}
                 </ul>
               </nav>

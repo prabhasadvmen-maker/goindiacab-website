@@ -110,7 +110,7 @@ export const uttarakhandRich: TaxiRich = {
       heading: "Destination guide: where the road leads",
       blocks: [
         h3("Delhi to Haridwar taxi"),
-        p("Haridwar is the easiest trip from Delhi and works well as a one-day return or a one-way drop. Evening Ganga Aarti at Har Ki Pauri draws large crowds, so plan to be at the ghat early. If your group includes elders, we suggest a hotel close to the ghat and a drop point that avoids the pedestrian-only streets."),
+        p("Haridwar is the easiest trip from Delhi and works well as a one-day return or a one-way drop. Evening Ganga Aarti at Har Ki Pauri draws large crowds, so plan to be at the ghat early. If your group includes elders, we suggest a hotel close to the ghat and a drop point that avoids the pedestrian-only streets. For local sightseeing, railway station pickups and airport transfers inside the city, see our [best cab service in Haridwar](/popular-routes/best-cab-service-in-haridwar) page."),
         h3("Delhi to Rishikesh taxi"),
         p("Rishikesh is a short step beyond Haridwar. Many travelers combine the two on one booking. Camps and resorts near the river can be a long distance beyond the town, on narrow lanes, so tell us the property name and we will check the access for your vehicle."),
         h3("Delhi to Dehradun and Mussoorie taxi"),

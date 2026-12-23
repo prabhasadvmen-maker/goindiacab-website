@@ -2,21 +2,27 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import Image from "next/image"
 import { notFound } from "next/navigation"
+import { Phone, MessageCircle, CalendarCheck, Calculator, ArrowRight, Landmark, Compass } from "lucide-react"
 import { siteConfig } from "@/src/config/site"
 import { Container } from "@/src/components/common/Container"
 import { Breadcrumb } from "@/src/components/common/Breadcrumb"
-import { GuestPhotoFigure } from "@/src/components/common/GuestPhotoFigure"
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget"
 import { FAQSection } from "@/src/components/faq/FAQSection"
 import { JsonLd } from "@/src/components/seo/JsonLd"
-import { inline } from "@/src/components/agra/AgraClusterPage"
+import { BlockView, inline } from "@/src/components/agra/AgraClusterPage"
+import { GoldenTriangleEnquiry } from "@/src/components/goldenTriangle/GoldenTriangleEnquiry"
 import { enUsClusterPages, getEnUsCluster, enUsClusterHref, US_HUB_PATH } from "@/src/data/enUsCluster"
-import type { Block } from "@/src/data/enUsCluster/types"
 
 const abs = (path: string) => `${siteConfig.url}${path}`
 const WA = "https://wa.me/919792000555"
 const PUBLISHED = "2026-12-22"
 const anchor = (i: number) => `part-${i + 1}`
+const FACTS: [string, string][] = [
+  ["Google rating", "4.9, 500+ reviews"],
+  ["Booking advance", "15% to confirm"],
+  ["Cars", "Sedan, Ertiga, Innova Crysta, Tempo Traveller"],
+  ["Quote", "Written, on WhatsApp"],
+]
 
 export function enUsClusterMetadata(slug: string): Metadata {
   const page = getEnUsCluster(slug)
@@ -38,46 +44,6 @@ export function enUsClusterMetadata(slug: string): Metadata {
     robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
     other: { "content-language": "en-US" },
   }
-}
-
-function Blocks({ blocks, id }: { blocks: Block[]; id: string }) {
-  return (
-    <>
-      {blocks.map((b, i) => {
-        if (b.t === "p") return <p key={i} className="text-gray-text text-lg leading-relaxed mt-4 first:mt-0">{inline(b.text, `${id}p${i}`)}</p>
-        if (b.t === "h3") return <h3 key={i} className="text-xl font-bold text-dark mt-7">{b.text}</h3>
-        if (b.t === "ol") {
-          return (
-            <ol key={i} className="space-y-3 mt-5">
-              {b.items.map((item, j) => (
-                <li key={j} className="flex gap-3 text-dark">
-                  <span className="w-7 h-7 rounded-full bg-primary text-white text-xs font-bold flex items-center justify-center shrink-0">{j + 1}</span>
-                  <span className="pt-0.5 leading-relaxed text-lg">{inline(item, `${id}o${i}-${j}`)}</span>
-                </li>
-              ))}
-            </ol>
-          )
-        }
-        return (
-          <div key={i} className="overflow-x-auto rounded-2xl border border-border mt-5 clear-both">
-            <table className="w-full text-sm">
-              {b.caption && <caption className="text-start text-xs text-gray-500 px-4 pt-3">{b.caption}</caption>}
-              <thead className="bg-primary text-white">
-                <tr>{b.head.map((h) => <th key={h} scope="col" className="px-4 py-3 text-start font-semibold">{h}</th>)}</tr>
-              </thead>
-              <tbody className="divide-y divide-gray-100">
-                {b.rows.map((r, j) => (
-                  <tr key={j} className="even:bg-gray-50">
-                    {r.map((c, k) => <td key={k} className={`px-4 py-3 ${k === 0 ? "font-semibold text-dark" : "text-gray-text"}`}>{inline(c, `${id}t${i}-${j}-${k}`)}</td>)}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        )
-      })}
-    </>
-  )
 }
 
 export function EnUsClusterPage({ slug }: { slug: string }) {
@@ -131,15 +97,28 @@ export function EnUsClusterPage({ slug }: { slug: string }) {
     publisher: { "@type": "Organization", name: siteConfig.fullName, url: siteConfig.url, logo: { "@type": "ImageObject", url: abs(siteConfig.logo) } },
   }
 
+  const quoteHref = `${WA}?text=${encodeURIComponent(`Hi, please send a fare quote for: ${page.navTitle}`)}`
+  const figure = (m: typeof hero) => {
+    const portrait = m.height > m.width * 1.15
+    return (
+      <figure className="mb-4 sm:float-right sm:ml-6 sm:mb-2 sm:w-64">
+        <div className={`relative overflow-hidden rounded-2xl border border-gray-200 ${portrait ? "aspect-[4/5]" : "aspect-[4/3]"}`}>
+          <Image src={m.src} alt={m.alt} title={m.caption} fill sizes="(max-width: 640px) 100vw, 256px" className="object-cover" style={{ objectPosition: portrait ? "50% 40%" : "50% 50%" }} />
+        </div>
+        <figcaption className="text-xs font-semibold text-gray-500 text-center mt-2">{m.caption}</figcaption>
+      </figure>
+    )
+  }
+
   return (
-    <div className="bg-white" lang="en-US">
+    <div className="bg-white min-h-screen" lang="en-US">
       <JsonLd data={article} />
       <JsonLd data={webPage} />
       <JsonLd data={service} />
 
       <div id="top" className="scroll-mt-20"><CabSearchWidget /></div>
 
-      <div className="bg-gray-light py-10 md:py-14 border-b border-border">
+      <section className="bg-white border-b border-gray-200 py-10 md:py-14">
         <Container>
           <Breadcrumb
             items={[
@@ -148,91 +127,120 @@ export function EnUsClusterPage({ slug }: { slug: string }) {
               { label: page.navTitle },
             ]}
           />
-          <div className="grid lg:grid-cols-12 gap-8 items-center">
-            <div className="lg:col-span-7">
-              <h1 className="text-3xl md:text-5xl font-bold text-dark leading-tight">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mt-6">
+            <div className="lg:col-span-7 space-y-4">
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-tight">
                 {page.h1}
                 {page.h1Tagline && <> – <span className="text-primary">{page.h1Tagline}</span></>}
               </h1>
-              <p className="text-gray-text text-lg mt-4 leading-relaxed">{inline(page.intro, "intro")}</p>
-              <p className="text-sm text-gray-500 mt-3">Updated December 2026 by the {siteConfig.fullName} team</p>
+              <p className="text-gray-600 text-base sm:text-lg leading-relaxed">{inline(page.intro, "intro")}</p>
+              <p className="text-sm text-gray-500">Updated December 2026 by the {siteConfig.fullName} team</p>
+              <div className="flex flex-wrap gap-3 pt-1">
+                <a href="#book" className="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-bold px-5 py-3 rounded-xl transition">
+                  <CalendarCheck className="w-4 h-4" aria-hidden="true" /> Book Your Taxi
+                </a>
+                <a href={quoteHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-white border border-primary text-primary hover:bg-primary hover:text-white font-bold px-5 py-3 rounded-xl transition">
+                  <Calculator className="w-4 h-4" aria-hidden="true" /> Get a Fare Quote
+                </a>
+                <a href={WA} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-whatsapp hover:opacity-90 text-white font-bold px-5 py-3 rounded-xl transition">
+                  <MessageCircle className="w-4 h-4" aria-hidden="true" /> WhatsApp Booking
+                </a>
+                <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center gap-2 bg-white border border-primary text-primary hover:bg-primary hover:text-white font-bold px-5 py-3 rounded-xl transition">
+                  <Phone className="w-4 h-4" aria-hidden="true" /> Call Now
+                </a>
+              </div>
             </div>
-            <figure className={`lg:col-span-5 w-full mx-auto lg:ms-auto ${hero.height > hero.width ? "max-w-xs" : "max-w-md"}`}>
-              <Image src={hero.src} alt={hero.alt} title={hero.caption} width={hero.width} height={hero.height} priority sizes="(max-width: 1024px) 100vw, 440px" className="w-full h-auto rounded-2xl border border-border" />
-              <figcaption className="text-xs font-semibold text-gray-500 text-center mt-2">{hero.caption}</figcaption>
-            </figure>
+            <div className="lg:col-span-5 relative w-full aspect-[3/2] rounded-2xl overflow-hidden border border-gray-200 bg-gray-100">
+              <Image src={hero.src} alt={hero.alt} title={hero.caption} fill priority unoptimized sizes="(max-width: 1024px) 100vw, 640px" className="object-cover" style={{ objectPosition: hero.height > hero.width ? "50% 35%" : "50% 40%" }} />
+            </div>
           </div>
+          <dl className="grid grid-cols-2 md:grid-cols-4 gap-3 mt-8">
+            {FACTS.map(([k, v]) => (
+              <div key={k} className="rounded-xl border border-primary-100 bg-primary-50 px-4 py-3">
+                <dt className="text-xs font-semibold text-gray-500 uppercase tracking-wide">{k}</dt>
+                <dd className="text-sm sm:text-base font-bold text-gray-900 mt-0.5">{v}</dd>
+              </div>
+            ))}
+          </dl>
         </Container>
-      </div>
+      </section>
 
-      <Container className="py-14 md:py-20">
-        <div className="max-w-4xl mx-auto space-y-14">
-          <aside className="rounded-2xl border border-primary/30 bg-gray-light p-6">
-            <p className="text-sm font-bold uppercase tracking-wide text-primary">Quick answer</p>
-            <p className="text-xl font-bold text-dark mt-2">{page.quick.q}</p>
-            <p className="text-gray-text text-lg leading-relaxed mt-2">{inline(page.quick.a, "quick")}</p>
-          </aside>
-
-          <nav aria-label="In this guide" className="rounded-2xl border border-border p-6">
-            <h2 className="text-lg font-bold text-dark">In this guide</h2>
-            <ol className="grid sm:grid-cols-2 gap-x-6 gap-y-2 mt-4">
-              {page.sections.map((s, i) => (
-                <li key={s.heading} className="flex gap-3">
-                  <span className="w-6 h-6 rounded-full bg-primary text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">{i + 1}</span>
-                  <a href={`#${anchor(i)}`} className="text-dark hover:text-primary hover:underline">{s.heading}</a>
-                </li>
-              ))}
-            </ol>
-          </nav>
-
-          {page.sections.map((s, i) => (
-            <section key={s.heading} id={anchor(i)} className="flow-root scroll-mt-24">
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">{s.heading}</h2>
-              {i === secondAt && <GuestPhotoFigure photo={second} />}
-              {i === thirdAt && <GuestPhotoFigure photo={third} />}
-              <Blocks blocks={s.blocks} id={`s${i}`} />
+      <Container className="py-12 md:py-16">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-10 lg:gap-12">
+          <article className="lg:col-span-2 text-gray-700 leading-relaxed">
+            <section className="mb-12 rounded-2xl border border-primary/30 bg-gray-light p-6 quick-answer">
+              <p className="text-sm font-bold uppercase tracking-wide text-primary">Quick answer</p>
+              <p className="text-xl font-bold text-gray-900 mt-2">{page.quick.q}</p>
+              <p className="mt-2 text-lg">{inline(page.quick.a, "quick")}</p>
             </section>
-          ))}
 
-          <section className="rounded-2xl bg-gray-light border border-border p-6 md:p-8">
-            <h2 className="text-xl md:text-2xl font-bold text-dark">More guides for US travelers</h2>
-            <ol className="space-y-3 mt-5">
-              {related.map((r, j) => (
-                <li key={r.slug} className="flex gap-3">
-                  <span className="w-7 h-7 rounded-full bg-primary text-white text-xs font-bold flex items-center justify-center shrink-0">{j + 1}</span>
-                  <span className="text-lg leading-relaxed">
-                    <Link href={enUsClusterHref(r.slug)} className="font-semibold text-primary hover:underline">{r.navTitle}</Link>
-                    <span className="text-gray-text"> – {r.navNote}</span>
-                  </span>
+            {page.sections.map((s, i) => (
+              <section key={s.heading} id={anchor(i)} className="mb-12 flow-root scroll-mt-24">
+                <h2 className="text-2xl font-extrabold text-gray-900 mb-4">{s.heading}</h2>
+                {i === secondAt && figure(second)}
+                {i === thirdAt && figure(third)}
+                {s.blocks.map((b, bi) => <BlockView key={bi} b={b} k={`s${i}b${bi}`} />)}
+              </section>
+            ))}
+
+            <section className="rounded-2xl border border-primary-100 bg-primary-50 p-6 sm:p-8">
+              <h2 className="text-2xl font-extrabold text-gray-900 text-center">{page.ctaHeading}</h2>
+              <p className="text-gray-600 mt-2 max-w-xl mx-auto text-center">Send your dates and places on WhatsApp, or use the form on this page. We reply with the vehicle, the fare breakup and your pickup plan. <Link href="/terms-conditions" className="text-primary font-semibold hover:underline">Terms &amp; Conditions</Link>.</p>
+              <div className="flex flex-col sm:flex-row gap-3 justify-center mt-5">
+                <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center justify-center gap-2 bg-primary hover:bg-primary-dark text-white font-bold px-6 py-3 rounded-xl transition">
+                  <Phone className="w-4 h-4" aria-hidden="true" /> {siteConfig.phone.booking1}
+                </a>
+                <a href={quoteHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-white border border-primary text-primary hover:bg-primary hover:text-white font-bold px-6 py-3 rounded-xl transition">
+                  <MessageCircle className="w-4 h-4" aria-hidden="true" /> Get a Fare Quote
+                </a>
+              </div>
+              <p className="text-xs text-gray-500 text-center mt-4">
+                {siteConfig.fullName} · {siteConfig.url.replace(/^https?:\/\//, "")} · {siteConfig.email} · WZ-69, First Floor, Todapur Periphery Rd, Todapur, New Delhi 110012
+              </p>
+            </section>
+          </article>
+
+          <aside className="space-y-6 lg:sticky lg:top-24 self-start">
+            <div id="book" className="rounded-2xl border border-primary-100 bg-primary-50 p-6 scroll-mt-24">
+              <p className="text-lg font-bold text-gray-900">Book your private driver</p>
+              <p className="text-sm text-gray-600 mt-1 mb-4">Tell us the trip; we reply with a written quote.</p>
+              <GoldenTriangleEnquiry trip="Custom plan" topic="US travelers" />
+            </div>
+
+            <nav aria-label="More guides for US travelers" className="rounded-2xl border border-gray-200 p-6">
+              <p className="text-lg font-bold text-gray-900 mb-3">More for your trip</p>
+              <ul className="space-y-2 text-sm">
+                <li>
+                  <Link href={US_HUB_PATH} className="flex items-start gap-2 font-semibold text-primary hover:underline">
+                    <Landmark className="w-4 h-4 mt-0.5 shrink-0" aria-hidden="true" /> Private car with driver for US travelers
+                  </Link>
                 </li>
-              ))}
-              <li className="flex gap-3">
-                <span className="w-7 h-7 rounded-full bg-primary text-white text-xs font-bold flex items-center justify-center shrink-0">{related.length + 1}</span>
-                <span className="text-lg leading-relaxed">
-                  <Link href={US_HUB_PATH} className="font-semibold text-primary hover:underline">Private car with driver for US travelers</Link>
-                  <span className="text-gray-text"> – the main guide with every guide below it</span>
-                </span>
-              </li>
-            </ol>
-          </section>
+                {related.map((r) => (
+                  <li key={r.slug}>
+                    <Link href={enUsClusterHref(r.slug)} className="flex items-start gap-2 text-gray-700 hover:text-primary">
+                      <ArrowRight className="w-4 h-4 text-primary mt-0.5 shrink-0" aria-hidden="true" /> {r.navTitle}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+
+            <nav aria-label="In this guide" className="rounded-2xl border border-gray-200 p-6">
+              <p className="text-lg font-bold text-gray-900 mb-3">In this guide</p>
+              <ol className="space-y-2 text-sm">
+                {page.sections.map((s, i) => (
+                  <li key={s.heading} className="flex gap-2">
+                    <Compass className="w-4 h-4 text-primary mt-0.5 shrink-0" aria-hidden="true" />
+                    <a href={`#${anchor(i)}`} className="text-gray-700 hover:text-primary">{s.heading}</a>
+                  </li>
+                ))}
+              </ol>
+            </nav>
+          </aside>
         </div>
       </Container>
 
       <FAQSection faqs={page.faqs} title={`${page.navTitle}: frequently asked questions`} />
-
-      <section className="bg-white border-t border-gray-200 py-12 md:py-16">
-        <Container>
-          <div className="max-w-3xl mx-auto text-center">
-            <h2 className="text-2xl md:text-3xl font-bold text-gray-900">{page.ctaHeading}</h2>
-            <p className="text-gray-600 mt-3">Send your dates and places on WhatsApp, or use the search box at the top of this page. We reply with the vehicle, the fare breakup and your pickup plan.</p>
-            <div className="flex flex-col sm:flex-row gap-3 justify-center mt-6">
-              <a href="#top" className="rounded-xl bg-accent hover:bg-accent-dark text-white font-bold px-6 py-3 transition">Search and book</a>
-              <a href={WA} className="rounded-xl border border-primary text-primary font-bold px-6 py-3 hover:bg-primary hover:text-white transition">Message us on WhatsApp</a>
-              <a href={`tel:${siteConfig.phone.booking1}`} className="rounded-xl border border-primary text-primary font-bold px-6 py-3 hover:bg-primary hover:text-white transition">{siteConfig.phone.booking1}</a>
-            </div>
-          </div>
-        </Container>
-      </section>
     </div>
   )
 }

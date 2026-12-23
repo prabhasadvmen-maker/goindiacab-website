@@ -1,5 +1,5 @@
 import { p, h3, ol, table, type ClusterPage } from "./types"
-import { PHOTO } from "./photos"
+import { PHOTO, TPH } from "./photos"
 import { WA, outstationRatesTable } from "./shared"
 
 export const pagesB: ClusterPage[] = [
@@ -19,7 +19,8 @@ export const pagesB: ClusterPage[] = [
       q: "How many days do I need for the Golden Triangle?",
       a: "Most travelers from the US take **five to six days**: two in Delhi, one for Agra and the Taj Mahal, and two in Jaipur, with a final drive to the airport. Four days is possible but rushed, and eight days lets you add Fatehpur Sikri, Pushkar or Ranthambore. The loop is roughly **750 km** of highway driving plus local sightseeing.",
     },
-    photos: [PHOTO.indiaGateGroup, PHOTO.tajGate, PHOTO.amberGanesh],
+    photos: [TPH.tajFountain, TPH.humayun, TPH.amberLake],
+    photoAt: [3, 6],
     sections: [
       {
         heading: "What the Golden Triangle covers",
@@ -153,7 +154,8 @@ export const pagesB: ClusterPage[] = [
       q: "What is the best route for a Rajasthan road trip?",
       a: "The classic route runs **Delhi, Jaipur, Jodhpur, Jaisalmer, Udaipur and back to Delhi** or onward by air. It takes about **10 to 12 days** by road with one night in most cities. Drives between cities range from about three hours (Jaipur to Pushkar) to six or seven hours (Jaipur to Udaipur). Travel between October and March for the best weather.",
     },
-    photos: [PHOTO.amberSteps, PHOTO.rajDress, PHOTO.camel],
+    photos: [TPH.amberLake, TPH.itimad, TPH.rickshaw],
+    photoAt: [2, 7],
     sections: [
       {
         heading: "Why a driver makes sense in Rajasthan",

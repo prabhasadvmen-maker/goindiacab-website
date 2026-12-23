@@ -2,10 +2,11 @@ import type { Metadata } from "next"
 import Image from "next/image"
 import Link from "next/link"
 import { notFound } from "next/navigation"
-import { Phone, MessageCircle, ArrowRight, CalendarCheck, Map, Car, Plane, Route, Globe2, Landmark, Calculator } from "lucide-react"
+import { Phone, MessageCircle, ArrowRight, CalendarCheck, Map, Car, Plane, Route, Globe2, Landmark, Calculator, Compass } from "lucide-react"
 import { siteConfig } from "@/src/config/site"
 import { Container } from "@/src/components/common/Container"
 import { Breadcrumb } from "@/src/components/common/Breadcrumb"
+import { UpCityLinks } from "@/src/components/route/UpCityLinks"
 import { FAQSection } from "@/src/components/faq/FAQSection"
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget"
 import { BlockView, inline } from "@/src/components/agra/AgraClusterPage"
@@ -14,7 +15,7 @@ import { GOLDEN_TRIANGLE, GOLDEN_TRIANGLE_SLUGS, GT_GROUPS, GT_LINKS, gtHref } f
 import { PILLAR, RATE, WA } from "@/src/data/goldenTriangle/shared"
 import type { GTGroup, GTPage as Page } from "@/src/data/goldenTriangle/types"
 
-const GROUP_ICON: Record<GTGroup, typeof Map> = { pillar: Landmark, route: Route, itinerary: Map, airport: Plane, vehicle: Car, international: Globe2 }
+const GROUP_ICON: Record<GTGroup, typeof Map> = { pillar: Landmark, route: Route, itinerary: Map, airport: Plane, vehicle: Car, international: Globe2, extension: Compass }
 
 const BOOK_NOTE: ((label: string) => string)[] = [
   (l) => `To book the ${l}, tell us where you start and finish, your dates, how many people travel and the car you like. Our quote then splits the price into distance fare, driver allowance, tolls, parking and taxes, so every line is visible before you agree. Our cancellation rules are in the`,
@@ -127,6 +128,62 @@ function jsonLd(p: Page) {
   return { "@context": "https://schema.org", "@graph": graph }
 }
 
+const EXT_ANCHOR: Record<string, string> = {
+  "golden-triangle-with-ranthambore-cab": "Add a Ranthambore tiger safari",
+  "golden-triangle-with-pushkar-cab": "Extend to Pushkar and its holy lake",
+  "golden-triangle-with-udaipur-cab": "Continue to Udaipur, the lake city",
+  "golden-triangle-with-jodhpur-cab": "Go on to Jodhpur and the Blue City",
+  "golden-triangle-with-jaisalmer-cab": "Take the desert road to Jaisalmer",
+  "golden-triangle-with-varanasi-cab": "Finish by the Ganga at Varanasi",
+  "golden-triangle-with-khajuraho-cab": "Add the temples of Khajuraho",
+  "golden-triangle-with-amritsar-cab": "Add Amritsar and the Golden Temple",
+  "golden-triangle-with-haridwar-cab": "Add a Ganga evening at Haridwar",
+  "golden-triangle-with-rishikesh-cab": "Start with yoga in Rishikesh",
+  "golden-triangle-with-corbett-cab": "Spot tigers at Jim Corbett",
+  "golden-triangle-with-bharatpur-cab": "Add the Bharatpur bird sanctuary",
+  "golden-triangle-with-neemrana-cab": "End with a night at Neemrana Fort",
+  "golden-triangle-with-mandawa-cab": "Visit the painted havelis of Mandawa",
+  "golden-triangle-with-ayodhya-cab": "Continue to Ayodhya and the Saryu",
+  "golden-triangle-with-lucknow-cab": "Taste Nawabi Lucknow",
+  "golden-triangle-with-chandigarh-cab": "Finish in planned Chandigarh",
+  "golden-triangle-with-shimla-cab": "Cool off in the hills at Shimla",
+  "golden-triangle-with-manali-cab": "Go on to Manali and the Kullu valley",
+  "golden-triangle-with-fatehpur-sikri-cab": "Give Fatehpur Sikri a full morning",
+}
+
+/** Add-on trips: each page gets its own shuffled five, so every extension page is linked from many pages without repeating one fixed list. */
+function ExtensionLinks({ slug, showAll = false }: { slug: string; showAll?: boolean }) {
+  const all = (GT_GROUPS.find((g) => g.group === "extension")?.slugs ?? []).filter((x) => x !== slug)
+  // Five consecutive add-ons, starting point moving with the page, so every add-on is linked from about half of the pages.
+  const start = (Math.max(0, GOLDEN_TRIANGLE_SLUGS.indexOf(slug)) * 3) % all.length
+  const exts = Array.from({ length: 5 }, (_, k) => all[(start + k) % all.length])
+  let seed = 0
+  for (const ch of slug) seed = (seed * 31 + ch.charCodeAt(0)) >>> 0
+  const rnd = () => {
+    seed = (seed + 0x6d2b79f5) >>> 0
+    let t = seed
+    t = Math.imul(t ^ (t >>> 15), t | 1)
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61)
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296
+  }
+  // Route, duration, car and airport pages link to every add-on trip; add-on pages keep their rotating five.
+  const picks = showAll ? all : [...exts].sort(() => rnd() - 0.5)
+  return (
+    <section className="mb-12" aria-label="Golden Triangle add-on trips">
+      <h2 className="text-2xl font-extrabold text-gray-900 mb-4">Make Your Golden Triangle Longer</h2>
+      <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
+        {picks.map((s) => (
+          <li key={s}>
+            <Link href={gtHref(s)} className="flex items-start gap-2 text-gray-700 hover:text-primary">
+              <Compass className="w-4 h-4 text-primary mt-0.5 shrink-0" aria-hidden="true" /> {EXT_ANCHOR[s]}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}
+
 /** Link hub on the pillar page: every cluster page plus the existing route pages, grouped. */
 function ClusterHub() {
   return (
@@ -215,7 +272,48 @@ export function GoldenTrianglePage({ slug }: { slug: string }) {
       <Container className="py-12 md:py-16">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-10 lg:gap-12">
           <article className="lg:col-span-2 text-gray-700 leading-relaxed">
-            {p.sections.map((s, si) => (
+            {p.sections.map((s, si) => {
+              const dm = p.group === "extension" ? s.h2.match(/^Day (\d+)\s*:\s*(.+)$/) : null
+              if (dm) {
+                const total = p.sections.filter((x) => /^Day \d+\s*:/.test(x.h2)).length
+                const hasNext = /^Day \d+\s*:/.test(p.sections[si + 1]?.h2 ?? "")
+                const dayPhotos = p.photos?.filter((x) => x.section === s.h2) ?? []
+                const f = dayPhotos.length === 1 ? dayPhotos[0] : undefined
+                const rowPhotos = dayPhotos.length > 1 ? dayPhotos : []
+                const portrait = f ? f.height > f.width * 1.15 : false
+                return (
+                  <section key={s.h2} id={s.id} className={`relative pl-7 sm:pl-9 scroll-mt-24 ${hasNext ? "pb-10" : "mb-12"}`}>
+                    {hasNext && <span aria-hidden="true" className="absolute left-[7px] top-6 bottom-0 w-px bg-primary-200" />}
+                    <span aria-hidden="true" className="absolute left-0 top-1.5 h-[15px] w-[15px] rounded-full bg-primary-dark ring-4 ring-primary-100" />
+                    <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary-dark">Day {dm[1]} of {total}</p>
+                    <h2 className="mt-1 mb-3 text-xl sm:text-2xl font-extrabold leading-snug text-gray-900">{s.h2}</h2>
+                    {rowPhotos.length > 0 && (
+                      <div className={`mb-4 grid grid-cols-1 gap-4 ${rowPhotos.length > 2 ? "sm:grid-cols-3" : "sm:grid-cols-2"}`}>
+                        {rowPhotos.map((m) => (
+                          <figure key={m.src}>
+                            <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
+                              <Image src={m.src} alt={m.alt} title={m.caption} fill sizes="(max-width: 640px) 100vw, 300px" className="object-cover" style={{ objectPosition: m.height > m.width ? "50% 40%" : "50% 50%" }} />
+                            </div>
+                            <figcaption className="mt-2 text-xs text-gray-500">{m.caption}</figcaption>
+                          </figure>
+                        ))}
+                      </div>
+                    )}
+                    <div className="flow-root">
+                      {f && (
+                        <figure className="mb-4 sm:float-right sm:ml-6 sm:mb-2 sm:w-60">
+                          <div className={`relative overflow-hidden rounded-2xl ${portrait ? "aspect-[4/5]" : "aspect-[4/3]"}`}>
+                            <Image src={f.src} alt={f.alt} title={f.caption} fill sizes="(max-width: 640px) 100vw, 240px" className="object-cover" style={{ objectPosition: portrait ? "50% 40%" : "50% 50%" }} />
+                          </div>
+                          <figcaption className="mt-2 text-xs text-gray-500">{f.caption}</figcaption>
+                        </figure>
+                      )}
+                      {s.blocks.map((b, bi) => <BlockView key={bi} b={b.t === "ul" ? { ...b, t: "ol" } : b} k={`s${si}b${bi}`} />)}
+                    </div>
+                  </section>
+                )
+              }
+              return (
               <section key={s.h2} id={s.id} className={`mb-12 flow-root scroll-mt-24${si === 0 ? " quick-answer" : ""}`}>
                 <h2 className="text-2xl font-extrabold text-gray-900 mb-4">{s.h2}</h2>
                 {(() => {
@@ -249,13 +347,17 @@ export function GoldenTrianglePage({ slug }: { slug: string }) {
                 })()}
                 {s.blocks.map((b, bi) => <BlockView key={bi} b={b.t === "ul" ? { ...b, t: "ol" } : b} k={`s${si}b${bi}`} />)}
               </section>
-            ))}
+            )
+            })}
 
             {isPillar && <ClusterHub />}
+            {!isPillar && <ExtensionLinks slug={slug} showAll={p.group !== "extension"} />}
+            {["golden-triangle-with-lucknow-cab", "golden-triangle-with-varanasi-cab", "golden-triangle-with-ayodhya-cab", "golden-triangle-with-fatehpur-sikri-cab", "agra-to-jaipur-taxi", "agra-to-delhi-taxi"].includes(slug) && <div className="mb-12"><UpCityLinks /></div>}
 
             <section className="mb-12">
               <h2 className="text-2xl font-extrabold text-gray-900 mb-4">Summary</h2>
               <p>{inline(p.conclusion, "concl")}</p>
+              <p className="mt-3">{inline("For a local taxi at the middle stop of the circuit, with Taj Mahal sunrise cabs, airport and station transfers and a live rate list, see our [cab service in Agra](/popular-routes/cab-service-in-agra), for the Pink City see [cab service in Jaipur](/popular-routes/cab-service-in-jaipur), and for the holy city of Kashi see [cab service in Varanasi](/popular-routes/cab-service-in-varanasi).", "agra-hub")}</p>
               <p className="mt-3">{inline("For local rides, airport transfers and other trips from the capital, see our [cab service in Delhi](/cab-service-in-delhi).", "delhi-hub")}</p>
             </section>
 

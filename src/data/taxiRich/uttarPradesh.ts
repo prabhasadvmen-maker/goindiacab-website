@@ -136,6 +136,21 @@ export const uttarPradeshRich: TaxiRich = {
       ],
     },
     {
+      heading: "City cab services inside Uttar Pradesh",
+      blocks: [
+        p("A trip from Delhi usually ends at one city, but the journey rarely stops there. Once you reach Uttar Pradesh, you may need an airport transfer, a station pickup or a day of local travel, and we have dedicated pages for four cities where travelers ask for exactly that."),
+        ol(
+          "[Cab service in Lucknow](/cab-service-in-lucknow): the state capital, airport and station transfers, a day among the imambaras, and trips to Ayodhya, Kanpur and Varanasi.",
+          "[Cab service in Kanpur](/cab-service-in-kanpur): the industrial city on the Ganga, Kanpur Central pickups, drives to Lucknow airport, Bithoor and Prayagraj.",
+          "[Cab service in Varanasi](/popular-routes/cab-service-in-varanasi): the city of the ghats, with Kashi Vishwanath darshan cabs, Ganga aarti, Sarnath, airport transfers and trips to Ayodhya and Prayagraj.",
+          "[Cab service in Agra](/popular-routes/cab-service-in-agra): the Taj Mahal city, with sunrise cabs, airport and station transfers and drops to Delhi, Jaipur and Lucknow.",
+          "[Best cab service in Noida](/popular-routes/best-cab-service-in-noida): Delhi airport transfers, Greater Noida cabs, corporate bookings and one-way taxis to Agra, Mathura, Jaipur and Haridwar.",          "[Cab service in Ayodhya](/popular-routes/cab-service-in-ayodhya): the Ram temple town, with airport and station transfers, darshan drops and trips to Lucknow, Varanasi and Prayagraj.",
+          "[Cab service in Azamgarh](/cab-service-in-azamgarh): eastern Uttar Pradesh, Varanasi and Gorakhpur airport drops, and the Purvanchal Expressway to Lucknow."
+        ),
+        p("Each page lists distances, drive times and the way our fare is written, so you can compare before you book. For the road from the capital, the [Delhi to Lucknow cab](/delhi-to-lucknow-cab-service) page gives the one-way and round-trip details."),
+      ],
+    },
+    {
       heading: "Practical tips for a smooth trip",
       blocks: [
         ol(

@@ -6,6 +6,7 @@ import { Phone, MapPin, ArrowRight, Route } from "lucide-react"
 import { siteConfig } from "@/src/config/site"
 import { Container } from "@/src/components/common/Container"
 import { Breadcrumb } from "@/src/components/common/Breadcrumb"
+import { UpCityLinks } from "@/src/components/route/UpCityLinks"
 import { FAQSection } from "@/src/components/faq/FAQSection"
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget"
 import { BlockView, inline } from "@/src/components/agra/AgraClusterPage"
@@ -183,6 +184,8 @@ export function NcrTaxiPage({ slug }: { slug: string }) {
           </aside>
         </div>
       </Container>
+
+      {p.state === "Uttar Pradesh" && <Container className="pb-12"><UpCityLinks /></Container>}
 
       <FAQSection faqs={p.faqs} title={`${p.label} – FAQs`} />
     </div>

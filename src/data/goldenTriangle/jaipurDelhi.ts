@@ -106,6 +106,7 @@ export const jaipurToDelhi: GTPage = {
           "**Last sightseeing on the way:** if you leave early, Amber Fort can be seen first, since it is on the northern edge of Jaipur.",
         ] },
         { t: "p", text: "If your Delhi hotel check-in starts in the afternoon, there is no need to rush out of Jaipur at dawn. A relaxed morning and a mid-day start still reach the city before dinner." },
+        { t: "p", text: "Give the driver the exact address of your Delhi hotel, house or terminal before you set out, so that he can check the best approach road and the entry rules for that area." },
       ],
     },
     {

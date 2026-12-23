@@ -8,12 +8,14 @@ import { CabSearchWidget } from "@/src/components/home/CabSearchWidget"
 import { FAQSection } from "@/src/components/faq/FAQSection"
 import { JsonLd } from "@/src/components/seo/JsonLd"
 import { BookingForm } from "@/src/components/booking/BookingForm"
+import { ScrollLink } from "@/src/components/common/ScrollLink"
 import { Button } from "@/src/components/common/Button"
 import { Star, ShieldCheck, Headphones, Phone, MapPin } from "lucide-react"
 import { inline } from "@/src/components/agra/AgraClusterPage"
 import { GuestPhotoFigure } from "@/src/components/common/GuestPhotoFigure"
 import type { CityPageData } from "@/src/data/city/types"
 import type { Block } from "@/src/data/enUsCluster/types"
+import { AgraRateList, type AgraRates } from "@/src/components/route/AgraRateList"
 
 const WA = "https://wa.me/919792000555"
 const PUBLISHED = "2026-12-22"
@@ -78,7 +80,7 @@ function Blocks({ blocks, id }: { blocks: Block[]; id: string }) {
   )
 }
 
-export function CityCabPage({ c }: { c: CityPageData }) {
+export function CityCabPage({ c, rates }: { c: CityPageData; rates?: AgraRates | null }) {
   const URL_ = `${siteConfig.url}${c.path}`
   const HERO = c.hero
   const anchor = (i: number) => `part-${i + 1}`
@@ -132,9 +134,10 @@ export function CityCabPage({ c }: { c: CityPageData }) {
     )
     const cars = [
       { badge: "Economy / Executive", badgeColor: "bg-primary-100 text-primary", btn: "bg-primary hover:bg-primary-dark text-white", photo: "/vehicles/sedan.png", zoom: "", title: "Sedan Cab", sub: "Dzire, Etios or equivalent", specs: ["4 Passengers", "2 Luggage Bags", "Full AC"] },
-      { badge: "Family / Spacious", badgeColor: "bg-accent-100 text-accent-ink", btn: "bg-accent hover:bg-accent-dark text-white", photo: "/vehicles/ertiga.png", zoom: "scale-150", title: "SUV / Ertiga", sub: "Ertiga, Carens or equivalent", specs: ["6 Passengers", "4 Luggage Bags", "Dual AC"] },
-      { badge: "Premium / Group", badgeColor: "bg-primary-100 text-primary-dark", btn: "bg-primary-dark hover:bg-primary text-white", photo: "/vehicles/innova-crysta-cab.png", zoom: "", title: "Innova Crysta", sub: "Innova Crysta", specs: ["7 Passengers", "Extra Luggage", "Luxury Seats"] },
-    ]
+      { badge: "Family / Spacious", badgeColor: "bg-accent-100 text-accent-ink", btn: "bg-accent hover:bg-accent-dark text-white", photo: r.newFleet ? "/vehicles/ertiga-2024.png" : "/vehicles/ertiga.png", zoom: r.newFleet ? "" : "scale-150", title: "SUV / Ertiga", sub: "Ertiga, Carens or equivalent", specs: ["6 Passengers", "4 Luggage Bags", "Dual AC"] },
+      { badge: "Premium / Group", badgeColor: "bg-primary-100 text-primary-dark", btn: "bg-primary-dark hover:bg-primary text-white", photo: r.newFleet ? "/vehicles/innova-crysta-2024.png" : "/vehicles/innova-crysta-cab.png", zoom: "", title: "Innova Crysta", sub: "Innova Crysta", specs: ["7 Passengers", "Extra Luggage", "Luxury Seats"] },
+      ...(r.newFleet ? [{ badge: "Group / Tour", badgeColor: "bg-accent-100 text-accent-ink", btn: "bg-accent hover:bg-accent-dark text-white", photo: "/vehicles/force-urbania-group-van-crop.jpg", zoom: "", cover: true, title: "Tempo Traveller", sub: "Force Urbania or equivalent", specs: ["9 to 16 Passengers", "Large Luggage Space", "Pushback Seats"] }] : []),
+    ] as { badge: string; badgeColor: string; btn: string; photo: string; zoom: string; cover?: boolean; title: string; sub: string; specs: string[] }[]
     return (
       <div className="bg-white min-h-screen" lang="en-IN">
         <JsonLd data={service} />
@@ -156,12 +159,12 @@ export function CityCabPage({ c }: { c: CityPageData }) {
                   <div className="flex items-center gap-2 bg-primary-50 px-3.5 py-2 rounded-xl border border-primary-100"><Headphones className="w-4 h-4 text-primary" /><span className="text-xs font-bold text-gray-800">24/7 Support</span></div>
                 </div>
                 <div className="flex flex-wrap gap-3 pt-1">
-                  <Link href="#book"><Button size="lg" variant="accent">{r.ctaLabel}</Button></Link>
+                  <ScrollLink to="book"><Button size="lg" variant="accent">{r.ctaLabel}</Button></ScrollLink>
                   <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center gap-2 bg-white border border-primary text-primary font-bold text-sm px-5 py-3 rounded-xl hover:bg-primary hover:text-white transition"><Phone className="w-4 h-4" /> {siteConfig.phone.booking1}</a>
                 </div>
               </div>
               <div className="lg:col-span-5 relative h-[280px] md:h-[380px] rounded-2xl overflow-hidden shadow-2xl">
-                <Image src={r.cover.src} alt={r.cover.alt} fill sizes="(max-width: 768px) 100vw, 42vw" className={r.cover.contain ? "object-contain p-6 bg-gray-50" : "object-cover"} priority />
+                <Image src={r.cover.src} alt={r.cover.alt} fill sizes="(max-width: 768px) 100vw, 42vw" className={r.cover.contain ? "object-contain p-6 bg-gray-50" : "object-cover"} style={r.cover.position ? { objectPosition: r.cover.position } : undefined} priority />
               </div>
             </div>
           </Container>
@@ -170,12 +173,12 @@ export function CityCabPage({ c }: { c: CityPageData }) {
         <div className="bg-gray-50 border-b border-border py-10">
           <Container>
             <h2 className="text-xl font-black text-dark mb-6">{c.vehiclesTitle ?? `Vehicle Options for ${c.name}`}</h2>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div className={`grid grid-cols-1 md:grid-cols-2 gap-5 ${cars.length > 3 ? "lg:grid-cols-4" : "md:grid-cols-3"}`}>
               {cars.map((car) => (
                 <div key={car.title} className="bg-white rounded-2xl border border-border p-5 shadow-sm space-y-3 flex flex-col justify-between">
                   <div>
                     <span className={`${car.badgeColor} text-[10px] font-black px-2.5 py-1 rounded-full uppercase`}>{car.badge}</span>
-                    <div className="relative h-36 mt-3"><Image src={car.photo} alt={`${car.title} for a trip with Go India Cab`} fill sizes="(max-width: 768px) 90vw, 30vw" className={`object-contain ${car.zoom}`} /></div>
+                    <div className={car.cover ? "relative aspect-[17/10] w-full my-3 rounded-xl overflow-hidden" : "relative h-36 mt-3"}><Image src={car.photo} alt={`${car.title} for a trip with Go India Cab`} fill sizes="(max-width: 768px) 90vw, 30vw" className={`${car.cover ? "object-cover" : "object-contain"} ${car.zoom}`} /></div>
                     <h3 className="text-base font-black text-dark mt-2">{car.title}</h3>
                     <p className="text-xs text-gray-text font-medium">{car.sub}</p>
                     <ul className="mt-3 space-y-1.5 text-xs text-dark">
@@ -207,13 +210,15 @@ export function CityCabPage({ c }: { c: CityPageData }) {
                 <a href={`https://www.google.com/maps/dir/?api=1&origin=${r.mapFrom}&destination=${r.mapTo}&travelmode=driving`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 mt-3 text-sm font-bold text-primary hover:underline"><MapPin className="w-4 h-4" /> Open route in Google Maps</a>
               </section>}
 
+              {rates && r.rates && <AgraRateList rates={rates} from={r.rates.fromLabel} to={r.rates.toLabel} />}
+
               <nav aria-label="In this guide" className="rounded-2xl border border-border p-6">
                 <h2 className="text-lg font-bold text-dark">In this guide</h2>
                 <ol className="grid sm:grid-cols-2 gap-x-6 gap-y-2 mt-4">
                   {c.sections.map((s, i) => (
                     <li key={s.heading} className="flex gap-3">
                       <span className="w-6 h-6 rounded-full bg-primary text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">{i + 1}</span>
-                      <a href={`#${anchor(i)}`} className="text-dark hover:text-primary hover:underline">{s.heading}</a>
+                      <ScrollLink to={anchor(i)} className="text-dark hover:text-primary hover:underline">{s.heading}</ScrollLink>
                     </li>
                   ))}
                 </ol>
@@ -326,7 +331,7 @@ export function CityCabPage({ c }: { c: CityPageData }) {
               {c.sections.map((s, i) => (
                 <li key={s.heading} className="flex gap-3">
                   <span className="w-6 h-6 rounded-full bg-primary text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">{i + 1}</span>
-                  <a href={`#${anchor(i)}`} className="text-dark hover:text-primary hover:underline">{s.heading}</a>
+                  <ScrollLink to={anchor(i)} className="text-dark hover:text-primary hover:underline">{s.heading}</ScrollLink>
                 </li>
               ))}
             </ol>
@@ -365,7 +370,7 @@ export function CityCabPage({ c }: { c: CityPageData }) {
             <h2 className="text-2xl md:text-3xl font-bold text-gray-900">Book your {c.name} cab with a written fare</h2>
             <p className="text-gray-600 mt-3">Enter your pickup and drop in the search box, or send your plan on WhatsApp. We reply with the vehicle, the fare breakup and your driver's details.</p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center mt-6">
-              <a href="#top" className="rounded-xl bg-accent hover:bg-accent-dark text-white font-bold px-6 py-3 transition">Search and book</a>
+              <ScrollLink to="top" className="rounded-xl bg-accent hover:bg-accent-dark text-white font-bold px-6 py-3 transition">Search and book</ScrollLink>
               <a href={WA} className="rounded-xl border border-primary text-primary font-bold px-6 py-3 hover:bg-primary hover:text-white transition">Message us on WhatsApp</a>
               <a href={`tel:${siteConfig.phone.booking1}`} className="rounded-xl border border-primary text-primary font-bold px-6 py-3 hover:bg-primary hover:text-white transition">{siteConfig.phone.booking1}</a>
             </div>

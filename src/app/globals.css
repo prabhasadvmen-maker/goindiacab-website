@@ -5,9 +5,9 @@
    - primary: links, icons, header accents, headings, secondary buttons.
      White text on primary is 6.6:1 (WCAG AA).
    - primary-dark / primary-deep: hover states, footer, dark hero panels (white text).
-   - accent (deep orange #D14600): main call-to-action buttons (Search, Book, Pay), badges,
-     rating stars and tick icons. The brightest orange that keeps white text readable (4.6:1, WCAG AA).
-   - accent-bright (#FF6B00): decoration with no text on it only, e.g. the bar under section titles.
+   - accent (brand orange #FF6803): main call-to-action buttons (Search, Book, Pay), badges,
+     rating stars and tick icons. White text on it is about 2.9:1, so keep button labels bold and large.
+   - accent-bright (#FF6803): decoration with no text on it only, e.g. the bar under section titles.
    - accent-dark: hover / pressed state of orange buttons.
    - accent-ink: orange TEXT on white or light backgrounds (5.2:1, WCAG AA). Never use
      plain `text-accent` for small text: it is for icons and large display text only. */
@@ -19,9 +19,9 @@
   --color-primary-50: #F0F2FB;
   --color-primary-100: #E0E4F6;
   --color-primary-200: #C2CAEE;
-  --color-accent: #D14600;
-  --color-accent-dark: #A83800;
-  --color-accent-bright: #FF6B00;
+  --color-accent: #FF6803;
+  --color-accent-dark: #E05A00;
+  --color-accent-bright: #FF6803;
   --color-accent-light: #FF8A33;
   --color-accent-50: #FFF5ED;
   --color-accent-100: #FFE6D2;

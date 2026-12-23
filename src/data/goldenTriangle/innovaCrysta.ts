@@ -100,6 +100,7 @@ export const crysta: GTPage = {
       blocks: [
         { t: "p", text: "Most overseas guests land with a large suitcase each, and the Golden Triangle adds shopping on the way back. The Crysta's boot takes four or five bags with every seat in use, and folding part of the third row creates more room when only four people travel." },
         { t: "p", text: "The driver tracks your flight, meets you after you leave arrivals and loads the bags. For the airport routes, see our [Delhi Airport to Agra taxi](" + EXISTING.airportAgra.href + ") and [Delhi Airport to Jaipur taxi](/delhi-airport-to-jaipur-taxi) pages." },
+        { t: "p", text: "Keep bags with valuables, passports and medicines in the cabin, and let the driver load the larger suitcases into the boot." },
       ],
     },
     {
@@ -120,6 +121,7 @@ export const crysta: GTPage = {
         { t: "p", text: "The longest legs are Jaipur to Delhi, about 270 to 290 km, and Agra to Jaipur, about 240 km. A larger car cuts the fatigue on these days, because you can stretch out, keep your bags beside you and avoid squeezing into a third row." },
         { t: "table", head: ["Leg", "Distance", "Typical time"], rows: [["Delhi to Agra", "≈230 km", "3.5–4 h"], ["Agra to Jaipur", "≈240 km", "4.5–5 h"], ["Jaipur to Delhi", "≈270–290 km", "4.5–6 h"]], caption: "Typical times without long stops." },
         { t: "p", text: "A short break every two hours or so keeps everyone comfortable, and the driver stops whenever you ask." },
+        { t: "p", text: "Sit in the second row if you want the smoothest ride, and use the third row for day bags and shopping." },
       ],
     },
     {

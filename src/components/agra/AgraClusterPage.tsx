@@ -10,6 +10,7 @@ import { Breadcrumb } from "@/src/components/common/Breadcrumb"
 import { FAQSection } from "@/src/components/faq/FAQSection"
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget"
 import { CLUSTER, CLUSTER_GROUPS } from "@/src/data/agraCluster"
+import { UpCityLinks } from "@/src/components/route/UpCityLinks"
 import { MAIN } from "@/src/data/agraCluster/facts"
 import { NCR_BY_CITY } from "@/src/data/ncrTaxi"
 import type { Block, ClusterPage } from "@/src/data/agraCluster/types"
@@ -296,6 +297,8 @@ export function AgraClusterPage({ slug }: { slug: string }) {
         </div>
       </Container>
 
+      <Container className="pb-12"><UpCityLinks /></Container>
+
       <FAQSection faqs={p.faqs} title={`${p.label} – FAQs`} />
     </div>
   )
@@ -319,6 +322,7 @@ export function AgraClusterLinks() {
           </ul>
         </section>
       ))}
+      <UpCityLinks />
     </>
   )
 }

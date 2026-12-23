@@ -6,6 +6,7 @@ import { Container } from "@/src/components/common/Container"
 import { Breadcrumb } from "@/src/components/common/Breadcrumb"
 import { BookingForm } from "@/src/components/booking/BookingForm"
 import { Button } from "@/src/components/common/Button"
+import { UpCityLinks } from "@/src/components/route/UpCityLinks"
 import { FAQSection } from "@/src/components/faq/FAQSection"
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget"
 import { RichText, type Linker } from "@/src/components/content/RichText"
@@ -233,6 +234,8 @@ export function CityRichPage({ slug }: { slug: string }) {
                 )}
               </section>
             ))}
+
+            {facts?.state === "Uttar Pradesh" && <UpCityLinks />}
 
             {/* FAQs: FAQSection emits the FAQPage schema */}
             {doc.faqs.length > 0 && (

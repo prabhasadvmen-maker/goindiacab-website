@@ -212,6 +212,7 @@ export const agraToJaipur: GTPage = {
       blocks: [
         { t: "p", text: "After a long day, keep the first evening in Jaipur light. Check in, rest and have an early dinner. The Hawa Mahal and the bazaars of the old city look good at dusk, and they are a gentle introduction to the pink city." },
         { t: "p", text: "Save Amber Fort for the next morning, before the crowds arrive. A car with a driver takes you to the fort, waits while you explore and then continues to the City Palace and Jantar Mantar in the old city. For the full plan, see our [Golden Triangle 5 days](/golden-triangle-5-days) itinerary." },
+        { t: "p", text: "If you arrive after sunset, a quiet dinner near the hotel is enough, and the old city is easier to explore the next morning." },
       ],
     },
     {

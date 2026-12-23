@@ -15,6 +15,7 @@ import { CharDhamRouteLinks } from "@/src/components/charDham/CharDhamLinks";
 import { GoldenTriangleRouteLinks } from "@/src/components/goldenTriangle/GoldenTriangleLinks";
 import Link from "next/link";
 import { AgraClusterLinks } from "@/src/components/agra/AgraClusterPage";
+import { UpCityLinks } from "@/src/components/route/UpCityLinks";
 import { getFareZones, zonedFareText } from "@/src/lib/fareZones";
 import { ROUTE_ALIASES, canonicalRouteSlug, hasRouteDoc, hubDestinations, hubForRoute, routeMetadata } from "@/src/lib/routePages";
 
@@ -140,6 +141,8 @@ export default async function DelhiToCityRoutePage({ params }: { params: Promise
 
             <CharDhamRouteLinks routeSlug={canonicalRouteSlug(slug)} />
             <GoldenTriangleRouteLinks routeSlug={canonicalRouteSlug(slug)} />
+
+            {hub?.state === "Uttar Pradesh" && canonicalRouteSlug(slug) !== "agra-cab-service" && <UpCityLinks />}
 
             {hub && (
               <section>

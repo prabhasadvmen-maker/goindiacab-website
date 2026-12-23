@@ -1,5 +1,6 @@
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { Fragment } from "react";
 import { siteConfig } from "@/src/config/site";
 import { Container } from "@/src/components/common/Container";
 import { Breadcrumb } from "@/src/components/common/Breadcrumb";
@@ -11,6 +12,8 @@ import { Check, Clock, MapPin, Car } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget";
+import { UpCityLinks } from "@/src/components/route/UpCityLinks";
+import { CityFares, JAIPUR_DESTS, DEHRADUN_DESTS, AYODHYA_DESTS, AGRA_DESTS, VARANASI_DESTS, NOIDA_DESTS, HARIDWAR_DESTS } from "@/src/components/route/CityFares";
 import { RichText, type Linker } from "@/src/components/content/RichText";
 
 export function generateStaticParams() {
@@ -42,6 +45,35 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     },
   };
 }
+
+const AGRA_PHOTOS: Record<string, { src: string; alt: string; caption: string; portrait?: boolean; position?: string }> = {
+  "Taj Mahal Sightseeing Cab in Agra": { src: "/guest-photos/agra-taj-mahal-four-guests-on-bench.jpg", alt: "Four guests resting on a bench in the Taj Mahal gardens during an Agra sightseeing cab tour", caption: "Taj Mahal sightseeing cab: a rest in the gardens after the walk from the car park", portrait: true },
+  "Agra Airport and Railway Station Taxi": { src: "/guest-photos/delhi-airport-guests-goindiacab-sign-agra-transfer.jpg", alt: "Guests waving with a GoIndiaCab name board at the airport before a taxi transfer to Agra", caption: "Airport pickup with a name board before the drive to Agra" },
+  "Best Time to Visit Agra and Plan Your Day": { src: "/guest-photos/agra-taj-mahal-couple-on-green-bench.webp", alt: "Smiling couple on a green bench with the Taj Mahal behind them on a clear winter morning in Agra", caption: "A clear winter morning at the Taj Mahal, the best season for Agra sightseeing", portrait: true },
+  "Agra Cab Service for Families, Groups and Foreign Visitors": { src: "/guest-photos/agra-taj-mahal-family-group-tour.jpg", alt: "Large family group posing in front of the Taj Mahal after an Agra taxi tour in one vehicle", caption: "Family and group taxi in Agra: one vehicle for the whole party" },
+};
+
+const VARANASI_PHOTOS: Record<string, { src: string; alt: string; caption: string; portrait?: boolean; position?: string }> = {
+  "Ganga Aarti and Ghat Sightseeing Cab in Varanasi": { src: "/guest-photos/varanasi-ganga-aarti-priests-with-brass-lamps.jpg", alt: "Priests lifting tiered brass lamps during the evening Ganga aarti, a highlight of a Varanasi sightseeing cab tour", caption: "Evening Ganga aarti: book a Varanasi cab for the evening so the same driver brings you back" },
+  "Sunrise Boat Ride on the Ganga: How the Cab Fits In": { src: "/guest-photos/varanasi-ganga-boat-ride-group-of-travellers.jpg", alt: "Group of travellers on a wooden boat on the Ganga with the Varanasi ghats behind them", caption: "Sunrise boat ride on the Ganga, reached by an early Varanasi taxi pickup", position: "50% 40%" },
+  "Varanasi Sightseeing by Cab: Places Worth the Day": { src: "/guest-photos/varanasi-ghat-and-boats-on-the-ganga-from-above.webp", alt: "Wide view of a Varanasi ghat with boats along the Ganga on a misty morning", caption: "A ghat on the Ganga seen from above: the city sightseeing cab drops you at the nearest permitted point" },
+};
+
+const HARIDWAR_PHOTOS: Record<string, { src: string; alt: string; caption: string; portrait?: boolean; position?: string }> = {
+  "Ganga Aarti at Har Ki Pauri by Cab": { src: "/guest-photos/haridwar-ganga-aarti-priests-with-flames-at-dusk.jpg", alt: "Priests holding flaming lamps at the river's edge during the evening Ganga aarti in Haridwar", caption: "Evening Ganga aarti at the river, held at sunset" },
+  "Har Ki Pauri, Ghantaghar and Evening Ghat Walk": { src: "/guest-photos/haridwar-ghantaghar-clock-tower-evening-visitors.jpg", alt: "Two visitors beside the Ghantaghar clock tower near Har Ki Pauri in Haridwar at dusk", caption: "The Ghantaghar clock tower near Har Ki Pauri at dusk" },
+  "Mansa Devi, Chandi Devi and Temple Visits by Cab": { src: "/guest-photos/haridwar-hilltop-temple-viewpoint-sadhu-and-visitor.jpg", alt: "Visitor posing with a sadhu in saffron robes at a hilltop temple viewpoint during a Haridwar sightseeing trip", caption: "A hilltop temple viewpoint on a Haridwar sightseeing day" },
+  "Haridwar to Rishikesh by Cab": { src: "/guest-photos/rishikesh-laxman-jhula-bridge-over-the-ganga.jpg", alt: "Laxman Jhula suspension bridge over the green Ganga with Rishikesh and wooded hills behind, a short drive from Haridwar", caption: "Laxman Jhula in Rishikesh, 26 km from Haridwar" },
+};
+
+const photoFor = (slug: string, title: string) =>
+  slug === "best-cab-service-in-haridwar" ? HARIDWAR_PHOTOS[title] : slug === "cab-service-in-agra" ? AGRA_PHOTOS[title] : slug === "cab-service-in-varanasi" ? VARANASI_PHOTOS[title] : undefined;
+
+const HERO_PHOTOS: Record<string, { src: string; alt: string; position: string }> = {
+  "best-cab-service-in-haridwar": { src: "/guest-photos/haridwar-har-ki-pauri-ghat-and-clock-tower-crowds.jpg", alt: "Crowds bathing at Har Ki Pauri ghat on the Ganga in Haridwar with the clock tower and bridges behind", position: "center 40%" },
+  "cab-service-in-agra": { src: "/guest-photos/agra-taj-mahal-guest-by-reflecting-pool.webp", alt: "Guest sitting by the reflecting pool at the Taj Mahal in Agra on a Go India Cab sightseeing tour", position: "center 45%" },
+  "cab-service-in-varanasi": { src: "/guest-photos/varanasi-sadhus-with-traveller-namaste.jpg", alt: "Traveller greeting with folded hands beside three sadhus in saffron turbans, a Varanasi cab tour moment", position: "center 35%" },
+};
 
 export default async function PopularRouteDetailPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
@@ -128,11 +160,13 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
 
             <div className="relative h-[300px] md:h-[400px] rounded-2xl overflow-hidden shadow-lg border border-white/20">
               <Image
-                src={route.image}
-                alt={h1}
+                src={HERO_PHOTOS[slug]?.src ?? route.image}
+                alt={HERO_PHOTOS[slug]?.alt ?? h1}
                 fill
+                unoptimized={!!HERO_PHOTOS[slug]}
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 className="object-cover"
+                style={HERO_PHOTOS[slug] ? { objectPosition: HERO_PHOTOS[slug].position } : undefined}
                 priority
               />
             </div>
@@ -147,12 +181,22 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
             {route.contentSections ? (
               <div className="space-y-12">
                 {route.contentSections.map((section, index) => (
-                  <section key={index} className="scroll-mt-20">
+                  <Fragment key={index}>
+                  <section className="scroll-mt-20">
                     <h2 className="text-3xl font-bold text-dark mb-6">{section.title}</h2>
 
+                    <div className="flow-root">
+                    {photoFor(slug, section.title) && (
+                      <figure className="mb-4 sm:float-right sm:ml-6 sm:mb-2 sm:w-60">
+                        <div className={`relative overflow-hidden rounded-2xl ${photoFor(slug, section.title)!.portrait ? "aspect-[4/5]" : "aspect-[4/3]"}`}>
+                          <Image src={photoFor(slug, section.title)!.src} alt={photoFor(slug, section.title)!.alt} title={photoFor(slug, section.title)!.caption} fill unoptimized sizes="(max-width: 640px) 100vw, 240px" className="object-cover" style={{ objectPosition: photoFor(slug, section.title)!.portrait ? "50% 40%" : "50% 50%" }} />
+                        </div>
+                        <figcaption className="mt-2 text-xs text-gray-500">{photoFor(slug, section.title)!.caption}</figcaption>
+                      </figure>
+                    )}
                     {section.content && route.rich && (
                       <div className={`text-lg${index === 0 ? " quick-answer" : ""}`}>
-                        <RichText content={section.content} linker={linker} keyBase={`s${index}`} />
+                        <RichText content={section.content} linker={linker} keyBase={`s${index}`} numbered={slug === "cab-service-in-jaipur" || slug === "cab-service-in-dehradun" || slug === "cab-service-in-ayodhya" || slug === "cab-service-in-agra" || slug === "cab-service-in-varanasi" || slug === "best-cab-service-in-noida" || slug === "best-cab-service-in-haridwar"} />
                       </div>
                     )}
                     {section.content && !route.rich && (
@@ -164,6 +208,8 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
                         ))}
                       </div>
                     )}
+
+                    </div>
 
                     {section.subsections && section.subsections.length > 0 && (
                       <div className="mt-8 space-y-6">
@@ -184,6 +230,14 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
                       </div>
                     )}
                   </section>
+                  {slug === "cab-service-in-jaipur" && section.title === "Jaipur Taxi Fare and What Is Included" && <CityFares city="Jaipur" from="Jaipur, Rajasthan" dests={JAIPUR_DESTS} />}
+                  {slug === "best-cab-service-in-haridwar" && section.title === "Haridwar Taxi Fare and What Is Included" && <CityFares city="Haridwar" from="Haridwar, Uttarakhand" dests={HARIDWAR_DESTS} />}
+                  {slug === "best-cab-service-in-noida" && section.title === "Noida Taxi Fare and What Is Included" && <CityFares city="Noida" from="Noida, Uttar Pradesh" dests={NOIDA_DESTS} />}
+                  {slug === "cab-service-in-varanasi" && section.title === "Varanasi Taxi Fare and What Is Included" && <CityFares city="Varanasi" from="Varanasi, Uttar Pradesh" dests={VARANASI_DESTS} />}
+                  {slug === "cab-service-in-agra" && section.title === "Agra Taxi Fare and What Is Included" && <CityFares city="Agra" from="Agra, Uttar Pradesh" dests={AGRA_DESTS} />}
+                  {slug === "cab-service-in-ayodhya" && section.title === "Ayodhya Taxi Fare and What Is Included" && <CityFares city="Ayodhya" from="Ayodhya, Uttar Pradesh" dests={AYODHYA_DESTS} />}
+                  {slug === "cab-service-in-dehradun" && section.title === "Dehradun Taxi Fare and What Is Included" && <CityFares city="Dehradun" from="Dehradun, Uttarakhand" dests={DEHRADUN_DESTS} />}
+                  </Fragment>
                 ))}
               </div>
             ) : (
@@ -229,6 +283,8 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
               </>
             )}
 
+            {["cab-service-in-agra", "cab-service-in-varanasi", "cab-service-in-ayodhya", "cab-service-in-noida", "best-cab-service-in-noida"].includes(slug) && <UpCityLinks self={`/popular-routes/${slug}`} />}
+
             {route.faqs && route.faqs.length > 0 && (
               <div className="pt-8 border-t border-border">
                 <FAQSection
@@ -267,29 +323,201 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
               </div>
             )}
 
-            {slug === "best-cab-service-in-noida" && (
+            {slug === "best-cab-service-in-haridwar" && (
               <div className="pt-8 border-t border-border">
-                <h2 className="text-3xl font-bold text-dark mb-6">Related Services & Routes</h2>
+                <h2 className="text-3xl font-bold text-dark mb-6">Related Uttarakhand and Haridwar Services</h2>
                 <ul className="space-y-3 text-gray-text">
                   <li>
-                    <Link href="/popular-routes/cab-service-in-noida" className="text-primary hover:underline font-medium">
-                      Delhi to Noida cab service
-                    </Link>{" "}– travelling from Delhi to Noida? See the dedicated route page for fares and vehicle options.
+                    <Link href="/popular-routes/cab-service-in-haridwar" className="text-primary hover:underline font-medium">
+                      Cab Service in Haridwar
+                    </Link>{" "}– plan a Haridwar visit from Delhi and Dehradun.
                   </li>
                   <li>
-                    <Link href="/popular-routes/cab-service-in-delhi" className="text-primary hover:underline font-medium">
+                    <Link href="/delhi-to-haridwar-cab-service" className="text-primary hover:underline font-medium">
+                      Delhi to Haridwar cab service
+                    </Link>{" "}– one-way and round-trip fares.
+                  </li>
+                  <li>
+                    <Link href="/delhi-to-rishikesh-cab" className="text-primary hover:underline font-medium">
+                      Delhi to Rishikesh cab
+                    </Link>{" "}– Laxman Jhula, yoga and rafting.
+                  </li>
+                  <li>
+                    <Link href="/popular-routes/cab-service-in-dehradun" className="text-primary hover:underline font-medium">
+                      Cab Service in Dehradun
+                    </Link>{" "}– local taxis and airport transfers.
+                  </li>
+                  <li>
+                    <Link href="/delhi-to-dehradun-cab-service" className="text-primary hover:underline font-medium">
+                      Delhi to Dehradun cab
+                    </Link>{" "}– the state capital and gateway to Mussoorie.
+                  </li>
+                  <li>
+                    <Link href="/delhi-to-mussoorie-cab-service" className="text-primary hover:underline font-medium">
+                      Delhi to Mussoorie cab
+                    </Link>{" "}– the Queen of the Hills.
+                  </li>
+                  <li>
+                    <Link href="/delhi-to-jim-corbett-cab-service" className="text-primary hover:underline font-medium">
+                      Delhi to Jim Corbett cab
+                    </Link>{" "}– the national park and safari zones.
+                  </li>
+                  <li>
+                    <Link href="/delhi-to-nainital-cab" className="text-primary hover:underline font-medium">
+                      Delhi to Nainital cab
+                    </Link>{" "}– the Kumaon lake town, with a route map.
+                  </li>
+                  <li>
+                    <Link href="/delhi-to-lansdowne-cab-service" className="text-primary hover:underline font-medium">
+                      Delhi to Lansdowne cab
+                    </Link>{" "}– a quiet Garhwal hill town.
+                  </li>
+                  <li>
+                    <Link href="/delhi-to-kedarnath-cab-service" className="text-primary hover:underline font-medium">
+                      Delhi to Kedarnath cab
+                    </Link>{" "}– the Char Dham drop point.
+                  </li>
+                  <li>
+                    <Link href="/delhi-to-badrinath-cab-service" className="text-primary hover:underline font-medium">
+                      Delhi to Badrinath cab
+                    </Link>{" "}– the Char Dham road by car.
+                  </li>
+                  <li>
+                    <Link href="/delhi-to-auli-cab-service" className="text-primary hover:underline font-medium">
+                      Delhi to Auli cab
+                    </Link>{" "}– the ski resort in Chamoli.
+                  </li>
+                  <li>
+                    <Link href="/taxi/uttarakhand-taxi-service-from-delhi" className="text-primary hover:underline font-medium">
+                      Uttarakhand taxi service from Delhi
+                    </Link>{" "}– every Uttarakhand destination in one place.
+                  </li>
+                  <li>
+                    <Link href="/golden-triangle-with-haridwar-cab" className="text-primary hover:underline font-medium">
+                      Golden Triangle with Haridwar
+                    </Link>{" "}– add Haridwar to a Delhi, Agra and Jaipur tour.
+                  </li>
+                  <li>
+                    <Link href="/cab-service-in-delhi" className="text-primary hover:underline font-medium">
                       Cab service in Delhi
-                    </Link>{" "}– explore local and outstation taxi options from Delhi.
+                    </Link>{" "}– local taxis and airport transfers in the capital.
                   </li>
                   <li>
                     <Link href="/popular-routes" className="text-primary hover:underline font-medium">
-                      Explore popular cab routes
-                    </Link>{" "}– browse other destinations covered by Go India Cab.
+                      All popular routes
+                    </Link>{" "}– other destinations covered by Go India Cab.
                   </li>
                   <li>
                     <Link href="/contact-us" className="text-primary hover:underline font-medium">
                       Contact Go India Cab
-                    </Link>{" "}– get in touch for a custom quote or booking assistance.
+                    </Link>{" "}– a custom quote or booking help.
+                  </li>
+                </ul>
+              </div>
+            )}
+            {slug === "best-cab-service-in-noida" && (
+              <div className="pt-8 border-t border-border">
+                <h2 className="text-3xl font-bold text-dark mb-6">Related NCR, Agra and Golden Triangle Services</h2>
+                <ul className="space-y-3 text-gray-text">
+                  <li>
+                    <Link href="/popular-routes/cab-service-in-noida" className="text-primary hover:underline font-medium">
+                      Delhi to Noida cab service
+                    </Link>{" "}– the Delhi side of the journey, with routes and pickup points.
+                  </li>
+                  <li>
+                    <Link href="/noida-to-agra-taxi" className="text-primary hover:underline font-medium">
+                      Noida to Agra taxi
+                    </Link>{" "}– the Yamuna Expressway drive to the Taj Mahal.
+                  </li>
+                  <li>
+                    <Link href="/popular-routes/cab-service-in-agra" className="text-primary hover:underline font-medium">
+                      Cab Service in Agra
+                    </Link>{" "}– Taj Mahal sunrise cabs and Agra transfers.
+                  </li>
+                  <li>
+                    <Link href="/delhi-to-agra-cab-service" className="text-primary hover:underline font-medium">
+                      Delhi to Agra cab service
+                    </Link>{" "}– one-way and round-trip fares.
+                  </li>
+                  <li>
+                    <Link href="/agra-to-delhi-taxi" className="text-primary hover:underline font-medium">
+                      Agra to Delhi taxi
+                    </Link>{" "}– the return drive on the expressway.
+                  </li>
+                  <li>
+                    <Link href="/taxi-service-in-ghaziabad" className="text-primary hover:underline font-medium">
+                      Taxi service in Ghaziabad
+                    </Link>{" "}– a neighbouring NCR city.
+                  </li>
+                  <li>
+                    <Link href="/taxi-service-in-gurgaon" className="text-primary hover:underline font-medium">
+                      Taxi service in Gurgaon
+                    </Link>{" "}– airport and corporate travel.
+                  </li>
+                  <li>
+                    <Link href="/taxi-service-in-faridabad" className="text-primary hover:underline font-medium">
+                      Taxi service in Faridabad
+                    </Link>{" "}– local and outstation cabs.
+                  </li>
+                  <li>
+                    <Link href="/cab-service-in-delhi" className="text-primary hover:underline font-medium">
+                      Cab service in Delhi
+                    </Link>{" "}– local taxis and airport transfers in the capital.
+                  </li>
+                  <li>
+                    <Link href="/golden-triangle-airport-transfer" className="text-primary hover:underline font-medium">
+                      Golden Triangle airport transfer
+                    </Link>{" "}– Delhi airport pickups for tourists.
+                  </li>
+                  <li>
+                    <Link href="/golden-triangle-taxi" className="text-primary hover:underline font-medium">
+                      Golden Triangle taxi
+                    </Link>{" "}– Delhi, Agra and Jaipur in one car.
+                  </li>
+                  <li>
+                    <Link href="/golden-triangle-private-car-with-driver" className="text-primary hover:underline font-medium">
+                      Golden Triangle private car with driver
+                    </Link>{" "}– a dedicated car and driver for the full trip.
+                  </li>
+                  <li>
+                    <Link href="/popular-routes/cab-service-in-jaipur" className="text-primary hover:underline font-medium">
+                      Cab Service in Jaipur
+                    </Link>{" "}– a local taxi in the Pink City.
+                  </li>
+                  <li>
+                    <Link href="/delhi-to-mathura-cab-service" className="text-primary hover:underline font-medium">
+                      Delhi to Mathura cab
+                    </Link>{" "}– the Krishna Janmabhoomi route.
+                  </li>
+                  <li>
+                    <Link href="/delhi-to-vrindavan-cab-service" className="text-primary hover:underline font-medium">
+                      Delhi to Vrindavan cab
+                    </Link>{" "}– temples and ghats.
+                  </li>
+                  <li>
+                    <Link href="/delhi-to-haridwar-cab-service" className="text-primary hover:underline font-medium">
+                      Delhi to Haridwar cab
+                    </Link>{" "}– the Ganga aarti and the ghats.
+                  </li>
+                  <li>
+                    <Link href="/delhi-to-nainital-cab" className="text-primary hover:underline font-medium">
+                      Delhi to Nainital cab
+                    </Link>{" "}– the Kumaon lake town, with a route map.
+                  </li>
+                  <li>
+                    <Link href="/taxi/uttar-pradesh-taxi-service-from-delhi" className="text-primary hover:underline font-medium">
+                      Uttar Pradesh taxi service from Delhi
+                    </Link>{" "}– all UP destinations in one place.
+                  </li>
+                  <li>
+                    <Link href="/popular-routes" className="text-primary hover:underline font-medium">
+                      All popular routes
+                    </Link>{" "}– other destinations covered by Go India Cab.
+                  </li>
+                  <li>
+                    <Link href="/contact-us" className="text-primary hover:underline font-medium">
+                      Contact Go India Cab
+                    </Link>{" "}– a custom quote or booking help.
                   </li>
                 </ul>
               </div>
@@ -297,37 +525,117 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
 
             {slug === "cab-service-in-agra" && (
               <div className="pt-8 border-t border-border">
-                <h2 className="text-3xl font-bold text-dark mb-6">Related Services & Routes</h2>
+                <h2 className="text-3xl font-bold text-dark mb-6">Related Golden Triangle and Agra Services</h2>
                 <ul className="space-y-3 text-gray-text">
+                  <li>
+                    <Link href="/golden-triangle-taxi" className="text-primary hover:underline font-medium">
+                      Golden Triangle taxi
+                    </Link>{" "}– the Delhi, Agra and Jaipur circuit in one car, with day-by-day plans.
+                  </li>
+                  <li>
+                    <Link href="/golden-triangle-4-days" className="text-primary hover:underline font-medium">
+                      Golden Triangle 4 days
+                    </Link>{" "}– a four-day plan with a full day in Agra.
+                  </li>
+                  <li>
+                    <Link href="/golden-triangle-5-days" className="text-primary hover:underline font-medium">
+                      Golden Triangle 5 days
+                    </Link>{" "}– adds Fatehpur Sikri and a slower pace in Jaipur.
+                  </li>
+                  <li>
+                    <Link href="/golden-triangle-3-days" className="text-primary hover:underline font-medium">
+                      Golden Triangle 3 days
+                    </Link>{" "}– the quick version for a short stay.
+                  </li>
+                  <li>
+                    <Link href="/golden-triangle-private-car-with-driver" className="text-primary hover:underline font-medium">
+                      Golden Triangle private car with driver
+                    </Link>{" "}– a dedicated car and driver for the full trip.
+                  </li>
+                  <li>
+                    <Link href="/golden-triangle-sedan-taxi" className="text-primary hover:underline font-medium">
+                      Golden Triangle sedan taxi
+                    </Link>{" "}– an economical car for two or three travellers.
+                  </li>
+                  <li>
+                    <Link href="/golden-triangle-ertiga-taxi" className="text-primary hover:underline font-medium">
+                      Golden Triangle Ertiga taxi
+                    </Link>{" "}– room for a family of four to six.
+                  </li>
+                  <li>
+                    <Link href="/golden-triangle-innova-crysta-taxi" className="text-primary hover:underline font-medium">
+                      Golden Triangle Innova Crysta taxi
+                    </Link>{" "}– extra comfort for long road days.
+                  </li>
+                  <li>
+                    <Link href="/agra-to-delhi-taxi" className="text-primary hover:underline font-medium">
+                      Agra to Delhi taxi
+                    </Link>{" "}– the expressway drop to Delhi and the airport.
+                  </li>
+                  <li>
+                    <Link href="/agra-to-jaipur-taxi" className="text-primary hover:underline font-medium">
+                      Agra to Jaipur taxi
+                    </Link>{" "}– the second leg of the Golden Triangle.
+                  </li>
                   <li>
                     <Link href="/delhi-to-agra-cab-service" className="text-primary hover:underline font-medium">
                       Delhi to Agra cab service
-                    </Link>{" "}– travelling from Delhi? See the dedicated route page for one-way and round-trip fares.
+                    </Link>{" "}– travelling from Delhi? One-way and round-trip fares.
+                  </li>
+                  <li>
+                    <Link href="/delhi-airport-to-agra-taxi" className="text-primary hover:underline font-medium">
+                      Delhi airport to Agra taxi
+                    </Link>{" "}– meet-and-greet pickup after landing.
+                  </li>
+                  <li>
+                    <Link href="/golden-triangle-with-fatehpur-sikri-cab" className="text-primary hover:underline font-medium">
+                      Golden Triangle with Fatehpur Sikri
+                    </Link>{" "}– add the Mughal capital to your Agra day.
+                  </li>
+                  <li>
+                    <Link href="/golden-triangle-with-bharatpur-cab" className="text-primary hover:underline font-medium">
+                      Golden Triangle with Bharatpur
+                    </Link>{" "}– the bird sanctuary on the road to Jaipur.
+                  </li>
+                  <li>
+                    <Link href="/golden-triangle-with-varanasi-cab" className="text-primary hover:underline font-medium">
+                      Golden Triangle with Varanasi
+                    </Link>{" "}– extend the tour to Kashi.
+                  </li>
+                  <li>
+                    <Link href="/golden-triangle-with-lucknow-cab" className="text-primary hover:underline font-medium">
+                      Golden Triangle with Lucknow
+                    </Link>{" "}– continue east on the Agra-Lucknow Expressway.
+                  </li>
+                  <li>
+                    <Link href="/golden-triangle-with-ayodhya-cab" className="text-primary hover:underline font-medium">
+                      Golden Triangle with Ayodhya
+                    </Link>{" "}– add the Ram Mandir town.
+                  </li>
+                  <li>
+                    <Link href="/popular-routes/cab-service-in-jaipur" className="text-primary hover:underline font-medium">
+                      Cab Service in Jaipur
+                    </Link>{" "}– a local taxi once you reach the Pink City.
                   </li>
                   <li>
                     <Link href="/taxi/uttar-pradesh-taxi-service-from-delhi" className="text-primary hover:underline font-medium">
-                      Outstation cab service from Agra
-                    </Link>{" "}– explore Uttar Pradesh destinations including Mathura, Vrindavan and Varanasi.
+                      Uttar Pradesh taxi service from Delhi
+                    </Link>{" "}– all UP destinations in one place.
                   </li>
                   <li>
                     <Link href="/taxi/rajasthan-taxi-service-from-delhi" className="text-primary hover:underline font-medium">
-                      Agra to Jaipur cab
-                    </Link>{" "}– plan a Golden Triangle journey onward to Rajasthan.
-                  </li>
-                  <li>
-                    <Link href="/popular-routes/cab-service-in-ayodhya" className="text-primary hover:underline font-medium">
-                      Cab Service in Ayodhya
-                    </Link>{" "}– explore other popular pilgrimage destinations covered by Go India Cab.
+                      Rajasthan taxi service from Delhi
+                    </Link>{" "}– onward trips into Rajasthan.
                   </li>
                   <li>
                     <Link href="/popular-routes" className="text-primary hover:underline font-medium">
                       All popular routes
-                    </Link>{" "}– browse other destinations covered by Go India Cab.
+                    </Link>{" "}– other destinations covered by Go India Cab.
                   </li>
                   <li>
                     <Link href="/contact-us" className="text-primary hover:underline font-medium">
                       Contact Go India Cab
-                    </Link>{" "}– get in touch for a custom quote or booking assistance.
+                    </Link>{" "}– a custom quote or booking help.
                   </li>
                 </ul>
               </div>
@@ -335,37 +643,97 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
 
             {slug === "cab-service-in-varanasi" && (
               <div className="pt-8 border-t border-border">
-                <h2 className="text-3xl font-bold text-dark mb-6">Related Services & Routes</h2>
+                <h2 className="text-3xl font-bold text-dark mb-6">Related Golden Triangle and Varanasi Services</h2>
                 <ul className="space-y-3 text-gray-text">
                   <li>
-                    <Link href="/cab-service-in-varanasi" className="text-primary hover:underline font-medium">
-                      Local Cab Service in Varanasi
-                    </Link>{" "}– already in Varanasi? Book a local taxi for Kashi Vishwanath darshan, ghat visits, Sarnath trips, airport transfers and railway station pickups.
+                    <Link href="/delhi-to-varanasi-cab-service" className="text-primary hover:underline font-medium">
+                      Delhi to Varanasi cab service
+                    </Link>{" "}– the long road route from the capital, with fares and stops.
                   </li>
                   <li>
-                    <Link href="/taxi/uttar-pradesh-taxi-service-from-delhi" className="text-primary hover:underline font-medium">
-                      Delhi to Uttar Pradesh Taxi Service
-                    </Link>{" "}– explore other UP destinations from Delhi including Agra, Mathura, Vrindavan and Ayodhya.
+                    <Link href="/golden-triangle-with-varanasi-cab" className="text-primary hover:underline font-medium">
+                      Golden Triangle with Varanasi
+                    </Link>{" "}– extend Delhi, Agra and Jaipur towards Kashi.
                   </li>
                   <li>
-                    <Link href="/popular-routes/cab-service-in-ayodhya" className="text-primary hover:underline font-medium">
-                      Cab Service in Ayodhya
-                    </Link>{" "}– plan a pilgrimage journey to Ayodhya before or after your Varanasi visit.
+                    <Link href="/golden-triangle-with-ayodhya-cab" className="text-primary hover:underline font-medium">
+                      Golden Triangle with Ayodhya
+                    </Link>{" "}– add the Ram Mandir town to the same trip.
+                  </li>
+                  <li>
+                    <Link href="/golden-triangle-with-lucknow-cab" className="text-primary hover:underline font-medium">
+                      Golden Triangle with Lucknow
+                    </Link>{" "}– a stop on the way east from Agra.
+                  </li>
+                  <li>
+                    <Link href="/golden-triangle-taxi" className="text-primary hover:underline font-medium">
+                      Golden Triangle taxi
+                    </Link>{" "}– the Delhi, Agra and Jaipur circuit in one car.
+                  </li>
+                  <li>
+                    <Link href="/golden-triangle-taxi-for-foreign-tourists" className="text-primary hover:underline font-medium">
+                      Golden Triangle taxi for foreign tourists
+                    </Link>{" "}– a full plan for international guests.
+                  </li>
+                  <li>
+                    <Link href="/golden-triangle-private-car-with-driver" className="text-primary hover:underline font-medium">
+                      Golden Triangle private car with driver
+                    </Link>{" "}– a dedicated car and driver for the whole trip.
+                  </li>
+                  <li>
+                    <Link href="/golden-triangle-5-days" className="text-primary hover:underline font-medium">
+                      Golden Triangle 5 days
+                    </Link>{" "}– a five-day plan that can be extended to Varanasi.
                   </li>
                   <li>
                     <Link href="/popular-routes/cab-service-in-agra" className="text-primary hover:underline font-medium">
                       Cab Service in Agra
-                    </Link>{" "}– add Agra and the Taj Mahal to your Uttar Pradesh itinerary.
+                    </Link>{" "}– Taj Mahal sunrise cabs and Agra transfers.
+                  </li>
+                  <li>
+                    <Link href="/popular-routes/cab-service-in-ayodhya" className="text-primary hover:underline font-medium">
+                      Cab Service in Ayodhya
+                    </Link>{" "}– Ram Mandir darshan and local travel.
+                  </li>
+                  <li>
+                    <Link href="/delhi-to-prayagraj-cab-service" className="text-primary hover:underline font-medium">
+                      Delhi to Prayagraj cab
+                    </Link>{" "}– the Triveni Sangam, 122 km from Varanasi.
+                  </li>
+                  <li>
+                    <Link href="/delhi-to-lucknow-cab-service" className="text-primary hover:underline font-medium">
+                      Delhi to Lucknow cab
+                    </Link>{" "}– the state capital route.
+                  </li>
+                  <li>
+                    <Link href="/cab-service-in-lucknow" className="text-primary hover:underline font-medium">
+                      Cab Service in Lucknow
+                    </Link>{" "}– local taxis in the Nawabi city.
+                  </li>
+                  <li>
+                    <Link href="/cab-service-in-azamgarh" className="text-primary hover:underline font-medium">
+                      Cab Service in Azamgarh
+                    </Link>{" "}– taxis on the road to Varanasi airport.
+                  </li>
+                  <li>
+                    <Link href="/cab-service-in-kanpur" className="text-primary hover:underline font-medium">
+                      Cab Service in Kanpur
+                    </Link>{" "}– a common halt on the road from Delhi.
+                  </li>
+                  <li>
+                    <Link href="/taxi/uttar-pradesh-taxi-service-from-delhi" className="text-primary hover:underline font-medium">
+                      Uttar Pradesh taxi service from Delhi
+                    </Link>{" "}– all UP destinations in one place.
                   </li>
                   <li>
                     <Link href="/popular-routes" className="text-primary hover:underline font-medium">
                       All popular routes
-                    </Link>{" "}– browse other destinations covered by Go India Cab.
+                    </Link>{" "}– other destinations covered by Go India Cab.
                   </li>
                   <li>
                     <Link href="/contact-us" className="text-primary hover:underline font-medium">
-                      Book a Delhi to Varanasi Cab / Contact Go India Cab
-                    </Link>{" "}– get in touch for a custom quote or booking assistance.
+                      Contact Go India Cab
+                    </Link>{" "}– a custom quote or booking help.
                   </li>
                 </ul>
               </div>
@@ -413,6 +781,11 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
               <div className="pt-8 border-t border-border">
                 <h2 className="text-3xl font-bold text-dark mb-6">Related Services & Routes</h2>
                 <ul className="space-y-3 text-gray-text">
+                  <li>
+                    <Link href="/delhi-to-nainital-cab" className="text-primary hover:underline font-medium">
+                      Delhi to Nainital cab
+                    </Link>{" "}– one-way and round-trip taxi to the Kumaon lake town, with a live rate list.
+                  </li>
                   <li>
                     <Link href="/taxi/uttarakhand-taxi-service-from-delhi" className="text-primary hover:underline font-medium">
                       Delhi to Uttarakhand Taxi Service

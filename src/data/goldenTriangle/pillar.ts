@@ -153,6 +153,7 @@ export const pillarPage: GTPage = {
           t: "p",
           text: "Already in Agra and only need this leg? Book an [Agra to Jaipur taxi](/agra-to-jaipur-taxi) as a one-way transfer with pickup from your Agra hotel.",
         },
+        { t: "p", text: "Most visitors add Fatehpur Sikri on the way, which turns the drive into a half-day outing with a guided visit and a lunch stop." },
       ],
     },
     {

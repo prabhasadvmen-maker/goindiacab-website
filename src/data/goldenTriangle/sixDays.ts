@@ -62,6 +62,7 @@ export const days6: GTPage = {
       blocks: [
         { t: "p", text: "The driver tracks your flight and meets you after you exit arrivals. Transfer to your Delhi hotel (about 15–25 km). If you land in the morning and feel fresh, an afternoon visit to Humayun's Tomb or India Gate fits easily. Night in Delhi." },
         { t: "p", text: "Most visitors land tired, so this day is light on purpose. A shower, a meal and an early night do more for the next five days than a rushed first afternoon. For the full pickup process, see our [Golden Triangle airport transfer](/golden-triangle-airport-transfer) page." },
+        { t: "p", text: "Keep your first evening free of plans. A shower, a light dinner and an early night help you sleep through the jet lag, and the driver will confirm the next morning's pickup time before he leaves." },
       ],
     },
     {
@@ -69,6 +70,7 @@ export const days6: GTPage = {
       blocks: [
         { t: "p", text: "Old Delhi in the morning: Red Fort, Jama Masjid and Chandni Chowk. New Delhi after lunch: Qutub Minar, the Lotus Temple and Akshardham (closed on Mondays; check the day before). Night in Delhi." },
         { t: "p", text: "Old Delhi is easiest before the lanes fill up, so start around 8:30 or 9 AM. The afternoon in New Delhi is slower, with wide roads and gardens, which is kind to anyone still adjusting to the time difference. Our [cab service in Delhi](/cab-service-in-delhi) page explains local sightseeing in detail." },
+        { t: "p", text: "If you feel strong, add the Akshardham complex or the lanes of Hauz Khas in the evening. If not, finish after Humayun's Tomb and rest, because the next day starts with a four-hour drive." },
       ],
     },
     {
@@ -77,6 +79,7 @@ export const days6: GTPage = {
         { t: "p", text: "Mid-morning start on the Yamuna Expressway, about 230 km. Afternoon at Agra Fort and the Itimad-ud-Daulah tomb, sunset from Mehtab Bagh. Night in Agra." },
         { t: "p", text: "The drive takes close to four hours, and lunch at an expressway food court keeps the day easy. The full route is on our [Delhi to Agra cab](" + EXISTING.delhiAgra.href + ") page. Staying close to the Taj tonight means you can walk or ride a short distance to the gate at dawn." },
         TAJ_NOTE,
+        { t: "p", text: "Check the Taj Mahal's Friday closure when you plan the order of days, and book tickets online if you can." },
       ],
     },
     {
@@ -84,6 +87,7 @@ export const days6: GTPage = {
       blocks: [
         { t: "p", text: "Taj Mahal at sunrise, breakfast, and leave Agra by 9:30 AM. Fatehpur Sikri at about 10:30, lunch near Mahuwa, Chand Baori at Abhaneri in the afternoon, Jaipur by early evening. Night in Jaipur." },
         { t: "p", text: "This is the longest and most varied day, about 250 km with three major stops. The drive itself is described on our [Agra to Jaipur taxi](/agra-to-jaipur-taxi) page. If you feel tired by lunch, Abhaneri is the stop to drop; the others stay." },
+        { t: "p", text: "Abhaneri's Chand Baori is a short detour of about 8 km from the highway and is best photographed when the sun is not overhead. If you prefer to arrive in Jaipur earlier, skip it and keep Fatehpur Sikri." },
       ],
     },
     {
@@ -91,6 +95,7 @@ export const days6: GTPage = {
       blocks: [
         { t: "p", text: "Amber Fort in the morning, Jal Mahal, City Palace, Jantar Mantar and the Hawa Mahal. Evening at Nahargarh. Night in Jaipur." },
         { t: "p", text: "You travel only 50 to 60 km today, so there is room for a slow lunch, a bazaar walk and a rest before the evening view. Amber Fort is best when it opens, before the heat and the crowds." },
+        { t: "p", text: "Spend the early hours at Amber Fort, then follow with the City Palace and Jantar Mantar. After a rest at the hotel, the evening is ideal for the bazaars and a farewell dinner. If you want a longer shopping session, tell the driver, and he will wait at a parking area close to the main market." },
       ],
     },
     {

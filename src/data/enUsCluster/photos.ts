@@ -38,3 +38,25 @@ export const PHOTO = {
   fsTomb: ph("fatehpur-sikri-salim-chishti-tomb-guests", 1024, 768, "Salim Chishti's tomb, Fatehpur Sikri", "Guests in front of the white marble tomb in the Fatehpur Sikri courtyard"),
   fsGuide: ph("guest-with-guide-fatehpur-sikri-courtyard", 900, 1200, "A guest and his host at Fatehpur Sikri", "A traveler standing with a local host in a Fatehpur Sikri courtyard"),
 }
+
+// Destination photos (public/tour-photos). Captions and alt text describe the place and what is visible only; no guest's country is stated.
+import { TP } from "@/src/data/goldenTriangle/ext/tourPhotos"
+const tp = (key: string, caption: string, alt: string): GuestPhoto => ({ src: `/tour-photos/${key}.jpg`, width: TP[key][0], height: TP[key][1], caption, alt })
+
+export const TPH = {
+  agraFortGroup: tp("agra-fort-amar-singh-gate-large-tour-group", "A tour group at the gate of Agra Fort", "Large group of travelers standing in front of the red sandstone gate of Agra Fort"),
+  tajDome: tp("taj-mahal-agra-guest-presenting-the-dome", "The Taj Mahal from the main garden path", "Traveler holding out her hands as if presenting the white marble dome of the Taj Mahal in Agra"),
+  tajFountain: tp("taj-mahal-agra-guest-seated-by-the-fountain-pool", "At the Taj Mahal fountain pool, Agra", "Traveler in a white wrap seated beside the blue fountain pool with the Taj Mahal behind her"),
+  tajFriends: tp("taj-mahal-agra-four-friends-on-the-lawn", "Friends on the lawn near the Taj Mahal", "Four travelers smiling on the garden lawn with the Taj Mahal and a red sandstone mosque behind them"),
+  agraFortCouple: tp("agra-fort-gate-couple-on-the-ramp", "Agra Fort, a second Agra stop", "Couple posing on the stone ramp of Agra Fort with the red sandstone bastion behind them"),
+  banglaSahib: tp("bangla-sahib-gurdwara-delhi-couple-on-the-forecourt", "Gurdwara Bangla Sahib, central Delhi", "Couple standing on the marble forecourt of Gurdwara Bangla Sahib in Delhi, with its golden domes behind"),
+  rickshaw: tp("delhi-cycle-rickshaw-two-travellers-under-trees", "A cycle-rickshaw ride in Delhi", "Two travelers sitting in a red cycle-rickshaw on a tree-lined Delhi street"),
+  tajPool: tp("taj-mahal-agra-guest-lying-by-the-reflecting-pool", "The Taj Mahal and its reflecting pool", "Traveler relaxing on a marble platform beside the reflecting pool in front of the Taj Mahal"),
+  tajGardens: tp("taj-mahal-agra-guest-looking-over-the-gardens", "The Taj Mahal gardens, Agra", "Traveler looking over a marble ledge at the cypress-lined gardens and the Taj Mahal"),
+  langar: tp("gurdwara-langar-kitchen-two-guests-with-volunteers", "A gurdwara community kitchen", "Two visitors in a gurdwara community kitchen beside volunteers making flatbread"),
+  amberLake: tp("amber-fort-jaipur-two-travellers-by-maota-lake", "Amber Fort and Maota Lake, Jaipur", "Two travelers by a pink stone railing with Maota Lake and Amber Fort on the hill behind"),
+  itimad: tp("itimad-ud-daulah-agra-guests-on-the-garden-path", "Itimad-ud-Daulah's tomb, Agra", "Group of travelers on the garden path in front of the white marble tomb of Itimad-ud-Daulah in Agra"),
+  humayun: tp("humayuns-tomb-delhi-friends-by-the-fountain", "Humayun's Tomb, Delhi", "Group of friends standing by a fountain in the gardens of Humayun's Tomb in Delhi"),
+  varanasiGhats: tp("varanasi-ghats-at-sunset-from-the-ganga", "The ghats of Varanasi at sunset", "Stone ghats and temples along the Ganga at Varanasi at sunset"),
+  aarti: tp("ganga-aarti-priests-with-brass-lamps", "Ganga Aarti with brass lamps", "Priests holding large brass lamps during the evening Ganga Aarti"),
+}

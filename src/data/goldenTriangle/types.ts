@@ -4,7 +4,7 @@ import type { Block, Section } from "@/src/data/agraCluster/types"
 
 export type { Block, Section }
 
-export type GTGroup = "pillar" | "route" | "itinerary" | "airport" | "vehicle" | "international"
+export type GTGroup = "pillar" | "route" | "itinerary" | "airport" | "vehicle" | "international" | "extension"
 
 export type GTPage = {
   /** URL path without the leading slash; every page lives at the site root. */

@@ -1,5 +1,5 @@
 import { p, h3, ol, table, type ClusterPage } from "./types"
-import { PHOTO } from "./photos"
+import { PHOTO, TPH } from "./photos"
 import { WA, outstationRatesTable, localRatesTable } from "./shared"
 
 export const pagesD: ClusterPage[] = [
@@ -19,8 +19,8 @@ export const pagesD: ClusterPage[] = [
       q: "How far are Haridwar and Rishikesh from Delhi?",
       a: "Haridwar is about **215 km** from Delhi and takes **4.5 to 5.5 hours** by car. Rishikesh is another 25 km, roughly **240 km** from Delhi in total, and takes **5.5 to 7 hours** depending on traffic. Most travelers spend two or three nights there. Varanasi is about 820 km from Delhi, so most visitors fly there and hire a car locally.",
     },
-    photos: [PHOTO.ganges, PHOTO.carPark, PHOTO.smiling],
-    photoAt: [2, 5],
+    photos: [TPH.varanasiGhats, TPH.aarti, TPH.agraFortCouple],
+    photoAt: [4, 7],
     sections: [
       {
         heading: "Why people add the Ganges towns to an India trip",
@@ -160,8 +160,8 @@ export const pagesD: ClusterPage[] = [
       q: "How much does a private driver in India cost?",
       a: "Outstation trips start at **₹11 per km for a sedan**, **₹14 for an Ertiga** and **₹16 for an Innova Crysta**. Local city packages start at **₹2,000 for 8 hours and 80 km** in a sedan. Driver allowance, tolls, parking, state taxes and night charges are shown separately. Fares are in Indian rupees, and you pay by card on the booking page.",
     },
-    photos: [PHOTO.fsSelfie, PHOTO.fsPanch, PHOTO.fsTomb],
-    photoAt: [3, 5],
+    photos: [TPH.agraFortCouple, TPH.agraFortGroup, TPH.tajPool],
+    photoAt: [4, 7],
     sections: [
       {
         heading: "Two ways fares are built",

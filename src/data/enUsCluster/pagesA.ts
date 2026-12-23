@@ -1,5 +1,5 @@
 import { p, h3, ol, table, type ClusterPage } from "./types"
-import { PHOTO } from "./photos"
+import { PHOTO, TPH } from "./photos"
 import { WA, localRatesTable } from "./shared"
 
 export const pagesA: ClusterPage[] = [
@@ -19,7 +19,8 @@ export const pagesA: ClusterPage[] = [
       q: "How do I get from Delhi Airport to my hotel after a flight from the US?",
       a: "Book a private car in advance and share your flight number. Your driver tracks the arrival, meets you at the arrivals pickup area outside **Terminal 3**, and drives you straight to your hotel. Aerocity hotels are about 10–15 minutes away; central Delhi and Gurgaon usually take 30–60 minutes. The fare is agreed in rupees before you fly.",
     },
-    photos: [PHOTO.airportSign, PHOTO.airportWelcome, PHOTO.carPark],
+    photos: [TPH.humayun, TPH.banglaSahib, TPH.rickshaw],
+    photoAt: [3, 5],
     sections: [
       {
         heading: "Where US flights land in Delhi",
@@ -162,7 +163,8 @@ export const pagesA: ClusterPage[] = [
       q: "Can I visit the Taj Mahal in one day from Delhi?",
       a: "Yes. Agra is roughly 210–230 km from Delhi, about **four hours each way** on the Yamuna Expressway. Leave Delhi by 6 AM, reach the Taj Mahal by about 10 AM, see Agra Fort after lunch and drive back in the evening. **Friday is the weekly closing day**, so pick another weekday. Staying one night in Agra makes the visit less tiring.",
     },
-    photos: [PHOTO.tajBench, PHOTO.tajWall, PHOTO.tajCouple],
+    photos: [TPH.tajFriends, TPH.agraFortCouple, TPH.tajPool],
+    photoAt: [2, 5],
     sections: [
       {
         heading: "Is a day trip a good idea?",
@@ -209,7 +211,7 @@ export const pagesA: ClusterPage[] = [
         heading: "Fatehpur Sikri: an optional extra worth knowing about",
         blocks: [
           p("Fatehpur Sikri is a red sandstone city about 40 km west of Agra, built by the Mughal emperor Akbar in the sixteenth century. It is a good stop if you are driving on to Jaipur the next day, because it lies on the road. It is less necessary on a Delhi round trip, because it adds about two hours."),
-          p("Main sights include Buland Darwaza, the tall gateway visible in some of our guest photos, the Jama Masjid courtyard and the Panch Mahal. If you are ready to do both Agra and Fatehpur Sikri in a day from Delhi, start by 5:30 AM and drop Agra Fort. You will still have a long evening drive."),
+          p("Main sights include Buland Darwaza, the tall gateway at the entrance, the Jama Masjid courtyard and the Panch Mahal. If you are ready to do both Agra and Fatehpur Sikri in a day from Delhi, start by 5:30 AM and drop Agra Fort. You will still have a long evening drive."),
           p("The better version is to see the Taj Mahal first, sleep in Agra, then visit Fatehpur Sikri on the way to Jaipur. That is how our six-day Golden Triangle plan works; see the [Golden Triangle guide for US travelers](/en-us/golden-triangle-private-driver-for-us-travelers)."),
         ],
       },

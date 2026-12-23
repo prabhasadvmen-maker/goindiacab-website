@@ -1,5 +1,5 @@
 import { p, h3, ol, table, type ClusterPage } from "./types"
-import { PHOTO } from "./photos"
+import { PHOTO, TPH } from "./photos"
 import { WA, localRatesTable, outstationRatesTable } from "./shared"
 
 export const pagesE: ClusterPage[] = [
@@ -18,7 +18,7 @@ export const pagesE: ClusterPage[] = [
       q: "What should Americans know before a first trip to India?",
       a: "Apply for a visa only on the **official government e-Visa portal**, check that your passport is valid for the period required, plan for **9.5 to 13.5 hours of time difference** and a slow first day, travel between **October and March**, drink only bottled or filtered water and arrange your transport in advance. A private driver removes the hardest parts of getting around.",
     },
-    photos: [PHOTO.fsJama, PHOTO.fsPalace, PHOTO.fsPeace],
+    photos: [TPH.tajDome, TPH.tajFriends, TPH.rickshaw],
     photoAt: [2, 6],
     sections: [
       {
@@ -79,7 +79,7 @@ export const pagesE: ClusterPage[] = [
         heading: "Clothing, temples and customs",
         blocks: [
           p("Dress is more conservative than in most of the US, especially for women and at religious sites. Light cotton or linen that covers shoulders and knees is comfortable in heat and respectful in temples, mosques and gurdwaras. A scarf is useful for covering your head at some sites. Shoes come off at the entrance of most religious buildings, so wear shoes that slip off easily and bring socks for hot marble in summer."),
-          p("The photos on this page were taken at Fatehpur Sikri, where visitors often remove their shoes at the Jama Masjid. Ask before photographing people, and be aware that some sites charge a camera fee or do not allow photos in certain areas. Greeting people with a smile and a 'namaste' is always welcome."),
+          p("Visitors often remove their shoes at mosques and temples, such as the Jama Masjid at Fatehpur Sikri. Ask before photographing people, and be aware that some sites charge a camera fee or do not allow photos in certain areas. Greeting people with a smile and a 'namaste' is always welcome."),
           p("Public displays of affection are discouraged. Use your right hand for eating and giving, and avoid pointing your feet at people or at sacred objects. These small courtesies are noticed and appreciated."),
         ],
       },
@@ -168,7 +168,7 @@ export const pagesE: ClusterPage[] = [
       q: "Which vehicle should I book for a trip in India?",
       a: "Book a **sedan** for 2 to 3 people with two large suitcases, an **Ertiga** for up to 6 people or 4 with a lot of luggage, an **Innova Crysta** for the most comfort on long days and a **Tempo Traveller** for groups of 9 to 26. Indian sedans have small trunks, so when in doubt for luggage, go one size up.",
     },
-    photos: [PHOTO.airportTempo, PHOTO.fsCourtyard, PHOTO.fsBuland],
+    photos: [TPH.tajFriends, TPH.amberLake, TPH.agraFortGroup],
     photoAt: [3, 5],
     sections: [
       {

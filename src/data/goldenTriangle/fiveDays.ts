@@ -60,6 +60,7 @@ export const days5: GTPage = {
       blocks: [
         { t: "p", text: "Pickup from your hotel. Old Delhi in the morning (Red Fort, Jama Masjid, Chandni Chowk), New Delhi in the afternoon (Humayun's Tomb, India Gate, Qutub Minar). Night in Delhi." },
         { t: "p", text: "Old Delhi is best before the lanes fill up, so a start around 8:30 or 9 AM works well. The afternoon is slower, with wide roads and gardens, which is a gentle pace after a flight. If you land late the night before, ask us to move the start to 10 AM." },
+        { t: "p", text: "If you have time after lunch, the National Museum or a rickshaw ride around Connaught Place gives you a different side of the capital, away from the monuments." },
       ],
     },
     {
@@ -68,6 +69,7 @@ export const days5: GTPage = {
         { t: "p", text: "A relaxed 8 AM start on the Yamuna Expressway. Afternoon at the Taj Mahal and Agra Fort; sunset from Mehtab Bagh. Night in Agra." },
         { t: "p", text: "The drive is about 230 km and takes close to four hours. Lunch at an expressway food court keeps the schedule easy. For the full drive, see our [Delhi to Agra cab](" + EXISTING.delhiAgra.href + ") page." },
         TAJ_NOTE,
+        { t: "p", text: "Buying tickets online and carrying a photo ID saves time at the gate. Dress lightly, wear comfortable shoes and keep large bags in the car." },
       ],
     },
     {
@@ -75,6 +77,7 @@ export const days5: GTPage = {
       blocks: [
         { t: "p", text: "Optional sunrise at the Taj, breakfast, then Fatehpur Sikri on the way out of Agra. Lunch on the highway and arrival in Jaipur by late afternoon. Free evening. Night in Jaipur." },
         { t: "p", text: "The distance is about 240 km. Fatehpur Sikri lies roughly 40 km from Agra on the same road, and a visit takes about two hours. Abhaneri's Chand Baori stepwell is an optional hour more. The full drive is covered on our [Agra to Jaipur taxi](/agra-to-jaipur-taxi) page." },
+        { t: "p", text: "Many guests ask whether to hire a guide at Fatehpur Sikri. For a first visit, a licensed guide at the entrance is worth it, because the buildings have little signage and the stories behind the courtyards are the interesting part." },
       ],
     },
     {
@@ -82,6 +85,7 @@ export const days5: GTPage = {
       blocks: [
         { t: "p", text: "Amber Fort at opening, Jal Mahal on the way back, lunch, then City Palace, Jantar Mantar and the Hawa Mahal. In the evening drive up to Nahargarh Fort for the view over the city. Night in Jaipur." },
         { t: "p", text: "This is the day that makes five days worthwhile. You travel only 50 to 60 km, mostly in short hops, so there is time for a long lunch, a bazaar walk or a rest in the hotel before the evening." },
+        { t: "p", text: "Pace the day around the heat. Amber Fort is best at the opening hour, the City Palace and observatory suit the late morning, and the bazaars are most pleasant after 4 PM when the lanes come alive and the shade returns." },
       ],
     },
     {

@@ -65,6 +65,7 @@ export const days3: GTPage = {
       blocks: [
         { t: "p", text: "If you saw the Taj only from outside on Day 1, you can add a sunrise visit now. Drive out of Agra by 8–9 AM, give Fatehpur Sikri around two hours, eat at a highway restaurant near Mahuwa or Dausa, and arrive in Jaipur in the late afternoon. The evening belongs to the Hawa Mahal and the bazaars of the old city. Night in Jaipur." },
         { t: "p", text: "The distance is about 240 km, and the drive is 4.5 to 5 hours plus stops. Our [Agra to Jaipur taxi](/agra-to-jaipur-taxi) page has the stop-by-stop route and the Abhaneri option." },
+        { t: "p", text: "Because day three is a full sightseeing day, keep this evening quiet. A short walk, a thali dinner and an early night help more than another attraction." },
       ],
     },
     {
@@ -72,6 +73,7 @@ export const days3: GTPage = {
       blocks: [
         { t: "p", text: "Begin at Amber Fort as soon as it opens, stop at Jal Mahal for photographs on the way back, and then visit City Palace and Jantar Mantar in the old city. Set off for Delhi between 1 and 2 PM to be there around 7–8 PM. If you have a late flight, the driver heads directly to the airport." },
         { t: "p", text: "The drive is 270 to 290 km and takes five to six hours. Our [Jaipur to Delhi taxi](/jaipur-to-delhi-taxi) page has a departure table for evening and late-night flights." },
+        { t: "p", text: "Ask the driver to wait at the fort exit so that the bags are loaded and you leave straight from Amber. If you have a flight, give yourself a generous buffer, since the Delhi approach roads slow down in the late afternoon." },
       ],
     },
     {

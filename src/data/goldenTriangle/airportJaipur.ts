@@ -122,6 +122,7 @@ export const airportJaipur: GTPage = {
           ],
         },
         { t: "p", text: "Tell us about golf bags, prams or wheelchairs when booking so we send a car with enough space. A fully loaded third row leaves almost no boot, so count suitcases before you count seats." },
+        { t: "p", text: "If you are unsure, send us the number of bags and passengers, and we recommend the car in the written quote." },
       ],
     },
     {
@@ -129,6 +130,7 @@ export const airportJaipur: GTPage = {
       blocks: [
         { t: "p", text: "Many international flights reach Delhi between midnight and 5 AM. The roads are empty and the drive is quicker, but a night charge applies for driving between 10 PM and 6 AM. If you are tired, rest at an Aerocity hotel next to the airport and leave for Jaipur after breakfast; the car can pick you up from the hotel instead." },
         { t: "p", text: "Groups arriving late often prefer to drive straight through, so that the whole party reaches the hotel and sleeps in the same city where the sightseeing begins. Tell us which you prefer, and we plan the pickup accordingly." },
+        { t: "p", text: "A night arrival is common on long-haul flights, and the driver tracks the flight so that he is at the terminal when you come out." },
       ],
     },
     {

@@ -16,6 +16,7 @@ import { Check, MapPin, ShieldCheck, CarFront, Plane, Clock, Users, ArrowRight, 
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget";
 import { LocalityRichPage } from "@/src/components/locality/LocalityRichPage";
 import { hasDocContent, localityHref, localityMetadata } from "@/src/lib/localityPages";
+import { UpCityLinks } from "@/src/components/route/UpCityLinks";
 import { CityRichPage, cityMetadata, hasCityDoc } from "@/src/components/city/CityRichPage";
 import { locationDocContent } from "@/src/data/locationDocContent";
 
@@ -265,6 +266,8 @@ function AgraCabServicePage({ locality }: { locality: (typeof cabServiceLocaliti
                 ))}
               </div>
             </section>
+
+            <UpCityLinks />
 
             {/* Section 5: Vehicle */}
             <section>
@@ -1596,6 +1599,7 @@ function GenericLocalityPage({ locality }: { locality: (typeof cabServiceLocalit
                 </div>
               )}
             </section>
+            {locality.slug === "varanasi" && <UpCityLinks />}
             {locality.faqs && locality.faqs.length > 0 && (
               <div className="pt-8 border-t border-gray-200">
                 <FAQSection faqs={locality.faqs} title={`FAQs about Cab Service in ${locality.area}`} />

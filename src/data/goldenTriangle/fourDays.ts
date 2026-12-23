@@ -59,6 +59,7 @@ export const days4: GTPage = {
       blocks: [
         { t: "p", text: "Morning in Old Delhi: Red Fort (now open every day), Jama Masjid and a walk or rickshaw ride through Chandni Chowk. Afternoon in New Delhi: India Gate, Humayun's Tomb and Qutub Minar, or the Lotus Temple and Akshardham if you prefer. The car waits at each stop. Night in Delhi." },
         { t: "p", text: "You cover about 60 to 80 km in the city, spread through the day. Old Delhi works best early, before the lanes fill, and the wide roads of New Delhi suit the afternoon. For more on local trips, see our [cab service in Delhi](/cab-service-in-delhi) page." },
+        { t: "p", text: "If the weather is hazy or very hot, move the open-air sights to the morning and keep museums, markets and a long lunch for the afternoon." },
       ],
     },
     {
@@ -67,6 +68,7 @@ export const days4: GTPage = {
         { t: "p", text: "Leave at 7 AM on the Yamuna Expressway and reach Agra by about 11 AM. Taj Mahal first, then lunch and Agra Fort. Late afternoon at the Itimad-ud-Daulah tomb or Mehtab Bagh for the Taj at sunset. Night in Agra." },
         { t: "p", text: "The drive is about 230 km and takes 3.5 to 4 hours. The whole route is covered on our [Delhi to Agra cab](" + EXISTING.delhiAgra.href + ") page." },
         TAJ_NOTE,
+        { t: "p", text: "Tickets for the Taj Mahal can be bought online, which saves time at the counter. Carry the same photo ID that you booked with, and avoid bringing large bags inside." },
       ],
     },
     {
@@ -74,6 +76,7 @@ export const days4: GTPage = {
       blocks: [
         { t: "p", text: "Leave Agra at 8–9 AM. Fatehpur Sikri is about 40 km out; allow 1.5–2 hours. Lunch on NH-21, then on to Jaipur by mid to late afternoon. Evening at the Hawa Mahal and the bazaars of the pink city. Night in Jaipur." },
         { t: "p", text: "The distance is about 240 km, and the driving time is 4.5 to 5 hours plus your stops. For more on the road, see our [Agra to Jaipur taxi](/agra-to-jaipur-taxi) page, which also covers the Abhaneri stepwell." },
+        { t: "p", text: "The stop at Fatehpur Sikri works best with a guide for about two hours. Afterwards, the highway to Jaipur is quick, and lunch near Bharatpur breaks the drive. If you reach Jaipur by sunset, a short walk near the old city gates gives you a first taste of the Pink City." },
       ],
     },
     {
@@ -81,6 +84,7 @@ export const days4: GTPage = {
       blocks: [
         { t: "p", text: "Amber Fort at opening time, Jal Mahal photo stop, then City Palace and Jantar Mantar. Leave Jaipur by 1–2 PM for Delhi, arriving early evening. For an international flight that night, the car goes straight to the airport." },
         { t: "p", text: "The drive back is 270 to 290 km and takes five to six hours. Our [Jaipur to Delhi taxi](/jaipur-to-delhi-taxi) page has a table of departure times for different flights." },
+        { t: "p", text: "Because the return drive is long, aim to leave Jaipur by early afternoon. Keep purchases from the bazaar in the boot, and ask the driver to plan a tea stop about halfway. The airport and hotels in Delhi are reached by the ring road, so he will choose the route that suits your destination." },
       ],
     },
     {

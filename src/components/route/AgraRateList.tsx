@@ -20,6 +20,11 @@ async function getJson<T>(path: string, body?: object): Promise<T> {
 
 /** Returns null when the API cannot be reached; the page then simply leaves the list out. */
 export async function getAgraRates(): Promise<AgraRates | null> {
+  return getRouteRates(FROM, TO);
+}
+
+/** Same pricing for any pair of places. */
+export async function getRouteRates(FROM: string, TO: string): Promise<AgraRates | null> {
   try {
     const { distanceKm } = await getJson<{ distanceKm: number }>(`/api/distance?${new URLSearchParams({ from: FROM, to: TO })}`);
     const { vehicles } = await getJson<{ vehicles: Vehicle[] }>("/api/fare/vehicles");
@@ -36,11 +41,11 @@ export async function getAgraRates(): Promise<AgraRates | null> {
 
 const rupees = (n: number) => `₹${n.toLocaleString("en-IN")}`;
 
-export function AgraRateList({ rates }: { rates: AgraRates }) {
+export function AgraRateList({ rates, from = "New Delhi", to = "Agra" }: { rates: AgraRates; from?: string; to?: string }) {
   return (
     <section id="rate-list" className="scroll-mt-28">
-      <h2 className="text-2xl sm:text-3xl font-black text-dark mb-2">Delhi to Agra Cab Rate List</h2>
-      <p className="text-sm text-gray-text mb-5">Estimated fares for about {rates.distanceKm} km from New Delhi to Agra, including driver allowance and GST.</p>
+      <h2 className="text-2xl sm:text-3xl font-black text-dark mb-2">{from} to {to} Cab Rate List</h2>
+      <p className="text-sm text-gray-text mb-5">Estimated fares for about {rates.distanceKm} km from {from} to {to}, including driver allowance and GST.</p>
       <div className="overflow-x-auto rounded-2xl border border-border">
         <table className="w-full text-sm text-left">
           <thead className="bg-primary text-white">
