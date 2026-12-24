@@ -15,6 +15,9 @@ import { PILLAR, RATE, WA } from "@/src/data/charDham/shared"
 import type { CharDhamGroup, CharDhamPage as Page } from "@/src/data/charDham/types"
 import { charDhamPageCodes, fillPricesDeep, getFareZones, zonePercent, zonedRate } from "@/src/lib/fareZones"
 
+/** One hero photo of the four temples for every Char Dham page. */
+const HERO = { src: "/char-dham/char-dham-yamunotri-gangotri-kedarnath-badrinath.webp", alt: "Char Dham temples of Uttarakhand: Yamunotri, Gangotri, Kedarnath and Badrinath" }
+
 const GROUP_ICON: Record<CharDhamGroup, typeof Map> = { pillar: MountainSnow, route: Map, dham: MountainSnow, vehicle: Car, info: BookOpen }
 
 /**
@@ -26,7 +29,7 @@ async function pricedPage(slug: string): Promise<{ page: Page; pct: number } | n
   if (!raw) return null
   const zones = await getFareZones()
   const codes = charDhamPageCodes(slug)
-  return { page: fillPricesDeep(raw, { zones, codes }), pct: zonePercent(zones, codes) }
+  return { page: { ...fillPricesDeep(raw, { zones, codes }), image: HERO }, pct: zonePercent(zones, codes) }
 }
 
 export async function charDhamMetadata(slug: string): Promise<Metadata> {
@@ -199,8 +202,8 @@ export async function CharDhamPage({ slug }: { slug: string }) {
                 </a>
               </div>
             </div>
-            {/* Banner images are 3:2 with text in them: show the whole image, never crop */}
-            <div className="lg:col-span-5 relative w-full aspect-[3/2] rounded-2xl overflow-hidden border border-gray-200 bg-white">
+            {/* Show the whole 16:9 photo so none of the four temples is cropped */}
+            <div className="lg:col-span-5 relative w-full aspect-video rounded-2xl overflow-hidden border border-gray-200 bg-white">
               <Image src={p.image.src} alt={p.image.alt} fill sizes="(max-width: 1024px) 100vw, 40vw" className="object-contain" priority />
             </div>
           </div>
