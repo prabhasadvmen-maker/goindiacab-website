@@ -18,7 +18,7 @@ export default function DelhiJaipurSameDayTour() {
       <CabSearchWidget />
 
       <div className="bg-gray-light py-12 md:py-16 border-b border-border relative overflow-hidden">
-        <div className="absolute inset-0 opacity-10 bg-cover bg-center" style={{ backgroundImage: `url('https://www.goindiacab.com/wp-content/uploads/2024/12/delhi.jpg.webp')` }}></div>
+        <div className="absolute inset-0 opacity-10 bg-cover bg-center" style={{ backgroundImage: `url('https://www.goindiacab.com/popular-outstation/delhi.jpg.webp')` }}></div>
         <Container className="relative z-10">
           <Breadcrumb items={[{ label: "Delhi Jaipur Same Day Tour" }]} />
           <h1 className="text-4xl md:text-5xl font-bold text-dark mt-4">

@@ -39,7 +39,7 @@ export default function AboutPage() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-24">
           <div className="order-2 lg:order-1 relative rounded-2xl overflow-hidden shadow-xl h-[400px] md:h-[500px]">
             <Image 
-              src="https://www.goindiacab.com/wp-content/uploads/2024/12/Goindia-services.png.webp" 
+              src="https://www.goindiacab.com/Goindia-services.png.webp" 
               alt="About Go India Cab"
               fill sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
               className="object-cover"

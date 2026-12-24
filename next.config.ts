@@ -6,6 +6,8 @@ const nextConfig: NextConfig = {
   compress: true,
   poweredByHeader: false,
   images: {
+    // Vercel's image optimisation quota ran out (402 on new sizes), so serve the files as they are.
+    unoptimized: true,
     qualities: [60, 75, 90],
     // AVIF first (smallest), WebP fallback
     formats: ['image/avif', 'image/webp'],

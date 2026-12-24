@@ -219,7 +219,7 @@ export default function Seater22Page() {
             {/* Vehicle Image */}
             <div className="relative h-[250px] md:h-[400px] w-full rounded-2xl overflow-hidden shadow-lg border border-border">
               <Image
-                src="https://www.goindiacab.com/wp-content/uploads/2024/12/delhi.jpg.webp"
+                src="https://www.goindiacab.com/popular-outstation/delhi.jpg.webp"
                 alt="22 seater Tempo Traveller available for hire in Delhi — exterior view"
                 fill
                 sizes="(max-width: 768px) 100vw, 66vw"

@@ -22,7 +22,7 @@ const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   name: "Go India Cab",
-  image: "https://www.goindiacab.com/wp-content/uploads/2025/07/Go-India-Logo.webp",
+  image: "https://www.goindiacab.com/goindiacab-logo-wide.png",
   "@id": `${siteConfig.url}/`,
   url: `${siteConfig.url}/tempo-traveller-on-rent-for-weddings-in-delhi`,
   telephone: "+919792000555",

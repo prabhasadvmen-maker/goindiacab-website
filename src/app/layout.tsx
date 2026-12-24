@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     description: "Book reliable one-way, round-trip, local and airport taxi services across India.",
     url: "https://www.goindiacab.com",
     siteName: "GoIndiaCab",
-    images: [{ url: "https://www.goindiacab.com/wp-content/uploads/2025/07/Go-India-Logo.webp", width: 1200, height: 630 }],
+    images: [{ url: "https://www.goindiacab.com/goindiacab-logo-wide.png" }],
     type: "website",
   },
   twitter: {

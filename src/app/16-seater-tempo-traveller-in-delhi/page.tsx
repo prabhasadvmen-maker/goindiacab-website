@@ -23,7 +23,7 @@ const serviceSchema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   name: "Go India Cab",
-  image: "https://www.goindiacab.com/wp-content/uploads/2025/07/Go-India-Logo.webp",
+  image: "https://www.goindiacab.com/goindiacab-logo-wide.png",
   "@id": `${siteConfig.url}/`,
   url: `${siteConfig.url}/16-seater-tempo-traveller-in-delhi`,
   telephone: "+919792000555",
@@ -228,7 +228,7 @@ export default function Seater16Page() {
             {/* Vehicle Image */}
             <div className="relative h-[250px] md:h-[400px] w-full rounded-2xl overflow-hidden border border-border">
               <Image
-                src="https://www.goindiacab.com/wp-content/uploads/2024/12/delhi.jpg.webp"
+                src="https://www.goindiacab.com/popular-outstation/delhi.jpg.webp"
                 alt="16 seater air-conditioned Tempo Traveller available for rent in Delhi"
                 fill
                 sizes="(max-width: 768px) 100vw, 66vw"
