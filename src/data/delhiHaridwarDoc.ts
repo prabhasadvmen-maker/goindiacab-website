@@ -7,7 +7,7 @@ const h3 = (title: string, content: string) => ({ title, level: 3, content })
 export function delhiHaridwarDoc(base: RouteDocContent): RouteDocContent {
   return {
     ...base,
-    h1: "Delhi to Haridwar Cab and Taxi Service",
+    h1: "Ganga Darshan by Car: Haridwar Trips Starting in Delhi",
     tagline: "One Way, Same Day and Round Trip Taxi to the Gateway of the Gods",
     travelTime: "4.5–6 hours",
     metaTitle: "Delhi to Haridwar Cab & Taxi 2027 | One Way from ₹3,500",

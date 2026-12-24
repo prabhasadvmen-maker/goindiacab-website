@@ -9,7 +9,7 @@ export function delhiAuliDoc(base: RouteDocContent): RouteDocContent {
 
   return {
     ...base,
-    h1: "Delhi to Auli Cab and Taxi Service",
+    h1: "Ski Slopes and Himalayan Views: Driving Delhi to Auli",
     tagline: "Snow, Skiing and Mountain View Road Trips via Joshimath",
     distance: "500–530 km",
     travelTime: "12–14 hours",

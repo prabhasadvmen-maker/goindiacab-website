@@ -7,7 +7,7 @@ const h3 = (title: string, content: string) => ({ title, level: 3, content })
 export function delhiKasolDoc(base: RouteDocContent): RouteDocContent {
   return {
     ...base,
-    h1: "Delhi to Kasol Cab and Taxi Service",
+    h1: "Parvati Valley Calling: Taxis for Kasol Leaving Delhi",
     tagline: "Private Taxi to Parvati Valley, One Way or Round Trip",
     metaTitle: "Delhi to Kasol Cab & Taxi 2027 | One Way from ₹8,500",
     metaDescription: "Delhi to Kasol taxi: 500–520 km, 11–13 hours via Mandi and Bhuntar. One way cab from ₹8,500 with Manikaran and Tosh trip tips, route map, 2027 guide.",

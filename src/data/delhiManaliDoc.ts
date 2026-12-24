@@ -21,7 +21,7 @@ const newTime = (t: string) => t.replace(/11–13 hours/g, "10–12 hours").repl
 export function delhiManaliDoc(base: RouteDocContent): RouteDocContent {
   return {
     ...base,
-    h1: "Delhi to Manali Cab and Taxi Service",
+    h1: "From Delhi's Heat to Manali's Snow Line, by Private Car",
     metaTitle: "Delhi to Manali Cab & Taxi 2027 | One Way from ₹6,500",
     metaDescription: "Delhi to Manali taxi: 530–540 km, 10–12 hours via Kiratpur four-lane. One way cab from ₹6,500, IGI pickup, Atal Tunnel tips, route map and 2027 fare.",
     metaKeywords: [

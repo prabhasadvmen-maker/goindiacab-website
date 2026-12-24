@@ -79,7 +79,7 @@ function FareTable({ slug }: { slug: string }) {
 
 const hasPrice = (v: string) => /\d/.test(v)
 
-const MAP_DEST: Record<string, string> = { Chandigarh: "Chandigarh", Nainital: "Nainital,+Uttarakhand", Dehradun: "Dehradun,+Uttarakhand", Shimla: "Shimla,+Himachal+Pradesh", Manali: "Manali,+Himachal+Pradesh", Kasol: "Kasol,+Himachal+Pradesh", Haridwar: "Haridwar,+Uttarakhand", Rishikesh: "Rishikesh,+Uttarakhand", Mussoorie: "Mussoorie,+Uttarakhand", "Jim Corbett": "Ramnagar,+Uttarakhand", Auli: "Auli,+Uttarakhand", Kausani: "Kausani,+Uttarakhand", Ranikhet: "Ranikhet,+Uttarakhand", Lansdowne: "Lansdowne,+Uttarakhand" }
+const MAP_DEST: Record<string, string> = { Chandigarh: "Chandigarh", Nainital: "Nainital,+Uttarakhand", Dehradun: "Dehradun,+Uttarakhand", Shimla: "Shimla,+Himachal+Pradesh", Manali: "Manali,+Himachal+Pradesh", Kasol: "Kasol,+Himachal+Pradesh", Haridwar: "Haridwar,+Uttarakhand", Rishikesh: "Rishikesh,+Uttarakhand", Mussoorie: "Mussoorie,+Uttarakhand", "Jim Corbett": "Ramnagar,+Uttarakhand", Auli: "Auli,+Uttarakhand", Kausani: "Kausani,+Uttarakhand", Ranikhet: "Ranikhet,+Uttarakhand", Lansdowne: "Lansdowne,+Uttarakhand", Kullu: "Kullu,+Himachal+Pradesh", Dharamshala: "Dharamshala,+Himachal+Pradesh", McLeodganj: "McLeod+Ganj,+Himachal+Pradesh", Dalhousie: "Dalhousie,+Himachal+Pradesh", Palampur: "Palampur,+Himachal+Pradesh", Chamba: "Chamba,+Himachal+Pradesh", Jammu: "Jammu,+Jammu+and+Kashmir", Katra: "Katra,+Jammu+and+Kashmir", Srinagar: "Srinagar,+Jammu+and+Kashmir" }
 
 export async function RouteRichPage({ slug }: { slug: string }) {
   const zones = await getFareZones()
@@ -246,7 +246,7 @@ export async function RouteRichPage({ slug }: { slug: string }) {
         </Container>
       </div>
 
-      {(dest === "Shimla" || dest === "Manali" || dest === "Kasol" || dest === "Haridwar" || dest === "Rishikesh" || dest === "Mussoorie" || dest === "Jim Corbett" || dest === "Auli" || dest === "Kausani" || dest === "Ranikhet" || dest === "Lansdowne") && <RouteVehicleCards doc={doc} />}
+      {(dest === "Shimla" || dest === "Manali" || dest === "Kasol" || dest === "Haridwar" || dest === "Rishikesh" || dest === "Mussoorie" || dest === "Jim Corbett" || dest === "Auli" || dest === "Kausani" || dest === "Ranikhet" || dest === "Lansdowne" || dest === "Kullu" || dest === "Dharamshala" || dest === "McLeodganj" || dest === "Dalhousie" || dest === "Palampur" || dest === "Chamba" || dest === "Jammu" || dest === "Katra" || dest === "Srinagar") && <RouteVehicleCards doc={doc} />}
 
       <Container className="py-16">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
@@ -259,7 +259,7 @@ export async function RouteRichPage({ slug }: { slug: string }) {
                 Delhi to {dest} is about {doc.distance} by road and takes around {doc.travelTime} by cab
                 {doc.roads[0] ? `, usually via ${stops.slice(1, -1).join(", ")}` : ""}. A one-way Go India Cab taxi starts at {fare}
                 {sedan && hasPrice(sedan.oneWay) ? `; a ${sedan.carType} costs ${sedan.oneWay}` : ""}{suv && hasPrice(suv.oneWay) ? ` and an ${suv.carType} ${suv.oneWay}` : ""}.
-                Round trips start at {lowFare(doc.fareTable[0]?.roundTrip)}. Tolls, state entry tax and parking are charged extra.
+                {hasPrice(doc.fareTable[0]?.roundTrip ?? "") ? `Round trips start at ${lowFare(doc.fareTable[0].roundTrip)}.` : "Round trip fares are quoted on request."} Tolls, state entry tax and parking are charged extra.
                 Book 24×7 on {siteConfig.phone.booking1}.
               </p>
             </section>
@@ -288,7 +288,7 @@ export async function RouteRichPage({ slug }: { slug: string }) {
             )}
 
             <section>
-              <RichText content={doc.intro} linker={linker} keyBase="intro" numbered={dest === "Chandigarh" || dest === "Nainital" || dest === "Dehradun" || dest === "Shimla" || dest === "Manali" || dest === "Kasol" || dest === "Haridwar" || dest === "Rishikesh" || dest === "Mussoorie" || dest === "Jim Corbett" || dest === "Auli" || dest === "Kausani" || dest === "Ranikhet" || dest === "Lansdowne"} />
+              <RichText content={doc.intro} linker={linker} keyBase="intro" numbered={dest === "Chandigarh" || dest === "Nainital" || dest === "Dehradun" || dest === "Shimla" || dest === "Manali" || dest === "Kasol" || dest === "Haridwar" || dest === "Rishikesh" || dest === "Mussoorie" || dest === "Jim Corbett" || dest === "Auli" || dest === "Kausani" || dest === "Ranikhet" || dest === "Lansdowne" || dest === "Kullu" || dest === "Dharamshala" || dest === "McLeodganj" || dest === "Dalhousie" || dest === "Palampur" || dest === "Chamba" || dest === "Jammu" || dest === "Katra" || dest === "Srinagar"} />
             </section>
 
             {/* Doc sections, with the fare table under its heading */}
@@ -309,7 +309,7 @@ export async function RouteRichPage({ slug }: { slug: string }) {
                         <figcaption className="mt-2 text-xs text-gray-500">{section.photo.caption}</figcaption>
                       </figure>
                     )}
-                    {section.content && <RichText content={section.content} linker={linker} keyBase={`s${si}`} numbered={dest === "Chandigarh" || dest === "Nainital" || dest === "Dehradun" || dest === "Shimla" || dest === "Manali" || dest === "Kasol" || dest === "Haridwar" || dest === "Rishikesh" || dest === "Mussoorie" || dest === "Jim Corbett" || dest === "Auli" || dest === "Kausani" || dest === "Ranikhet" || dest === "Lansdowne"} />}
+                    {section.content && <RichText content={section.content} linker={linker} keyBase={`s${si}`} numbered={dest === "Chandigarh" || dest === "Nainital" || dest === "Dehradun" || dest === "Shimla" || dest === "Manali" || dest === "Kasol" || dest === "Haridwar" || dest === "Rishikesh" || dest === "Mussoorie" || dest === "Jim Corbett" || dest === "Auli" || dest === "Kausani" || dest === "Ranikhet" || dest === "Lansdowne" || dest === "Kullu" || dest === "Dharamshala" || dest === "McLeodganj" || dest === "Dalhousie" || dest === "Palampur" || dest === "Chamba" || dest === "Jammu" || dest === "Katra" || dest === "Srinagar"} />}
                   </div>
                   {section.fareTable && <FareTable slug={slug} />}
                 </section>

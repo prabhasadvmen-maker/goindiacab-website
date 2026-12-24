@@ -29,7 +29,7 @@ export function delhiShimlaDoc(base: RouteDocContent): RouteDocContent {
   }))
   return {
     ...base,
-    h1: "Delhi to Shimla Cab and Taxi Service",
+    h1: "Shimla Bound? Reserve Your Delhi Pickup and Driver",
     metaTitle: "Delhi to Shimla Cab & Taxi 2027 | One Way from ₹4,500",
     metaDescription: "Delhi to Shimla taxi: 340–350 km, 7–9 hours via Kalka. One way cab from ₹4,500, Delhi airport pickup, route map, Mall Road tips and 2027 fare guide.",
     metaKeywords: [

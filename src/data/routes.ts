@@ -13,7 +13,7 @@ export const outstationRoutes: Route[] = [
     image: "/outstation-images/Himachal-Taxi-Services.jpg.webp",
     metaTitle: "Delhi to Himachal Taxi Service | One-Way & Round Trip – Go India Cab",
     metaDescription: "Book a Delhi to Himachal taxi for Shimla, Manali, Dharamshala, Kasauli, Dalhousie and more. Choose a suitable cab and request a trip-specific fare.",
-    h1: "Delhi to Himachal Pradesh Taxi Service",
+    h1: "Choose Your Himachal: Snow, Tea Gardens or Monasteries by Road from Delhi",
     breadcrumb: "Delhi to Himachal Taxi",
     description: "Planning a holiday in the hills? Book a Delhi to Himachal Pradesh taxi with Go India Cab for travel to destinations such as Shimla, Manali, Dharamshala, Kasauli, Dalhousie and Kasol. Choose a suitable vehicle for your group and request a one-way or round-trip quotation based on your itinerary. Share your pickup point, destination, travel dates, passenger count and luggage details to check availability and the final fare.",
     contentSections: [

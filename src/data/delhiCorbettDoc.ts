@@ -9,7 +9,7 @@ export function delhiCorbettDoc(base: RouteDocContent): RouteDocContent {
 
   return {
     ...base,
-    h1: "Delhi to Jim Corbett Cab and Taxi Service",
+    h1: "Safari Weekend Transport: Delhi NCR to Corbett's Gates",
     tagline: "Taxi to Ramnagar for Safari Trips, Weekends and Family Holidays",
     distance: "240–260 km",
     travelTime: "5–6 hours",

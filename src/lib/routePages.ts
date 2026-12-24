@@ -14,6 +14,15 @@ import { delhiAuliDoc } from "@/src/data/delhiAuliDoc"
 import { delhiKausaniDoc } from "@/src/data/delhiKausaniDoc"
 import { delhiRanikhetDoc } from "@/src/data/delhiRanikhetDoc"
 import { delhiLansdowneDoc } from "@/src/data/delhiLansdowneDoc"
+import { delhiKulluDoc } from "@/src/data/delhiKulluDoc"
+import { delhiDharamshalaDoc } from "@/src/data/delhiDharamshalaDoc"
+import { delhiMcleodganjDoc } from "@/src/data/delhiMcleodganjDoc"
+import { delhiDalhousieDoc } from "@/src/data/delhiDalhousieDoc"
+import { delhiPalampurDoc } from "@/src/data/delhiPalampurDoc"
+import { delhiChambaDoc } from "@/src/data/delhiChambaDoc"
+import { delhiJammuDoc } from "@/src/data/delhiJammuDoc"
+import { delhiKatraDoc } from "@/src/data/delhiKatraDoc"
+import { delhiSrinagarDoc } from "@/src/data/delhiSrinagarDoc"
 import type { FAQ, RouteDocContent } from "@/src/types"
 
 /** Generated docs plus hand-written ones (routeDocExtra) for destinations the doc does not cover. */
@@ -31,6 +40,17 @@ export const routeDocContent: Record<string, RouteDocContent> = {
   "kausani-cab-service": delhiKausaniDoc(generatedRouteDocs["kausani-cab-service"]),
   "ranikhet-cab-service": delhiRanikhetDoc(generatedRouteDocs["ranikhet-cab-service"]),
   "lansdowne-cab-service": delhiLansdowneDoc(generatedRouteDocs["lansdowne-cab-service"]),
+  "kullu-cab": delhiKulluDoc(generatedRouteDocs["kullu-cab"]),
+  "jammu-cab-service": delhiJammuDoc(),
+  "katra-cab-service": delhiKatraDoc(),
+  "srinagar-cab-service": delhiSrinagarDoc(),
+  "chamba-cab-service": delhiChambaDoc(generatedRouteDocs["chamba-cab-service"]),
+  "palampur-cab-service": delhiPalampurDoc(generatedRouteDocs["palampur-cab-service"]),
+  "dalhousie-cab-service": delhiDalhousieDoc(generatedRouteDocs["dalhousie-cab-service"]),
+  "mcleodganj-cab": delhiMcleodganjDoc(generatedRouteDocs["mcleodganj-cab"]),
+  "dharamshala-cab-service": delhiDharamshalaDoc(routeDocExtra["dharamshala-cab-service"]),
+  // Hero title only; the rest of the page is still the generated copy.
+  "spiti-valley-cab-service": { ...generatedRouteDocs["spiti-valley-cab-service"], h1: "Spiti by Road from Delhi: Hire a Mountain Taxi with Driver" },
 }
 
 /**

@@ -9,7 +9,7 @@ export function delhiRanikhetDoc(base: RouteDocContent): RouteDocContent {
 
   return {
     ...base,
-    h1: "Delhi to Ranikhet Cab and Taxi Service",
+    h1: "Pine Cantonment Escape — Private Taxi for Ranikhet",
     tagline: "Private Taxi to the Cantonment Hill Town of Kumaon",
     distance: "350–390 km",
     travelTime: "8–10 hours",

@@ -9,7 +9,7 @@ export function delhiKausaniDoc(base: RouteDocContent): RouteDocContent {
 
   return {
     ...base,
-    h1: "Delhi to Kausani Cab and Taxi Service",
+    h1: "Wake Up to the Himalayas: A Kausani Holiday on Wheels",
     tagline: "Himalayan Sunrise Holidays by Private Taxi through Kumaon",
     distance: "400–420 km",
     travelTime: "10–12 hours",

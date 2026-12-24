@@ -9,7 +9,7 @@ export function delhiLansdowneDoc(base: RouteDocContent): RouteDocContent {
 
   return {
     ...base,
-    h1: "Delhi to Lansdowne Cab and Taxi Service",
+    h1: "Need a Quiet Weekend? Head to Lansdowne by Cab",
     tagline: "Weekend Getaway Taxi to the Oak Woods of Garhwal",
     distance: "250–270 km",
     travelTime: "6–7 hours",

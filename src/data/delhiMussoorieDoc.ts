@@ -7,7 +7,7 @@ const h3 = (title: string, content: string) => ({ title, level: 3, content })
 export function delhiMussoorieDoc(base: RouteDocContent): RouteDocContent {
   return {
     ...base,
-    h1: "Delhi to Mussoorie Cab and Taxi Service",
+    h1: "Queen of Hills Getaway with a Chauffeur from Delhi NCR",
     tagline: "One Way, Weekend and Honeymoon Taxi to the Queen of Hills of Uttarakhand",
     distance: "250–290 km",
     travelTime: "5–7 hours",

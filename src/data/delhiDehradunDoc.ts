@@ -7,7 +7,7 @@ export const delhiDehradunDoc: RouteDocContent = {
   destination: "Dehradun",
   state: "Uttarakhand",
   tagline: "Expressway Taxi for 2027: One Way, Round Trip and Airport Pickup",
-  h1: "Delhi to Dehradun Cab and Taxi Service by Expressway (2027)",
+  h1: "Expressway Cabs: Travel Delhi to Dehradun in Comfort",
   metaTitle: "Delhi to Dehradun Cab & Taxi 2027 | Expressway from ₹4,000",
   metaDescription: "Delhi to Dehradun taxi by the new expressway: 210 km, 2.5 to 3 hours. One way cab from ₹4,000, Delhi airport pickup, toll, route map and 2027 fare guide.",
   metaKeywords: ["delhi to dehradun taxi","delhi to dehradun cab","delhi to dehradun cab service","delhi to dehradun taxi fare","delhi to dehradun one way taxi","delhi to dehradun round trip cab","delhi to dehradun by new expressway","delhi dehradun expressway toll for car","delhi to dehradun distance","delhi to dehradun travel time","delhi airport to dehradun taxi","igi airport to dehradun cab","noida to dehradun taxi","ghaziabad to dehradun cab","gurgaon to dehradun cab","delhi to dehradun innova crysta","delhi to dehradun tempo traveller","delhi to dehradun cab 2027"],
