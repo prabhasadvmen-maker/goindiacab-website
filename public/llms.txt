@@ -159,7 +159,10 @@ Same published local package and per-km rates as above.
 
 ### Agra Local Cab
 URL: https://www.goindiacab.com/popular-routes/cab-service-in-agra
-Also indexed at: https://www.goindiacab.com/cab-service-in-agra/
+
+### Agra to Fatehpur Sikri Taxi
+URL: https://www.goindiacab.com/agra-to-fatehpur-sikri-taxi
+About 36 km, 55 minutes. 8 hour / 80 km package, one-way drop or a halt on the way to Jaipur.
 Title: Cab Service in Agra | Local Taxi, Sightseeing & Outstation Cabs
 H1: Cab Service in Agra for Local Travel, Sightseeing & Outstation Trips
 Primary keyword: Cab Service in Agra

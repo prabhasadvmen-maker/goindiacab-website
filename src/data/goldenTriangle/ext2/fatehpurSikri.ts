@@ -74,7 +74,7 @@ export const fatehpurSikri: GTPage = {
       h2: D2,
       blocks: [
         P("The Yamuna Expressway takes you to Agra in about four hours. After lunch and a rest, visit the Taj Mahal when the light turns warm. The marble changes colour through the hour before sunset, so allow extra time."),
-        P("Because the Taj is closed on Fridays, plan your dates with care. See the [Delhi to Agra cab](/delhi-to-agra-cab-service) page for details, or [cab service in Agra](/cab-service-in-agra) if you stay longer."),
+        P("Because the Taj is closed on Fridays, plan your dates with care. See the [Delhi to Agra cab](/delhi-to-agra-cab-service) page for details, or [cab service in Agra](/popular-routes/cab-service-in-agra) if you stay longer."),
         P("Go to bed early, since day three starts at dawn."),
       ],
     },

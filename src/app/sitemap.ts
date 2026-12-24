@@ -20,6 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages = [
     '',
     '/about-us',
+    '/agra-to-fatehpur-sikri-taxi',
     '/contact-us',
     '/taxi',
     '/blogs',

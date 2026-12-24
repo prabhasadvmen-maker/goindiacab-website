@@ -74,7 +74,7 @@ export const neemrana: GTPage = {
       h2: D2,
       blocks: [
         P("Start at 8 AM for Agra along the expressway, with a tea stop at a quiet rest area. After checking in, rest through the heat of the day and visit the Taj Mahal when the light is gentle. Cover your shoulders if you visit the main tomb and keep your bag small."),
-        P("Agra Fort is the second great monument, with courtyards of marble and sandstone that look over the river. For planning tips, see [cab service in Agra](/cab-service-in-agra) and the [Delhi to Agra cab](/delhi-to-agra-cab-service) page."),
+        P("Agra Fort is the second great monument, with courtyards of marble and sandstone that look over the river. For planning tips, see [cab service in Agra](/popular-routes/cab-service-in-agra) and the [Delhi to Agra cab](/delhi-to-agra-cab-service) page."),
         P("Dinner by the fort lets you taste Agra's old-city Mughlai cooking."),
       ],
     },

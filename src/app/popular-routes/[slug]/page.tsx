@@ -528,6 +528,11 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
                 <h2 className="text-3xl font-bold text-dark mb-6">Related Golden Triangle and Agra Services</h2>
                 <ul className="space-y-3 text-gray-text">
                   <li>
+                    <Link href="/agra-to-fatehpur-sikri-taxi" className="text-primary hover:underline font-medium">
+                      Agra to Fatehpur Sikri taxi
+                    </Link>{" "}– fares, route and a half-day plan for Akbar's city.
+                  </li>
+                  <li>
                     <Link href="/golden-triangle-taxi" className="text-primary hover:underline font-medium">
                       Golden Triangle taxi
                     </Link>{" "}– the Delhi, Agra and Jaipur circuit in one car, with day-by-day plans.

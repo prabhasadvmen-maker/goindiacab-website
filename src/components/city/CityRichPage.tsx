@@ -30,7 +30,7 @@ const CITY_FACTS: Record<string, { state: string; airport: string; airportCode: 
 const OTHER_CITY_LINKS = [
   { label: "Cab Service in Delhi", href: "/cab-service-in-delhi" },
   { label: "Cab Service in Jaipur", href: "/cab-service-in-jaipur" },
-  { label: "Cab Service in Agra", href: "/cab-service-in-agra" },
+  { label: "Cab Service in Agra", href: "/popular-routes/cab-service-in-agra" },
   { label: "Cab Service in Varanasi", href: "/cab-service-in-varanasi" },
   { label: "Rajasthan Taxi Service from Delhi", href: "/taxi/rajasthan-taxi-service-from-delhi" },
   { label: "All Popular Routes", href: "/popular-routes" },

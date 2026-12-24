@@ -79,7 +79,7 @@ export const corbett: GTPage = {
       h2: D2,
       blocks: [
         P("Leave Delhi after breakfast and take the Yamuna Expressway, which is wide, fast and usually empty of town traffic. Agra is about four hours away with a tea stop. After a late lunch and rest, go to the Taj Mahal in the last hours of daylight, when the marble shifts from white to peach."),
-        P("The monument is closed on Fridays, so we plan the order of the week around your dates. Read more on the [Delhi to Agra cab](/delhi-to-agra-cab-service) page, or on [cab service in Agra](/cab-service-in-agra) for a longer stay."),
+        P("The monument is closed on Fridays, so we plan the order of the week around your dates. Read more on the [Delhi to Agra cab](/delhi-to-agra-cab-service) page, or on [cab service in Agra](/popular-routes/cab-service-in-agra) for a longer stay."),
         P("Dinner in the old market area near the fort is a good chance to try Agra's famous petha sweets and a plate of Mughlai kebabs."),
       ],
     },

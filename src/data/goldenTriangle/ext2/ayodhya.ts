@@ -94,7 +94,7 @@ export const ayodhya: GTPage = {
       h2: D4,
       blocks: [
         P("Enter the Taj Mahal at sunrise, when the marble is rosy and the queues short, then return to the hotel for breakfast. After a rest, visit Agra Fort and, if you like, the Itimad-ud-Daulah tomb on the riverbank."),
-        P("Note that the Taj Mahal is closed on Fridays, so we shuffle the order of the first days to suit your dates. Read more about the city on the [cab service in Agra](/cab-service-in-agra) page."),
+        P("Note that the Taj Mahal is closed on Fridays, so we shuffle the order of the first days to suit your dates. Read more about the city on the [cab service in Agra](/popular-routes/cab-service-in-agra) page."),
         P("Leave the afternoon free for shopping and rest."),
       ],
     },

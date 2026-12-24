@@ -55,59 +55,6 @@ export const cabServiceLocalities: Locality[] = [
     ]
   },
   { slug: "aerocity", area: "Aerocity", city: "Delhi", title: "Cab Service in Aerocity", metaTitle: "Cab Service in Aerocity Delhi | GoIndiaCab", metaDescription: "Book cab service in Aerocity Delhi. Airport taxi pickup and drop available 24/7.", description: "GoIndiaCab provides reliable cab service in Aerocity Delhi for airport transfers and local travel.", services: ["Airport Transfer", "Local Cab", "Corporate"], nearbyAreas: ["IGI Airport", "Dwarka", "Mahipalpur"], faqs: [] },
-  {
-    slug: "agra",
-    area: "Agra",
-    city: "Agra",
-    title: "Cab Service in Agra for Local Travel, Sightseeing & Outstation Trips",
-    metaTitle: "Cab Service in Agra | Local, Sightseeing & Outstation Taxi – Go India Cab",
-    metaDescription: "Book a cab service in Agra for local travel, Taj Mahal sightseeing, airport transfers and outstation trips. Request a vehicle and fare quote from Go India Cab.",
-    description: "Looking for a cab service in Agra for city travel, a Taj Mahal visit or an outstation journey? Go India Cab helps you request a taxi for local transfers, sightseeing, full-day travel and selected routes beyond Agra. Share your pickup location, destination, travel date and passenger count to check available vehicle options and receive a fare quote.",
-    services: ["Local Cab", "Sightseeing Taxi", "Full-Day Taxi", "Airport Transfer", "Outstation Cab", "One-Way Cab", "Round-Trip Taxi"],
-    nearbyAreas: ["Mathura", "Vrindavan", "Fatehpur Sikri", "Sikandra", "Bharatpur", "Gwalior", "Jaipur", "Delhi"],
-    faqs: [
-      {
-        question: "How can I book a cab service in Agra with Go India Cab?",
-        answer: "Enter your pickup and destination, select your travel date and trip type, and submit the booking enquiry. You can also call +91-9792-000-555 or email info@goindiacab.com."
-      },
-      {
-        question: "Can I book a taxi for Taj Mahal sightseeing?",
-        answer: "Yes. You can request a sightseeing cab for the Taj Mahal and other Agra attractions. Confirm the itinerary, duration, waiting charges and monument access timings before booking."
-      },
-      {
-        question: "Does Go India Cab offer local cab service in Agra?",
-        answer: "Yes. Local cab service is available in Agra for hotel transfers, railway station pickups, shopping and travel between attractions. Share your pickup point, stops and required duration to confirm availability and the applicable package."
-      },
-      {
-        question: "Can I book a full-day taxi in Agra?",
-        answer: "Yes. You can enquire about a full-day booking. Confirm the package hours, kilometre limit, extra-hour rate and waiting conditions before confirming."
-      },
-      {
-        question: "Can I book an outstation cab from Agra?",
-        answer: "Yes. Outstation routes listed include Delhi, Jaipur, Mathura, Vrindavan, Bharatpur and Gwalior. Confirm your exact route and travel date with the team."
-      },
-      {
-        question: "Is one-way taxi service available from Agra?",
-        answer: "Yes. One-way trips can be requested for supported routes. Ask whether driver return, tolls, permits or other charges apply before confirming."
-      },
-      {
-        question: "Can I book an airport taxi in Agra?",
-        answer: "Airport transfers to and from Kheria Airport can be requested. Confirm operational availability, flight-delay handling, meeting point and waiting charges before booking."
-      },
-      {
-        question: "What is included in the Agra taxi fare?",
-        answer: "Inclusions depend on the trip and package. Request a written fare breakup covering fuel, driver allowance, tolls, parking, permits, waiting time and extra kilometres before confirming."
-      },
-      {
-        question: "Can I book a round-trip or multi-day cab from Agra?",
-        answer: "Yes. Share all dates and stops, then confirm daily kilometre limits, driver allowance and overnight charges before booking."
-      },
-      {
-        question: "How do I book a Delhi to Agra cab?",
-        answer: "Visit the dedicated Delhi to Agra cab service page for route-specific details and booking options."
-      }
-    ]
-  },
   { slug: "connaught-place", area: "Connaught Place", city: "Delhi", title: "Cab Service in Connaught Place", metaTitle: "Cab Service in Connaught Place | GoIndiaCab", metaDescription: "Book cab service in Connaught Place Delhi. 24/7 taxi available.", description: "GoIndiaCab provides reliable cab service in Connaught Place for local and outstation travel.", services: ["Local Cab", "Airport Transfer", "Outstation"], nearbyAreas: ["Karol Bagh", "Paharganj", "Chandni Chowk"], faqs: [] },
   {
     slug: "karol-bagh",
