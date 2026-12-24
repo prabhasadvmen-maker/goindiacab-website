@@ -170,6 +170,10 @@ export interface RouteDocContent {
   tagline: string
   metaTitle?: string
   metaDescription?: string
+  /** Replaces the default keyword list. */
+  metaKeywords?: string[]
+  /** Date shown as "Last updated" when the page is newer than the shared one. */
+  updated?: string
   /** Overrides the default "Delhi to X Cab Service" H1. */
   h1?: string
   /** Optional hero photo shown beside the headline. */

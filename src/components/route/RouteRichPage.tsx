@@ -1,6 +1,7 @@
 import { Fragment } from "react"
 import Image from "next/image"
 import Link from "next/link"
+import { RouteVehicleCards } from "@/src/components/route/RouteVehicleCards"
 import { CityFares, NAINITAL_DESTS } from "@/src/components/route/CityFares"
 import { Clock, IndianRupee, MapPin, Navigation, Phone, Route as RouteIcon } from "lucide-react"
 import { siteConfig } from "@/src/config/site"
@@ -78,7 +79,7 @@ function FareTable({ slug }: { slug: string }) {
 
 const hasPrice = (v: string) => /\d/.test(v)
 
-const MAP_DEST: Record<string, string> = { Chandigarh: "Chandigarh", Nainital: "Nainital,+Uttarakhand" }
+const MAP_DEST: Record<string, string> = { Chandigarh: "Chandigarh", Nainital: "Nainital,+Uttarakhand", Dehradun: "Dehradun,+Uttarakhand", Shimla: "Shimla,+Himachal+Pradesh", Manali: "Manali,+Himachal+Pradesh", Kasol: "Kasol,+Himachal+Pradesh", Haridwar: "Haridwar,+Uttarakhand", Rishikesh: "Rishikesh,+Uttarakhand", Mussoorie: "Mussoorie,+Uttarakhand", "Jim Corbett": "Ramnagar,+Uttarakhand", Auli: "Auli,+Uttarakhand", Kausani: "Kausani,+Uttarakhand", Ranikhet: "Ranikhet,+Uttarakhand", Lansdowne: "Lansdowne,+Uttarakhand" }
 
 export async function RouteRichPage({ slug }: { slug: string }) {
   const zones = await getFareZones()
@@ -179,7 +180,7 @@ export async function RouteRichPage({ slug }: { slug: string }) {
         "@id": `${pageUrl}#webpage`,
         url: pageUrl,
         name: h1,
-        dateModified: LAST_UPDATED,
+        dateModified: doc.updated ?? LAST_UPDATED,
         inLanguage: "en-IN",
         about: { "@id": `${pageUrl}#service` },
         speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", ".quick-answer"] },
@@ -245,6 +246,8 @@ export async function RouteRichPage({ slug }: { slug: string }) {
         </Container>
       </div>
 
+      {(dest === "Shimla" || dest === "Manali" || dest === "Kasol" || dest === "Haridwar" || dest === "Rishikesh" || dest === "Mussoorie" || dest === "Jim Corbett" || dest === "Auli" || dest === "Kausani" || dest === "Ranikhet" || dest === "Lansdowne") && <RouteVehicleCards doc={doc} />}
+
       <Container className="py-16">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
           <div className="lg:col-span-2 space-y-10 min-w-0">
@@ -285,7 +288,7 @@ export async function RouteRichPage({ slug }: { slug: string }) {
             )}
 
             <section>
-              <RichText content={doc.intro} linker={linker} keyBase="intro" numbered={dest === "Chandigarh" || dest === "Nainital"} />
+              <RichText content={doc.intro} linker={linker} keyBase="intro" numbered={dest === "Chandigarh" || dest === "Nainital" || dest === "Dehradun" || dest === "Shimla" || dest === "Manali" || dest === "Kasol" || dest === "Haridwar" || dest === "Rishikesh" || dest === "Mussoorie" || dest === "Jim Corbett" || dest === "Auli" || dest === "Kausani" || dest === "Ranikhet" || dest === "Lansdowne"} />
             </section>
 
             {/* Doc sections, with the fare table under its heading */}
@@ -306,7 +309,7 @@ export async function RouteRichPage({ slug }: { slug: string }) {
                         <figcaption className="mt-2 text-xs text-gray-500">{section.photo.caption}</figcaption>
                       </figure>
                     )}
-                    {section.content && <RichText content={section.content} linker={linker} keyBase={`s${si}`} numbered={dest === "Chandigarh" || dest === "Nainital"} />}
+                    {section.content && <RichText content={section.content} linker={linker} keyBase={`s${si}`} numbered={dest === "Chandigarh" || dest === "Nainital" || dest === "Dehradun" || dest === "Shimla" || dest === "Manali" || dest === "Kasol" || dest === "Haridwar" || dest === "Rishikesh" || dest === "Mussoorie" || dest === "Jim Corbett" || dest === "Auli" || dest === "Kausani" || dest === "Ranikhet" || dest === "Lansdowne"} />}
                   </div>
                   {section.fareTable && <FareTable slug={slug} />}
                 </section>
@@ -365,7 +368,7 @@ export async function RouteRichPage({ slug }: { slug: string }) {
               </div>
             </section>
 
-            <p className="text-xs text-gray-400">Last updated: {LAST_UPDATED}</p>
+            <p className="text-xs text-gray-400">Last updated: {doc.updated ?? LAST_UPDATED}</p>
           </div>
 
           {/* Sidebar */}

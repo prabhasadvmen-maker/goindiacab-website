@@ -3,10 +3,35 @@ import { siteConfig } from "@/src/config/site"
 import { routeDocContent as generatedRouteDocs } from "@/src/data/routeDocContent"
 import { routeDocExtra } from "@/src/data/routeDocExtra"
 import { delhiRoutes } from "@/src/data/delhiRoutes"
+import { delhiShimlaDoc } from "@/src/data/delhiShimlaDoc"
+import { delhiManaliDoc } from "@/src/data/delhiManaliDoc"
+import { delhiKasolDoc } from "@/src/data/delhiKasolDoc"
+import { delhiHaridwarDoc } from "@/src/data/delhiHaridwarDoc"
+import { delhiRishikeshDoc } from "@/src/data/delhiRishikeshDoc"
+import { delhiMussoorieDoc } from "@/src/data/delhiMussoorieDoc"
+import { delhiCorbettDoc } from "@/src/data/delhiCorbettDoc"
+import { delhiAuliDoc } from "@/src/data/delhiAuliDoc"
+import { delhiKausaniDoc } from "@/src/data/delhiKausaniDoc"
+import { delhiRanikhetDoc } from "@/src/data/delhiRanikhetDoc"
+import { delhiLansdowneDoc } from "@/src/data/delhiLansdowneDoc"
 import type { FAQ, RouteDocContent } from "@/src/types"
 
 /** Generated docs plus hand-written ones (routeDocExtra) for destinations the doc does not cover. */
-export const routeDocContent: Record<string, RouteDocContent> = { ...generatedRouteDocs, ...routeDocExtra }
+export const routeDocContent: Record<string, RouteDocContent> = {
+  ...generatedRouteDocs,
+  ...routeDocExtra,
+  "shimla-cab": delhiShimlaDoc(routeDocExtra["shimla-cab"]),
+  "manali-cab": delhiManaliDoc(routeDocExtra["manali-cab"]),
+  "kasol-cab-service": delhiKasolDoc(generatedRouteDocs["kasol-cab-service"]),
+  "haridwar-cab-service": delhiHaridwarDoc(generatedRouteDocs["haridwar-cab-service"]),
+  "rishikesh-cab": delhiRishikeshDoc(generatedRouteDocs["rishikesh-cab"]),
+  "mussoorie-cab-service": delhiMussoorieDoc(generatedRouteDocs["mussoorie-cab-service"]),
+  "jim-corbett-cab-service": delhiCorbettDoc(generatedRouteDocs["jim-corbett-cab-service"]),
+  "auli-cab-service": delhiAuliDoc(generatedRouteDocs["auli-cab-service"]),
+  "kausani-cab-service": delhiKausaniDoc(generatedRouteDocs["kausani-cab-service"]),
+  "ranikhet-cab-service": delhiRanikhetDoc(generatedRouteDocs["ranikhet-cab-service"]),
+  "lansdowne-cab-service": delhiLansdowneDoc(generatedRouteDocs["lansdowne-cab-service"]),
+}
 
 /**
  * Some destinations have two URLs (e.g. /delhi-to-jaipur-cab and
@@ -172,7 +197,7 @@ export function routeMetadata(slug: string): Metadata | null {
   return {
     title,
     description,
-    keywords: [
+    keywords: doc.metaKeywords ?? [
       `delhi to ${dest.toLowerCase()} cab`,
       `delhi to ${dest.toLowerCase()} taxi`,
       `delhi to ${dest.toLowerCase()} taxi fare`,

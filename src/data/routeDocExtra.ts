@@ -1,4 +1,5 @@
 import type { RouteDocContent } from "@/src/types"
+import { delhiDehradunDoc } from "@/src/data/delhiDehradunDoc"
 
 /**
  * Hand-written route docs for destinations that are not in the generated
@@ -9,6 +10,7 @@ import type { RouteDocContent } from "@/src/types"
  * per-km rates (sedan ₹11, SUV ₹14, Innova Crysta ₹16, 12 seater Tempo Traveller ₹26).
  */
 export const routeDocExtra: Record<string, RouteDocContent> = {
+  "dehradun-cab-service": delhiDehradunDoc,
   "manali-cab": {
     destination: "Manali",
     state: "Himachal Pradesh",
@@ -180,7 +182,7 @@ For a group of four to six, a round-trip SUV or Innova Crysta often works out cl
       { question: "Which car is best for Delhi to Manali?", answer: "An Innova Crysta is the most comfortable for families; an Ertiga suits budget trips for five or six; a sedan works for two or three people with light luggage in summer." },
       { question: "Is it safe to travel overnight from Delhi to Manali?", answer: "It is possible, but we recommend an early-morning start so the mountain section is driven in daylight." },
       { question: "Can the cab take us to Solang Valley and the Atal Tunnel?", answer: "Usually yes, when roads are open. Rohtang Pass needs a vehicle permit, and some local stretches have rules for outside taxis; we confirm the current position when you book." },
-      { question: "Is a one-way Delhi to Manali taxi available?", answer: "Yes. One-way sedan fares start at ₹6,500; other vehicles are quoted on request." },
+      { question: "Is a one-way Delhi to Manali taxi available?", answer: "Yes. A sedan drop to Manali begins at ₹6,500, and larger cars are priced when you enquire." },
       { question: "When does it snow in Manali?", answer: "Usually between December and February. Roads beyond Manali can close after fresh snow, so keep a flexible plan." },
       { question: "Are tolls and state tax included in the fare?", answer: "No. Tolls, parking and the Himachal entry tax are charged as per actual and shown separately in the quote." },
       { question: "Can we break the journey on the way?", answer: "Yes. Many families stop for a night in Chandigarh or Mandi; the driver allowance for the extra day is added to the quote." },
