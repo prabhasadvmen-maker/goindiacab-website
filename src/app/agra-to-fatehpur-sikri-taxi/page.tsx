@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import Image from "next/image"
 import Link from "next/link"
 import { Phone, MessageCircle, Car as CarIcon, Star, ShieldCheck, Headphones, MapPin } from "lucide-react"
 import { siteConfig } from "@/src/config/site"
@@ -268,10 +269,10 @@ function SectionBody({ section, k }: { section: Section; k: string }) {
   )
 }
 
-const FLEET: { car: Car; badge: string; badgeColor: string; btnColor: string; title: string; sub: string; specs: string[] }[] = [
-  { car: "sedan", badge: "Economy / Executive", badgeColor: "bg-primary-100 text-primary", btnColor: "bg-primary hover:bg-primary-dark text-white", title: "Sedan Cab", sub: "Dzire, Etios or equivalent", specs: ["4 Passengers", "2 Luggage Bags", "Full AC"] },
-  { car: "ertiga", badge: "Family / Spacious", badgeColor: "bg-accent-100 text-accent-ink", btnColor: "bg-accent hover:bg-accent-dark text-white", title: "SUV / Ertiga", sub: "Ertiga, Carens or equivalent", specs: ["6 Passengers", "4 Luggage Bags", "Dual AC"] },
-  { car: "crysta", badge: "Premium / Group", badgeColor: "bg-primary-100 text-primary-dark", btnColor: "bg-primary-dark hover:bg-primary text-white", title: "Innova Crysta", sub: "Innova Crysta", specs: ["6 to 7 Passengers", "Extra Luggage", "Comfort Seats"] },
+const FLEET: { car: Car; badge: string; badgeColor: string; btnColor: string; photo: string; zoom: string; title: string; sub: string; specs: string[] }[] = [
+  { car: "sedan", badge: "Economy / Executive", badgeColor: "bg-primary-100 text-primary", btnColor: "bg-primary hover:bg-primary-dark text-white", photo: "/vehicles/sedan.png", zoom: "", title: "Sedan Cab", sub: "Dzire, Etios or equivalent", specs: ["4 Passengers", "2 Luggage Bags", "Full AC"] },
+  { car: "ertiga", badge: "Family / Spacious", badgeColor: "bg-accent-100 text-accent-ink", btnColor: "bg-accent hover:bg-accent-dark text-white", photo: "/vehicles/ertiga.png", zoom: "scale-150", title: "SUV / Ertiga", sub: "Ertiga, Carens or equivalent", specs: ["6 Passengers", "4 Luggage Bags", "Dual AC"] },
+  { car: "crysta", badge: "Premium / Group", badgeColor: "bg-primary-100 text-primary-dark", btnColor: "bg-primary-dark hover:bg-primary text-white", photo: "/vehicles/innova-crysta-cab.png", zoom: "", title: "Innova Crysta", sub: "Innova Crysta", specs: ["6 to 7 Passengers", "Extra Luggage", "Comfort Seats"] },
 ]
 
 export default async function AgraToFatehpurSikriTaxiPage() {
@@ -327,6 +328,9 @@ export default async function AgraToFatehpurSikriTaxiPage() {
               <div key={c.car} className="bg-white rounded-2xl border border-border p-5 shadow-sm space-y-3 flex flex-col justify-between">
                 <div>
                   <span className={`${c.badgeColor} text-[10px] font-black px-2.5 py-1 rounded-full uppercase`}>{c.badge}</span>
+                  <div className="relative h-36 mt-3">
+                    <Image src={c.photo} alt={`${c.title} for Agra to Fatehpur Sikri trip`} fill sizes="(max-width: 768px) 90vw, 30vw" className={`object-contain ${c.zoom}`} />
+                  </div>
                   <h3 className="text-base font-black text-dark mt-2">{c.title}</h3>
                   <p className="text-xs text-gray-text font-medium">{c.sub}</p>
                   <p className="text-sm font-black text-primary mt-2">{rs(f.day[c.car])} <span className="text-xs font-semibold text-gray-text">/ 8 h, 80 km</span></p>
