@@ -179,7 +179,7 @@ export function EnUsClusterPage({ slug }: { slug: string }) {
                 <h2 className="text-2xl font-extrabold text-gray-900 mb-4">{s.heading}</h2>
                 {i === secondAt && figure(second)}
                 {i === thirdAt && figure(third)}
-                {s.blocks.map((b, bi) => <BlockView key={bi} b={b} k={`s${i}b${bi}`} />)}
+                {s.blocks.map((b, bi) => <BlockView key={bi} b={b} k={`s${i}b${bi}`} fx />)}
               </section>
             ))}
 
@@ -202,7 +202,7 @@ export function EnUsClusterPage({ slug }: { slug: string }) {
 
           <aside className="space-y-6 lg:sticky lg:top-24 self-start">
             <div id="book" className="rounded-2xl border border-primary-100 bg-primary-50 p-6 scroll-mt-24">
-              <p className="text-lg font-bold text-gray-900">Book your private driver</p>
+              <p className="text-lg font-bold text-gray-900">Book your private car and driver in India</p>
               <p className="text-sm text-gray-600 mt-1 mb-4">Tell us the trip; we reply with a written quote.</p>
               <GoldenTriangleEnquiry trip="Custom plan" topic="US travelers" />
             </div>

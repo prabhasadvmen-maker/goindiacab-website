@@ -1,6 +1,7 @@
 "use client"
 
 import { useState, type FormEvent } from "react"
+import { track } from "@/src/lib/analytics"
 import { MessageCircle, Phone } from "lucide-react"
 import { siteConfig } from "@/src/config/site"
 import { enquiryText } from "./enquiryText"
@@ -47,6 +48,7 @@ export function GoldenTriangleEnquiry({ trip = GT_TRIPS[0], pickup = "Delhi", dr
       v("notes") ? `Notes: ${v("notes")}` : "",
     ].filter(Boolean)
     window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`, "_blank", "noopener,noreferrer")
+    track("enquiry_submit", { form: "golden_triangle" })
     setSent(true)
   }
 
@@ -98,7 +100,7 @@ export function GoldenTriangleEnquiry({ trip = GT_TRIPS[0], pickup = "Delhi", dr
         <label htmlFor="gt-notes" className={label}>{L.notes}</label>
         <textarea id="gt-notes" name="notes" rows={2} className={field} placeholder={L.notesPh} />
       </div>
-      <button type="submit" className="flex items-center justify-center gap-2 w-full bg-whatsapp hover:opacity-90 text-white font-bold py-3 rounded-xl transition">
+      <button type="submit" className="flex items-center justify-center gap-2 w-full bg-accent hover:bg-accent-dark text-white font-bold py-3 rounded-xl transition">
         <MessageCircle className="w-4 h-4" aria-hidden="true" /> {L.book}
       </button>
       <p className="text-xs text-gray-500" role="status">

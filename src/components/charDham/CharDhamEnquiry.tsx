@@ -1,6 +1,7 @@
 "use client"
 
 import { useState, type FormEvent } from "react"
+import { track } from "@/src/lib/analytics"
 import { MessageCircle, Phone } from "lucide-react"
 import { siteConfig } from "@/src/config/site"
 
@@ -43,6 +44,7 @@ export function CharDhamEnquiry({ pickup = "Delhi", trip = TRIPS[0] }: { pickup?
       v("notes") ? `Notes: ${v("notes")}` : "",
     ].filter(Boolean)
     window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`, "_blank", "noopener,noreferrer")
+    track("enquiry_submit", { form: "char_dham" })
     setSent(true)
   }
 

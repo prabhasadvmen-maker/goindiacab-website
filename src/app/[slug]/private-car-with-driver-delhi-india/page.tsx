@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
@@ -17,6 +18,7 @@ import { guestPhotos, type GuestPhoto } from "@/src/data/intlPhotos";
 import { GuestPhotoFigure } from "@/src/components/common/GuestPhotoFigure";
 import { photosForSections } from "@/src/data/placePhotos";
 import { inline } from "@/src/components/agra/AgraClusterPage";
+import { FxAmount, FxNote, hasRupees } from "@/src/lib/fx";
 import { GoldenTriangleEnquiry } from "@/src/components/goldenTriangle/GoldenTriangleEnquiry";
 import { enquiryText } from "@/src/components/goldenTriangle/enquiryText";
 import { GoldenTriangleIntlLinks } from "@/src/components/goldenTriangle/GoldenTriangleIntlLinks";
@@ -104,21 +106,24 @@ function Blocks({ blocks, kind }: { blocks: PageBlock[]; kind: SectionKind }) {
         }
         if (b.t === "table") {
           return (
-            <div key={i} className="overflow-x-auto rounded-2xl border border-border mt-5">
+            <Fragment key={i}>
+            <div className="overflow-x-auto rounded-2xl border border-border mt-5">
               <table className="w-full text-sm">
                 {b.caption && <caption className="text-start text-xs text-gray-500 px-4 pt-3">{b.caption}</caption>}
                 <thead className="bg-primary text-white">
-                  <tr>{b.head.map((h) => <th key={h} scope="col" className="px-4 py-3 text-start font-semibold">{h}</th>)}</tr>
+                  <tr>{b.head.map((h) => <th key={h} scope="col" className="px-4 py-3 text-start font-semibold">{h}<FxAmount text={h} className="text-white/80" /></th>)}</tr>
                 </thead>
                 <tbody className="divide-y divide-gray-100">
                   {b.rows.map((r, j) => (
                     <tr key={j} className="even:bg-gray-50">
-                      {r.map((c, k) => <td key={k} className={`px-4 py-3 ${k === 0 ? "font-semibold text-dark" : "text-gray-text"}`}>{inline(c, `t${i}-${j}-${k}`)}</td>)}
+                      {r.map((c, k) => <td key={k} className={`px-4 py-3 ${k === 0 ? "font-semibold text-dark" : "text-gray-text"}`}>{inline(c, `t${i}-${j}-${k}`)}<FxAmount text={c} /></td>)}
                     </tr>
                   ))}
                 </tbody>
               </table>
             </div>
+            {[...b.head, ...b.rows.flat()].some(hasRupees) && <FxNote />}
+            </Fragment>
           );
         }
         if (b.t === "h3") return <h3 key={i} className="text-lg font-bold text-dark mt-7">{b.text}</h3>;
@@ -171,6 +176,156 @@ function Blocks({ blocks, kind }: { blocks: PageBlock[]; kind: SectionKind }) {
 
 // Hand-picked photos for single pages: a hero photo beside the title and the airport section photo.
 const PAGE_PHOTOS: Record<string, { hero?: GuestPhoto; airport?: GuestPhoto; section?: { heading: string; photo: GuestPhoto } }> = {
+  "en-KY": {
+    hero: { src: "/guest-photos/taj-mahal-agra-guests-on-bench-golden-triangle-car-tour.jpg", width: 960, height: 1280, caption: "Guests at the Taj Mahal, Agra", alt: "Four guests seated in front of the Taj Mahal in Agra on a tour by private car" },
+  },
+  "en-IS": {
+    hero: { src: "/guest-photos/agra-taj-mahal-couple-on-green-bench.webp", width: 1500, height: 2000, caption: "Two travellers at the Taj Mahal, Agra", alt: "Two travellers on a green bench with the Taj Mahal behind them in Agra" },
+  },
+  "en-GG": {
+    hero: { src: "/guest-photos/fatehpur-sikri-palace-courtyard-guests.jpg", width: 1024, height: 768, caption: "Guests at Fatehpur Sikri, near Agra", alt: "Guests in the palace courtyard at Fatehpur Sikri with the Panch Mahal behind" },
+  },
+  "ar-QA": {
+    hero: { src: "/guest-photos/delhi-airport-guests-goindiacab-sign-agra-transfer.jpg", width: 946, height: 946, caption: "استقبال ضيوفنا في مطار دلهي", alt: "ضيوف يحملون لافتة GoIndiaCab عند الوصول إلى مطار دلهي" },
+  },
+  "en-JE": {
+    hero: { src: "/guest-photos/varanasi-ganga-boat-ride-group-of-travellers.jpg", width: 1600, height: 1068, caption: "Travellers on the Ganges at Varanasi", alt: "A group of travellers on a boat ride on the Ganges at Varanasi" },
+  },
+  "en-FO": {
+    hero: { src: "/guest-photos/buland-darwaza-fatehpur-sikri-guests-peace-sign.jpg", width: 768, height: 1024, caption: "Guests at Buland Darwaza, Fatehpur Sikri", alt: "Guests on the steps of the Buland Darwaza gate at Fatehpur Sikri" },
+  },
+  "en-MO": {
+    hero: { src: "/guest-photos/guests-with-guide-beside-car-india.jpg", width: 900, height: 1200, caption: "Guests beside their car in India", alt: "Two guests with their guide beside a white car in India" },
+  },
+  "it-SM": {
+    hero: { src: "/guest-photos/fatehpur-sikri-salim-chishti-tomb-guests.jpg", width: 1024, height: 768, caption: "Ospiti a Fatehpur Sikri, vicino ad Agra", alt: "Gruppo di ospiti davanti alla tomba di Salim Chishti a Fatehpur Sikri" },
+  },
+  "en-GL": {
+    hero: { src: "/guest-photos/fatehpur-sikri-buland-darwaza-guests-selfie.jpg", width: 1024, height: 792, caption: "A group selfie at Fatehpur Sikri", alt: "Travellers taking a selfie before the Buland Darwaza at Fatehpur Sikri" },
+  },
+  "en-HK": {
+    hero: { src: "/guest-photos/agra-taj-mahal-family-group-tour.jpg", width: 1280, height: 960, caption: "A group at the Taj Mahal, Agra", alt: "Large family group in front of the Taj Mahal in Agra" },
+  },
+  "es-AD": {
+    hero: { src: "/guest-photos/fatehpur-sikri-jama-masjid-tour-group.jpg", width: 1200, height: 900, caption: "Viajeros en Fatehpur Sikri, cerca de Agra", alt: "Grupo de viajeros en el patio de la mezquita de Fatehpur Sikri" },
+  },
+  "en-MT": {
+    hero: { src: "/guest-photos/guests-with-guide-at-car-park-india.jpg", width: 768, height: 1024, caption: "Guests setting out with their guide", alt: "Two guests with their guide beside cars in India" },
+  },
+  "en-CY": {
+    hero: { src: "/guest-photos/us-guests-rajasthan-turbans-garlands.jpg", width: 1200, height: 900, caption: "A Rajasthani welcome", alt: "Guests wearing turbans and marigold garlands in Rajasthan" },
+  },
+  "en-BS": {
+    hero: { src: "/guest-photos/guest-with-guide-fatehpur-sikri-courtyard.jpg", width: 900, height: 1200, caption: "A guest with their guide at Fatehpur Sikri", alt: "Guest and guide in a red sandstone courtyard at Fatehpur Sikri" },
+  },
+  "en-AW": {
+    hero: { src: "/guest-photos/fatehpur-sikri-red-sandstone-palace-group.jpg", width: 900, height: 1200, caption: "Guests at a sandstone palace, Fatehpur Sikri", alt: "Group of guests before a red sandstone palace at Fatehpur Sikri" },
+  },
+  "en-SI": {
+    hero: { src: "/guest-photos/amber-fort-jaipur-steps-group.jpg", width: 960, height: 1280, caption: "Guests on the steps of Amber Fort, Jaipur", alt: "Large group of guests seated on the steps of Amber Fort in Jaipur" },
+  },
+  "en-TW": {
+    hero: { src: "/guest-photos/taj-mahal-agra-youth-group.jpg", width: 1200, height: 900, caption: "A group visit to the Taj Mahal", alt: "Large group of young travellers in front of the Taj Mahal" },
+  },
+  "en-BN": {
+    hero: { src: "/guest-photos/taj-mahal-agra-guests-in-sarees.jpg", width: 1200, height: 900, caption: "Guests in saris at the Taj Mahal", alt: "Row of guests wearing colourful saris in front of the Taj Mahal" },
+  },
+  "ar-KW": {
+    hero: { src: "/guest-photos/delhi-airport-garland-welcome-tempo-traveller.jpg", width: 960, height: 1280, caption: "استقبال بالورود في مطار دلهي", alt: "ضيوف يرتدون أطواق الزهور بجوار حافلة صغيرة في مطار دلهي" },
+  },
+  "en-EE": {
+    hero: { src: "/guest-photos/fatehpur-sikri-panch-mahal-guests-selfie.jpg", width: 1200, height: 900, caption: "At the Panch Mahal, Fatehpur Sikri", alt: "Two guests taking a selfie with their guide at the Panch Mahal" },
+  },
+  "en-GY": {
+    hero: { src: "/guest-photos/taj-mahal-agra-family-group.jpg", width: 1200, height: 900, caption: "A family group at the Taj Mahal", alt: "Large family group with children in front of the Taj Mahal" },
+  },
+  "ar-BH": {
+    hero: { src: "/guest-photos/agra-taj-mahal-four-guests-on-bench.jpg", width: 960, height: 1280, caption: "ضيوف أمام تاج محل في أغرا", alt: "أربعة ضيوف جالسون أمام تاج محل في أغرا" },
+  },
+  "en-LT": {
+    hero: { src: "/guest-photos/amber-fort-jaipur-ganesh-pol-group.jpg", width: 960, height: 1280, caption: "At the Ganesh Pol gate, Amber Fort", alt: "Large tour group on the steps of the painted Ganesh Pol gate at Amber Fort" },
+  },
+  "en-SK": {
+    hero: { src: "/guest-photos/india-gate-delhi-international-guests.jpg", width: 1200, height: 900, caption: "Guests at India Gate, Delhi", alt: "Group of guests standing before India Gate in Delhi" },
+  },
+  "en-HR": {
+    hero: { src: "/guest-photos/taj-mahal-marble-wall-tour-group.jpg", width: 1200, height: 900, caption: "Resting beside the Taj Mahal", alt: "Guests seated on the marble platform of the Taj Mahal" },
+  },
+  "es-UY": {
+    hero: { src: "/guest-photos/india-gate-delhi-guests-with-driver.jpg", width: 576, height: 920, caption: "Viajeras con su chofer en la Puerta de la India", alt: "Tres viajeras junto a su chofer frente a la Puerta de la India en Delhi" },
+  },
+  "en-LV": {
+    hero: { src: "/guest-photos/fatehpur-sikri-buland-darwaza-tour-group.jpg", width: 768, height: 1024, caption: "At Buland Darwaza, Fatehpur Sikri", alt: "Tour group standing before the Buland Darwaza gateway at Fatehpur Sikri" },
+  },
+  "en-BB": {
+    hero: { src: "/guest-photos/delhi-airport-innova-guests.jpg", width: 960, height: 1200, caption: "Airport arrival in Delhi", alt: "Guests with luggage beside an Innova at Delhi airport" },
+  },
+  "en-AG": {
+    hero: { src: "/guest-photos/india-gate-delhi-tour-group.jpg", width: 1200, height: 900, caption: "A morning at India Gate", alt: "Group of visitors posing before India Gate in Delhi" },
+  },
+  "en-KN": {
+    hero: { src: "/guest-photos/taj-mahal-agra-group-tour.jpg", width: 1200, height: 900, caption: "A large party at the Taj Mahal", alt: "Large tour group gathered on the lawns with the Taj Mahal behind" },
+  },
+  "ar-OM": {
+    hero: { src: "/guest-photos/rajasthan-turban-garland-welcome.jpg", width: 1200, height: 900, caption: "ضيوف بالعمائم وأطواق الزهور في راجستان", alt: "مجموعة من الضيوف يرتدون العمائم الراجستانية وأطواق الزهور" },
+  },
+  "en-TT": {
+    hero: { src: "/guest-photos/varanasi-sadhus-with-traveller-namaste.jpg", width: 1400, height: 1000, caption: "A traveller greets sadhus", alt: "Traveller seated with three sadhus, hands joined in greeting" },
+  },
+  "es-PA": {
+    hero: { src: "/guest-photos/taj-mahal-agra-international-tour-group.jpg", width: 1200, height: 900, caption: "Grupo internacional ante el Taj Mahal", alt: "Gran grupo de viajeros posando frente al Taj Mahal en Agra" },
+  },
+  "en-SC": {
+    hero: { src: "/guest-photos/rajasthan-traditional-dress-guests.jpg", width: 576, height: 1170, caption: "Guests in Rajasthani prints", alt: "Two guests in printed Rajasthani dress beside a palace wall" },
+  },
+  "en-BG": {
+    hero: { src: "/guest-photos/taj-mahal-gate-agra-tour-group.jpg", width: 1200, height: 900, caption: "At the great gate of the Taj", alt: "Tour group in front of the red sandstone gateway to the Taj Mahal" },
+  },
+  "es-CR": {
+    hero: { src: "/guest-photos/rajasthan-camel-ride-guest.jpg", width: 576, height: 1050, caption: "Paseo en camello en Rajastán", alt: "Viajera montada en un camello durante su recorrido por Rajastán" },
+  },
+  "es-CL": {
+    hero: { src: "/guest-photos/haridwar-ghantaghar-clock-tower-evening-visitors.jpg", width: 899, height: 599, caption: "Al atardecer en Haridwar", alt: "Dos visitantes junto a la torre del reloj de Haridwar al caer la tarde" },
+  },
+  "en-LC": {
+    hero: { src: "/guest-photos/haridwar-hilltop-temple-viewpoint-sadhu-and-visitor.jpg", width: 1400, height: 1000, caption: "At a hilltop temple in Haridwar", alt: "Visitor standing with a costumed sadhu at a hilltop viewpoint in Haridwar" },
+  },
+  "es-AR": {
+    hero: { src: "/guest-photos/taj-mahal-agra-guests-on-bench.jpg", width: 960, height: 1280, caption: "Frente al Taj Mahal", alt: "Cuatro viajeros sentados en un banco con el Taj Mahal detrás" },
+  },
+  "zh-CN": {
+    hero: { src: "/guest-photos/taj-mahal-gate-agra-large-group.jpg", width: 1200, height: 900, caption: "泰姬陵大门前的旅行团", alt: "游客团队在泰姬陵红砂岩大门前合影" },
+  },
+  "en-GD": {
+    hero: { src: "/guest-photos/travellers-selfie-red-sandstone-monument-india.jpg", width: 1024, height: 792, caption: "A selfie by red sandstone walls", alt: "Travellers taking a selfie at a red sandstone monument in India" },
+  },
+  "en-MN": {
+    hero: { src: "/guest-photos/taj-mahal-agra-large-tour-group.jpg", width: 1200, height: 900, caption: "A large party at the Taj Mahal", alt: "Large group of visitors posing together with the Taj Mahal behind" },
+  },
+  "es-DO": {
+    hero: { src: "/guest-photos/taj-mahal-agra-guests-in-sarees-namaste.jpg", width: 1200, height: 900, caption: "Saludo con saris ante el Taj Mahal", alt: "Viajeras con sari saludando con las manos juntas en el Taj Mahal" },
+  },
+  "es-PE": {
+    hero: { src: "/guest-photos/india-gate-delhi-guests-golden-triangle-private-car.jpg", width: 1280, height: 960, caption: "Visita a la Puerta de la India", alt: "Viajeros frente a la Puerta de la India en Delhi" },
+  },
+  "es-CO": {
+    hero: { src: "/guest-photos/hawa-mahal-jaipur-guests-golden-triangle-car-tour.jpg", width: 528, height: 580, caption: "Ante el Palacio de los Vientos, Jaipur", alt: "Viajeros frente al Hawa Mahal de Jaipur" },
+  },
+  "fr-MC": {
+    hero: { src: "/guest-photos/agra-taj-mahal-guest-by-reflecting-pool.webp", width: 1920, height: 1440, caption: "Une voyageuse au Taj Mahal, Agra", alt: "Voyageuse près du bassin du Taj Mahal à Agra – voiture avec chauffeur en Inde" },
+  },
+  "de-LI": {
+    hero: { src: "/guest-photos/couple-at-taj-mahal-agra-reflecting-pool.jpg", width: 900, height: 1200, caption: "Gäste am Taj Mahal in Agra", alt: "Paar am Wasserbecken vor dem Taj Mahal in Agra – Auto mit Fahrer in Indien" },
+  },
+  "en-LU": {
+    hero: { src: "/guest-photos/hawa-mahal-jaipur-guests-golden-triangle-car-tour.jpg", width: 528, height: 580, caption: "Guests at the Hawa Mahal, Jaipur", alt: "Guests in front of the Hawa Mahal in Jaipur during a tour by car with driver" },
+  },
+  "en-BM": {
+    hero: { src: "/guest-photos/delhi-airport-welcome-sign-guests-with-driver.jpg", width: 960, height: 1280, caption: "A welcome at Delhi Airport", alt: "Guests with their driver and a welcome sign at Delhi Airport" },
+  },
+  "en-IM": {
+    hero: { src: "/guest-photos/india-gate-delhi-guests-golden-triangle-private-car.jpg", width: 1280, height: 960, caption: "Guests at India Gate, Delhi", alt: "Guests at India Gate in Delhi on a tour by private car" },
+  },
   "en-CA": {
     hero: { src: "/guest-photos/taj-mahal-agra-family-and-friends-group.jpg", width: 1200, height: 900, caption: "Guests at the Taj Mahal, Agra", alt: "Group of travellers at the Taj Mahal, Agra – private car with driver in India for travellers from Canada" },
     section: { heading: "From Canada to India", photo: { src: "/guest-photos/travellers-selfie-red-sandstone-monument-india.jpg", width: 1024, height: 792, caption: "Travellers sightseeing in India", alt: "Group selfie of travellers in front of a red sandstone monument in India with their driver" } },

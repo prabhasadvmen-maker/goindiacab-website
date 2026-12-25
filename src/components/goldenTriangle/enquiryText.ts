@@ -14,10 +14,10 @@ const T = (a: string[]): EnquiryText => ({
 })
 
 const TEXT: Record<string, EnquiryText> = {
-  en: T(["Book your private driver", "Tell us the trip; we reply with a written quote.", "Your name", "Name", "Trip type",
+  en: T(["Book your private car and driver in India", "Tell us the trip; we reply with a written quote.", "Your name", "Name", "Trip type",
     "Golden Triangle round trip (Delhi – Agra – Jaipur – Delhi)", "One way transfer", "Airport pickup and transfer", "Custom plan",
     "Pickup", "Drop", "City or hotel", "Pickup date", "Passengers", "Vehicle", "Not sure, please suggest",
-    "Anything else (optional)", "Number of days, hotels, stops you want…", "Book Your Taxi",
+    "Anything else (optional)", "Number of days, hotels, stops you want…", "Get a free travel plan",
     "Opens WhatsApp with these details filled in. Nothing is booked until you accept a written quote.",
     "WhatsApp has opened with your details. Send the message and we reply with a written quote.", "Call"]),
   fr: T(["Réservez votre chauffeur privé", "Décrivez-nous votre trajet ; nous répondons par un devis écrit.", "Votre nom", "Nom", "Type de trajet",
@@ -122,6 +122,12 @@ const TEXT: Record<string, EnquiryText> = {
     "기타 요청 (선택)", "일수, 호텔, 원하는 경유지…", "택시 예약",
     "이 정보가 입력된 WhatsApp이 열립니다. 서면 견적을 수락하기 전에는 예약되지 않습니다.",
     "입력하신 내용으로 WhatsApp이 열렸습니다. 메시지를 보내시면 서면 견적으로 답변드립니다.", "전화"]),
+  zh: T(["预订您的专车和司机", "告诉我们您的行程，我们会以书面形式报价。", "您的姓名", "姓名", "行程类型",
+    "金三角往返（德里 – 阿格拉 – 斋浦尔 – 德里）", "单程接送", "机场接机与送达", "定制行程",
+    "上车地点", "目的地", "城市或酒店", "用车日期", "乘客人数", "车型", "不确定，请推荐",
+    "其他要求（选填）", "天数、酒店、想停靠的地点……", "获取免费行程方案",
+    "将打开 WhatsApp 并自动填入以上信息。在您接受书面报价之前不会产生任何预订。",
+    "WhatsApp 已打开并填好信息，请发送消息，我们将回复书面报价。", "电话"]),
   ja: T(["専用ドライバーを予約", "ご旅行の内容をお知らせください。書面の見積もりでご返信します。", "お名前", "名前", "旅行の種類",
     "ゴールデントライアングル往復（デリー – アグラ – ジャイプール – デリー）", "片道送迎", "空港送迎", "オーダーメイドプラン",
     "お迎え場所", "目的地", "都市またはホテル", "お迎え日", "乗車人数", "車両", "わからないので提案してほしい",

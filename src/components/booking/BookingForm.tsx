@@ -4,6 +4,7 @@ import { useId, useState } from "react";
 import { CheckCircle, User, Phone, MapPin, Navigation, ArrowRight, ShieldCheck, MessageCircle } from "lucide-react";
 import clsx from "clsx";
 import { siteConfig } from "@/src/config/site";
+import { track } from "@/src/lib/analytics";
 
 interface BookingFormProps {
   variant?: 'hero' | 'sidebar' | 'page';
@@ -47,6 +48,7 @@ export function BookingForm({ variant = 'hero' }: BookingFormProps) {
     // blocked, open WhatsApp in this tab instead.
     const win = window.open(url, "_blank", "noopener,noreferrer");
     if (!win) window.location.href = url;
+    track("enquiry_submit", { form: "booking" });
     setStatus('success');
   };
 
@@ -65,14 +67,17 @@ export function BookingForm({ variant = 'hero' }: BookingFormProps) {
         <p className="text-gray-600 text-sm max-w-sm">
           WhatsApp has opened with your booking details. Tap <strong>Send</strong> there and our team will reply with the fare.
         </p>
-        <a
-          href={waLink}
-          target="_blank"
-          rel="noopener noreferrer"
+        {/* A button, not a link: the address holds name and phone, which Analytics would record as a link click. */}
+        <button
+          type="button"
+          onClick={() => {
+            track("whatsapp_click", { page_path: window.location.pathname });
+            window.open(waLink, "_blank", "noopener,noreferrer");
+          }}
           className="mt-5 inline-flex items-center gap-2 rounded-xl bg-whatsapp hover:bg-whatsapp-dark text-white font-bold px-5 py-3 transition"
         >
           <MessageCircle className="w-4 h-4" /> Open WhatsApp again
-        </a>
+        </button>
         <p className="text-gray-500 text-xs mt-4">
           No WhatsApp? Call us on <a href={`tel:${siteConfig.phone.booking1}`} className="font-semibold text-primary">{siteConfig.phone.booking1}</a>
         </p>

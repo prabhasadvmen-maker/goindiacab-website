@@ -43,7 +43,10 @@ export default function PrivacyPolicyPage() {
           <h2>4. Data Security</h2>
           <p>We have put in place appropriate security measures to prevent your personal data from being accidentally lost, used or accessed in an unauthorised way, altered or disclosed. In addition, we limit access to your personal data to those employees, agents, contractors and other third parties who have a business need to know.</p>
 
-          <h2>5. Contact Details</h2>
+          <h2>5. Analytics and Cookies</h2>
+          <p>We use Google Analytics to understand how visitors use our website: the pages viewed, the approximate location and device, how visitors arrived, and taps on our WhatsApp, call and enquiry buttons. Google Analytics uses cookies for this. We also use Microsoft Clarity, which records how a page is used (clicks, scrolling and movement) so that we can find and fix problems; it uses cookies too, and Microsoft&apos;s handling of this data is described in the <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener noreferrer">Microsoft Privacy Statement</a>. You can block or delete cookies in your browser settings, or install the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">Google Analytics opt-out add-on</a>.</p>
+
+          <h2>6. Contact Details</h2>
           <p>If you have any questions about this privacy policy or our privacy practices, please contact us at <strong>{siteConfig.email}</strong> or call us at <strong>{siteConfig.phone.support}</strong>.</p>
         </div>
       </Container>

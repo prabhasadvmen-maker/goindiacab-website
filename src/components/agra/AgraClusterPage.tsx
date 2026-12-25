@@ -1,3 +1,4 @@
+import { FxAmount, FxNote, hasRupees } from "@/src/lib/fx"
 import type { Metadata } from "next"
 import type { ReactNode } from "react"
 import Image from "next/image"
@@ -36,7 +37,7 @@ export function inline(text: string, key: string): ReactNode[] {
   return out
 }
 
-export function BlockView({ b, k }: { b: Block; k: string }) {
+export function BlockView({ b, k, fx = false }: { b: Block; k: string; fx?: boolean }) {
   switch (b.t) {
     case "p":
       return <p className="mb-4">{inline(b.text, k)}</p>
@@ -66,21 +67,24 @@ export function BlockView({ b, k }: { b: Block; k: string }) {
       )
     case "table":
       return (
+        <>
         <div className="overflow-x-auto rounded-2xl border border-gray-200 mb-4">
           <table className="w-full text-sm">
             {b.caption && <caption className="text-left text-xs text-gray-500 px-4 pt-3">{b.caption}</caption>}
             <thead className="bg-primary text-white">
-              <tr>{b.head.map((h) => <th key={h} scope="col" className="px-4 py-3 text-left font-semibold">{h}</th>)}</tr>
+              <tr>{b.head.map((h) => <th key={h} scope="col" className="px-4 py-3 text-left font-semibold">{h}{fx && <FxAmount text={h} className="text-white/80" />}</th>)}</tr>
             </thead>
             <tbody className="divide-y divide-gray-100">
               {b.rows.map((r, i) => (
                 <tr key={i} className="even:bg-gray-50">
-                  {r.map((c, j) => <td key={j} className={`px-4 py-3 ${j === 0 ? "font-semibold text-gray-900" : ""}`}>{inline(c, `${k}-${i}-${j}`)}</td>)}
+                  {r.map((c, j) => <td key={j} className={`px-4 py-3 ${j === 0 ? "font-semibold text-gray-900" : ""}`}>{inline(c, `${k}-${i}-${j}`)}{fx && <FxAmount text={c} />}</td>)}
                 </tr>
               ))}
             </tbody>
           </table>
         </div>
+        {fx && [...b.head, ...b.rows.flat()].some(hasRupees) && <div className="-mt-3 mb-4"><FxNote /></div>}
+        </>
       )
     case "note":
       return (

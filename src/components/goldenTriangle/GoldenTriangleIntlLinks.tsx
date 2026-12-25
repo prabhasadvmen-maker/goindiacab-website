@@ -149,6 +149,12 @@ const TEXT: Record<string, Text> = {
     routes: "מסלולים", itineraries: "תוכניות טיול", airport: "העברות משדה התעופה", cars: "רכבים", visitors: "למטיילים מחו״ל",
     main: "Golden Triangle Taxi Service (באנגלית)",
   },
+  zh: {
+    heading: "专车畅游金三角：德里、阿格拉、斋浦尔",
+    intro: "正在计划德里、阿格拉和斋浦尔之旅？我们的金三角指南介绍各段路线、逐日行程、机场接送和车型选择。相关页面为英文。",
+    routes: "路线", itineraries: "行程", airport: "机场接送", cars: "车型", visitors: "国际旅客专区",
+    main: "Golden Triangle Taxi Service（英文）",
+  },
   ja: {
     heading: "ゴールデン・トライアングルを専用車で：デリー、アグラ、ジャイプール",
     intro: "デリー、アグラ、ジャイプールの旅をご計画中ですか？ゴールデン・トライアングルのガイドでは、各ルート、日程別のプラン、空港送迎、車の選び方をご紹介しています。ページは英語です。",

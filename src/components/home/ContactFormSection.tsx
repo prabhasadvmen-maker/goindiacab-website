@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { track } from "@/src/lib/analytics";
 import { Container } from "../common/Container";
 import {
   MapPin, Phone, Mail, CheckCircle, Clock, MessageCircle, AlertCircle, Loader2, Send, ChevronDown, ShieldCheck,
@@ -119,6 +120,7 @@ export function ContactFormSection() {
         travelDate: form.travelDate || undefined,
         passengers: form.passengers ? Number(form.passengers) : undefined,
       });
+      track("enquiry_submit", { form: "contact" });
       setSuccessMsg(res.message);
       setForm(EMPTY);
       setTouched({});

@@ -65,8 +65,9 @@ import { tierAPages } from "./intl";
 import { legacyPages } from "./intl/legacy";
 import { tierBPages } from "./intl/tierB";
 import { regionalPages } from "./intl/regional";
+import { wealthyPages } from "./intl/wealthy";
 
-export const internationalPages: InternationalPage[] = [...legacyPages, ...tierAPages, ...tierBPages, ...regionalPages];
+export const internationalPages: InternationalPage[] = [...legacyPages, ...tierAPages, ...tierBPages, ...regionalPages, ...wealthyPages];
 
 export const getInternationalPage = (locale: string) => internationalPages.find((p) => p.locale.toLowerCase() === locale.toLowerCase());
 export const internationalHref = (locale: string) => `/${locale.toLowerCase()}/${INTERNATIONAL_PATH}`;

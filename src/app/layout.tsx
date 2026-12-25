@@ -5,6 +5,7 @@ import Footer from "@/src/components/layout/Footer";
 import { FloatingContact } from "@/src/components/common/FloatingContact";
 import { BackToTop } from "@/src/components/common/BackToTop";
 import { NavProgress } from "@/src/components/common/NavProgress";
+import { Analytics } from "@/src/components/common/Analytics";
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -54,6 +55,7 @@ export default function RootLayout({
         <Footer />
         <FloatingContact />
         <BackToTop />
+        <Analytics />
       </body>
     </html>
   );
