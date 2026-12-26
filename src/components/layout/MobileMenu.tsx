@@ -67,6 +67,20 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
         {/* Navigation List */}
         <div className="flex-1 overflow-y-auto p-4 bg-gray-50/80">
           <nav className="flex flex-col space-y-2.5">
+            {/* About Us Link */}
+            <div className="bg-white rounded-xl border border-gray-100 overflow-hidden shadow-xs hover:shadow-md transition-shadow">
+              <Link
+                href="/about-us"
+                onClick={onClose}
+                className="flex items-center space-x-3 p-3 font-bold text-sm text-gray-700 hover:text-primary transition-colors"
+              >
+                <div className="w-9 h-9 rounded-[10px] bg-primary-50/80 text-primary flex items-center justify-center border border-primary-100">
+                  <Users className="w-4 h-4" />
+                </div>
+                <span>About Us</span>
+              </Link>
+            </div>
+
             {/* Blog Link */}
             <div className="bg-white rounded-xl border border-gray-100 overflow-hidden shadow-xs hover:shadow-md transition-shadow">
               <Link
