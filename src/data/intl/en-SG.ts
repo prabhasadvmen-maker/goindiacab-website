@@ -10,9 +10,9 @@ export const enSG: InternationalPage = {
   lang: "en",
   inlineLinks: true,
   related: ["en-MY", "id-ID", "en-AU", "ko-KR"],
-  h1: "Car with Driver in Delhi for Travellers from Singapore",
-  h1Tagline: "Business Trips, Short Breaks & the Taj Mahal",
-  metaTitle: "Car with Driver in Delhi for Singapore Travellers – Business & Taj",
+  h1: "Delhi Taxi with Driver for Singapore Travellers",
+  h1Tagline: "Airport, Business & Taj Mahal",
+  metaTitle: "India Cab Booking from Singapore | Delhi Taxi with Driver",
   metaDescription:
     "From Singapore to Delhi: book a car with driver for airport transfers, Gurgaon and Noida meetings, and weekend trips to the Taj Mahal or Jaipur. Rupee fares, 24/7 support.",
   metaDescriptionShort: "Business transport and short breaks in Delhi for Singapore travellers",
@@ -66,7 +66,7 @@ export const enSG: InternationalPage = {
       kind: "corporate",
       heading: "Business days in Gurgaon, Noida and Delhi",
       blocks: [
-        p("For a day of meetings, an **hourly package** is usually best: the car is yours for 8 hours and 80 km, or 10 hours and 100 km, and the driver waits while you are in meetings. If the day runs over, extra hours and kilometres are charged at the published rates."),
+        p("For a day of meetings, an **hourly package** is usually best: the car is yours for 8 hours and 80 km, or 10 hours and 100 km, and the driver waits while you are in meetings. If the day runs over, extra hours and kilometres are charged at the published rates. Our [Delhi business travel and airport transfer guide](/en-sg/delhi-business-travel-airport-transfer) plans the whole visit."),
         localRates(EN_RATES),
         ul(
           "**Gurgaon:** Cyber City, Golf Course Road, Udyog Vihar. See [taxi service in Gurgaon](/taxi-service-in-gurgaon).",
@@ -74,7 +74,7 @@ export const enSG: InternationalPage = {
           "**Faridabad:** industrial areas. See [taxi service in Faridabad](/taxi-service-in-faridabad).",
           "**Central Delhi:** Connaught Place, embassies in Chanakyapuri, Nehru Place."
         ),
-        p("Need a company invoice? Mention it when booking and send us your company details."),
+        p("Need a company invoice? Mention it when booking and send us your company details. For worked budgets, see [private driver cost in India](/en-sg/private-driver-in-india-cost)."),
       ],
     },
     {
@@ -88,7 +88,7 @@ export const enSG: InternationalPage = {
           "Lunch, then Agra Fort.",
           "Leave Agra by 3 PM and be back in Delhi by 7–8 PM."
         ),
-        p("**The Taj Mahal is closed on Fridays**, so plan for Saturday or Sunday. Foreign visitors pay ₹1,100 plus ₹200 for the main mausoleum. See [Delhi to Agra same-day return taxi](/delhi-to-agra-same-day-return-taxi) and the [one-day trip guide](/delhi-to-agra-one-day-trip-guide)."),
+        p("**The Taj Mahal is closed on Fridays**, so plan for Saturday or Sunday. Foreign visitors pay ₹1,100 plus ₹200 for the main mausoleum. See [Delhi to Agra same-day return taxi](/delhi-to-agra-same-day-return-taxi) and the [one-day trip guide](/delhi-to-agra-one-day-trip-guide). Planning from Singapore? Follow our [Taj Mahal day trip plan](/en-sg/taj-mahal-day-trip-from-delhi), or add Jaipur with the [Golden Triangle guide](/en-sg/golden-triangle-tour-with-driver-from-singapore)."),
       ],
     },
     {
@@ -96,11 +96,11 @@ export const enSG: InternationalPage = {
       heading: "Long-weekend ideas",
       blocks: [
         h3("Jaipur"),
-        p("About 280 km from Delhi; two days for Amber Fort, City Palace and the bazaars. See [Delhi to Jaipur cab](/delhi-to-jaipur-cab)."),
+        p("About 280 km from Delhi; two days for Amber Fort, City Palace and the bazaars. See [Delhi to Jaipur cab](/delhi-to-jaipur-cab) and our [Jaipur and Rajasthan road trip guide](/en-sg/jaipur-rajasthan-road-trip)."),
         h3("Rishikesh and Haridwar"),
-        p("Yoga, the Ganges and the evening Ganga Aarti, about 220–240 km north. See [Delhi to Rishikesh](/delhi-to-rishikesh-cab) and [Delhi to Haridwar](/delhi-to-haridwar-cab-service)."),
+        p("Yoga, the Ganges and the evening Ganga Aarti, about 220–240 km north. See [Delhi to Rishikesh](/delhi-to-rishikesh-cab) and [Delhi to Haridwar](/delhi-to-haridwar-cab-service). For the full pilgrimage, read [Char Dham Yatra from Singapore](/en-sg/char-dham-yatra-from-singapore)."),
         h3("Amritsar"),
-        p("The Golden Temple, about 450 km from Delhi; many travellers take the train or fly and book a local car. See [Delhi to Amritsar](/delhi-to-amritsar-cab-service)."),
+        p("The Golden Temple, about 450 km from Delhi; many travellers take the train or fly and book a local car. See [Delhi to Amritsar](/delhi-to-amritsar-cab-service) and our [Golden Temple trip guide](/en-sg/golden-temple-amritsar-trip)."),
         h3("Vrindavan and Mathura"),
         p("Krishna temples about 160–180 km from Delhi, easy to combine with Agra. See [Delhi to Vrindavan](/delhi-to-vrindavan-cab-service)."),
         h3("Delhi itself"),
@@ -140,7 +140,7 @@ export const enSG: InternationalPage = {
       blocks: [
         p("Fares are in **Indian rupees**; your bank converts card payments to Singapore dollars. A small advance confirms the booking; the balance is paid as agreed in your confirmation. The booking page shows the available payment methods; if your card is declined, [WhatsApp us](" + WA + ")."),
         ul(
-          "**Visa:** check the current Indian visa or e-Visa rules for your passport on the official portal, indianvisaonline.gov.in.",
+          "**Visa:** check the current Indian visa or e-Visa rules for your passport on the official portal, indianvisaonline.gov.in, or read our [India visa guide for Singaporeans](/en-sg/india-visa-first-trip-guide-for-singaporeans).",
           "**Air quality:** November and December can bring poor air in Delhi; carry a mask if you are sensitive.",
           "**Weather:** Delhi winters are cold for Singaporeans, around 5–8°C at night in December and January; bring a jacket.",
           "**Traffic:** schedule meetings with buffers; an hour between Gurgaon and Noida is normal.",
@@ -216,9 +216,7 @@ export const enSG: InternationalPage = {
     { question: "Is Noida far from Gurgaon?", answer: "Around 50 km; in traffic it can take 60 to 90 minutes." },
     { question: "How long is the flight from Singapore to Delhi?", answer: "Roughly five and a half to six hours non-stop." },
     { question: "Can the car hold my luggage during meetings?", answer: "Yes. With a local package the driver waits, and your bags stay in the locked car." },
-    { question: "Can I pay in Singapore dollars?", answer: "Fares are in Indian rupees; your bank converts card payments." },
     { question: "Can you collect me from a hotel in Aerocity at 5 a.m.?", answer: "Yes, we operate 24 hours. Early-morning pickups may attract a night charge, which is shown on your quote." },
-    { question: "What is the time difference with Singapore?", answer: "India is 2 hours 30 minutes behind Singapore." },
     { question: "Can I book only the airport transfers?", answer: "Yes. Airport transfers can be booked on their own, without a full-day package." },
   ],
 }

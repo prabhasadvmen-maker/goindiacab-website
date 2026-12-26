@@ -1,3 +1,4 @@
+import { ZH_CLUSTER_SLUGS, zhClusterHref } from "@/src/data/zhCnCluster"
 import { MetadataRoute } from 'next';
 import { siteConfig } from '@/src/config/site';
 import { outstationRoutes, popularRoutes } from '@/src/data/routes';
@@ -12,6 +13,13 @@ import { internationalPages, internationalHref } from '@/src/data/internationalP
 import { DELHI_CLUSTER_SLUGS, delhiClusterHref } from '@/src/data/delhiCluster';
 import { CHAR_DHAM_SLUGS, charDhamHref } from '@/src/data/charDham';
 import { GOLDEN_TRIANGLE_SLUGS, gtHref } from '@/src/data/goldenTriangle';
+import { EN_SG_CLUSTER_SLUGS, enSgClusterHref } from '@/src/data/enSgCluster';
+import { EN_GB_CLUSTER_SLUGS, enGbClusterHref } from '@/src/data/enGbCluster';
+import { EN_CA_CLUSTER_SLUGS, enCaClusterHref } from '@/src/data/enCaCluster';
+import { EN_AU_CLUSTER_SLUGS, enAuClusterHref } from '@/src/data/enAuCluster';
+import { EN_NZ_CLUSTER_SLUGS, enNzClusterHref } from '@/src/data/enNzCluster';
+import { NL_NL_CLUSTER_SLUGS, nlNlClusterHref } from '@/src/data/nlNlCluster';
+import { FR_MU_CLUSTER_SLUGS, frMuClusterHref } from '@/src/data/frMuCluster';
 import { EN_US_CLUSTER_SLUGS, enUsClusterHref } from '@/src/data/enUsCluster';
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -72,6 +80,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...CHAR_DHAM_SLUGS.map(charDhamHref),
     ...GOLDEN_TRIANGLE_SLUGS.map(gtHref),
     ...EN_US_CLUSTER_SLUGS.map(enUsClusterHref),
+    ...EN_SG_CLUSTER_SLUGS.map(enSgClusterHref),
+    ...EN_GB_CLUSTER_SLUGS.map(enGbClusterHref),
+    ...EN_CA_CLUSTER_SLUGS.map(enCaClusterHref),
+    ...EN_AU_CLUSTER_SLUGS.map(enAuClusterHref),
+    ...EN_NZ_CLUSTER_SLUGS.map(enNzClusterHref),
+    ...NL_NL_CLUSTER_SLUGS.map(nlNlClusterHref),
+    ...FR_MU_CLUSTER_SLUGS.map(frMuClusterHref),
+    ...ZH_CLUSTER_SLUGS.map(zhClusterHref),
     '/privacy-policy',
     '/terms-conditions',
     '/delhi-jaipur-same-day-tour',

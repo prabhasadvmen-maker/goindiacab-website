@@ -5,6 +5,7 @@ import { notFound } from "next/navigation"
 import { Phone, MessageCircle, CalendarCheck, Calculator, ArrowRight, Landmark, Compass } from "lucide-react"
 import { siteConfig } from "@/src/config/site"
 import { Container } from "@/src/components/common/Container"
+import { ScrollLink } from "@/src/components/common/ScrollLink"
 import { Breadcrumb } from "@/src/components/common/Breadcrumb"
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget"
 import { FAQSection } from "@/src/components/faq/FAQSection"
@@ -231,7 +232,7 @@ export function EnUsClusterPage({ slug }: { slug: string }) {
                 {page.sections.map((s, i) => (
                   <li key={s.heading} className="flex gap-2">
                     <Compass className="w-4 h-4 text-primary mt-0.5 shrink-0" aria-hidden="true" />
-                    <a href={`#${anchor(i)}`} className="text-gray-700 hover:text-primary">{s.heading}</a>
+                    <ScrollLink to={anchor(i)} className="text-gray-700 hover:text-primary">{s.heading}</ScrollLink>
                   </li>
                 ))}
               </ol>

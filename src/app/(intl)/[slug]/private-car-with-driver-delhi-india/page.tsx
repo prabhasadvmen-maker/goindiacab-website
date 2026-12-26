@@ -14,6 +14,15 @@ import {
   internationalPages, getInternationalPage, internationalHref, DEFAULT_UI,
   type PageBlock, type PageSection, type SectionKind,
 } from "@/src/data/internationalPages";
+import { zhCnClusterPages, zhClusterHref } from "@/src/data/zhCnCluster";
+import { EMAIL, MAIL } from "@/src/data/zhCnCluster/shared";
+import { enSgClusterPages, enSgClusterHref } from "@/src/data/enSgCluster";
+import { enGbClusterPages, enGbClusterHref } from "@/src/data/enGbCluster";
+import { enCaClusterPages, enCaClusterHref } from "@/src/data/enCaCluster";
+import { enAuClusterPages, enAuClusterHref } from "@/src/data/enAuCluster";
+import { enNzClusterPages, enNzClusterHref } from "@/src/data/enNzCluster";
+import { nlNlClusterPages, nlNlClusterHref } from "@/src/data/nlNlCluster";
+import { frMuClusterPages, frMuClusterHref } from "@/src/data/frMuCluster";
 import { guestPhotos, type GuestPhoto } from "@/src/data/intlPhotos";
 import { GuestPhotoFigure } from "@/src/components/common/GuestPhotoFigure";
 import { photosForSections } from "@/src/data/placePhotos";
@@ -344,6 +353,14 @@ const PAGE_PHOTOS: Record<string, { hero?: GuestPhoto; airport?: GuestPhoto; sec
   },
 };
 
+// Hand-picked photos for named sections of a page, matched by the start of the heading.
+const SECTION_PHOTOS: Record<string, Record<string, GuestPhoto>> = {
+  "en-SG": {
+    "Short trips": { src: "/guest-photos/guests-with-guide-at-car-park-india.jpg", width: 768, height: 1024, caption: "Guests beside their car in India", alt: "Two guests with their guide next to a white car – car with driver in Delhi for Singapore travellers" },
+    "Long-weekend ideas": { src: "/guest-photos/hawa-mahal-jaipur-guests-golden-triangle-car-tour.jpg", width: 528, height: 580, caption: "Guests at the Hawa Mahal, Jaipur", alt: "Group of guests in front of the Hawa Mahal in Jaipur on a weekend trip from Delhi by car" },
+  },
+};
+
 const photosFor = (page: { locale: string; lang?: string; h1: string }) => {
   const list = guestPhotos(internationalPages.findIndex((p) => p.locale === page.locale), page.lang || "en", page.h1);
   const own = PAGE_PHOTOS[page.locale];
@@ -533,7 +550,135 @@ export default async function InternationalCountryPage({ params }: { params: Pro
       <Container className="py-12 md:py-16">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-10 lg:gap-12">
           <article className="lg:col-span-2 text-gray-700 leading-relaxed">
-            {body.map((s, i) => <Section key={`${s.kind}-${i}`} s={s} autoLinks={!page.inlineLinks} photo={(own?.section && s.heading.startsWith(own.section.heading) ? own.section.photo : undefined) ?? placed.get(i) ?? scenes.get(i)} />)}
+            {page.locale === "en-SG" && (
+              <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
+                <h2 className="text-2xl font-extrabold text-gray-900 mb-2">India travel guides for Singapore travellers</h2>
+                <p className="text-gray-600 mb-4">Visa, routes, pilgrimages, costs and business travel, each explained in its own guide.</p>
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  {enSgClusterPages.map((g) => (
+                    <li key={g.slug}>
+                      <Link href={enSgClusterHref(g.slug)} className="block h-full rounded-xl border border-gray-200 bg-white p-4 hover:border-primary transition">
+                        <span className="block font-semibold text-primary">{g.navTitle}</span>
+                        <span className="block text-sm text-gray-600 mt-1">{g.navNote}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+            {page.locale === "en-GB" && (
+              <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
+                <h2 className="text-2xl font-extrabold text-gray-900 mb-2">Taxi and tour guides for UK travellers</h2>
+                <p className="text-gray-600 mb-4">Visa, airport, Punjab, Agra, the hills, Delhi by the day and the golden triangle, each explained in its own guide.</p>
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  {enGbClusterPages.map((g) => (
+                    <li key={g.slug}>
+                      <Link href={enGbClusterHref(g.slug)} className="block h-full rounded-xl border border-gray-200 bg-white p-4 hover:border-primary transition">
+                        <span className="block font-semibold text-primary">{g.navTitle}</span>
+                        <span className="block text-sm text-gray-600 mt-1">{g.navNote}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+            {page.locale === "en-AU" && (
+              <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
+                <h2 className="text-2xl font-extrabold text-gray-900 mb-2">India travel guides for Australians</h2>
+                <p className="text-gray-600 mb-4">Visa, the Golden Triangle and the drive to Punjab, each explained in its own guide.</p>
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  {enAuClusterPages.map((g) => (
+                    <li key={g.slug}>
+                      <Link href={enAuClusterHref(g.slug)} className="block h-full rounded-xl border border-gray-200 bg-white p-4 hover:border-primary transition">
+                        <span className="block font-semibold text-primary">{g.navTitle}</span>
+                        <span className="block text-sm text-gray-600 mt-1">{g.navNote}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+            {page.locale === "nl-NL" && (
+              <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
+                <h2 className="text-2xl font-extrabold text-gray-900 mb-2">Reisgidsen voor Nederlanders</h2>
+                <p className="text-gray-600 mb-4">Taxi naar Agra, de Gouden Driehoek, Rajasthan en het visum, elk in een eigen gids.</p>
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  {nlNlClusterPages.map((g) => (
+                    <li key={g.slug}>
+                      <Link href={nlNlClusterHref(g.slug)} className="block h-full rounded-xl border border-gray-200 bg-white p-4 hover:border-primary transition">
+                        <span className="block font-semibold text-primary">{g.navTitle}</span>
+                        <span className="block text-sm text-gray-600 mt-1">{g.navNote}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+            {page.locale === "fr-MU" && (
+              <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
+                <h2 className="text-2xl font-extrabold text-gray-900 mb-2">Guides pour les voyageurs mauriciens</h2>
+                <p className="text-gray-600 mb-4">Varanasi, Ayodhya, Haridwar, Agra et le visa, chacun dans son propre guide.</p>
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  {frMuClusterPages.map((g) => (
+                    <li key={g.slug}>
+                      <Link href={frMuClusterHref(g.slug)} className="block h-full rounded-xl border border-gray-200 bg-white p-4 hover:border-primary transition">
+                        <span className="block font-semibold text-primary">{g.navTitle}</span>
+                        <span className="block text-sm text-gray-600 mt-1">{g.navNote}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+            {page.locale === "en-NZ" && (
+              <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
+                <h2 className="text-2xl font-extrabold text-gray-900 mb-2">India travel guides for New Zealanders</h2>
+                <p className="text-gray-600 mb-4">Visa, the Golden Triangle, the drive to Punjab and Rishikesh, each explained in its own guide.</p>
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  {enNzClusterPages.map((g) => (
+                    <li key={g.slug}>
+                      <Link href={enNzClusterHref(g.slug)} className="block h-full rounded-xl border border-gray-200 bg-white p-4 hover:border-primary transition">
+                        <span className="block font-semibold text-primary">{g.navTitle}</span>
+                        <span className="block text-sm text-gray-600 mt-1">{g.navNote}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+            {page.locale === "en-CA" && (
+              <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
+                <h2 className="text-2xl font-extrabold text-gray-900 mb-2">India travel and taxi guides for Canadians</h2>
+                <p className="text-gray-600 mb-4">NRI taxi to Punjab, airport arrivals, visa, the Golden Temple and the Golden Triangle, each explained in its own guide.</p>
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  {enCaClusterPages.map((g) => (
+                    <li key={g.slug}>
+                      <Link href={enCaClusterHref(g.slug)} className="block h-full rounded-xl border border-gray-200 bg-white p-4 hover:border-primary transition">
+                        <span className="block font-semibold text-primary">{g.navTitle}</span>
+                        <span className="block text-sm text-gray-600 mt-1">{g.navNote}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+            {page.locale === "zh-CN" && (
+              <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
+                <h2 className="text-2xl font-extrabold text-gray-900 mb-2">中国游客印度出行指南</h2>
+                <p className="text-gray-600 mb-4">签证、路线、出差、安全和朝圣，各有一篇详细指南。WhatsApp 在中国大陆无法直接使用，请发邮件到 <a href={MAIL} className="font-semibold text-primary hover:underline">{EMAIL}</a>。</p>
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  {zhCnClusterPages.map((g) => (
+                    <li key={g.slug}>
+                      <Link href={zhClusterHref(g.slug)} className="block h-full rounded-xl border border-gray-200 bg-white p-4 hover:border-primary transition">
+                        <span className="block font-semibold text-primary">{g.navTitle}</span>
+                        <span className="block text-sm text-gray-600 mt-1">{g.navNote}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+            {body.map((s, i) => <Section key={`${s.kind}-${i}`} s={s} autoLinks={!page.inlineLinks} photo={Object.entries(SECTION_PHOTOS[page.locale] ?? {}).find(([h]) => s.heading.startsWith(h))?.[1] ?? (own?.section && s.heading.startsWith(own.section.heading) ? own.section.photo : undefined) ?? placed.get(i) ?? scenes.get(i)} />)}
 
             {/* Golden Triangle cluster: heading and intro in the page language, links to the English pages */}
             <div className="mb-12"><GoldenTriangleIntlLinks locale={page.locale} lang={page.lang} /></div>

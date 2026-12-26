@@ -1,5 +1,6 @@
 import type { InternationalPage } from "@/src/data/internationalPages"
 import { p, h3, ul, ol, table, localRates, outstationRates, EN_RATES, WA } from "./helpers"
+import { quickAnswers, moreSections, moreFaqs } from "./en-NZ-more"
 
 export const enNZ: InternationalPage = {
   locale: "en-NZ",
@@ -10,17 +11,17 @@ export const enNZ: InternationalPage = {
   lang: "en",
   inlineLinks: true,
   related: ["en-AU", "en-FJ", "en-SG", "en-GB"],
-  h1: "Car and Driver in India for Kiwi Travellers",
-  h1Tagline: "Himalayan Foothills, Rishikesh, the Taj Mahal & Rajasthan",
-  metaTitle: "Car and Driver in India for New Zealanders – Himalaya & Golden Triangle",
-  metaDescription:
-    "New Zealanders in India: car and driver from Delhi for the Taj Mahal, Rajasthan, Rishikesh and Himalayan hill towns like Manali and Mussoorie. Rupee fares from ₹11/km.",
+  h1: "Private Driver in India for New Zealanders",
+  h1Tagline: "",
+  metaTitle: "Private Driver in India for New Zealanders – ₹11/km",
+  metaDescription: "Private driver in India for New Zealanders: Delhi Airport pickup, Golden Triangle, Rishikesh and Punjab from ₹11/km. Price list, visa fees and FAQs.",
   metaDescriptionShort: "Mountains, monuments and road trips by private car for New Zealanders",
-  primaryKeyword: "car and driver India",
-  secondaryKeywords: ["private driver India", "Delhi to Manali by car", "Delhi airport transfer", "Himalaya road trip India"],
+  primaryKeyword: "private driver India",
+  secondaryKeywords: ["car and driver India","India car with driver","golden triangle tour","India visa NZ","Delhi to Punjab taxi","Delhi to Rishikesh taxi"],
   intro:
     "Coming from Auckland, Wellington or Christchurch? Book a car and driver from Delhi for the Taj Mahal, a Rajasthan loop or a road trip into the Himalayan foothills, with the fare set in writing before you go. See fares above or [WhatsApp us](" + WA + ").",
   sections: [
+    quickAnswers,
     {
       kind: "intro",
       heading: "An outdoors-minded way to see North India",
@@ -206,6 +207,7 @@ export const enNZ: InternationalPage = {
         p("All four are cold in winter and lovely from March to June and September to November."),
       ],
     },
+    ...moreSections,
     {
       kind: "book",
       heading: "Book your car and driver",
@@ -215,6 +217,7 @@ export const enNZ: InternationalPage = {
     },
   ],
   faqs: [
+    ...moreFaqs,
     { question: "How long is the drive from Delhi to Manali?", answer: "About 540 km, usually 12 to 14 hours. Many travellers break the journey in Chandigarh or Mandi." },
     { question: "How much does a car and driver cost?", answer: "₹11 per km for a sedan, ₹14 for an Ertiga and ₹16 for an Innova Crysta, plus driver allowance, tolls and taxes listed separately." },
     { question: "Which car is best for hill roads?", answer: "An Innova Crysta: it is more stable and comfortable on winding mountain roads." },
@@ -226,7 +229,6 @@ export const enNZ: InternationalPage = {
     { question: "Where does the driver stay overnight?", answer: "His daily allowance covers food and lodging; many hotels have drivers' rooms." },
     { question: "Which hill town is closest to Delhi?", answer: "Mussoorie, about 290 km away, followed by Nainital at about 300 km." },
     { question: "Can we hike Triund in a day?", answer: "Yes, many people do it as a day hike from McLeod Ganj; others camp overnight. Check conditions locally." },
-    { question: "What is the time difference between New Zealand and India?", answer: "India is 6 hours 30 minutes behind New Zealand for most of the year, and 7 hours 30 minutes behind during New Zealand daylight saving." },
     { question: "Can we raft on the Ganges at Rishikesh?", answer: "Yes, outside the monsoon season, with licensed operators that you book directly. We drive you to and from the starting point." },
     { question: "Can four friends share one car?", answer: "Yes. Outstation fares are per kilometre, so the cost is shared by everyone in the car." },
   ],

@@ -1,5 +1,6 @@
 import type { InternationalPage } from "@/src/data/internationalPages"
 import { p, h3, ul, ol, table, localRates, outstationRates, EN_RATES, WA } from "./helpers"
+import { quickAnswers, moreSections, moreFaqs } from "./en-CA-more"
 
 export const enCA: InternationalPage = {
   locale: "en-CA",
@@ -10,17 +11,18 @@ export const enCA: InternationalPage = {
   lang: "en",
   inlineLinks: true,
   related: ["en-US", "en-GB", "fr-FR", "en-AU"],
-  h1: "Private Car with Driver in India for Travellers from Canada",
-  h1Tagline: "Delhi Airport, Punjab Family Visits, Weddings & the Golden Triangle",
-  metaTitle: "Private Car with Driver in India from Canada – Delhi, Punjab, Agra",
+  h1: "NRI Taxi for Canadians: India by Private Car",
+  h1Tagline: "",
+  metaTitle: "NRI Taxi in India from Canada – Delhi to Punjab ₹11/km",
   metaDescription:
-    "Canadians in India: book a car with driver from Delhi Airport to Punjab, Chandigarh and Amritsar, plus wedding transport and Taj Mahal trips. Rupee fares, sedan from ₹11/km.",
+    "NRI taxi for Canadians: Delhi Airport to Punjab, Jalandhar, Ludhiana and Amritsar with driver. India taxi fares from ₹11/km, e-Visa fees and FAQs.",
   metaDescriptionShort: "Airport-to-Punjab drives, weddings and sightseeing for Canadian travellers",
-  primaryKeyword: "private car with driver India",
-  secondaryKeywords: ["Delhi airport to Punjab taxi", "Delhi to Amritsar car", "wedding car rental Delhi", "private driver India"],
+  primaryKeyword: "NRI taxi Canada",
+  secondaryKeywords: ["India taxi", "Delhi taxi", "taxi service in Jalandhar", "NRI taxi Delhi to Punjab"],
   intro:
-    "Landing in Delhi from Toronto or Vancouver? Book a car with driver straight to Punjab, a fleet for a family wedding, or a Taj Mahal day trip, with the fare agreed before you fly. Check fares above or [WhatsApp us](" + WA + ").",
+    "Flying home from Toronto, Vancouver or Calgary? Book your **India taxi** before you leave: an **NRI taxi** from Delhi Airport to Punjab, a day car in Delhi or a fleet for a wedding, with the fare agreed in writing. Check fares above or [WhatsApp us](" + WA + ").",
   sections: [
+    quickAnswers,
     {
       kind: "intro",
       heading: "From Canada to India: what most trips look like",
@@ -191,6 +193,7 @@ export const enCA: InternationalPage = {
         ),
       ],
     },
+    ...moreSections,
     {
       kind: "book",
       heading: "Book your car from Delhi Airport",
@@ -200,6 +203,7 @@ export const enCA: InternationalPage = {
     },
   ],
   faqs: [
+    ...moreFaqs,
     { question: "How much is a taxi from Delhi Airport to Punjab?", answer: "It is priced per kilometre: ₹11 for a sedan, ₹14 for an Ertiga and ₹16 for an Innova Crysta, with tolls, state taxes and the car's return shown in your quote." },
     { question: "How long is the drive from Delhi Airport to Ludhiana?", answer: "About 320 km, usually 5.5 to 6.5 hours." },
     { question: "Can you arrange cars for a wedding in Punjab?", answer: "Yes: airport pickups, drives to the wedding town, cars and Tempo Travellers during functions, and airport drops." },

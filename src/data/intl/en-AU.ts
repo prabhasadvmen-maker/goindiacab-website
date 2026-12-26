@@ -1,5 +1,6 @@
 import type { InternationalPage } from "@/src/data/internationalPages"
 import { p, h3, ul, ol, table, localRates, outstationRates, EN_RATES, WA } from "./helpers"
+import { quickAnswers, moreSections, moreFaqs } from "./en-AU-more"
 
 export const enAU: InternationalPage = {
   locale: "en-AU",
@@ -10,17 +11,17 @@ export const enAU: InternationalPage = {
   lang: "en",
   inlineLinks: true,
   related: ["en-NZ", "en-SG", "en-FJ", "en-GB"],
-  h1: "Private Driver in India for Australian Travellers",
-  h1Tagline: "Golden Triangle, Rishikesh, the Himalaya & Varanasi",
-  metaTitle: "Private Driver in India for Australians – Delhi, Agra, Rishikesh",
-  metaDescription:
-    "Australians in India: hire a car and driver from Delhi Airport for the Taj Mahal, Rajasthan, Rishikesh and Himalayan hill towns. Clear rupee fares, sedan from ₹11/km.",
+  h1: "Private Driver in India for Australians",
+  h1Tagline: "",
+  metaTitle: "Private Driver in India for Australians – ₹11/km",
+  metaDescription: "Private driver in India for Australians: Delhi Airport pickup, Golden Triangle, Rishikesh and Punjab by car from ₹11/km, price list, visa fees and FAQs.",
   metaDescriptionShort: "Car and driver for Australian travellers in North India",
   primaryKeyword: "private driver India",
-  secondaryKeywords: ["car and driver India", "Delhi airport transfer", "Delhi to Rishikesh taxi", "Golden Triangle with driver"],
+  secondaryKeywords: ["Golden Triangle tour from Australia","India visa for Australians","Delhi airport taxi","Delhi to Agra taxi","India tour from Australia"],
   intro:
     "Flying from Sydney, Melbourne, Brisbane or Perth to Delhi? Hire a private driver for the airport, the Taj Mahal, a Rajasthan loop or a trip into the Himalaya, with the fare agreed before you arrive. See fares above or [WhatsApp us](" + WA + ").",
   sections: [
+    quickAnswers,
     {
       kind: "intro",
       heading: "North India by car for Australians",
@@ -199,15 +200,17 @@ export const enAU: InternationalPage = {
         p("Because many routes from Australia connect through Singapore, Kuala Lumpur or Bangkok, some travellers add a few days there on the way home. If you plan that, end your India trip in Delhi so the car can take you straight to Terminal 3 for the onward flight. Allow at least three hours before an international departure, more in winter when fog can slow roads in the early morning."),
       ],
     },
+    ...moreSections,
     {
       kind: "book",
-      heading: "Book your private Book your private car and driver in India",
+      heading: "Book your private car and driver in India",
       blocks: [
         p("Send your dates and rough route. We reply with a written fare in rupees and a suggested plan you can change as much as you like."),
       ],
     },
   ],
   faqs: [
+    ...moreFaqs,
     { question: "How much does a private driver cost in India?", answer: "₹11 per km for a sedan, ₹14 for an Ertiga and ₹16 for an Innova Crysta on outstation trips, plus driver allowance, tolls and taxes listed separately." },
     { question: "What is the time difference between Australia and India?", answer: "India is 4 hours 30 minutes behind Sydney and Melbourne on standard time (5 hours 30 minutes in daylight saving) and 2 hours 30 minutes behind Perth." },
     { question: "Is December a good time to visit?", answer: "Yes for the plains and Rajasthan: cool, clear days, though mornings in Delhi can be foggy and nights cold." },

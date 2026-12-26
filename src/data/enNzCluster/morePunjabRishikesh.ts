@@ -1,0 +1,65 @@
+import { table } from "@/src/data/enUsCluster/types"
+import { S, Q } from "./shared"
+
+export const morePunjab = {
+  sections: [
+    S("One driver, both ends of the visit", "Families who land, stay three weeks and fly home often book the arrival and departure together. It saves a second round of messages and the quotes sit side by side.", "Tell us both dates even if the return time is not fixed. We can note it and confirm the hour closer to the day."),
+    S("Sharing the exact address", "Punjab villages can share names, and new colonies are not always on maps. Send the house owner's name, village, post office, tehsil and district.", "A live location sent by a relative on the morning of arrival helps the driver most. Ask them to stay reachable."),
+    S("Who meets whom", "Decide whether the driver goes to the door or to a landmark where a relative waits with a smaller vehicle.", "For narrow lanes or farm tracks, the landmark option avoids reversing with a full load in the dark."),
+    S("Cost per person for a family", table(["Passengers", "Amritsar one way, sedan ₹8,896"], [["1", "₹8,896"], ["2", "about ₹4,448"], ["3", "about ₹2,965"]], "The published sedan fare shared equally. Larger groups need a bigger vehicle at its own price."), "Compare this with domestic tickets, excess baggage and two station or airport transfers before deciding."),
+    S("A comfortable ride after a long flight", "Ask for the air conditioning you like and a neck pillow from your hand luggage. The back seat of a Crysta lets one person stretch a little.", "Say if you would rather sleep than chat. Drivers are happy either way."),
+    S("Staying awake and staying safe", "Night driving asks a lot of a driver. A tea stop every few hours is sensible and you should welcome it.", "If you think the driver is tired, ask him to stop. No arrival time is worth a risk."),
+    S("Haryana and Punjab entry charges", "A vehicle registered in Delhi pays state charges when it enters other states. These should be listed or included in your quote.", "Keep the written message so that everyone in the family knows what was agreed."),
+    S("Visiting several relatives", "A round of visits over a few days is easier with a car that stays than with separate bookings.", "Give a rough plan of towns and days. The quote will show the daily arrangement, any minimum kilometres and the driver's allowance."),
+    S("Shopping trips for weddings", "Cloth markets in Ludhiana, Jalandhar and Amritsar fill a day easily. Parking near the old bazaars is difficult.", "Agree a drop and pickup point and keep your phone charged. Purchases can ride in the boot while you continue."),
+    S("A day in Amritsar", "Start at the Golden Temple early, visit Jallianwala Bagh next door, eat a kulcha lunch and end at Wagah.", "That is a full day from Jalandhar and a longer one from Chandigarh, where an overnight stay is kinder."),
+    S("Vaisakhi and Gurpurab", "Spring harvest and the Gurus' birth anniversaries bring processions and very busy gurdwaras.", "They are wonderful times to visit. Allow extra road time and book the car early."),
+    S("When plans change at short notice", "Family schedules move. A cousin's function shifts, or an elder needs a doctor.", "Message as soon as you know. We will say what is possible and how the fare changes."),
+    S("Sending someone off from New Zealand", "Sometimes a son or daughter in Auckland books for parents travelling alone. That works well.", "Give us the parents' phone, the Indian contact and your own WhatsApp number. We can send the driver's details to all three."),
+    S("Before the return flight", "Weigh suitcases at home; extra sweets and clothes add up quickly. Keep passports, tickets and medicines in the cabin.", "Agree the departure time the day before and add margin for fog, traffic near Delhi and the airport queue."),
+    S("Biosecurity on arrival home", "New Zealand is strict about food. Declare sweets, spices, seeds, dried fruit and anything homemade.", "Ask relatives to keep parcels small and labelled. Clean shoes that have walked on farms."),
+    S("Christmas and summer holidays", "The New Zealand summer break matches Punjab's cool season, so many families travel then.", "Cars are busier and mornings foggy. Book well ahead and prefer daytime drives."),
+    S("Dharamshala or Shimla from your family base", "A short hill break is a treat for children who grew up with New Zealand's landscapes.", "Choose one, give it two or three nights and take warm clothes. Snow can affect higher roads."),
+  ],
+  faqs: [
+    Q("Can we book the return at the same time?", "Yes, give both dates."),
+    Q("What address details do you need?", "Village, post office, tehsil, district and a contact number."),
+    Q("Can a child in New Zealand book for parents?", "Yes, with contact numbers for all of you."),
+    Q("Are state charges extra?", "Your quote lists or includes them."),
+    Q("Can we keep the car for visits?", "Yes, on a multi-day booking."),
+    Q("Can we do Amritsar in a day from Jalandhar?", "Yes, as a full day."),
+    Q("Can we bring sweets home to New Zealand?", "Declare all food to biosecurity and check current rules."),
+    Q("What if our plans change?", "Message early; we confirm what is possible and any fare change."),
+  ],
+}
+
+export const moreRishikesh = {
+  sections: [
+    S("Is Rishikesh right for you", "It suits people who like walking, water and a slower town. It suits less those looking for nightlife, a steak or quiet empty streets.", "Weekends bring crowds from Delhi. If solitude matters, travel midweek and stay a little upriver."),
+    S("Three styles of stay", table(["Style", "Suits", "Watch for"], [["Guesthouse in Tapovan", "Cafés and classes", "Steps and noise"], ["Ashram", "Routine and quiet", "House rules, early bells"], ["Riverside resort", "Families and views", "Distance from town"]], "Read recent reviews before paying.")),
+    S("Ashram etiquette", "Rules may cover dress, silence, meal times and curfews. They are part of the experience.", "Ask before you book and follow them once you arrive. Donations or set charges should be clear."),
+    S("Choosing a rafting operator", "Look for permits, a safety briefing you can understand, fitted lifejackets, helmets and guides who check them.", "Ask which stretch suits beginners. If anything feels slack, walk away; there are other companies."),
+    S("Getting around town", "Once you arrive, most places are reached on foot or by shared auto. The car is for the journey and day trips.", "If you do not need it during your stay, book two one-way transfers and compare the price with keeping it."),
+    S("A day trip to Devprayag", "The road follows the valley to the meeting of the Alaknanda and Bhagirathi, where the river takes the name Ganga.", "The two waters are often different colours. Start early and return before dark."),
+    S("Kunjapuri sunrise", "A hilltop temple above the town gives wide views towards snow peaks on clear mornings.", "It means a pre-dawn start. Arrange it the evening before and take a warm layer."),
+    S("Vashishta Gufa and quiet beaches", "A cave long used for meditation sits upriver, near sandy stretches of bank.", "Keep your voice down at the cave and do not enter the water where the current is strong."),
+    S("Monkeys and dogs", "Monkeys take food and shiny things. Do not feed them or meet their eyes with a grin.", "Clean any bite or scratch with soap and water for a long time and see a doctor the same day."),
+    S("Night time", "The town winds down early. Lanes and steps are poorly lit.", "Carry a torch and know the way back before dusk."),
+    S("Weather on the day", "Ask your host about rain upstream, since the river can rise quickly.", "Follow local warnings and keep away from low banks after heavy rain."),
+    S("Travelling with children", "Children enjoy the bridges, gentle river viewpoints and short walks. Rafting has age limits set by operators.", "Watch them closely near water and on open steps."),
+    S("Older travellers", "Steep paths and many steps can be tiring. Choose a hotel a car can reach and watch the aarti from a seated spot.", "An Innova Crysta is easier to enter than a sedan and more comfortable on the return."),
+    S("Volunteering and giving", "If you want to help, choose a registered organisation and ask how money is used.", "Avoid handing cash to children. Refill a bottle and pack out your litter as small everyday contributions."),
+    S("Returning to Delhi", "Sunday afternoons and holiday ends are the slowest. Leave early in the morning when you can.", "Do not plan an international departure too close to the drive; a night near the airport is safer."),
+    S("Extending to Shimla or Manali", "These lie in Himachal Pradesh, a separate mountain region. From Rishikesh they are long days.", "Give them their own leg, or save them for another visit. See [Delhi to Manali](/delhi-to-manali-cab) and [Delhi to Shimla](/delhi-to-shimla-cab)."),
+  ],
+  faqs: [
+    Q("Is Rishikesh busy at weekends?", "Yes, midweek is calmer."),
+    Q("Do we need the car during our stay?", "Often not; compare two transfers with keeping it."),
+    Q("Are there age limits for rafting?", "Operators set them; ask before booking."),
+    Q("Can we see snow peaks?", "On clear days from viewpoints such as Kunjapuri."),
+    Q("Are monkeys a problem?", "They can be; do not feed them."),
+    Q("Can we go to Devprayag for the day?", "Yes, with an early start."),
+    Q("Can we continue to Manali?", "Yes, but it is a long separate leg."),
+    Q("Is it dark at night?", "Many lanes are; carry a torch."),
+  ],
+}

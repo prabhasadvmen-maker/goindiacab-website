@@ -1,6 +1,7 @@
 import type { InternationalPage } from "@/src/data/internationalPages"
 import { p, h3, ul, ol, table, localRates, outstationRates, WA } from "./helpers"
 import { FR_RATES, FR_UI } from "./fr-rates"
+import { quickAnswers, moreSections, moreFaqs } from "./fr-MU-more"
 
 export const frMU: InternationalPage = {
   locale: "fr-MU",
@@ -11,9 +12,9 @@ export const frMU: InternationalPage = {
   lang: "fr",
   inlineLinks: true,
   related: ["en-FJ", "en-MV", "en-ZA", "fr-FR"],
-  h1: "Voiture avec chauffeur en Inde pour les voyageurs mauriciens",
-  h1Tagline: "Pèlerinage, racines familiales, soins médicaux et Taj Mahal",
-  metaTitle: "Voiture avec chauffeur en Inde pour Mauriciens – Varanasi, Delhi, Agra",
+  h1: "Voiture avec chauffeur en Inde pour Mauriciens",
+  h1Tagline: "",
+  metaTitle: "Voiture avec chauffeur en Inde – ₹11/km | Maurice",
   metaDescription:
     "Mauriciens en Inde : voiture avec chauffeur depuis Delhi pour Varanasi, Ayodhya, Haridwar, vos rendez-vous à l'hôpital ou le Taj Mahal. Prix fixes en roupies, assistance 24 h/24.",
   metaDescriptionShort: "Pèlerinages, racines et soins à Delhi pour les voyageurs mauriciens",
@@ -23,6 +24,7 @@ export const frMU: InternationalPage = {
     "Vous venez de Port-Louis ou de Curepipe pour un pèlerinage, une visite familiale ou des soins à Delhi ? Réservez une voiture avec chauffeur au prix convenu par écrit avant le départ. Tarifs ci-dessus ou [sur WhatsApp](" + WA + ").",
   ui: FR_UI,
   sections: [
+    quickAnswers,
     {
       kind: "intro",
       heading: "L'Inde, une destination familière pour beaucoup de Mauriciens",
@@ -193,6 +195,7 @@ export const frMU: InternationalPage = {
         p("À Varanasi, nous organisons une voiture locale ; le devis distingue clairement la partie Delhi et la partie Varanasi."),
       ],
     },
+    ...moreSections,
     {
       kind: "book",
       heading: "Organisez votre voyage",
@@ -202,6 +205,7 @@ export const frMU: InternationalPage = {
     },
   ],
   faqs: [
+    ...moreFaqs,
     { question: "Quelle est la distance entre Delhi et Haridwar ?", answer: "Environ 220 km, soit 5 à 6 heures de route." },
     { question: "Faut-il aller à Varanasi en voiture ?", answer: "C'est possible en deux jours (environ 820 km), mais la plupart des familles prennent l'avion puis une voiture sur place." },
     { question: "La voiture attend-elle à l'hôpital ?", answer: "Oui, avec un forfait de 8 h/80 km ou 10 h/100 km. Le stationnement est facturé au coût réel." },

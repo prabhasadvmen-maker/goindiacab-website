@@ -1,0 +1,65 @@
+import { ol, table } from "@/src/data/enUsCluster/types"
+import { S, Q } from "./shared"
+
+export const moreVisa = {
+  sections: [
+    S("e-Visa or a visa in the passport", "The e-Visa is applied for entirely online and you do not post your passport anywhere. A visa stamped into the passport goes through the High Commission or its appointed service, with its own fees and processing time.", "For an ordinary holiday arriving by air, the e-Visa is normally the simpler path. If you arrive overland, travel for another purpose or want a long stay, check which type you need before spending money."),
+    S("What thirty days means", "The 30 day visa is counted from your arrival, not from the day it was approved. Your approval shows the dates that apply, so read them rather than assuming.", "If your trip is close to a month, count every day, including the arrival and departure days. A delayed flight home could push you over, so allow a margin or choose the one year visa."),
+    S("More than one entry", "A side trip to Kathmandu or Colombo and back needs a visa that permits re-entry. Look at the number of entries printed on your approval.", "If your plan includes two or more crossings, the one year visa is often the safer choice. Keep each boarding pass and check that entry and exit stamps are legible."),
+    S("A family worked example", table(["Travellers", "30 days, July to March", "1 year"], [["1", "US$25", "US$40"], ["2", "US$50", "US$80"], ["4", "US$100", "US$160"], ["6", "US$150", "US$240"]], "Official fees before the 3% bank charge and any foreign transaction fee from your bank."), "For a family of four the difference between the two options is about sixty US dollars. That can be worth paying if there is any chance of a second trip within the year."),
+    S("The April to June rate", "The 30 day visa costs less in these three months. It is the hottest time on the plains, though the hills are pleasant.", "The lower fee is a small bonus for people already travelling then, not a reason to move your holiday. One and five year visas have no seasonal rate."),
+    S("Laptop or phone", "The form is easier on a laptop, where files can be resized and checked. A phone works, but uploads are fiddlier.", "Use a stable connection and save your progress. Put your photo and passport scan in one clearly named folder before you start, so the wrong file does not go up."),
+    S("The reference in New Zealand", "The form asks for a contact at home. A parent, partner or friend is the usual choice.", "Tell that person you have listed them and check their address and phone number. Choose someone who will not be travelling with you."),
+    S("The reference in India", "Tourists normally give the first hotel. If you are staying with family, give their full address and a working number.", "Make sure the booking or invitation is real and the details match. A vague address invites questions."),
+    S("If an application is refused", "A poor photo, a mismatch in details or reasons not given can all lead to refusal. The fee is not returned.", "Check what you sent. If nothing is obviously wrong, speak to the High Commission in Wellington before applying again. This is the reason to start early."),
+    S("Leaving it late", "If you fly within days, apply at once and check the status often. No agent can promise the government's timing.", "Avoid buying non-refundable extras until approval arrives, and ask your insurer whether a late or refused visa is covered. It often is not."),
+    S("Scams to recognise", "Watch for emails saying your visa needs an extra payment, or phone calls asking for card details.", "Go to the official site by typing the address yourself. Do not follow links in messages you did not expect."),
+    S("At the airline counter in New Zealand", "Check-in staff may ask to see your approval and onward or return ticket. Have them ready rather than buried in an email.", "Make sure the passport you present is the one named on the approval."),
+    S("Hotel check-in", "Hotels in India record foreign guests and copy the passport and visa. This is a legal requirement and takes a few minutes.", "Carry both together, but store a separate copy in another bag and in a secure cloud folder."),
+    S("Checklist for the departure lounge", ol("Passport with six months validity.", "Printed approval.", "e-Arrival Card confirmation.", "Insurance details.", "First hotel address and driver's number."), "Five items, checked before you leave home, prevent most problems at either end."),
+    S("Renewing a New Zealand passport in time", "Passport processing takes time, and it can stretch before the summer holidays. Check expiry dates for every family member as soon as you start planning, including children's passports, which last a shorter time than adults'.", "Apply for any renewal before you apply for the visa, so the passport number on your approval is the one you will actually carry."),
+  ],
+  faqs: [
+    Q("Does the 30 days start at approval?", "No, it runs from arrival; check the dates on your approval."),
+    Q("Can I use a laptop to apply?", "Yes, and it is usually easier than a phone."),
+    Q("Who can be my New Zealand reference?", "A relative or friend with a current address and phone number."),
+    Q("Should I renew my passport first?", "Yes, if it has under six months left at arrival."),
+    Q("Where is India's mission in New Zealand?", "The High Commission of India is in Wellington."),
+    Q("Is a late visa covered by insurance?", "Often not; ask your insurer."),
+    Q("Do hotels need to see my visa?", "Yes, they record foreign guests' passport and visa details."),
+    Q("How do I avoid fake sites?", "Type indianvisaonline.gov.in into your browser yourself."),
+  ],
+}
+
+export const moreTriangle = {
+  sections: [
+    S("Choosing your pace before your places", "Some travellers want every monument; others want markets, food and an afternoon by a pool. Both fit the same three cities but not the same timetable.", "Say what matters most when you enquire: photography, history, cooking, shopping or rest. Start times and driving days can then be set to match."),
+    S("A morning in Old Delhi", "Start at the Jama Masjid, then take a rickshaw through the spice lanes. The smells and noise are unlike anything at home.", "Finish at Raj Ghat, Gandhi's memorial, which is calm after the bazaar. The driver waits at a point you agree beforehand."),
+    S("A day in newer Delhi", "Drive past India Gate and the government quarter, walk the gardens of Humayun's Tomb and end at the Qutub Minar.", "Distances are large, so this is where having a car pays off. Allow time for the afternoon traffic on the way back."),
+    S("Lunch and breaks", "Plan one proper sit-down meal a day. It is where tired travellers recover, especially in the first week after a long flight.", "Ask your driver for a clean, busy place, then decide yourself. You are not obliged to use any particular restaurant."),
+    S("Overnight in Agra or not", "A day trip from Delhi is possible but long. Sleeping in Agra gives you the Taj at first or last light and a slower Fort visit.", "On a triangle tour you are heading west anyway, so one night in Agra costs little extra time."),
+    S("Crossing into Rajasthan", "West of Agra the landscape opens out into fields, camel carts and the first dry hills. Villages along the way sell pottery and sweets.", "Stops are part of the pleasure. Say when you want one rather than waiting for the driver to guess."),
+    S("Two days in Jaipur", "Give day one to Amber Fort, the lake palace viewpoint and the old city. Day two can be a block printing workshop, the markets or Nahargarh.", "Combined tickets cover several monuments and may save money; ask at the first counter."),
+    S("The long leg back", "Jaipur to Delhi is often the slowest day because of freight traffic and works. Leave after breakfast.", "If you fly home that night, consider an extra night near the airport or a domestic flight from Jaipur."),
+    S("A nine day version", table(["Day", "Plan"], [["1", "Arrive and rest"], ["2", "Old Delhi"], ["3", "New Delhi"], ["4", "Agra"], ["5", "Fatehpur Sikri to Ranthambore"], ["6", "Safari"], ["7", "Jaipur"], ["8", "Amber Fort"], ["9", "Return to Delhi"]], "Safari bookings are made separately and well ahead.")),
+    S("Guides and audio guides", "A good guide adds a great deal at Fatehpur Sikri and Amber. Ask to see official identification and agree the price and length first.", "If you prefer to read, download material before you leave. The driver can point out entrances but will not lecture."),
+    S("Crowds and touts", "At every gate someone will offer guiding, photos or souvenirs. A smile and a firm no is enough.", "Keep your wallet in a front pocket and agree prices before any service begins."),
+    S("Festivals that affect the route", "Holi in March halts much of the traffic for part of the day, and Diwali brings busy roads. Republic Day closures affect central Delhi in late January.", "Dates for Holi and Diwali change each year, so check them when you book. A rest day in a courtyard hotel is better than a drive."),
+    S("Cool mornings, warm afternoons", "In the dry winter a day can start near single digits and finish in shirtsleeves. Marble floors feel icy in socks at sunrise.", "Pack layers and thick socks. In the hot months, carry water and visit early."),
+    S("Sharing with friends", "Fares are per vehicle, not per person, so a group of four halves the cost a couple would pay for the same car.", "Four adults with big bags need a Crysta rather than an Ertiga. Agree who is the driver's contact person."),
+    S("If something goes wrong", "A flat tyre or a fault can happen. The driver calls us and we arrange repair or another vehicle.", "Avoid connections that cannot absorb a delay of an hour or two."),
+    S("What people underestimate", "Traffic time in cities, the tiredness that comes from constant new sights, and how welcome a free afternoon feels.", "Plan a little less than you think you can manage. Adding something on the day is easy; cutting back feels like losing out."),
+    S("Questions to send with your enquiry", "How many full days do you have, not counting arrival and departure? Which single place must you see? How early are you willing to start?", "Add your hotel budget and number of bags. The first quote will then be close to what you want."),
+    S("The last evening", "Finish quietly. Sort photos, set out your passport and ticket, and confirm the airport departure time with your driver.", "Settle any balance the evening before rather than at the terminal kerb."),
+  ],
+  faqs: [
+    Q("Can we do nine days?", "Yes, adding Ranthambore is a popular way to use them."),
+    Q("Should we sleep in Agra?", "It is worth it for sunrise or a relaxed Fort visit."),
+    Q("Can we stop in villages?", "Yes, just ask."),
+    Q("Is Holi a good day to drive?", "Better to plan a rest day."),
+    Q("What if the car breaks down?", "The driver reports it and we arrange repair or a replacement."),
+    Q("Are fares per person?", "No, per vehicle."),
+    Q("Do we need warm clothes?", "For winter mornings, yes."),
+    Q("Can we book a safari through you?", "No, book safaris through official channels; we provide the drive."),
+  ],
+}

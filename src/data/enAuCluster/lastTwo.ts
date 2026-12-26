@@ -1,0 +1,103 @@
+import { ol, table, type ClusterPage } from "@/src/data/enUsCluster/types"
+import { S, Q } from "./shared"
+
+type More = Pick<ClusterPage, "sections" | "faqs">
+
+export const lastTriangle: More = {
+  sections: [
+    S("Jet lag as a planning tool",
+      "Waking before five is common in the first days after an eastward-to-India flight from Australia, where home is several hours ahead. Use it. An early start beats the heat, the queues and the traffic all at once.",
+      "Evenings are the harder part, when your body thinks it is nearly midnight. Book dinners near the hotel for the first two nights and leave the rooftop outing for later in the week."),
+    S("Photographs without the crush",
+      "The famous straight-on view of the Taj is busy from opening. Walk along the side paths, look through the arches of the neighbouring buildings and use the reflections in the water channels when they are filled.",
+      "In Jaipur, Hawa Mahal is best from across the road in morning light. Ask before photographing people, and expect that some who pose will ask for a small payment."),
+    S("Temples, mosques and gurdwaras",
+      "You will likely visit places of worship in all three cities. Shoulders and knees covered, shoes off and a scarf for the head where asked will see you through.",
+      "Some restrict cameras or bags, and Friday prayers affect mosque visiting hours. Follow the lead of those around you."),
+    S("Tickets and queues",
+      "Many monuments sell tickets online through official channels, which can save time at the gate. Foreign visitor prices differ from local ones, so buy the correct category.",
+      "Keep the confirmation on your phone and a passport photo page handy. Be wary of anyone outside a gate selling tickets or a shortcut."),
+    S("Phones and data",
+      "Australian roaming plans for India vary widely in price. Compare a daily pass with a travel eSIM before you leave.",
+      "Save hotel addresses and the driver's number offline. Coverage on the highways is generally fine, with gaps in forts and old lanes."),
+    S("Power and adapters",
+      "India runs on a similar voltage to Australia, but the round-pin sockets will not take an Australian flat plug. Bring two adapters and a small power board for a family.",
+      "A battery pack is useful on long sightseeing days. Cabin charging in the car may not suit every cable, so bring your own."),
+    S("Laundry and packing light",
+      "Hotels and guesthouses can usually wash clothes within a day, which means five days of clothing will carry you through two weeks.",
+      "Pack one smarter outfit for dinners and one warm layer whatever the month, since restaurants and cars can be cold from air conditioning."),
+    S("Three checks the night before",
+      ol(
+        "Is tomorrow's sight open on that weekday?",
+        "What time must we leave to reach it early?",
+        "Are tickets, passports, water and hats ready?"
+      ),
+      "It takes two minutes and prevents most of the grumbling that happens at seven in the morning."),
+    S("What if you only have a long stopover?",
+      "Travellers heading from Australia to Europe sometimes break the journey in Delhi. With two nights, Agra is a realistic day trip and Jaipur is not.",
+      "You still need permission to enter India if you leave the airport, so sort the visa. Allow a generous margin before your onward flight."),
+  ],
+  faqs: [
+    Q("Will an Australian plug fit in India?", "No. Bring an adapter; the voltage is similar but the sockets differ."),
+    Q("Can we see the Triangle on a stopover?", "With two nights, Agra is realistic. The full loop needs more time."),
+  ],
+}
+
+export const lastPunjab: More = {
+  sections: [
+    S("Phones when you land",
+      "Turn on roaming or join the airport Wi-Fi before leaving the baggage hall. Test that messages send. If your Australian number cannot connect, ask at an information desk about Wi-Fi access.",
+      "Write the driver's number on paper too. A flat battery at one in the morning is common after a long flight."),
+    S("What relatives should be ready with",
+      "A charged phone, the gate light, hot water and patience with the arrival time. It also helps if someone who knows the lanes is awake.",
+      "Ask them not to set out to meet you halfway. Two vehicles trying to find one another on a dark highway wastes more time than it saves."),
+    S("Bulky items",
+      "Sports gear, prams, mobility scooters and large boxes need planning. Send rough sizes when booking so we can say whether a carrier or a second vehicle is needed.",
+      "Fragile gifts ride inside. Anything on the roof should be a hard case that can take weather and dust."),
+    S("Sharing a car with another family",
+      "Two households on the same flight heading to neighbouring towns can share a larger vehicle. The extra distance and second drop are added to the quote.",
+      "Agree who is dropped first before landing. It saves a tired discussion at the kerb."),
+    S("Breaking the journey for a night",
+      "Ambala, Karnal and Chandigarh have hotels if you cannot face the whole distance. Tell us beforehand so that the driver's overnight arrangements and fare are clear.",
+      "For a baby or a very frail traveller this is often the wise choice."),
+    S("How distance changes with your exact address",
+      "The figures on this page are to the town. A village twenty kilometres beyond it adds to the fare in both directions, and a house on the far side of a city adds time even when it adds little distance.",
+      "Sending the precise pin lets the quote reflect your journey and not a town centre you will never visit."),
+    S("Tipping the driver",
+      "No tip is required. Many families offer something with tea after a night drive.",
+      "What matters more is giving the driver time to rest before the return."),
+    S("Questions families often forget",
+      table(
+        ["Ask", "Why"],
+        [
+          ["Is a roof carrier fitted?", "Cases may not fit inside"],
+          ["Who pays parking at the airport?", "Avoids cash confusion"],
+          ["What if we land a day late?", "Missed connections happen"],
+          ["Can the driver stop for medicines?", "Night chemists are limited"],
+        ],
+        "Settle these in the booking chat."
+      )),
+    S("After the visit",
+      "When you are back in Australia, keep the company's number. The next trip, or a parent's solo journey, is easier to arrange with a record of what worked last time.",
+      "If anything went wrong, say so plainly. A specific complaint can be acted on."),
+    S("A note for first visits to the village",
+      "Children born in Australia may be nervous about a long night drive to relatives they know only from video calls. Show them the route on a map and let them count the towns.",
+      "A familiar snack and a pillow help more than any screen."),
+    S("Keeping documents safe on the road",
+      "Passports, visa printouts and jewellery belong in a bag that stays on your lap or at your feet, never loose on a seat during a meal stop.",
+      "Lock the car when everyone steps out, or ask the driver to stay with it. It is a simple habit that avoids a very difficult week."),
+    S("Arriving for a funeral or an illness",
+      "Some journeys from Australia are made at a day's notice. Message us with the flight as soon as it is booked, even if the rest is unclear. We can confirm the destination and passenger count while you are in the air.",
+      "Say that the trip is urgent. It does not shorten the road, but it lets us avoid avoidable pauses and keep one contact person informed. Ask a relative in India to handle calls so that you can rest between flights."),
+    S("If someone feels unwell on the way",
+      "Long flights followed by a long drive can bring on nausea, swollen feet or exhaustion. Tell the driver early, stop, walk a few minutes and drink water. Passengers with heart or breathing conditions should ask their doctor before travelling about moving and medicines on long journeys.",
+      "For chest pain, fainting or difficulty breathing, do not press on to the village. Ask the driver to take you to the nearest hospital and call 112."),
+    S("Keeping one record of the trip",
+      "Put the booking message, flight details, the driver's number and the car registration in a single note shared with the family. After the journey add what you paid, any tolls settled in cash and the date of the return pickup.",
+      "It takes a moment and means nobody has to search through old chats at five in the morning on the day you fly home to Australia."),
+  ],
+  faqs: [
+    Q("Can two families share one vehicle?", "Yes, when both drops are declared and the car is large enough."),
+    Q("Can we stop for the night on the way?", "Yes, at towns such as Karnal, Ambala or Chandigarh. Tell us beforehand."),
+  ],
+}

@@ -1,6 +1,7 @@
 import type { InternationalPage } from "@/src/data/internationalPages"
 import { p, h3, ul, ol, table, localRates, outstationRates, WA } from "./helpers"
 import { NL_RATES, NL_UI } from "./nl-rates"
+import { quickAnswers, moreSections, moreFaqs } from "./nl-NL-more"
 
 export const nlNL: InternationalPage = {
   locale: "nl-NL",
@@ -11,18 +12,18 @@ export const nlNL: InternationalPage = {
   lang: "nl",
   inlineLinks: true,
   related: ["nl-BE", "de-DE", "sv-SE", "pl-PL"],
-  h1: "Auto met chauffeur in India voor reizigers uit Nederland",
-  h1Tagline: "Zelf je route bepalen, je budget per kilometer kennen",
-  metaTitle: "Auto met chauffeur in India – vaste prijs per km vanaf Delhi",
-  metaDescription:
-    "Individueel door Noord-India met eigen auto en chauffeur: ophalen op Delhi Airport, Taj Mahal, Rajasthan, de Himalaya. Transparante prijs per km in roepies, sedan vanaf ₹11/km.",
+  h1: "Rondreis India met privéchauffeur",
+  h1Tagline: "",
+  metaTitle: "Rondreis India met privéchauffeur – ₹11/km",
+  metaDescription: "Rondreis India met privéchauffeur: Gouden Driehoek, Rajasthan en Noord-India vanaf Delhi, sedan ₹11/km. Prijslijst, visumkosten, routes en FAQ.",
   metaDescriptionShort: "Individuele reis met chauffeur en heldere prijs per kilometer",
-  primaryKeyword: "auto met chauffeur India",
-  secondaryKeywords: ["privéchauffeur India", "India rondreis zelf samenstellen", "luchthaventransfer Delhi", "kosten chauffeur India"],
+  primaryKeyword: "rondreis India met privéchauffeur",
+  secondaryKeywords: ["rondreis India","auto met chauffeur India","Gouden Driehoek India","visum India aanvragen","taxi India","rondreis Rajasthan"],
   intro:
     "Vlieg je vanaf Schiphol naar Delhi? Boek een auto met chauffeur voor de aankomst, de Taj Mahal of je eigen rondreis, met een schriftelijke prijs vooraf. Bekijk tarieven in het zoekvak hierboven of [vraag het via WhatsApp](" + WA + ").",
   ui: NL_UI,
   sections: [
+    quickAnswers,
     {
       kind: "intro",
       heading: "Je eigen India-reis, met een chauffeur die rijdt",
@@ -216,6 +217,7 @@ export const nlNL: InternationalPage = {
         p("Op lange ritten stop je bij dhaba's, eenvoudige wegrestaurants. Die bij Murthal, net buiten Delhi richting Chandigarh, zijn bekend om gevulde paratha met boter. In de bergen eet je Tibetaanse momo's en thukpa, in Rishikesh bijna alleen vegetarisch. Vraag om \"less spicy\" als je niet van pittig houdt, drink alleen flessenwater en kies drukke zaken waar het eten vers is."),
       ],
     },
+    ...moreSections,
     {
       kind: "book",
       heading: "Vraag je offerte aan",
@@ -225,6 +227,7 @@ export const nlNL: InternationalPage = {
     },
   ],
   faqs: [
+    ...moreFaqs,
     { question: "Wat kost een auto met chauffeur in India?", answer: "Buiten de stad: sedan ₹11/km, Ertiga ₹14/km, Innova Crysta ₹16/km, plus chauffeursvergoeding, tol en belasting. Een dag Delhi (8 uur, 80 km) vanaf ₹2.000." },
     { question: "Hoe schat ik mijn budget?", answer: "Tel de afstanden op, vermenigvuldig met het km-tarief en tel chauffeursvergoeding, tol en deelstaatbelasting erbij. Je krijgt altijd een volledige uitsplitsing." },
     { question: "Organiseren jullie treks?", answer: "Nee. Wij verzorgen het vervoer naar en van het startpunt; de trek boek je bij een lokale organisatie." },
