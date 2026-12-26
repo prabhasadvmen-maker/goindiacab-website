@@ -66,7 +66,7 @@ export const enAU: InternationalPage = {
         h3("Rishikesh"),
         p("About 240 km north of Delhi. Beyond the yoga ashrams, Rishikesh is known for **white-water rafting** on the Ganges, generally run outside the monsoon months; check with operators for current season dates. See [Delhi to Rishikesh](/delhi-to-rishikesh-cab)."),
         h3("The Himalaya"),
-        p("For mountain air: [Mussoorie](/delhi-to-mussoorie-cab-service) (about 290 km), [Nainital](/delhi-to-nainital-cab-service) (about 310 km), [Manali](/delhi-to-manali-cab-service) (about 540 km) and [McLeod Ganj](/delhi-to-mcleodganj-cab) near Dharamshala (about 480 km)."),
+        p("For mountain air: [Mussoorie](/delhi-to-mussoorie-cab-service) (about 290 km), [Nainital](/delhi-to-nainital-cab-service) (about 310 km), [Manali](/delhi-to-manali-cab) (about 540 km) and [McLeod Ganj](/delhi-to-mcleodganj-cab) near Dharamshala (about 480 km)."),
         h3("Varanasi"),
         p("About 820 km from Delhi, so most visitors fly and use a local car for the ghats and Sarnath; see [cab service in Varanasi](/popular-routes/cab-service-in-varanasi)."),
       ],

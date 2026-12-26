@@ -8,6 +8,8 @@ import { Container } from "@/src/components/common/Container"
 import { Breadcrumb } from "@/src/components/common/Breadcrumb"
 import { UpCityLinks } from "@/src/components/route/UpCityLinks"
 import { FAQSection } from "@/src/components/faq/FAQSection"
+import { internationalPages, internationalHref } from "@/src/data/internationalPages"
+import { TOP_VISITOR_PLACES } from "@/src/data/goldenTriangle/topForVisitors"
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget"
 import { BlockView, inline } from "@/src/components/agra/AgraClusterPage"
 import { GoldenTriangleEnquiry } from "@/src/components/goldenTriangle/GoldenTriangleEnquiry"
@@ -415,6 +417,27 @@ export function GoldenTrianglePage({ slug }: { slug: string }) {
       </Container>
 
       <FAQSection faqs={p.faqs} title={`${p.label}: FAQs`} />
+
+      {TOP_VISITOR_PLACES.some((x) => x.slug === slug) && (
+        <section className="bg-gray-light border-t border-border py-10">
+          <Container>
+            <div className="max-w-5xl mx-auto">
+              <h2 className="text-xl font-bold text-dark">{p.label}: private car with driver for international visitors</h2>
+              <p className="text-gray-text mt-2">
+                Choose the page for your country, or see all on <Link href="/international-cab-service" className="font-semibold text-primary hover:underline">international cab service in India</Link> and{" "}
+                <Link href="/go-india-cab-the-perfect-travel-partner-for-nris-and-international-tourists" className="font-semibold text-primary hover:underline">cabs for NRIs and foreign tourists</Link>.
+              </p>
+              <div className="flex flex-wrap gap-2 mt-4">
+                {internationalPages.map((c) => (
+                  <Link key={c.locale} href={internationalHref(c.locale)} className="rounded-full bg-white border border-border px-3.5 py-1.5 text-sm font-medium text-dark hover:border-primary hover:text-primary transition">
+                    <span aria-hidden="true">{c.flag}</span> {c.short}
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </Container>
+        </section>
+      )}
     </div>
   )
 }

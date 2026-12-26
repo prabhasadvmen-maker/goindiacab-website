@@ -100,7 +100,7 @@ export const luxuryTempo: DelhiClusterPage = {
             ["[Delhi to Agra](/delhi-to-agra-tempo-traveller)", "230 km", "Same-day return possible; Taj Mahal closed Fridays"],
             ["[Delhi to Jaipur](/delhi-to-jaipur-cab)", "280 km", "2 days for sightseeing"],
             ["[Delhi to Rishikesh](/delhi-to-rishikesh-cab)", "240 km", "Often combined with Haridwar"],
-            ["[Delhi to Manali](/delhi-to-manali-cab-service)", "540 km", "Long day; check road status in monsoon and winter"],
+            ["[Delhi to Manali](/delhi-to-manali-cab)", "540 km", "Long day; check road status in monsoon and winter"],
             ["[Delhi to Amritsar](/delhi-to-amritsar-cab-service)", "450 km", "Golden Temple and Attari–Wagah"],
           ],
         },
@@ -483,7 +483,7 @@ export const acTempo: DelhiClusterPage = {
             ["[Jaipur](/delhi-to-jaipur-cab)", "280", est(560, 26)],
             ["[Haridwar](/delhi-to-haridwar-cab-service)", "220", est(440, 26)],
             ["[Mussoorie](/delhi-to-mussoorie-cab-service)", "290", est(580, 26)],
-            ["[Shimla](/delhi-to-shimla-cab-service)", "350", est(700, 26)],
+            ["[Shimla](/delhi-to-shimla-cab)", "350", est(700, 26)],
           ],
           caption: "Estimated at the standard 12 seater rate of ₹26/km. Allowance, tolls, parking, taxes and any minimum daily running are extra.",
         },
@@ -632,9 +632,9 @@ export const outstationTempo: DelhiClusterPage = {
             ["[Haridwar](/delhi-to-haridwar-cab-service) and [Rishikesh](/delhi-to-rishikesh-cab)", "220–240 km", "2–3"],
             ["[Mussoorie](/delhi-to-mussoorie-cab-service)", "290 km", "3"],
             ["[Nainital](/delhi-to-nainital-cab-service)", "300 km", "3"],
-            ["[Shimla](/delhi-to-shimla-cab-service)", "350 km", "3–4"],
+            ["[Shimla](/delhi-to-shimla-cab)", "350 km", "3–4"],
             ["[Amritsar](/delhi-to-amritsar-cab-service)", "450 km", "3"],
-            ["[Manali](/delhi-to-manali-cab-service)", "540 km", "5–6"],
+            ["[Manali](/delhi-to-manali-cab)", "540 km", "5–6"],
           ],
           caption: "Approximate road distances from central Delhi.",
         },
@@ -721,7 +721,7 @@ export const outstationTempo: DelhiClusterPage = {
         {
           t: "ul",
           items: [
-            "**Hill stations** ([Shimla](/delhi-to-shimla-cab-service), [Manali](/delhi-to-manali-cab-service), [Mussoorie](/delhi-to-mussoorie-cab-service)): March to June and September to November. In the monsoon (July–September) landslides can close roads; keep a buffer day.",
+            "**Hill stations** ([Shimla](/delhi-to-shimla-cab), [Manali](/delhi-to-manali-cab), [Mussoorie](/delhi-to-mussoorie-cab-service)): March to June and September to November. In the monsoon (July–September) landslides can close roads; keep a buffer day.",
             "**Rajasthan** ([Jaipur](/delhi-to-jaipur-cab)): October to March is the most pleasant; summer afternoons are very hot.",
             "**Agra**: all year, but the Taj Mahal is closed on Fridays, so plan around it. See [Delhi to Agra](/delhi-to-agra-cab-service).",
             "**Haridwar and Rishikesh**: busy during the Kanwar Yatra in the Sawan month (usually July–August), when traffic diversions apply on the Delhi–Meerut–Haridwar route.",
@@ -1032,7 +1032,7 @@ export const familyTempo: DelhiClusterPage = {
     {
       h2: "Family Outstation Trips from Delhi",
       blocks: [
-        { t: "p", text: "Family favourites from Delhi, with approximate one-way distances: [Agra](/delhi-to-agra-tempo-traveller) 230 km for the Taj Mahal (closed on Fridays, free for children under 15), [Jaipur](/delhi-to-jaipur-cab) 280 km for forts and palaces, [Mussoorie](/delhi-to-mussoorie-cab-service) 290 km and [Nainital](/delhi-to-nainital-cab-service) 300 km for a summer break, and [Shimla](/delhi-to-shimla-cab-service) 350 km." },
+        { t: "p", text: "Family favourites from Delhi, with approximate one-way distances: [Agra](/delhi-to-agra-tempo-traveller) 230 km for the Taj Mahal (closed on Fridays, free for children under 15), [Jaipur](/delhi-to-jaipur-cab) 280 km for forts and palaces, [Mussoorie](/delhi-to-mussoorie-cab-service) 290 km and [Nainital](/delhi-to-nainital-cab-service) 300 km for a summer break, and [Shimla](/delhi-to-shimla-cab) 350 km." },
         tempoTable([9, 12, 16, 20], "Standard variant fares. Driver allowance ₹500 per day, tolls, parking, state taxes and GST extra."),
       ],
     },

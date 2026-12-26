@@ -44,7 +44,7 @@ export const enIS: InternationalPage = {
       "You know lava fields and waterfalls. India answers with things Iceland lacks: deserts, broadleaf forests, rice terraces and mountains more than twice the height of Hvannadalshnúkur. The nearer hills are green and terraced, not bare.",
       "[Manali](/delhi-to-manali-cab) sits in a deep valley under snow peaks. [Kausani](/delhi-to-kausani-cab-service) looks toward a long Himalayan skyline on clear days. [Auli](/delhi-to-auli-cab-service) is a high meadow known for winter skiing."),
     s("Water, ritual and yoga",
-      "Where Iceland soaks in geothermal pools, many Indians bathe in sacred rivers as an act of faith. At [Haridwar](/delhi-to-haridwar-cab) you can watch the evening ceremony of lamps. [Rishikesh](/delhi-to-rishikesh-cab), a little upstream, offers yoga schools and suspension bridges.",
+      "Where Iceland soaks in geothermal pools, many Indians bathe in sacred rivers as an act of faith. At [Haridwar](/delhi-to-haridwar-cab-service) you can watch the evening ceremony of lamps. [Rishikesh](/delhi-to-rishikesh-cab), a little upstream, offers yoga schools and suspension bridges.",
       "Watch respectfully from the steps. River currents are strong and entering the water is not recommended for visitors unfamiliar with it."),
     { kind: "outstation", heading: "A fourteen day loop, slow enough to enjoy", blocks: [
       { t: "table", head: ["Day", "Stage", "Driving"], rows: [

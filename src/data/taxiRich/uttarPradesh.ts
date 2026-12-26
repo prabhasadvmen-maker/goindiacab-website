@@ -186,7 +186,7 @@ export const uttarPradeshRich: TaxiRich = {
   faqs: [
     {
       question: "What is the taxi fare from Delhi to Uttar Pradesh?",
-      answer: "Fares start from about ₹2,200 for Mathura and ₹2,500 for Agra, and rise to ₹9,000 for Ayodhya and ₹11,000 for Varanasi. See the price list on this page for every route. The exact fare for your date appears in the search box.",
+      answer: "Fares start from about ₹3,774 for Mathura and ₹2,500 for Agra, and rise to ₹13,167 for Ayodhya and ₹15,605 for Varanasi. See the price list on this page for every route. The exact fare for your date appears in the search box.",
     },
     {
       question: "How far is Agra from Delhi by taxi?",

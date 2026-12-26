@@ -12,7 +12,7 @@ const ROUTES: { href: string; label: string; note: string }[] = [
   { href: "/delhi-to-auli-cab-service", label: "Delhi to Auli cab", note: "the ski resort in Chamoli" },
   { href: "/delhi-to-kedarnath-cab-service", label: "Delhi to Kedarnath cab", note: "Char Dham drop to Sonprayag" },
   { href: "/delhi-to-badrinath-cab-service", label: "Delhi to Badrinath cab", note: "Char Dham pilgrimage by road" },
-  { href: "/delhi-to-nainital-cab", label: "Delhi to Nainital cab", note: "the Kumaon lake town, with a route map and a live rate list" },
+  { href: "/delhi-to-nainital-cab-service", label: "Delhi to Nainital cab", note: "the Kumaon lake town, with a route map and a live rate list" },
   { href: "/popular-routes/best-cab-service-in-haridwar", label: "Best cab service in Haridwar", note: "station pickups, the Ganga aarti and Char Dham taxis" },
   { href: "/taxi/uttarakhand-taxi-service-from-delhi", label: "Uttarakhand taxi service from Delhi", note: "every Uttarakhand destination in one place" },
   { href: "/popular-routes/cab-service-in-dehradun", label: "Cab service in Dehradun", note: "local taxis, airport transfers and Mussoorie trips" },

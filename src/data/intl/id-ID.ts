@@ -157,7 +157,7 @@ export const idID: InternationalPage = {
       kind: "other",
       heading: "Liburan ke pegunungan: Shimla, Manali dan Kashmir",
       blocks: [
-        p("Banyak keluarga Indonesia ingin melihat salju atau udara sejuk pegunungan Himalaya. Dari Delhi, [Shimla](/delhi-to-shimla-cab-service) berjarak sekitar 350 km dan [Manali](/delhi-to-manali-cab-service) sekitar 540 km. Keduanya membutuhkan satu hari penuh di jalan, dengan jalan berkelok setelah memasuki wilayah pegunungan. Rencanakan minimal empat sampai lima hari untuk perjalanan ini."),
+        p("Banyak keluarga Indonesia ingin melihat salju atau udara sejuk pegunungan Himalaya. Dari Delhi, [Shimla](/delhi-to-shimla-cab) berjarak sekitar 350 km dan [Manali](/delhi-to-manali-cab) sekitar 540 km. Keduanya membutuhkan satu hari penuh di jalan, dengan jalan berkelok setelah memasuki wilayah pegunungan. Rencanakan minimal empat sampai lima hari untuk perjalanan ini."),
         ul(
           "**Salju:** biasanya turun di Shimla dan Manali antara Desember dan Februari, tetapi tidak bisa dipastikan setiap tahun.",
           "**Musim semi dan awal musim panas (Maret–Juni):** cuaca paling nyaman untuk keluarga, jalan umumnya terbuka.",

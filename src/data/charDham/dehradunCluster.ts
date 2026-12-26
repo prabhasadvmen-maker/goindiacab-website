@@ -2,7 +2,7 @@
 // "## id | Heading" starts a section, "### Sub heading", "- bullet", "| a | b |" table row (first row = head),
 // "@ Day | from | to | km | time | night | text" itinerary leg, "? question :: answer" FAQ, other lines are paragraphs.
 import type { LongPageConfig, Leg, Vehicle } from "@/src/components/charDham/CharDhamLongPage"
-import { fleetFor } from "@/src/app/haridwar-to-char-dham-yatra-taxi/data"
+import { fleetFor } from "@/src/app/(site)/haridwar-to-char-dham-yatra-taxi/data"
 import { RATE, fareRange } from "@/src/data/charDham/shared"
 import { T } from "@/src/lib/fareZones"
 import type { Block, Section } from "@/src/data/agraCluster/types"

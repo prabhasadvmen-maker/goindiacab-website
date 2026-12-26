@@ -62,9 +62,9 @@ export const enNZ: InternationalPage = {
             ["[Rishikesh](/delhi-to-rishikesh-cab)", "240 km", "6–7 hrs", "Yoga, river walks, rafting"],
             ["[Mussoorie](/delhi-to-mussoorie-cab-service)", "290 km", "7–8 hrs", "Hill station views over the Doon valley"],
             ["[Nainital](/delhi-to-nainital-cab-service)", "310 km", "7–8 hrs", "Lake town in the Kumaon hills"],
-            ["[Shimla](/delhi-to-shimla-cab-service)", "350 km", "7–9 hrs", "Colonial hill station, toy train"],
+            ["[Shimla](/delhi-to-shimla-cab)", "350 km", "7–9 hrs", "Colonial hill station, toy train"],
             ["[Dharamshala / McLeod Ganj](/delhi-to-mcleodganj-cab)", "480 km", "10–12 hrs", "Tibetan culture, Triund trek"],
-            ["[Manali](/delhi-to-manali-cab-service)", "540 km", "12–14 hrs", "Beas valley, gateway to high passes"],
+            ["[Manali](/delhi-to-manali-cab)", "540 km", "12–14 hrs", "Beas valley, gateway to high passes"],
           ],
           "Approximate; hill sections are slow and depend on weather and roadworks."
         ),

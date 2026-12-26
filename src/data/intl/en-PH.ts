@@ -88,7 +88,7 @@ export const enPH: InternationalPage = {
         h3("Rishikesh"),
         p("For yoga classes, the hanging bridges over the Ganga and a calmer pace, [Rishikesh](/delhi-to-rishikesh-cab) is about 240 km north of Delhi."),
         h3("Shimla and Manali"),
-        p("If your group wants mountains and, in winter, snow, [Shimla](/delhi-to-shimla-cab-service) is a full day's drive and [Manali](/delhi-to-manali-cab-service) is longer. These trips need at least four or five days."),
+        p("If your group wants mountains and, in winter, snow, [Shimla](/delhi-to-shimla-cab) is a full day's drive and [Manali](/delhi-to-manali-cab) is longer. These trips need at least four or five days."),
       ],
     },
     {

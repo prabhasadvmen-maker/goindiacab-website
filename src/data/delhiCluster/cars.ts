@@ -483,7 +483,7 @@ export const xuvRental: DelhiClusterPage = {
     {
       h2: "Outstation XUV Cab Booking",
       blocks: [
-        { t: "p", text: "XUVs suit hill routes such as [Shimla](/delhi-to-shimla-cab-service), [Manali](/delhi-to-manali-cab-service), [Mussoorie](/delhi-to-mussoorie-cab-service) and [Nainital](/delhi-to-nainital-cab-service). Outstation XUV trips are quoted per km for the total distance, plus driver allowance, tolls, parking and state taxes. The per-km rate is confirmed in your quote." },
+        { t: "p", text: "XUVs suit hill routes such as [Shimla](/delhi-to-shimla-cab), [Manali](/delhi-to-manali-cab), [Mussoorie](/delhi-to-mussoorie-cab-service) and [Nainital](/delhi-to-nainital-cab-service). Outstation XUV trips are quoted per km for the total distance, plus driver allowance, tolls, parking and state taxes. The per-km rate is confirmed in your quote." },
       ],
     },
     {
@@ -530,10 +530,10 @@ export const xuvRental: DelhiClusterPage = {
           t: "table",
           head: ["Destination", "Approx. km one way", "Road notes"],
           rows: [
-            ["[Shimla](/delhi-to-shimla-cab-service)", "350", "Winding climb after Kalka; heavy weekend traffic in summer"],
+            ["[Shimla](/delhi-to-shimla-cab)", "350", "Winding climb after Kalka; heavy weekend traffic in summer"],
             ["[Mussoorie](/delhi-to-mussoorie-cab-service)", "290", "Plains to Dehradun, then a steep final climb"],
             ["[Nainital](/delhi-to-nainital-cab-service)", "300", "Hill section after Kathgodam; narrow lanes near the lake"],
-            ["[Manali](/delhi-to-manali-cab-service)", "540", "Long day via Chandigarh and Mandi; snow possible in winter"],
+            ["[Manali](/delhi-to-manali-cab)", "540", "Long day via Chandigarh and Mandi; snow possible in winter"],
           ],
         },
         { t: "p", text: "In winter, roads above Manali and around Shimla can close after snowfall, and in the monsoon landslides may hold traffic for hours. Keep a buffer day, start early and avoid driving on hill roads after dark." },
@@ -688,7 +688,7 @@ export const ertigaCab: DelhiClusterPage = {
             ["[Agra](/delhi-to-agra-ertiga-taxi)", "230", est(460, CAR_OUT.suv)],
             ["[Jaipur](/delhi-to-jaipur-cab)", "280", est(560, CAR_OUT.suv)],
             ["[Haridwar](/delhi-to-haridwar-cab-service)", "220", est(440, CAR_OUT.suv)],
-            ["[Shimla](/delhi-to-shimla-cab-service)", "350", est(700, CAR_OUT.suv)],
+            ["[Shimla](/delhi-to-shimla-cab)", "350", est(700, CAR_OUT.suv)],
           ],
           caption: "Driver allowance, tolls, parking and state taxes extra.",
         },
@@ -766,7 +766,7 @@ export const ertigaCab: DelhiClusterPage = {
     {
       h2: "Ertiga for Hill Trips: What to Expect",
       blocks: [
-        { t: "p", text: "The Ertiga handles the roads to [Mussoorie](/delhi-to-mussoorie-cab-service), [Nainital](/delhi-to-nainital-cab-service) and [Shimla](/delhi-to-shimla-cab-service) well with five or six passengers, as long as the luggage is light. On long climbs the driver keeps the AC on a moderate setting and uses lower gears, so expect slower progress than in an Innova Crysta. Children in the third row may feel motion sickness on hairpin bends; seat them in the middle row on the hill section and plan a stop every two hours. For routes beyond 400 km one way, such as [Manali](/delhi-to-manali-cab-service), compare the Crysta's extra comfort with the Ertiga's lower fare before booking." },
+        { t: "p", text: "The Ertiga handles the roads to [Mussoorie](/delhi-to-mussoorie-cab-service), [Nainital](/delhi-to-nainital-cab-service) and [Shimla](/delhi-to-shimla-cab) well with five or six passengers, as long as the luggage is light. On long climbs the driver keeps the AC on a moderate setting and uses lower gears, so expect slower progress than in an Innova Crysta. Children in the third row may feel motion sickness on hairpin bends; seat them in the middle row on the hill section and plan a stop every two hours. For routes beyond 400 km one way, such as [Manali](/delhi-to-manali-cab), compare the Crysta's extra comfort with the Ertiga's lower fare before booking." },
       ],
     },
     {
@@ -1097,7 +1097,7 @@ export const crystaCab: DelhiClusterPage = {
           rows: [
             ["[Agra](/delhi-to-agra-innova-crysta-taxi)", "230", est(460, CAR_OUT.crysta)],
             ["[Jaipur](/delhi-to-jaipur-cab)", "280", est(560, CAR_OUT.crysta)],
-            ["[Manali](/delhi-to-manali-cab-service)", "540", est(1080, CAR_OUT.crysta)],
+            ["[Manali](/delhi-to-manali-cab)", "540", est(1080, CAR_OUT.crysta)],
             ["[McLeod Ganj](/delhi-to-mcleodganj-cab)", "480", est(960, CAR_OUT.crysta)],
             ["[Amritsar](/delhi-to-amritsar-cab-service)", "450", est(900, CAR_OUT.crysta)],
           ],
@@ -1459,7 +1459,7 @@ export const crysta7: DelhiClusterPage = {
     {
       h2: "Family and Group Travel",
       blocks: [
-        { t: "p", text: "A family of six is the ideal load: grandparents in the captain seats, parents in front and behind, children in the third row. It is the car we recommend most for six-person pilgrimages to [Haridwar](/delhi-to-haridwar-cab-service), [Vrindavan](/delhi-to-vrindavan-cab-service) or [Ayodhya](/delhi-to-ayodhya-cab-service), and for summer trips to [Shimla](/delhi-to-shimla-cab-service) or [Manali](/delhi-to-manali-cab-service)." },
+        { t: "p", text: "A family of six is the ideal load: grandparents in the captain seats, parents in front and behind, children in the third row. It is the car we recommend most for six-person pilgrimages to [Haridwar](/delhi-to-haridwar-cab-service), [Vrindavan](/delhi-to-vrindavan-cab-service) or [Ayodhya](/delhi-to-ayodhya-cab-service), and for summer trips to [Shimla](/delhi-to-shimla-cab) or [Manali](/delhi-to-manali-cab)." },
       ],
     },
     {
@@ -1485,7 +1485,7 @@ export const crysta7: DelhiClusterPage = {
             ["[Agra](/delhi-to-agra-innova-crysta-taxi)", "230", est(460 / 6, CAR_OUT.crysta)],
             ["[Jaipur](/delhi-to-jaipur-cab)", "280", est(560 / 6, CAR_OUT.crysta)],
             ["[Haridwar](/delhi-to-haridwar-cab-service)", "220", est(440 / 6, CAR_OUT.crysta)],
-            ["[Shimla](/delhi-to-shimla-cab-service)", "350", est(700 / 6, CAR_OUT.crysta)],
+            ["[Shimla](/delhi-to-shimla-cab)", "350", est(700 / 6, CAR_OUT.crysta)],
           ],
           caption: "At ₹16/km, rounded. Driver allowance, tolls, parking and taxes extra.",
         },

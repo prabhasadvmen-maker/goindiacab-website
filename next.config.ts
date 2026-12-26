@@ -1,6 +1,10 @@
 import type { NextConfig } from "next";
 
+import { legacyRedirects, legacyPrefixRedirects, duplicateRedirects } from "./src/data/legacyRedirects";
+
 const nextConfig: NextConfig = {
+  // Two root layouts (site and country pages) need one shared 404 page.
+  experimental: { globalNotFound: true },
   devIndicators: false,
   // Smaller HTML/JS responses
   compress: true,
@@ -32,6 +36,12 @@ const nextConfig: NextConfig = {
     maxInactiveAge: 60 * 1000,
     pagesBufferLength: 5,
   },
+  async headers() {
+    return [{ source: '/:path*', headers: [
+      { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+      { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(self)' },
+    ] }];
+  },
   async redirects() {
     // Two pages competed for the same search; the older one now lives at the main Delhi page.
     // These country pages used to live at English /en-xx/ URLs that Google still lists. They are now
@@ -42,12 +52,17 @@ const nextConfig: NextConfig = {
       ['en-se', 'sv-se'], ['en-jp', 'ja-jp'], ['en-ae', 'ar-ae'],
     ];
     return [
+      // One address for Google: the bare domain goes to www.
+      { source: '/:path*', has: [{ type: 'host' as const, value: 'goindiacab.com' }], destination: 'https://www.goindiacab.com/:path*', permanent: true },
+      // Two Haridwar cab pages competed for the same search; the stronger one stays.
+      { source: '/popular-routes/cab-service-in-haridwar', destination: '/popular-routes/best-cab-service-in-haridwar', permanent: true },
       { source: '/best-cab-service-in-delhi', destination: '/cab-service-in-delhi', permanent: true },
       ...moved.map(([from, to]) => ({
         source: `/${from}/private-car-with-driver-delhi-india`,
         destination: `/${to}/private-car-with-driver-delhi-india`,
         permanent: true,
       })),
+      ...[...legacyRedirects, ...legacyPrefixRedirects, ...duplicateRedirects].map(([source, destination]) => ({ source, destination, permanent: true })),
     ];
   },
   async rewrites() {
@@ -59,7 +74,8 @@ const nextConfig: NextConfig = {
       { source: '/minibus-for-rent-in-:slug', destination: '/services/minibus-rent/:slug' },
       { source: '/minibus-for-hire-in-:slug', destination: '/services/minibus-hire/:slug' },
       { source: '/mini-bus-in-:slug', destination: '/services/mini-bus/:slug' },
-      { source: '/cab-service-in-:slug', destination: '/services/cab-service/:slug' },
+      // Varanasi has its own page in cityPages, same as the Agra route below.
+      { source: '/cab-service-in-:slug((?!varanasi$).*)', destination: '/services/cab-service/:slug' },
       { source: '/taxi-service-in-:slug', destination: '/services/taxi-service/:slug' },
       // The Agra and Nainital URLs have their own pages in cityPages; without this exclusion `next dev` shows the generic route page for it.
       { source: '/delhi-to-:slug((?!agra-cab-service$).*)', destination: '/services/delhi-to/:slug' },

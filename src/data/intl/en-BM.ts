@@ -93,7 +93,7 @@ export const enBM: InternationalPage = {
       kind: "other",
       heading: "Island people by water: lakes, rivers and holy ghats",
       blocks: [
-        p("If water is what relaxes you, India has plenty away from the coast. Udaipur's lake boats, the ghats of [Pushkar](/delhi-to-pushkar-cab-service) and the fast green Ganga at [Rishikesh](/delhi-to-rishikesh-cab) each offer a different feeling. [Haridwar](/delhi-to-haridwar-cab) holds a well known evening ceremony where lamps are floated on the river."),
+        p("If water is what relaxes you, India has plenty away from the coast. Udaipur's lake boats, the ghats of [Pushkar](/delhi-to-pushkar-cab-service) and the fast green Ganga at [Rishikesh](/delhi-to-rishikesh-cab) each offer a different feeling. [Haridwar](/delhi-to-haridwar-cab-service) holds a well known evening ceremony where lamps are floated on the river."),
         p("Follow local advice before entering any river; currents can be strong and bathing places are not all safe for visitors."),
       ],
     },

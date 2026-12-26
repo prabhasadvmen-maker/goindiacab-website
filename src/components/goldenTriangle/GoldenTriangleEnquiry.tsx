@@ -65,23 +65,23 @@ export function GoldenTriangleEnquiry({ trip = GT_TRIPS[0], pickup = "Delhi", dr
         </select>
       </div>
       <div className="grid grid-cols-2 gap-3">
-        <div>
+        <div className="min-w-0">
           <label htmlFor="gt-pickup" className={label}>{L.pickup}</label>
           <input id="gt-pickup" name="pickup" required defaultValue={pickup} className={field} />
         </div>
-        <div>
+        <div className="min-w-0">
           <label htmlFor="gt-drop" className={label}>{L.drop}</label>
           <input id="gt-drop" name="drop" defaultValue={drop} className={field} placeholder={L.dropPh} />
         </div>
       </div>
       <div className="grid grid-cols-2 gap-3">
-        <div>
+        <div className="min-w-0">
           <label htmlFor="gt-date" className={label}>{L.date}</label>
-          <input id="gt-date" name="date" type="date" className={field} />
+          <input id="gt-date" name="date" type="date" className={`${field} block h-[42px] min-w-0 appearance-none [&::-webkit-date-and-time-value]:text-left`} />
         </div>
-        <div>
+        <div className="min-w-0">
           <label htmlFor="gt-pax" className={label}>{L.pax}</label>
-          <input id="gt-pax" name="pax" type="number" min={1} max={26} required defaultValue={2} className={field} />
+          <input id="gt-pax" name="pax" type="number" min={1} max={26} required defaultValue={2} className={`${field} block h-[42px] min-w-0`} />
         </div>
       </div>
       <div>

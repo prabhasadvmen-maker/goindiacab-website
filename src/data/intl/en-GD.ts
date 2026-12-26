@@ -146,7 +146,7 @@ export const enGD: InternationalPage = {
       "Those starting from the sister islands have an extra ferry or short flight before the long haul even begins. Build a night near the airport into your outward plan so that a rough crossing cannot cost you the international ticket.",
       "The same applies coming home, when the last boat may not wait for a late arrival."),
     s("Lakes and hill towns",
-      "After the plains, many island visitors enjoy the oddity of cool mountain air. [Nainital](/delhi-to-nainital-cab) sits around a lake among wooded slopes, and [Shimla](/delhi-to-shimla-cab) keeps its old ridge walk and toy train.",
+      "After the plains, many island visitors enjoy the oddity of cool mountain air. [Nainital](/delhi-to-nainital-cab-service) sits around a lake among wooded slopes, and [Shimla](/delhi-to-shimla-cab) keeps its old ridge walk and toy train.",
       "Neither has a beach, but both offer something you cannot find at Grand Anse: woollen weather."),
     s("Wildlife for a change of scene",
       "Tiger reserves such as [Jim Corbett](/delhi-to-jim-corbett-cab-service) need permits and have closed zones in the rainy months. Book early and treat any sighting as a bonus.",

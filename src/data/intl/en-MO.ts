@@ -63,7 +63,7 @@ export const enMO: InternationalPage = {
       "[Jodhpur](/delhi-to-jodhpur-cab-service) has the great fort of Mehrangarh. [Udaipur](/delhi-to-udaipur-cab-service) shines beside its lakes. [Pushkar](/delhi-to-pushkar-cab-service) is a small pilgrim town with a sacred water tank.",
       "Two nights each gives these places a fair chance."),
     s("Cool air in the hills",
-      "When Macau is humid, the Himalayan foothills can be fresh in May and June. [Shimla](/delhi-to-shimla-cab), [Nainital](/delhi-to-nainital-cab) and [Mussoorie](/delhi-to-mussoorie-cab) are popular.",
+      "When Macau is humid, the Himalayan foothills can be fresh in May and June. [Shimla](/delhi-to-shimla-cab), [Nainital](/delhi-to-nainital-cab-service) and [Mussoorie](/delhi-to-mussoorie-cab-service) are popular.",
       "Monsoon from July brings landslips; plan the hills earlier or in autumn."),
     s("Vehicle choices",
       "**Sedan:** two people with two cases. **Ertiga:** small family. **Innova Crysta:** comfort for long stages, see [Innova Crysta taxi](/delhi-to-agra-innova-crysta-taxi). **Innova Hycross:** quieter, when available. **Tempo Traveller:** 9 to 26 seats, see [tempo traveller on rent](/tempo-traveller-on-rent-in-delhi).",

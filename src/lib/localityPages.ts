@@ -59,7 +59,7 @@ export function localityMetadata(slug: string, kind: LocalityKind): Metadata | n
     title,
     description,
     alternates: { canonical: url },
-    openGraph: {
+    openGraph: { images: [{ url: "/goindiacab-logo-wide.png" }],
       title,
       description,
       url,

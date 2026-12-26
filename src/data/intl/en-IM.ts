@@ -85,7 +85,7 @@ export const enIM: InternationalPage = {
           "Approximate road distances; mountain legs take far longer than the figures suggest."
         ),
         h3("Gentle hills"),
-        p("[Nainital](/delhi-to-nainital-cab) and [Rishikesh](/delhi-to-rishikesh-cab) are manageable first tastes of the mountains."),
+        p("[Nainital](/delhi-to-nainital-cab-service) and [Rishikesh](/delhi-to-rishikesh-cab) are manageable first tastes of the mountains."),
         h3("Higher ground"),
         p("[Shimla](/delhi-to-shimla-cab) and [Manali](/delhi-to-manali-cab) reward patience. Bends are continuous and landslips are possible in the rains."),
         h3("Palace country"),
@@ -184,7 +184,7 @@ export const enIM: InternationalPage = {
       kind: "other",
       heading: "Visiting the holy cities",
       blocks: [
-        p("[Amritsar](/delhi-to-amritsar-cab-service) and its Golden Temple welcome visitors of every background; cover your head and wash your feet before entering. Varanasi is best reached by air or overnight train, followed by a local car. At [Haridwar](/delhi-to-haridwar-cab) the evening ceremony on the river draws large crowds, so arrive early and agree where the car will wait."),
+        p("[Amritsar](/delhi-to-amritsar-cab-service) and its Golden Temple welcome visitors of every background; cover your head and wash your feet before entering. Varanasi is best reached by air or overnight train, followed by a local car. At [Haridwar](/delhi-to-haridwar-cab-service) the evening ceremony on the river draws large crowds, so arrive early and agree where the car will wait."),
         p("Pilgrim towns restrict vehicles in their centres. Expect a walk or a short cycle rickshaw ride from the drop point."),
       ],
     },
@@ -261,7 +261,7 @@ export const enIM: InternationalPage = {
       kind: "other",
       heading: "Weekends from Delhi for returning visitors",
       blocks: [
-        p("If you have seen the Triangle before, try something else. [Neemrana](/delhi-to-neemrana-cab-service) has a restored hill fort a few hours away. Mathura and [Vrindavan](/delhi-to-mathura-cab) are busy with devotion and colour. [Alwar](/delhi-to-alwar-cab-service) offers palaces and access to the Sariska reserve."),
+        p("If you have seen the Triangle before, try something else. [Neemrana](/golden-triangle-with-neemrana-cab) has a restored hill fort a few hours away. Mathura and [Vrindavan](/delhi-to-mathura-cab-service) are busy with devotion and colour. [Alwar](/taxi/rajasthan-taxi-service-from-delhi) offers palaces and access to the Sariska reserve."),
         p("Each can be done with one night away. Temple towns have dress and footwear customs, and monkeys there are bold, so hold on to spectacles and snacks."),
       ],
     },

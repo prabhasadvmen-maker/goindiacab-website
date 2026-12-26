@@ -106,7 +106,7 @@ export const plPL: InternationalPage = {
         ul(
           "**Triund (McLeod Ganj, ~2 850 m):** dzień lub nocleg z widokiem na Dhauladhar; dobre na start. Zobacz [Delhi–McLeod Ganj](/delhi-to-mcleodganj-cab).",
           "**Dolina Parvati (Kasol):** wędrówki wzdłuż rzeki, wioski Chalal i Tosh; zobacz [Delhi–Kasol](/delhi-to-kasol-cab-service).",
-          "**Manali:** baza do wyższych tras i przełęczy; zobacz [Delhi–Manali](/delhi-to-manali-cab-service).",
+          "**Manali:** baza do wyższych tras i przełęczy; zobacz [Delhi–Manali](/delhi-to-manali-cab).",
           "**Spiti:** wysoka, pustynna dolina z klasztorami, dostępna głównie od czerwca do października; zobacz [Delhi–Spiti](/delhi-to-spiti-valley-cab-service).",
           "**Uttarakhand:** z Rishikesh i [Dehradun](/delhi-to-dehradun-cab-service) dojedziesz do punktów startowych tras w Garhwalu."
         ),

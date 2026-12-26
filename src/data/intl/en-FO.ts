@@ -48,7 +48,7 @@ export const enFO: InternationalPage = {
       "Puffins and storm petrels belong to home. In India, wetlands near Bharatpur shelter migrating water birds through the cooler months, and forests at [Jim Corbett](/delhi-to-jim-corbett-cab-service) hold deer, elephants and many bird species.",
       "Bring binoculars. Park entry, jeeps and naturalists are booked separately and no sighting can be guaranteed."),
     s("Mountains taller than anything on the islands",
-      "Slættaratindur is a proud summit of under nine hundred metres. Many Himalayan hill towns sit at more than twice that height, with far higher peaks behind them. [Mussoorie](/delhi-to-mussoorie-cab), [Shimla](/delhi-to-shimla-cab) and [Manali](/delhi-to-manali-cab) are the best known.",
+      "Slættaratindur is a proud summit of under nine hundred metres. Many Himalayan hill towns sit at more than twice that height, with far higher peaks behind them. [Mussoorie](/delhi-to-mussoorie-cab-service), [Shimla](/delhi-to-shimla-cab) and [Manali](/delhi-to-manali-cab) are the best known.",
       "Climb gradually, expect many bends and do not plan sightseeing on a long mountain travel day."),
     { kind: "outstation", heading: "Route ideas by length of stay", blocks: [
       { t: "table", head: ["Length", "Route", "Feel"], rows: [
@@ -60,7 +60,7 @@ export const enFO: InternationalPage = {
       "[Jodhpur](/delhi-to-jodhpur-cab-service) is ruled over by Mehrangarh Fort. [Udaipur](/delhi-to-udaipur-cab-service) offers palaces beside still water. [Jaisalmer](/delhi-to-jaisalmer-cab-service) rises from the desert in golden stone.",
       "Distances are long, so plan two nights in each, and consider one internal flight."),
     s("Rivers, prayer and calm",
-      "Where the Faroes look out on the ocean, much of North Indian life turns toward rivers. [Haridwar](/delhi-to-haridwar-cab) lights lamps on the Ganga at dusk. [Rishikesh](/delhi-to-rishikesh-cab) is known for yoga and suspension bridges.",
+      "Where the Faroes look out on the ocean, much of North Indian life turns toward rivers. [Haridwar](/delhi-to-haridwar-cab-service) lights lamps on the Ganga at dusk. [Rishikesh](/delhi-to-rishikesh-cab) is known for yoga and suspension bridges.",
       "Watch from the steps and keep away from strong currents."),
     s("Choosing your car",
       "**Sedan:** two travellers with two cases. **Ertiga:** three or four people. **Innova Crysta:** the comfortable choice for long days, described on the [Innova Crysta taxi](/delhi-to-agra-innova-crysta-taxi) page. **Innova Hycross:** a newer cabin when available.",
@@ -111,7 +111,7 @@ export const enFO: InternationalPage = {
       "A day's drive north west of Delhi, [Amritsar](/delhi-to-amritsar-cab-service) welcomes people of every faith to the Golden Temple and its free community kitchen.",
       "Cover your head, wash your feet at the entrance and allow time to sit quietly by the water."),
     s("Lakes of Kumaon",
-      "[Nainital](/delhi-to-nainital-cab) circles a green lake, and nearby hills hide smaller ones. It suits travellers who want walking and boats rather than monuments.",
+      "[Nainital](/delhi-to-nainital-cab-service) circles a green lake, and nearby hills hide smaller ones. It suits travellers who want walking and boats rather than monuments.",
       "Avoid Indian holiday weekends when the town is full."),
     s("Choosing hotels",
       "Heritage houses have charm but may sit in lanes too narrow for cars. Ask how bags reach the door. Hill lodges may lack heating, so check.",

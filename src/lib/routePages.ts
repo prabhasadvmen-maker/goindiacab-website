@@ -23,12 +23,40 @@ import { delhiChambaDoc } from "@/src/data/delhiChambaDoc"
 import { delhiJammuDoc } from "@/src/data/delhiJammuDoc"
 import { delhiKatraDoc } from "@/src/data/delhiKatraDoc"
 import { delhiSrinagarDoc } from "@/src/data/delhiSrinagarDoc"
+import { delhiLudhianaDoc } from "@/src/data/delhiLudhianaDoc"
+import { delhiJalandharDoc } from "@/src/data/delhiJalandharDoc"
+import { delhiAmritsarDoc } from "@/src/data/delhiAmritsarDoc"
+import { delhiJaisalmerDoc } from "@/src/data/delhiJaisalmerDoc"
+import { delhiJodhpurDoc } from "@/src/data/delhiJodhpurDoc"
+import { delhiUdaipurDoc } from "@/src/data/delhiUdaipurDoc"
+import { delhiPushkarDoc } from "@/src/data/delhiPushkarDoc"
+import { delhiAjmerDoc } from "@/src/data/delhiAjmerDoc"
+import { delhiLucknowDoc } from "@/src/data/delhiLucknowDoc"
+import { delhiPrayagrajDoc } from "@/src/data/delhiPrayagrajDoc"
+import { delhiVaranasiDoc } from "@/src/data/delhiVaranasiDoc"
+import { delhiAyodhyaDoc } from "@/src/data/delhiAyodhyaDoc"
+import { delhiVrindavanDoc } from "@/src/data/delhiVrindavanDoc"
+import { delhiMathuraDoc } from "@/src/data/delhiMathuraDoc"
 import type { FAQ, RouteDocContent } from "@/src/types"
 
 /** Generated docs plus hand-written ones (routeDocExtra) for destinations the doc does not cover. */
 export const routeDocContent: Record<string, RouteDocContent> = {
   ...generatedRouteDocs,
   ...routeDocExtra,
+  "mathura-cab-service": delhiMathuraDoc,
+  "vrindavan-cab-service": delhiVrindavanDoc,
+  "ayodhya-cab-service": delhiAyodhyaDoc,
+  "varanasi-cab-service": delhiVaranasiDoc,
+  "prayagraj-cab-service": delhiPrayagrajDoc,
+  "lucknow-cab-service": delhiLucknowDoc,
+  "ajmer-cab-service": delhiAjmerDoc,
+  "pushkar-cab-service": delhiPushkarDoc,
+  "udaipur-cab-service": delhiUdaipurDoc,
+  "jodhpur-cab-service": delhiJodhpurDoc,
+  "jaisalmer-cab-service": delhiJaisalmerDoc,
+  "amritsar-cab-service": delhiAmritsarDoc,
+  "jalandhar-cab-service": delhiJalandharDoc,
+  "ludhiana-cab-service": delhiLudhianaDoc,
   "shimla-cab": delhiShimlaDoc(routeDocExtra["shimla-cab"]),
   "manali-cab": delhiManaliDoc(routeDocExtra["manali-cab"]),
   "kasol-cab-service": delhiKasolDoc(generatedRouteDocs["kasol-cab-service"]),
@@ -150,7 +178,7 @@ export function hubForRoute(slug: string): { hubSlug: string; state: string; lab
 
 /** Local cab pages that exist for a destination city. */
 export const DESTINATION_CITY_PAGES: Record<string, { label: string; href: string }> = {
-  Haridwar: { label: "Local Cab Service in Haridwar", href: "/popular-routes/cab-service-in-haridwar" },
+  Haridwar: { label: "Local Cab Service in Haridwar", href: "/popular-routes/best-cab-service-in-haridwar" },
   Dehradun: { label: "Local Cab Service in Dehradun", href: "/popular-routes/cab-service-in-dehradun" },
   Jaipur: { label: "Local Cab Service in Jaipur", href: "/popular-routes/cab-service-in-jaipur" },
   Chandigarh: { label: "Local Cab Service in Chandigarh", href: "/popular-routes/cab-service-in-chandigarh" },
@@ -226,7 +254,7 @@ export function routeMetadata(slug: string): Metadata | null {
       `${dest.toLowerCase()} cab booking from delhi`,
     ],
     alternates: { canonical: url },
-    openGraph: {
+    openGraph: { images: [{ url: "/goindiacab-logo-wide.png" }],
       title,
       description,
       url,

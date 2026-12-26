@@ -56,6 +56,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/contact-us',
     '/taxi',
     '/blogs',
+    '/go-india-cab-the-perfect-travel-partner-for-nris-and-international-tourists',
     '/popular-routes',
     '/9-seater-tempo-traveller-in-delhi',
     '/12-seater-tempo-traveller-in-delhi',
@@ -119,28 +120,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/wedding-car-rental-in-chandigarh',
   ].map((route) => ({
     url: `${baseUrl}${route}`,
-    lastModified: new Date(),
     changeFrequency: 'weekly' as const,
     priority: route === '' ? 1 : 0.8,
   }));
 
   const outstationPages = outstationRoutes.map((route) => ({
     url: `${baseUrl}/taxi/${route.slug}`,
-    lastModified: new Date(),
     changeFrequency: 'weekly' as const,
     priority: 0.7,
   }));
 
   const popularRoutePages = popularRoutes.map((route) => ({
     url: `${baseUrl}/popular-routes/${route.slug}`,
-    lastModified: new Date(),
     changeFrequency: 'weekly' as const,
     priority: 0.7,
   }));
   
   const cabLocalityPages = cabServiceLocalities.map((loc) => ({
     url: `${baseUrl}/cab-service-in-${loc.slug}`,
-    lastModified: new Date(),
     changeFrequency: 'monthly' as const,
     priority: 0.6,
   }));
@@ -148,14 +145,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // skip taxi URLs whose canonical points at the cab-service page
   const taxiLocalityPages = taxiServiceLocalities.filter((loc) => canonicalPath(loc.slug, 'taxi') === `/taxi-service-in-${loc.slug}`).map((loc) => ({
     url: `${baseUrl}/taxi-service-in-${loc.slug}`,
-    lastModified: new Date(),
     changeFrequency: 'monthly' as const,
     priority: 0.6,
   }));
 
   const blogPages = blogs.map((blog) => ({
     url: `${baseUrl}/blog/${blog.slug}`,
-    lastModified: new Date(),
     changeFrequency: 'monthly' as const,
     priority: 0.6,
   }));
@@ -163,14 +158,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // skip alias URLs whose canonical points at another route URL
   const delhiRoutePages = delhiRoutes.filter((route) => !(route.slug in ROUTE_ALIASES)).map((route) => ({
     url: `${baseUrl}/delhi-to-${route.slug}`,
-    lastModified: new Date(),
     changeFrequency: 'weekly' as const,
     priority: 0.7,
   }));
 
   const internationalCountryPages = internationalPages.map((p) => ({
     url: `${baseUrl}${internationalHref(p.locale)}`,
-    lastModified: new Date(),
     changeFrequency: 'monthly' as const,
     priority: 0.7,
   }));

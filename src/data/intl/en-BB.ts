@@ -106,7 +106,7 @@ export const enBB: InternationalPage = {
       "Hospitals in Delhi NCR receive patients from abroad. We handle airport and appointment transport.",
       "Our cars are not ambulances. Confirm the medical visa requirements."),
     s("Hills",
-      "[Shimla](/delhi-to-shimla-cab), once the summer capital, and [Mussoorie](/delhi-to-mussoorie-cab) offer cool air and long views.",
+      "[Shimla](/delhi-to-shimla-cab), once the summer capital, and [Mussoorie](/delhi-to-mussoorie-cab-service) offer cool air and long views.",
       "Sit forward if winding roads upset you."),
     s("Rivers and yoga",
       "[Rishikesh](/delhi-to-rishikesh-cab) is the gentle side of the Ganga, with yoga classes and footbridges.",

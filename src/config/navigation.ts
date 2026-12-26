@@ -25,7 +25,7 @@ export const navItems: NavItem[] = [
       { label: "Cab Service in Jaipur", href: "/popular-routes/cab-service-in-jaipur" },
       { label: "Cab Service in Varanasi", href: "/popular-routes/cab-service-in-varanasi" },
       { label: "Cab Service in Chandigarh", href: "/popular-routes/cab-service-in-chandigarh" },
-      { label: "Cab Service in Haridwar", href: "/popular-routes/cab-service-in-haridwar" },
+      { label: "Cab Service in Haridwar", href: "/popular-routes/best-cab-service-in-haridwar" },
       { label: "Cab Service in Noida", href: "/popular-routes/cab-service-in-noida" },
       { label: "Cab Service in Delhi", href: "/cab-service-in-delhi" },
     ],

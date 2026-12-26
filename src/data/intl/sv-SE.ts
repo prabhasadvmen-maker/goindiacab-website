@@ -217,7 +217,7 @@ export const svSE: InternationalPage = {
       kind: "other",
       heading: "Sportlov och påsk",
       blocks: [
-        p("**Sportlovet** i februari eller början av mars är en mycket bra tid: behagliga dagar, svala nätter och ofta klar sikt. Holi kan infalla i slutet av perioden; i [Mathura](/delhi-to-mathura-cab-service) och Vrindavan firas det i flera dagar. **Påsklovet** i april är redan varmt på slätten. Res då tidigt på morgonen, vila mitt på dagen och överväg några dagar i bergsorter som [Mussoorie](/delhi-to-mussoorie-cab-service) eller [Shimla](/delhi-to-shimla-cab-service)."),
+        p("**Sportlovet** i februari eller början av mars är en mycket bra tid: behagliga dagar, svala nätter och ofta klar sikt. Holi kan infalla i slutet av perioden; i [Mathura](/delhi-to-mathura-cab-service) och Vrindavan firas det i flera dagar. **Påsklovet** i april är redan varmt på slätten. Res då tidigt på morgonen, vila mitt på dagen och överväg några dagar i bergsorter som [Mussoorie](/delhi-to-mussoorie-cab-service) eller [Shimla](/delhi-to-shimla-cab)."),
       ],
     },
     {

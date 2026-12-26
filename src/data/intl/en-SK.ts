@@ -97,7 +97,7 @@ export const enSK: InternationalPage = {
       "Leave early, pause often, arrive by mid afternoon.",
       "One big sight a day is enough."),
     s("Holy river towns",
-      "[Haridwar](/delhi-to-haridwar-cab) for the lamp ceremony and Rishikesh for quiet mornings.",
+      "[Haridwar](/delhi-to-haridwar-cab-service) for the lamp ceremony and Rishikesh for quiet mornings.",
       "Watch your step on wet ghats."),
     s("Amritsar",
       "The Golden Temple in [Amritsar](/delhi-to-amritsar-cab-service) welcomes all. A night there is worthwhile.",

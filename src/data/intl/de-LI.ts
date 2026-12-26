@@ -97,7 +97,7 @@ export const deLI: InternationalPage = {
       heading: "Für Bergfreunde: in den indischen Himalaya",
       blocks: [
         p("Wer die Alpen vor der Haustür hat, ist neugierig auf den Himalaya. Von Delhi führen Strassen nach [Shimla](/delhi-to-shimla-cab), [Manali](/delhi-to-manali-cab) und [Dharamshala](/delhi-to-dharamshala-cab-service). Erwarten Sie keine Alpenstrassen: Fahrbahnen sind stellenweise schmal, Baustellen häufig, und für 250 Kilometer kann ein ganzer Tag vergehen."),
-        p("Sanfter ist der Einstieg über [Rishikesh](/delhi-to-rishikesh-cab) am Ganges mit Yogaschulen und Abendzeremonie, oder über [Mussoorie](/delhi-to-mussoorie-cab). Trekking organisiert man mit örtlichen, zugelassenen Führern; unser Fahrer bringt Sie zum Ausgangspunkt, begleitet aber keine Wanderungen."),
+        p("Sanfter ist der Einstieg über [Rishikesh](/delhi-to-rishikesh-cab) am Ganges mit Yogaschulen und Abendzeremonie, oder über [Mussoorie](/delhi-to-mussoorie-cab-service). Trekking organisiert man mit örtlichen, zugelassenen Führern; unser Fahrer bringt Sie zum Ausgangspunkt, begleitet aber keine Wanderungen."),
       ],
     },
     {

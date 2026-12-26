@@ -66,7 +66,7 @@ export const enGB: InternationalPage = {
         table(
           ["From Delhi to", "Approx. distance", "Driving time", "Page"],
           [
-            ["Chandigarh", "250 km", "4–5 hrs", "[Delhi to Chandigarh](/delhi-to-chandigarh-cab-service)"],
+            ["Chandigarh", "250 km", "4–5 hrs", "[Delhi to Chandigarh](/delhi-to-chandigarh-cab)"],
             ["Ludhiana", "310 km", "5–6 hrs", "[Delhi to Ludhiana](/delhi-to-ludhiana-cab-service)"],
             ["Jalandhar", "370 km", "6–7 hrs", "[Delhi to Jalandhar](/delhi-to-jalandhar-cab-service)"],
             ["Amritsar", "450 km", "7–8 hrs", "[Delhi to Amritsar](/delhi-to-amritsar-cab-service)"],
@@ -88,7 +88,7 @@ export const enGB: InternationalPage = {
         h3("Jaipur and Rajasthan"),
         p("Jaipur, about 280 km from Delhi, then [Udaipur](/delhi-to-udaipur-cab-service), [Jodhpur](/delhi-to-jodhpur-cab-service) and [Jaisalmer](/delhi-to-jaisalmer-cab-service) for a longer tour. See [Delhi to Jaipur cab](/delhi-to-jaipur-cab)."),
         h3("Shimla"),
-        p("The old summer capital of British India, about 350 km from Delhi. Many visitors drive to Kalka and ride the **Kalka–Shimla railway**, part of the UNESCO-listed Mountain Railways of India, then meet the car in Shimla. See [Delhi to Shimla](/delhi-to-shimla-cab-service)."),
+        p("The old summer capital of British India, about 350 km from Delhi. Many visitors drive to Kalka and ride the **Kalka–Shimla railway**, part of the UNESCO-listed Mountain Railways of India, then meet the car in Shimla. See [Delhi to Shimla](/delhi-to-shimla-cab)."),
         h3("Rishikesh"),
         p("Yoga, ashrams and the Ganges, about 240 km north of Delhi; see [Delhi to Rishikesh](/delhi-to-rishikesh-cab)."),
       ],

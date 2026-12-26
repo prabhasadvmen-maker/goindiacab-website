@@ -133,7 +133,7 @@ export const gurgaon: NcrTaxiPage = {
             ["[Jaipur](/delhi-to-jaipur-cab)", "≈ 235 km", "NH-48 via Manesar and Behror, or the Delhi–Mumbai Expressway from Sohna"],
             ["[Agra](/gurgaon-to-agra-taxi)", "≈ 210–240 km", "KMP Expressway to the Yamuna Expressway, or via Faridabad on NH-19"],
             ["Neemrana", "≈ 100 km", "NH-48"],
-            ["[Chandigarh](/delhi-to-chandigarh-cab-service)", "≈ 270 km", "KMP Expressway to NH-44"],
+            ["[Chandigarh](/delhi-to-chandigarh-cab)", "≈ 270 km", "KMP Expressway to NH-44"],
             ["[Rishikesh](/delhi-to-rishikesh-cab)", "≈ 270 km", "Through Delhi or KMP, then NH-334 via Meerut"],
           ],
         },
@@ -233,7 +233,7 @@ export const gurgaon: NcrTaxiPage = {
   trips: [
     { label: "Gurgaon to Agra taxi", href: "/gurgaon-to-agra-taxi" },
     { label: "Delhi to Jaipur cab", href: "/delhi-to-jaipur-cab" },
-    { label: "Delhi to Chandigarh cab", href: "/delhi-to-chandigarh-cab-service" },
+    { label: "Delhi to Chandigarh cab", href: "/delhi-to-chandigarh-cab" },
     { label: "Delhi to Rishikesh cab", href: "/delhi-to-rishikesh-cab" },
     { label: "Tempo traveller on rent", href: "/tempo-traveller-on-rent-in-delhi" },
   ],

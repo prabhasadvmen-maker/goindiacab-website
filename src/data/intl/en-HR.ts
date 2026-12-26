@@ -100,7 +100,7 @@ export const enHR: InternationalPage = {
       "Set off early, one main sight, rest at midday.",
       "Evening stroll."),
     s("Amritsar and Haridwar",
-      "[Amritsar](/delhi-to-amritsar-cab-service) and [Haridwar](/delhi-to-haridwar-cab) show devotion on a grand scale.",
+      "[Amritsar](/delhi-to-amritsar-cab-service) and [Haridwar](/delhi-to-haridwar-cab-service) show devotion on a grand scale.",
       "Modest dress and patience."),
     s("Rishikesh",
       "[Rishikesh](/delhi-to-rishikesh-cab) offers yoga and seasonal rafting.",

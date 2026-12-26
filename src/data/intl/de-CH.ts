@@ -80,7 +80,7 @@ export const deCH: InternationalPage = {
       heading: "Bergbahn-Erlebnis: Kalka–Shimla",
       blocks: [
         p("Wer Bergbahnen liebt, sollte die **Kalka–Shimla-Bahn** kennen: eine Schmalspurbahn aus der Kolonialzeit, die sich über Brücken und durch über hundert Tunnel nach Shimla hinaufwindet und als Teil der Mountain Railways of India zum UNESCO-Welterbe gehört. Viele unserer Gäste fahren mit dem Auto von Delhi nach Kalka (rund 260 km), nehmen den Zug nach Shimla und treffen dort wieder ihren Chauffeur, der das Gepäck auf der Strasse hinaufbringt."),
-        p("Zugtickets buchen Sie selbst; wir planen die Fahrzeiten so, dass der Wagen in Shimla bereitsteht. Mehr zur Strecke: [Delhi–Shimla](/delhi-to-shimla-cab-service)."),
+        p("Zugtickets buchen Sie selbst; wir planen die Fahrzeiten so, dass der Wagen in Shimla bereitsteht. Mehr zur Strecke: [Delhi–Shimla](/delhi-to-shimla-cab)."),
       ],
     },
     {

@@ -95,7 +95,7 @@ export const esMX: InternationalPage = {
         h3("Rishikesh y Haridwar"),
         p("Yoga, ashrams y la ceremonia Ganga Aarti a orillas del Ganges. [Rishikesh](/delhi-to-rishikesh-cab) está a unos 240 km al norte de Delhi."),
         h3("Himalaya"),
-        p("[Shimla](/delhi-to-shimla-cab-service) (unos 350 km) y [Manali](/delhi-to-manali-cab-service) (unos 540 km) son ideales de marzo a junio, cuando las planicies están muy calurosas."),
+        p("[Shimla](/delhi-to-shimla-cab) (unos 350 km) y [Manali](/delhi-to-manali-cab) (unos 540 km) son ideales de marzo a junio, cuando las planicies están muy calurosas."),
       ],
     },
     {

@@ -38,7 +38,7 @@ export const locationDocContent: Record<string, LocationDocContent> = {
       {
         "title": "Hire Car in Moti Bagh for City and Outstation Trips",
         "level": 3,
-        "content": "Whether it's a short visit to or from the nearby tourism places, attending business-related events, or exploring [various sites around Delhi](/cab-service-in-delhi), our Car Hire in Moti Bagh services are just perfect. Go for the compact sedans, luxury cars, or spacious [tempo travellers](/tempo-traveller-on-rent-in-delhi), depending on whether you're travelling with family or a group.\n\nOur Cab Service in Moti Bagh will also take you out of town to popular places such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab). Go India Cab ensures comfortable long-distance travel but at affordable prices."
+        "content": "Whether it's a short visit to or from the nearby tourism places, attending business-related events, or exploring [various sites around Delhi](/cab-service-in-delhi), our Car Hire in Moti Bagh services are just perfect. Go for the compact sedans, luxury cars, or spacious [tempo travellers](/tempo-traveller-on-rent-in-delhi), depending on whether you're travelling with family or a group.\n\nOur Cab Service in Moti Bagh will also take you out of town to popular places such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/best-cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab). Go India Cab ensures comfortable long-distance travel but at affordable prices."
       },
       {
         "title": "The Most Common Uses of Local Taxi Service in Moti Bagh",
@@ -189,7 +189,7 @@ export const locationDocContent: Record<string, LocationDocContent> = {
       {
         "title": "Book a Car in Anand Niketan for City and Outstation Trips",
         "level": 3,
-        "content": "Our Car Hire in Anand Niketan services is just perfect, for brief visitors to-or-from-the-nearby tourism sites, attending the business-related affairs, or travelling around various sites around Delhi. Depending on whether you are travelling with family or in a group, go for compact sedans, luxury cars, or spacious tempo-travellers.\n\nOur Cab Service in Anand Niketan will also run you for outstation trips to hit famous spots such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab).. Go India Cab makes sure of comfort in long-distance travel without costing so much."
+        "content": "Our Car Hire in Anand Niketan services is just perfect, for brief visitors to-or-from-the-nearby tourism sites, attending the business-related affairs, or travelling around various sites around Delhi. Depending on whether you are travelling with family or in a group, go for compact sedans, luxury cars, or spacious tempo-travellers.\n\nOur Cab Service in Anand Niketan will also run you for outstation trips to hit famous spots such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/best-cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab).. Go India Cab makes sure of comfort in long-distance travel without costing so much."
       },
       {
         "title": "Most Common Local Taxi Uses in Anand Niketan",
@@ -340,7 +340,7 @@ export const locationDocContent: Record<string, LocationDocContent> = {
       {
         "title": "Book a Car in Shanti Niketan for City and Outstation Trips",
         "level": 3,
-        "content": "Our Car Hire in Shanti Niketan services is just perfect, for brief visitors to-or-from-the-nearby tourism sites, attending the business-related affairs, or travelling around various sites around Delhi. Depending on whether you are travelling with family or in a group, go for compact sedans, luxury cars, or spacious tempo-travellers.\n\nOur Cab Service in Shanti Niketan will also run you for outstation trips to hit famous spots such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab).. Go India Cab makes sure of comfort in long-distance travel without costing so much."
+        "content": "Our Car Hire in Shanti Niketan services is just perfect, for brief visitors to-or-from-the-nearby tourism sites, attending the business-related affairs, or travelling around various sites around Delhi. Depending on whether you are travelling with family or in a group, go for compact sedans, luxury cars, or spacious tempo-travellers.\n\nOur Cab Service in Shanti Niketan will also run you for outstation trips to hit famous spots such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/best-cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab).. Go India Cab makes sure of comfort in long-distance travel without costing so much."
       },
       {
         "title": "Most Common Local Taxi Uses in Shanti Niketan",
@@ -496,7 +496,7 @@ export const locationDocContent: Record<string, LocationDocContent> = {
       {
         "title": "Hire Car in Panchsheel Enclave for City and Outstation Trips",
         "level": 3,
-        "content": "Whether it's a short visit to or from the nearby tourism places, attending business-related events, or exploring [various sites around Delhi](/cab-service-in-delhi), our Car Hire in Panchsheel Enclave services are just perfect. Go for the compact sedans, luxury cars, or spacious [tempo travellers](/tempo-traveller-on-rent-in-delhi), depending on whether you're travelling with family or a group.\n\nOur Cab Service in Panchsheel Enclave will also take you out of town to popular places such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab). Go India Cab ensures comfortable long-distance travel but at affordable prices."
+        "content": "Whether it's a short visit to or from the nearby tourism places, attending business-related events, or exploring [various sites around Delhi](/cab-service-in-delhi), our Car Hire in Panchsheel Enclave services are just perfect. Go for the compact sedans, luxury cars, or spacious [tempo travellers](/tempo-traveller-on-rent-in-delhi), depending on whether you're travelling with family or a group.\n\nOur Cab Service in Panchsheel Enclave will also take you out of town to popular places such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/best-cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab). Go India Cab ensures comfortable long-distance travel but at affordable prices."
       },
       {
         "title": "The Most Common Uses of Local Taxi Service in Panchsheel Enclave",
@@ -1070,7 +1070,7 @@ export const locationDocContent: Record<string, LocationDocContent> = {
       {
         "title": "Book a Car in Dwarka Sector 12 for City and Outstation Trips",
         "level": 3,
-        "content": "Our Car Hire in Dwarka Sector 12 services is just perfect, for brief visitors to-or-from-the-nearby tourism sites, attending the business-related affairs, or travelling around various sites around Delhi. Depending on whether you are travelling with family or in a group, go for compact sedans, luxury cars, or spacious tempo-travellers.\n\nOur Cab Service in Dwarka Sector 12 will also run you for outstation trips to hit famous spots such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab).. Go India Cab makes sure of comfort in long-distance travel without costing so much."
+        "content": "Our Car Hire in Dwarka Sector 12 services is just perfect, for brief visitors to-or-from-the-nearby tourism sites, attending the business-related affairs, or travelling around various sites around Delhi. Depending on whether you are travelling with family or in a group, go for compact sedans, luxury cars, or spacious tempo-travellers.\n\nOur Cab Service in Dwarka Sector 12 will also run you for outstation trips to hit famous spots such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/best-cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab).. Go India Cab makes sure of comfort in long-distance travel without costing so much."
       },
       {
         "title": "Most Common Local Taxi Uses in Dwarka Sector 12",
@@ -1362,7 +1362,7 @@ export const locationDocContent: Record<string, LocationDocContent> = {
       {
         "title": "Book a Car in Paschim Vihar for City and Outstation Trips",
         "level": 3,
-        "content": "Our Car Hire in Paschim Vihar services is just perfect, for brief visitors to-or-from-the-nearby tourism sites, attending the business-related affairs, or travelling around various sites around Delhi. Depending on whether you are travelling with family or in a group, go for compact sedans, luxury cars, or spacious tempo-travellers.\n\nOur Cab Service in Paschim Vihar will also run you for outstation trips to hit famous spots such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab).. Go India Cab makes sure of comfort in long-distance travel without costing so much."
+        "content": "Our Car Hire in Paschim Vihar services is just perfect, for brief visitors to-or-from-the-nearby tourism sites, attending the business-related affairs, or travelling around various sites around Delhi. Depending on whether you are travelling with family or in a group, go for compact sedans, luxury cars, or spacious tempo-travellers.\n\nOur Cab Service in Paschim Vihar will also run you for outstation trips to hit famous spots such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/best-cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab).. Go India Cab makes sure of comfort in long-distance travel without costing so much."
       },
       {
         "title": "Most Common Local Taxi Uses in Paschim Vihar",
@@ -1513,7 +1513,7 @@ export const locationDocContent: Record<string, LocationDocContent> = {
       {
         "title": "Book a Car in Punjabi Bagh for City and Outstation Trips",
         "level": 3,
-        "content": "Our Car Hire in Punjabi Bagh services is just perfect, for brief visitors to-or-from-the-nearby tourism sites, attending the business-related affairs, or travelling around various sites around Delhi. Depending on whether you are travelling with family or in a group, go for compact sedans, luxury cars, or spacious tempo-travellers.\n\nOur Cab Service in Punjabi Bagh will also run you for outstation trips to hit famous spots such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab).. Go India Cab makes sure of comfort in long-distance travel without costing so much."
+        "content": "Our Car Hire in Punjabi Bagh services is just perfect, for brief visitors to-or-from-the-nearby tourism sites, attending the business-related affairs, or travelling around various sites around Delhi. Depending on whether you are travelling with family or in a group, go for compact sedans, luxury cars, or spacious tempo-travellers.\n\nOur Cab Service in Punjabi Bagh will also run you for outstation trips to hit famous spots such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/best-cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab).. Go India Cab makes sure of comfort in long-distance travel without costing so much."
       },
       {
         "title": "Most Common Local Taxi Uses in Punjabi Bagh",
@@ -1664,7 +1664,7 @@ export const locationDocContent: Record<string, LocationDocContent> = {
       {
         "title": "Book a Car in Tilak Nagar for City and Outstation Trips",
         "level": 3,
-        "content": "Our Car Hire in Tilak Nagar services is just perfect, for brief visitors to-or-from-the-nearby tourism sites, attending the business-related affairs, or travelling around various sites around Delhi. Depending on whether you are travelling with family or in a group, go for compact sedans, luxury cars, or spacious tempo-travellers.\n\nOur Cab Service in Tilak Nagar will also run you for outstation trips to hit famous spots such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab).. Go India Cab makes sure of comfort in long-distance travel without costing so much."
+        "content": "Our Car Hire in Tilak Nagar services is just perfect, for brief visitors to-or-from-the-nearby tourism sites, attending the business-related affairs, or travelling around various sites around Delhi. Depending on whether you are travelling with family or in a group, go for compact sedans, luxury cars, or spacious tempo-travellers.\n\nOur Cab Service in Tilak Nagar will also run you for outstation trips to hit famous spots such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/best-cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab).. Go India Cab makes sure of comfort in long-distance travel without costing so much."
       },
       {
         "title": "Most Common Local Taxi Uses in Tilak Nagar",
@@ -1961,7 +1961,7 @@ export const locationDocContent: Record<string, LocationDocContent> = {
       {
         "title": "Hire Car in Janakpuri for City and Outstation Trips",
         "level": 3,
-        "content": "Whether it's a short visit to or from the nearby tourism places, attending business-related events, or exploring [various sites around Delhi](/cab-service-in-delhi), our Car Hire in Janakpuri services are just perfect. Go for the compact sedans, luxury cars, or spacious [tempo travellers](/tempo-traveller-on-rent-in-delhi), depending on whether you're travelling with family or a group.\n\nOur Cab Service in Janakpuri will also take you out of town to popular places such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab). Go India Cab ensures comfortable long-distance travel but at affordable prices."
+        "content": "Whether it's a short visit to or from the nearby tourism places, attending business-related events, or exploring [various sites around Delhi](/cab-service-in-delhi), our Car Hire in Janakpuri services are just perfect. Go for the compact sedans, luxury cars, or spacious [tempo travellers](/tempo-traveller-on-rent-in-delhi), depending on whether you're travelling with family or a group.\n\nOur Cab Service in Janakpuri will also take you out of town to popular places such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/best-cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab). Go India Cab ensures comfortable long-distance travel but at affordable prices."
       },
       {
         "title": "The Most Common Uses of Local Taxi Service in Janakpuri",
@@ -2117,7 +2117,7 @@ export const locationDocContent: Record<string, LocationDocContent> = {
       {
         "title": "Hire Car in Vikaspuri for City and Outstation Trips",
         "level": 3,
-        "content": "Whether it's a short visit to or from the nearby tourism places, attending business-related events, or exploring [various sites around Delhi](/cab-service-in-delhi), our Car Hire in Vikaspuri services are just perfect. Go for the compact sedans, luxury cars, or spacious [tempo travellers](/tempo-traveller-on-rent-in-delhi), depending on whether you're travelling with family or a group.\n\nOur Cab Service in Vikaspuri will also take you out of town to popular places such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab). Go India Cab ensures comfortable long-distance travel but at affordable prices."
+        "content": "Whether it's a short visit to or from the nearby tourism places, attending business-related events, or exploring [various sites around Delhi](/cab-service-in-delhi), our Car Hire in Vikaspuri services are just perfect. Go for the compact sedans, luxury cars, or spacious [tempo travellers](/tempo-traveller-on-rent-in-delhi), depending on whether you're travelling with family or a group.\n\nOur Cab Service in Vikaspuri will also take you out of town to popular places such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/best-cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab). Go India Cab ensures comfortable long-distance travel but at affordable prices."
       },
       {
         "title": "The Most Common Uses of Local Taxi Service in Vikaspuri",
@@ -2273,7 +2273,7 @@ export const locationDocContent: Record<string, LocationDocContent> = {
       {
         "title": "Hire Car in Connaught Place for City and Outstation Trips",
         "level": 3,
-        "content": "Whether it's a short visit to or from the nearby tourism places, attending business-related events, or exploring [various sites around Delhi](/cab-service-in-delhi), our Car Hire in Connaught Place services are just perfect. Go for the compact sedans, luxury cars, or spacious [tempo travellers](/tempo-traveller-on-rent-in-delhi), depending on whether you're travelling with family or a group.\n\nOur Cab Service in Connaught Place will also take you out of town to popular places such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab). Go India Cab ensures comfortable long-distance travel but at affordable prices."
+        "content": "Whether it's a short visit to or from the nearby tourism places, attending business-related events, or exploring [various sites around Delhi](/cab-service-in-delhi), our Car Hire in Connaught Place services are just perfect. Go for the compact sedans, luxury cars, or spacious [tempo travellers](/tempo-traveller-on-rent-in-delhi), depending on whether you're travelling with family or a group.\n\nOur Cab Service in Connaught Place will also take you out of town to popular places such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/best-cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab). Go India Cab ensures comfortable long-distance travel but at affordable prices."
       },
       {
         "title": "The Most Common Uses of Local Taxi Service in Connaught Place",
@@ -2429,7 +2429,7 @@ export const locationDocContent: Record<string, LocationDocContent> = {
       {
         "title": "Hire Car in Daryaganj for City and Outstation Trips",
         "level": 3,
-        "content": "Whether it's a short visit to or from the nearby tourism places, attending business-related events, or exploring [various sites around Delhi](/cab-service-in-delhi), our Car Hire in Daryaganj services are just perfect. Go for the compact sedans, luxury cars, or spacious [tempo travellers](/tempo-traveller-on-rent-in-delhi), depending on whether you're travelling with family or a group.\n\nOur Cab Service in Daryaganj will also take you out of town to popular places such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab). Go India Cab ensures comfortable long-distance travel but at affordable prices."
+        "content": "Whether it's a short visit to or from the nearby tourism places, attending business-related events, or exploring [various sites around Delhi](/cab-service-in-delhi), our Car Hire in Daryaganj services are just perfect. Go for the compact sedans, luxury cars, or spacious [tempo travellers](/tempo-traveller-on-rent-in-delhi), depending on whether you're travelling with family or a group.\n\nOur Cab Service in Daryaganj will also take you out of town to popular places such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/best-cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab). Go India Cab ensures comfortable long-distance travel but at affordable prices."
       },
       {
         "title": "The Most Common Uses of Local Taxi Service in Daryaganj",
@@ -2585,7 +2585,7 @@ export const locationDocContent: Record<string, LocationDocContent> = {
       {
         "title": "Hire Car in Civil Lines for City and Outstation Trips",
         "level": 3,
-        "content": "Whether it's a short visit to or from the nearby tourism places, attending business-related events, or exploring [various sites around Delhi](/cab-service-in-delhi), our Car Hire in Civil Lines services are just perfect. Go for the compact sedans, luxury cars, or spacious [tempo travellers](/tempo-traveller-on-rent-in-delhi), depending on whether you're travelling with family or a group.\n\nOur Cab Service in Civil Lines will also take you out of town to popular places such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab). Go India Cab ensures comfortable long-distance travel but at affordable prices."
+        "content": "Whether it's a short visit to or from the nearby tourism places, attending business-related events, or exploring [various sites around Delhi](/cab-service-in-delhi), our Car Hire in Civil Lines services are just perfect. Go for the compact sedans, luxury cars, or spacious [tempo travellers](/tempo-traveller-on-rent-in-delhi), depending on whether you're travelling with family or a group.\n\nOur Cab Service in Civil Lines will also take you out of town to popular places such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/best-cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab). Go India Cab ensures comfortable long-distance travel but at affordable prices."
       },
       {
         "title": "The Most Common Uses of Local Taxi Service in Civil Lines",
@@ -2741,7 +2741,7 @@ export const locationDocContent: Record<string, LocationDocContent> = {
       {
         "title": "Hire Car in Model Town for City and Outstation Trips",
         "level": 3,
-        "content": "Whether it's a short visit to or from the nearby tourism places, attending business-related events, or exploring [various sites around Delhi](/cab-service-in-delhi), our Car Hire in Model Town services are just perfect. Go for the compact sedans, luxury cars, or spacious [tempo travellers](/tempo-traveller-on-rent-in-delhi), depending on whether you're travelling with family or a group.\n\nOur Cab Service in Model Town will also take you out of town to popular places such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab). Go India Cab ensures comfortable long-distance travel but at affordable prices."
+        "content": "Whether it's a short visit to or from the nearby tourism places, attending business-related events, or exploring [various sites around Delhi](/cab-service-in-delhi), our Car Hire in Model Town services are just perfect. Go for the compact sedans, luxury cars, or spacious [tempo travellers](/tempo-traveller-on-rent-in-delhi), depending on whether you're travelling with family or a group.\n\nOur Cab Service in Model Town will also take you out of town to popular places such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/best-cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab). Go India Cab ensures comfortable long-distance travel but at affordable prices."
       },
       {
         "title": "The Most Common Uses of Local Taxi Service in Model Town",
@@ -3053,7 +3053,7 @@ export const locationDocContent: Record<string, LocationDocContent> = {
       {
         "title": "Hire Car in Patel Nagar for City and Outstation Trips",
         "level": 3,
-        "content": "Whether it's a short visit to or from the nearby tourism places, attending business-related events, or exploring [various sites around Delhi](/cab-service-in-delhi), our Car Hire in Patel Nagar services are just perfect. Go for the compact sedans, luxury cars, or spacious [tempo travellers](/tempo-traveller-on-rent-in-delhi), depending on whether you're travelling with family or a group.\n\nOur Cab Service in Patel Nagar will also take you out of town to popular places such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab). Go India Cab ensures comfortable long-distance travel but at affordable prices."
+        "content": "Whether it's a short visit to or from the nearby tourism places, attending business-related events, or exploring [various sites around Delhi](/cab-service-in-delhi), our Car Hire in Patel Nagar services are just perfect. Go for the compact sedans, luxury cars, or spacious [tempo travellers](/tempo-traveller-on-rent-in-delhi), depending on whether you're travelling with family or a group.\n\nOur Cab Service in Patel Nagar will also take you out of town to popular places such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/best-cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab). Go India Cab ensures comfortable long-distance travel but at affordable prices."
       },
       {
         "title": "The Most Common Uses of Local Taxi Service in Patel Nagar",
@@ -3833,7 +3833,7 @@ export const locationDocContent: Record<string, LocationDocContent> = {
       {
         "title": "Hire Car in Mehrauli for City and Outstation Trips",
         "level": 3,
-        "content": "Whether it's a short visit to or from the nearby tourism places, attending business-related events, or exploring [various sites around Delhi](/cab-service-in-delhi), our Car Hire in Mehrauli services are just perfect. Go for the compact sedans, luxury cars, or spacious [tempo travellers](/tempo-traveller-on-rent-in-delhi), depending on whether you're travelling with family or a group.\n\nOur Cab Service in Mehrauli will also take you out of town to popular places such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab). Go India Cab ensures comfortable long-distance travel but at affordable prices."
+        "content": "Whether it's a short visit to or from the nearby tourism places, attending business-related events, or exploring [various sites around Delhi](/cab-service-in-delhi), our Car Hire in Mehrauli services are just perfect. Go for the compact sedans, luxury cars, or spacious [tempo travellers](/tempo-traveller-on-rent-in-delhi), depending on whether you're travelling with family or a group.\n\nOur Cab Service in Mehrauli will also take you out of town to popular places such as [Agra](/popular-routes/cab-service-in-agra), [Jaipur](/cab-service-in-jaipur), [Haridwar](/popular-routes/best-cab-service-in-haridwar), Rishikesh, and [Shimla](/delhi-to-shimla-cab). Go India Cab ensures comfortable long-distance travel but at affordable prices."
       },
       {
         "title": "The Most Common Uses of Local Taxi Service in Mehrauli",

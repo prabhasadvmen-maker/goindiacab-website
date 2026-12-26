@@ -69,7 +69,7 @@ export const itIT: InternationalPage = {
           "**Alba al Taj Mahal:** arrivate all'apertura per la luce migliore e meno folla.",
           "**Udaipur:** la città dei laghi, con tramonti sul lago Pichola e hotel affacciati sull'acqua.",
           "**Jaipur:** il Forte di Amber e i palazzi rosa; molti hotel storici sono ex residenze reali.",
-          "**Un tocco di montagna:** due notti a [Shimla](/delhi-to-shimla-cab-service) o [Mussoorie](/delhi-to-mussoorie-cab-service) per il fresco.",
+          "**Un tocco di montagna:** due notti a [Shimla](/delhi-to-shimla-cab) o [Mussoorie](/delhi-to-mussoorie-cab-service) per il fresco.",
           "**Rishikesh:** yoga e Gange per chi cerca un finale più spirituale."
         ),
         p("Hotel e cene li prenotate voi o la vostra agenzia; noi garantiamo gli spostamenti, con un **Innova Crysta** consigliato per comfort e spazio per le valigie."),

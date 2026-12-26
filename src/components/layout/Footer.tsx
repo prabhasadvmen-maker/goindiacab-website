@@ -99,6 +99,20 @@ export default function Footer() {
             </ul>
           </div>
         </div>
+        <nav aria-label="Cab service by city" className="border-t border-gray-200 py-6 text-sm font-medium text-gray-600 flex flex-wrap gap-x-5 gap-y-2">
+          <span className="font-semibold text-gray-900">Cabs by city:</span>
+          <Link href="/cab-service-in-mumbai" className="hover:text-primary hover:underline underline-offset-4 transition">Mumbai</Link>
+          <Link href="/cab-service-in-bangalore" className="hover:text-primary hover:underline underline-offset-4 transition">Bangalore</Link>
+          <Link href="/outstation-cabs-in-hyderabad" className="hover:text-primary hover:underline underline-offset-4 transition">Hyderabad</Link>
+          <Link href="/cab-service-in-ahmedabad" className="hover:text-primary hover:underline underline-offset-4 transition">Ahmedabad</Link>
+          <Link href="/cab-service-in-lucknow" className="hover:text-primary hover:underline underline-offset-4 transition">Lucknow</Link>
+          <Link href="/cab-service-in-kanpur" className="hover:text-primary hover:underline underline-offset-4 transition">Kanpur</Link>
+          <Link href="/cab-service-in-amritsar" className="hover:text-primary hover:underline underline-offset-4 transition">Amritsar</Link>
+          <Link href="/cab-service-in-ludhiana" className="hover:text-primary hover:underline underline-offset-4 transition">Ludhiana</Link>
+          <Link href="/cab-service-in-jalandhar" className="hover:text-primary hover:underline underline-offset-4 transition">Jalandhar</Link>
+          <Link href="/cab-service-in-ambala" className="hover:text-primary hover:underline underline-offset-4 transition">Ambala</Link>
+          <Link href="/cab-service-in-azamgarh" className="hover:text-primary hover:underline underline-offset-4 transition">Azamgarh</Link>
+        </nav>
       </div>
 
       {/* Bottom Bar */}

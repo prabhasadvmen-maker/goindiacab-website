@@ -118,7 +118,7 @@ export const enBS: InternationalPage = {
       "Jeep safaris at [Jim Corbett](/delhi-to-jim-corbett-cab-service) or Ranthambore require separate permits.",
       "A tiger is never guaranteed."),
     s("Amritsar and Haridwar",
-      "The Golden Temple in [Amritsar](/delhi-to-amritsar-cab-service) and the river ceremony at [Haridwar](/delhi-to-haridwar-cab) are deeply moving.",
+      "The Golden Temple in [Amritsar](/delhi-to-amritsar-cab-service) and the river ceremony at [Haridwar](/delhi-to-haridwar-cab-service) are deeply moving.",
       "Both involve walking and removing shoes."),
     s("Short detours",
       "Sikandra, Abhaneri and Keoladeo park sit near the triangle.",

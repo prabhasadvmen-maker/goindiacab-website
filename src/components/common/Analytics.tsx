@@ -27,7 +27,8 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', '${GA_ID}');`}
       </Script>
-      <Script id="clarity" strategy="afterInteractive">
+      {/* The id must not be "clarity": the browser would expose the tag as window.clarity and break Clarity's queue function. */}
+      <Script id="ms-clarity" strategy="afterInteractive">
         {`(function(c,l,a,r,i,t,y){
 c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
 t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;

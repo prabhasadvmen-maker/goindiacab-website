@@ -79,7 +79,7 @@ export const ayodhya: GTPage = {
       blocks: [
         P("The drive from Delhi to Jaipur takes five to six hours along the national highway. The route passes through Gurugram, Manesar and Shahpura, with a convenient lunch stop near Neemrana. You arrive in Jaipur by mid-afternoon."),
         P("Check in, rest, then walk through the old city to the Hawa Mahal and the colourful bazaars at dusk. A thali dinner is the traditional end to the day."),
-        P("The [Delhi to Jaipur cab](/delhi-to-jaipur-cab-service) page lists distances and stops."),
+        P("The [Delhi to Jaipur cab](/delhi-to-jaipur-cab) page lists distances and stops."),
       ],
     },
     {

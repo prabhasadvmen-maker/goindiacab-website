@@ -57,7 +57,7 @@ export function cityMetadata(slug: string): Metadata | null {
       `${city} sightseeing cab`,
     ],
     alternates: { canonical: url },
-    openGraph: { title, description, url, type: "website", siteName: siteConfig.fullName, locale: "en_IN" },
+    openGraph: { images: [{ url: "/goindiacab-logo-wide.png" }], title, description, url, type: "website", siteName: siteConfig.fullName, locale: "en_IN" },
     twitter: { card: "summary_large_image", title, description },
     other: {
       "geo.region": CITY_FACTS[slug]?.state === "Gujarat" ? "IN-GJ" : "IN",

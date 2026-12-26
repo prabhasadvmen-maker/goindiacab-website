@@ -175,7 +175,7 @@ export const enTW: InternationalPage = {
       "Visitors who know Taiwan's green hills may be surprised how brown Ranthambore looks before the rains. That openness is what makes wildlife easier to see.",
       "Bring neutral clothing and a small pair of binoculars."),
     s("Evenings on the road",
-      "Rajasthan's rooftop restaurants, the river ceremony at [Haridwar](/delhi-to-haridwar-cab) and lit forts give evenings their own character.",
+      "Rajasthan's rooftop restaurants, the river ceremony at [Haridwar](/delhi-to-haridwar-cab-service) and lit forts give evenings their own character.",
       "Arrange any late use of the car in the morning."),
     s("What surprises many East Asian visitors",
       "Queues are informal, timing is elastic and strangers ask for photographs. None of it is meant rudely.",

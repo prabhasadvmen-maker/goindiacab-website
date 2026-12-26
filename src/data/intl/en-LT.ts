@@ -175,7 +175,7 @@ export const enLT: InternationalPage = {
       "Northern weather at home can disturb connections in winter, so buy tickets with some protection. In India, allow far more time to the airport than a map suggests.",
       "Have your ticket ready for the terminal door and check the car for chargers and glasses."),
     s("Coming back a second time",
-      "Many travellers return for places skipped the first time: the painted havelis of Shekhawati, the Kumaon lakes around [Nainital](/delhi-to-nainital-cab) or the temples of Khajuraho.",
+      "Many travellers return for places skipped the first time: the painted havelis of Shekhawati, the Kumaon lakes around [Nainital](/delhi-to-nainital-cab-service) or the temples of Khajuraho.",
       "Tell us what stayed with you and what tired you. The second plan is usually better than the first."),
     s("What makes a message easy to answer",
       "Arrival date and flight, departure date, number of travellers, number of bags, towns you want, pace you like and any health point. A few lines are enough.",

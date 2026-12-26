@@ -97,7 +97,7 @@ export const chandigarh: GTPage = {
       blocks: [
         P("The road to Chandigarh runs north on the national highway through Panipat, Karnal and Ambala, about 250 km and four and a half to five hours. Expect clean rest areas and food courts where you can try Haryana's famous parathas."),
         P("After checking in, drive to Sukhna Lake, a large man-made lake with a promenade, boats and a view of the Shivalik hills. In the evening, stroll around Sector 17, the central plaza with cafes and shops."),
-        P("The [Delhi to Chandigarh cab](/delhi-to-chandigarh-cab-service) page covers the same road in more detail."),
+        P("The [Delhi to Chandigarh cab](/delhi-to-chandigarh-cab) page covers the same road in more detail."),
       ],
     },
     {

@@ -102,7 +102,7 @@ export const manali: GTPage = {
       h2: D5,
       blocks: [
         P("Drive north on the national highway through Panipat, Karnal and Ambala to Chandigarh, about 250 km. Rest in the afternoon, then visit Sukhna Lake at sunset and stroll through Sector 17 for dinner."),
-        P("This overnight stop splits the Manali journey and gives you a fresh start in the morning. The [Delhi to Chandigarh cab](/delhi-to-chandigarh-cab-service) page covers the road."),
+        P("This overnight stop splits the Manali journey and gives you a fresh start in the morning. The [Delhi to Chandigarh cab](/delhi-to-chandigarh-cab) page covers the road."),
       ],
     },
     {
@@ -143,7 +143,7 @@ export const manali: GTPage = {
           [["Delhi to Agra", "≈230 km", "3h 30m–4h"], ["Agra to Jaipur", "≈240 km", "4h 30m–5h"], ["Jaipur to Delhi", "≈270–290 km", "4h 30m–6h"], ["Delhi to Chandigarh", "≈250 km", "4h 30m–5h"], ["Chandigarh to Manali", "≈310 km", "7–8 h"], ["Manali to Chandigarh", "≈310 km", "7–8 h"]],
           "Indicative durations before adding rest stops.",
         ),
-        P("The direct Delhi to Manali distance is about 540 km, as the [Delhi to Manali cab](/delhi-to-manali-cab-service) page shows. We split it for comfort."),
+        P("The direct Delhi to Manali distance is about 540 km, as the [Delhi to Manali cab](/delhi-to-manali-cab) page shows. We split it for comfort."),
       ],
     },
     {

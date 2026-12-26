@@ -103,7 +103,7 @@ export const csCZ: InternationalPage = {
           ],
           "Orientační; trasu přizpůsobíme vašim hotelům a tempu."
         ),
-        p("Řidič s vámi může jet celou cestu; jeho denní diety pokrývají jídlo a ubytování. Můžete si ale objednat i jen jednotlivé úseky a mezitím cestovat vlakem nebo letadlem. Ceny jednotlivých tras: [Dillí–Džajpur](/delhi-to-jaipur-cab), [Dillí–Amritsar](/delhi-to-amritsar-cab-service), [Dillí–McLeod Ganj](/delhi-to-mcleodganj-cab), [Dillí–Manáli](/delhi-to-manali-cab-service)."),
+        p("Řidič s vámi může jet celou cestu; jeho denní diety pokrývají jídlo a ubytování. Můžete si ale objednat i jen jednotlivé úseky a mezitím cestovat vlakem nebo letadlem. Ceny jednotlivých tras: [Dillí–Džajpur](/delhi-to-jaipur-cab), [Dillí–Amritsar](/delhi-to-amritsar-cab-service), [Dillí–McLeod Ganj](/delhi-to-mcleodganj-cab), [Dillí–Manáli](/delhi-to-manali-cab)."),
         outstationRates(CS_RATES),
       ],
     },

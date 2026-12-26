@@ -98,7 +98,7 @@ export const deDE: InternationalPage = {
         h3("Rishikesh und Haridwar"),
         p("Yoga, Ashrams und die abendliche Ganga Aarti, rund 240 km nördlich von Delhi; siehe [Delhi–Rishikesh](/delhi-to-rishikesh-cab)."),
         h3("Himalaya"),
-        p("[Shimla](/delhi-to-shimla-cab-service), [Manali](/delhi-to-manali-cab-service) und [McLeod Ganj](/delhi-to-mcleodganj-cab) bei Dharamsala sind lange, aber lohnende Fahrten in die Berge."),
+        p("[Shimla](/delhi-to-shimla-cab), [Manali](/delhi-to-manali-cab) und [McLeod Ganj](/delhi-to-mcleodganj-cab) bei Dharamsala sind lange, aber lohnende Fahrten in die Berge."),
       ],
     },
     {

@@ -93,7 +93,7 @@ export const trTR: InternationalPage = {
         h3("Jaipur ve Ajmer"),
         p("Pembe Şehir Jaipur'da Amber Kalesi ve Hava Mahal. Jaipur'dan yaklaşık 135 km uzaktaki [Ajmer](/delhi-to-ajmer-cab-service)'de Muinüddin Çişti Dergâhı bulunur; Çiştiyye tarikatının en önemli merkezlerinden biridir."),
         h3("Himalayalar"),
-        p("Yaz aylarında serinlik için [Şimla](/delhi-to-shimla-cab-service) (yaklaşık 350 km) ve [Manali](/delhi-to-manali-cab-service) (yaklaşık 540 km). Yoga ve Ganj nehri için [Rishikesh](/delhi-to-rishikesh-cab) (yaklaşık 240 km)."),
+        p("Yaz aylarında serinlik için [Şimla](/delhi-to-shimla-cab) (yaklaşık 350 km) ve [Manali](/delhi-to-manali-cab) (yaklaşık 540 km). Yoga ve Ganj nehri için [Rishikesh](/delhi-to-rishikesh-cab) (yaklaşık 240 km)."),
       ],
     },
     {

@@ -52,13 +52,13 @@ export const enKN: InternationalPage = {
       "If you love the June music festival, look for Indian classical concerts in Delhi's cooler months and folk music in Rajasthan.",
       "Hotel desks often know what is on."),
     s("From Nevis Peak to the Himalaya",
-      "Hikers who have been up Nevis Peak know steep, wet trails. The Himalayan ranges are far higher and colder. [Shimla](/delhi-to-shimla-cab), [Kasauli and Kufri](/delhi-to-kufri-cab) offer easy first looks.",
+      "Hikers who have been up Nevis Peak know steep, wet trails. The Himalayan ranges are far higher and colder. [Shimla](/delhi-to-shimla-cab), [Kasauli and Kufri](/delhi-to-shimla-cab) offer easy first looks.",
       "Trek only with local guides."),
     s("Quiet towns",
       "Nevis people who like a slow pace may prefer [Lansdowne](/delhi-to-lansdowne-cab-service) or [Ranikhet](/delhi-to-ranikhet-cab-service) to busy resorts.",
       "Pine air, short walks and early nights."),
     s("Faith journeys",
-      "Hindu, Muslim, Sikh, Buddhist and Christian sites sit within reach. [Haridwar](/delhi-to-haridwar-cab) on the Ganga, [Ajmer](/delhi-to-ajmer-cab-service) with its shrine and the Golden Temple are three.",
+      "Hindu, Muslim, Sikh, Buddhist and Christian sites sit within reach. [Haridwar](/delhi-to-haridwar-cab-service) on the Ganga, [Ajmer](/delhi-to-ajmer-cab-service) with its shrine and the Golden Temple are three.",
       "Respect dress rules."),
     { kind: "outstation", heading: "Sample journeys", blocks: [
       { t: "table", head: ["Days", "Route", "Focus"], rows: [

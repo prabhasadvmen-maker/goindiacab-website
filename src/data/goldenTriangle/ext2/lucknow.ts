@@ -78,7 +78,7 @@ export const lucknow: GTPage = {
       h2: D2,
       blocks: [
         P("Leave Delhi by 8 AM to beat the Gurugram traffic. The highway is four to six lanes, and the driver takes a tea break at a clean roadside stop. You reach Jaipur in the early afternoon."),
-        P("After lunch, check in and rest, then walk to the old city gates as the sandstone glows. For distance and stops, read the [Delhi to Jaipur cab](/delhi-to-jaipur-cab-service) page."),
+        P("After lunch, check in and rest, then walk to the old city gates as the sandstone glows. For distance and stops, read the [Delhi to Jaipur cab](/delhi-to-jaipur-cab) page."),
       ],
     },
     {

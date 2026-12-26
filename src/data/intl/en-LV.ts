@@ -58,7 +58,7 @@ export const enLV: InternationalPage = {
       "The Latvian sauna with its birch whisks is a serious art of wellbeing. India has its own, with oil massage and herbal treatments offered by Ayurveda centres.",
       "Choose a licensed provider and mention health conditions. We carry you there; we do not arrange treatment."),
     s("Rivers",
-      "The Daugava is called the river of destiny. India's Ganga carries even more meaning. At [Haridwar](/delhi-to-haridwar-cab) lamps are offered at dusk, and at [Rishikesh](/delhi-to-rishikesh-cab) the water runs green from the hills.",
+      "The Daugava is called the river of destiny. India's Ganga carries even more meaning. At [Haridwar](/delhi-to-haridwar-cab-service) lamps are offered at dusk, and at [Rishikesh](/delhi-to-rishikesh-cab) the water runs green from the hills.",
       "[Varanasi](/delhi-to-varanasi-cab-service) is distant: fly or take a train, then use a car there."),
     { kind: "outstation", heading: "Route ideas", blocks: [
       { t: "table", head: ["Days", "Route", "Suits"], rows: [

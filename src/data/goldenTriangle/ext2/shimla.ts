@@ -100,7 +100,7 @@ export const shimla: GTPage = {
       blocks: [
         P("Start early for Shimla, since the full drive is about 350 km and takes seven to eight hours with breaks. The road runs through Panipat, Karnal and Ambala to Chandigarh, then climbs through Zirakpur, Kalka and Solan into the pine forests. The last stretch has hairpin bends, so the driver slows for comfort."),
         P("Arrive in the late afternoon. If you feel tired, order hot tea in your room and walk the Mall Road in the evening, when its lights come on."),
-        P("The [Delhi to Shimla cab](/delhi-to-shimla-cab-service) page covers this road in detail."),
+        P("The [Delhi to Shimla cab](/delhi-to-shimla-cab) page covers this road in detail."),
       ],
     },
     {

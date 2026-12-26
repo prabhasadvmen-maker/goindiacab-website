@@ -203,6 +203,11 @@ export function AgraClusterPage({ slug }: { slug: string }) {
           <Breadcrumb items={[{ label: "Home", href: "/" }, { label: MAIN.label, href: MAIN.href }, { label: p.label }]} />
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mt-6">
             <div className="lg:col-span-7 space-y-4">
+              <ul className="flex flex-wrap gap-2" aria-label="Topics">
+                {["Agra", p.label, "Taj Mahal", "Road Trip", "One Day Trip", "Yamuna Expressway"].map((tag) => (
+                  <li key={tag} className="text-sm font-semibold text-primary bg-primary/10 px-3 py-1 rounded-full">{tag}</li>
+                ))}
+              </ul>
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-tight">{p.h1}</h1>
               {p.intro.map((t, i) => <p key={i} className="text-gray-600 text-base sm:text-lg leading-relaxed">{inline(t, `intro${i}`)}</p>)}
               <div className="flex flex-wrap gap-3 pt-1">

@@ -1,6 +1,7 @@
 import Link from "next/link"
 import { GT_LINKS } from "@/src/data/goldenTriangle"
 import { PILLAR } from "@/src/data/goldenTriangle/shared"
+import { TOP_VISITOR_PLACES } from "@/src/data/goldenTriangle/topForVisitors"
 
 /**
  * Golden Triangle link block for the international country pages (/<locale>/private-car-with-driver-delhi-india).
@@ -187,6 +188,38 @@ const TEXT: Record<string, Text> = {
   },
 }
 
+const MORE: Record<string, string> = {
+  "en": "Top 10 places to add to your Golden Triangle",
+  "de": "10 beliebte Ziele zur Erweiterung des Goldenen Dreiecks",
+  "fr": "10 destinations à ajouter au Triangle d'or",
+  "it": "10 mete da aggiungere al Triangolo d'Oro",
+  "es": "10 destinos para ampliar el Triángulo de Oro",
+  "es-latam": "10 destinos para ampliar el Triángulo de Oro",
+  "pt-pt": "10 destinos para acrescentar ao Triângulo Dourado",
+  "pt": "10 destinos para ampliar o Triângulo Dourado",
+  "nl": "10 bestemmingen om aan de Gouden Driehoek toe te voegen",
+  "pl": "10 miejsc, o które warto rozszerzyć Złoty Trójkąt",
+  "sv": "10 resmål att lägga till Gyllene triangeln",
+  "nb": "10 reisemål å legge til Den gylne triangel",
+  "da": "10 rejsemål at føje til Den Gyldne Trekant",
+  "fi": "10 kohdetta Kultaisen kolmion jatkoksi",
+  "el": "10 προορισμοί για να επεκτείνετε το Χρυσό Τρίγωνο",
+  "cs": "10 míst, o která rozšířit Zlatý trojúhelník",
+  "ro": "10 destinații de adăugat la Triunghiul de Aur",
+  "hu": "10 úti cél az Aranyháromszög kiegészítésére",
+  "uk": "10 місць, які варто додати до Золотого трикутника",
+  "ru": "10 мест, которые стоит добавить к Золотому треугольнику",
+  "tr": "Altın Üçgen'e ekleyebileceğiniz 10 yer",
+  "ar": "10 وجهات تضيفها إلى المثلث الذهبي",
+  "he": "10 יעדים להוספה למשולש הזהב",
+  "zh": "金三角延伸行程：10个热门目的地",
+  "ja": "ゴールデン・トライアングルに加えたい10の目的地",
+  "ko": "골든 트라이앵글에 더할 인기 여행지 10곳",
+  "th": "10 จุดหมายยอดนิยมที่เพิ่มจากสามเหลี่ยมทองคำ",
+  "id": "10 destinasi tambahan untuk Segitiga Emas",
+  "vi": "10 điểm đến nên thêm vào Tam giác Vàng",
+}
+
 /** Locale-specific variants first (es-ES uses "coche", pt-PT European Portuguese), then the language. */
 function textFor(locale: string, lang: string): Text {
   const l = locale.toLowerCase()
@@ -205,6 +238,7 @@ const GROUPS: { key: keyof Pick<Text, "routes" | "itineraries" | "airport" | "ca
 
 export function GoldenTriangleIntlLinks({ locale, lang = "en" }: { locale: string; lang?: string }) {
   const t = textFor(locale, lang)
+  const more = MORE[Object.keys(TEXT).find((k) => TEXT[k] === t) ?? "en"]
   return (
     <section id="golden-triangle" className="rounded-2xl border border-primary-100 bg-primary-50 p-6 md:p-8">
       <h2 className="text-2xl md:text-3xl font-bold text-dark">{t.heading}</h2>
@@ -214,6 +248,17 @@ export function GoldenTriangleIntlLinks({ locale, lang = "en" }: { locale: strin
           {t.main}
         </Link>
       </p>
+      <h3 className="text-lg font-bold text-dark mt-6 mb-3">{more}</h3>
+      <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2" lang="en" dir="ltr">
+        {TOP_VISITOR_PLACES.map((p, i) => (
+          <li key={p.slug}>
+            <Link href={p.href} className="flex items-center gap-3 rounded-xl bg-white border border-border p-3 hover:border-primary hover:shadow-md transition">
+              <span className="w-7 h-7 rounded-full bg-primary text-white text-xs font-bold flex items-center justify-center shrink-0">{i + 1}</span>
+              <strong className="text-sm text-dark">{p.label}</strong>
+            </Link>
+          </li>
+        ))}
+      </ul>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-6">
         {GROUPS.map((g) => (
           <div key={g.key}>

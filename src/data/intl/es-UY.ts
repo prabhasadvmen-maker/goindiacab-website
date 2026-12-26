@@ -69,7 +69,7 @@ export const esUY: InternationalPage = {
       "La yerba conviene llevarla desde casa, cerrada y en la valija, respetando las normas de cada aduana. El chai, con leche, especias y bastante azúcar, será el otro compañero del camino."),
     s("Rambla y ríos sagrados",
       "Quien está acostumbrado a mirar el atardecer en la rambla va a entender enseguida el valor de la orilla en la India. En [Varanasi](/delhi-to-varanasi-cab-service) la vida se junta en las escalinatas del Ganges al amanecer y al caer el sol.",
-      "Varanasi queda lejos de Delhi: lo usual es volar o viajar en tren nocturno y contratar el auto allí. [Haridwar](/delhi-to-haridwar-cab) y [Rishikesh](/delhi-to-rishikesh-cab) están mucho más cerca y también ofrecen ceremonias de luces junto al río."),
+      "Varanasi queda lejos de Delhi: lo usual es volar o viajar en tren nocturno y contratar el auto allí. [Haridwar](/delhi-to-haridwar-cab-service) y [Rishikesh](/delhi-to-rishikesh-cab) están mucho más cerca y también ofrecen ceremonias de luces junto al río."),
     s("Fútbol, rugby y críquet",
       "Uruguay vive el fútbol con intensidad; la India reserva esa pasión para el críquet. Vas a ver partidos en cualquier baldío, y decir de dónde venís suele abrir una charla sobre los mundiales.",
       "Si querés ver un partido en estadio, comprá entradas solo en canales oficiales y avisá al chofer el horario de salida."),

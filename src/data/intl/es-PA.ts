@@ -116,7 +116,7 @@ export const esPA: InternationalPage = {
       "Ropa que cubra, pies descalzos y respeto al fotografiar.",
       "En algunos templos no se permite cuero."),
     s("Ríos sagrados",
-      "[Haridwar](/delhi-to-haridwar-cab) y [Rishikesh](/delhi-to-rishikesh-cab) ofrecen la ceremonia de las lámparas.",
+      "[Haridwar](/delhi-to-haridwar-cab-service) y [Rishikesh](/delhi-to-rishikesh-cab) ofrecen la ceremonia de las lámparas.",
       "[Varanasi](/delhi-to-varanasi-cab-service) requiere avión o tren nocturno."),
     s("Amritsar",
       "El Templo Dorado sirve comida gratuita a todos en [Amritsar](/delhi-to-amritsar-cab-service).",

@@ -1,6 +1,6 @@
 // Shared helpers for the Haridwar → Char Dham cluster pages. Page text lives in each page's data.ts.
 import type { LongPageConfig, Leg } from "@/src/components/charDham/CharDhamLongPage"
-import { fleetFor } from "@/src/app/haridwar-to-char-dham-yatra-taxi/data"
+import { fleetFor } from "@/src/app/(site)/haridwar-to-char-dham-yatra-taxi/data"
 import { RATE, fareRange } from "@/src/data/charDham/shared"
 import { T } from "@/src/lib/fareZones"
 import type { Block, Section } from "@/src/data/agraCluster/types"

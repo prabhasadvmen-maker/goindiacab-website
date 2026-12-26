@@ -108,7 +108,7 @@ export const ptBR: InternationalPage = {
         h3("Jaipur"),
         p("A Cidade Rosa, com o Forte Amber e o Hawa Mahal, completa o Triângulo Dourado; veja [Délhi–Jaipur](/delhi-to-jaipur-cab)."),
         h3("Himalaia: Dharamsala, Manali e Kasol"),
-        p("Para meditação budista tibetana, [McLeod Ganj](/delhi-to-mcleodganj-cab) perto de Dharamsala (cerca de 480 km). Para montanha e trilhas, [Manali](/delhi-to-manali-cab-service) e [Kasol](/delhi-to-kasol-cab-service). São viagens de um dia inteiro, com serra no final."),
+        p("Para meditação budista tibetana, [McLeod Ganj](/delhi-to-mcleodganj-cab) perto de Dharamsala (cerca de 480 km). Para montanha e trilhas, [Manali](/delhi-to-manali-cab) e [Kasol](/delhi-to-kasol-cab-service). São viagens de um dia inteiro, com serra no final."),
       ],
     },
     {

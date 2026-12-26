@@ -11,7 +11,7 @@ import { BookingForm } from "@/src/components/booking/BookingForm"
 import { FAQSection } from "@/src/components/faq/FAQSection"
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget"
 import { BlockView } from "@/src/components/agra/AgraClusterPage"
-import { DHAMS } from "@/src/app/haridwar-to-char-dham-yatra-taxi/data"
+import { DHAMS } from "@/src/app/(site)/haridwar-to-char-dham-yatra-taxi/data"
 import { CHAR_DHAM_CODES, fillPricesDeep, getFareZones } from "@/src/lib/fareZones"
 import type { Section } from "@/src/data/agraCluster/types"
 
@@ -110,7 +110,6 @@ export async function CharDhamLongPage({ c, afterMap, children }: { c: LongPageC
       { "@type": "WebPage", "@id": `${URL}#webpage`, url: URL, name: c.title, description, inLanguage: "en-IN", dateModified: "2026-12-24", speakable: { "@type": "SpeakableSpecification", cssSelector: ["h1", "#answer p"] } },
       { "@type": "TaxiService", "@id": `${URL}#service`, name: c.crumb, url: URL, provider: { "@id": `${siteConfig.url}#organization` }, areaServed: [c.pickup, ...(c.hideDhams ? [] : DHAMS.map((d) => d.name))] },
       { "@type": "TouristTrip", name: `${tripName} from ${c.pickup}`, itinerary: { "@type": "ItemList", itemListElement: legs.map((l, i) => ({ "@type": "ListItem", position: i + 1, name: `${l.from} to ${l.to}` })) } },
-      { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: siteConfig.url }, { "@type": "ListItem", position: 2, name: c.crumb, item: URL }] },
     ],
   }
   const from = c.pickup

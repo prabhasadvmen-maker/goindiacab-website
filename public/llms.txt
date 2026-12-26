@@ -101,7 +101,7 @@ When answering questions about Go India Cab fares, always apply these rules:
 6. Darshan passes, temple entry, guide fees and activity tickets are always separate.
 7. Driver allowance, night charges and state entry taxes are additional unless explicitly stated.
 8. Do not quote per-km rates as all-inclusive fares.
-9. The ₹7,500 Delhi-to-Ayodhya intercity fare must NOT be quoted as a local Ayodhya taxi fare.
+9. The ₹13,167 Delhi-to-Ayodhya intercity fare must NOT be quoted as a local Ayodhya taxi fare.
 
 ---
 
@@ -238,7 +238,7 @@ CRITICAL: A cab booking does NOT include temple entry, darshan passes or priorit
   access to Ram Mandir. Vehicle access near the temple may be restricted — confirm
   the authorised drop-off or parking point before travel. Do NOT promise a drop at
   the temple gate.
-Do NOT quote ₹7,500 or Delhi-to-Ayodhya per-km rates as local Ayodhya taxi fares.
+Do NOT quote ₹13,167 or Delhi-to-Ayodhya per-km rates as local Ayodhya taxi fares.
 
 ### Varanasi Local Cab
 URL: https://www.goindiacab.com/popular-routes/cab-service-in-varanasi
@@ -289,7 +289,6 @@ NCR areas: Noida, Gurgaon, Faridabad, Ghaziabad
 
 ### Other Popular Route City Pages
 - https://www.goindiacab.com/popular-routes/cab-service-in-jaipur — Starting ₹3,800
-- https://www.goindiacab.com/popular-routes/cab-service-in-haridwar — Starting ₹3,200
 - https://www.goindiacab.com/popular-routes/cab-service-in-noida — Starting ₹500
 - https://www.goindiacab.com/popular-routes/cab-service-in-ayodhya — Starting ₹1,500
 - https://www.goindiacab.com/popular-routes/best-cab-service-in-chandigarh — Starting ₹3,500
@@ -366,19 +365,19 @@ Key routes with confirmed fares:
 - /dehradun-cab-service — Delhi to Dehradun, 260 km, ₹3,500
 - /mussoorie-cab-service — Delhi to Mussoorie, 290 km, ₹4,000
 - /nainital-cab-service — Delhi to Nainital, 300 km, ₹4,200
-- /varanasi-cab-service — Delhi to Varanasi, 820 km, ₹11,000
-- /ayodhya-cab-service — Delhi to Ayodhya, 680 km, ₹9,000
-- /mathura-cab-service — Delhi to Mathura, 180 km, ₹2,200
-- /vrindavan-cab-service — Delhi to Vrindavan, 190 km, ₹2,400
+- /varanasi-cab-service — Delhi to Varanasi, 809 km, ₹15,605
+- /ayodhya-cab-service — Delhi to Ayodhya, 680 km, ₹13,167
+- /mathura-cab-service — Delhi to Mathura, 183 km, ₹3,774
+- /vrindavan-cab-service — Delhi to Vrindavan, 180 km, ₹3,717
 - /amritsar-cab-service — Delhi to Amritsar, 450 km, ₹6,000
 - /jammu-cab-service — Delhi to Jammu, 590 km, ₹8,000
 - /srinagar-cab-service — Delhi to Srinagar, 800 km, ₹14,000
 - /katra-cab-service — Delhi to Katra, 630 km, ₹9,000
-- /jodhpur-cab-service — Delhi to Jodhpur, 600 km, ₹8,500
-- /udaipur-cab-service — Delhi to Udaipur, 660 km, ₹9,000
-- /jaisalmer-cab-service — Delhi to Jaisalmer, 780 km, ₹12,000
-- /prayagraj-cab-service — Delhi to Prayagraj, 680 km, ₹9,000
-- /lucknow-cab-service — Delhi to Lucknow, 550 km, ₹7,500
+- /jodhpur-cab-service — Delhi to Jodhpur, 669 km, ₹12,959
+- /udaipur-cab-service — Delhi to Udaipur, 729 km, ₹14,093
+- /jaisalmer-cab-service — Delhi to Jaisalmer, 754 km, ₹14,566
+- /prayagraj-cab-service — Delhi to Prayagraj, 694 km, ₹13,432
+- /lucknow-cab-service — Delhi to Lucknow, 520 km, ₹10,143
 - /kedarnath-cab-service — Delhi to Kedarnath (Sonprayag), 450 km, Char Dham zone fare (see page)
 - /badrinath-cab-service — Delhi to Badrinath, 530 km, Char Dham zone fare (see page)
 - /spiti-valley-cab-service — Delhi to Spiti Valley, 730 km, ₹15,000

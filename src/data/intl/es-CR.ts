@@ -116,7 +116,7 @@ export const esCR: InternationalPage = {
       "En [Amritsar](/delhi-to-amritsar-cab-service) miles de personas comen gratis cada día en la cocina comunitaria, sentadas en el suelo sin distinción.",
       "Pasar la noche permite verlo al amanecer."),
     s("Ríos sagrados",
-      "En [Haridwar](/delhi-to-haridwar-cab) flotan lámparas al caer la tarde. [Rishikesh](/delhi-to-rishikesh-cab) combina yoga y descensos en balsa, algo que un aficionado al Pacuare reconocerá.",
+      "En [Haridwar](/delhi-to-haridwar-cab-service) flotan lámparas al caer la tarde. [Rishikesh](/delhi-to-rishikesh-cab) combina yoga y descensos en balsa, algo que un aficionado al Pacuare reconocerá.",
       "El rafting depende del nivel del río y de la temporada."),
     s("Ciudades del desierto y de los lagos",
       "[Jodhpur](/delhi-to-jodhpur-cab-service) se pinta de azul bajo su fuerte, [Udaipur](/delhi-to-udaipur-cab-service) flota entre palacios y [Jaisalmer](/delhi-to-jaisalmer-cab-service) se levanta sobre las dunas.",

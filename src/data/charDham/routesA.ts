@@ -201,7 +201,7 @@ export const haridwarToCharDham: CharDhamPage = {
         },
         {
           t: "p",
-          text: "Coming from Delhi first? You can travel to Haridwar by train and start the taxi here, or book our [Delhi to Char Dham taxi](/delhi-to-char-dham-yatra-taxi) from your door. For a Haridwar-only trip from Delhi, see [cab service in Haridwar](/popular-routes/cab-service-in-haridwar).",
+          text: "Coming from Delhi first? You can travel to Haridwar by train and start the taxi here, or book our [Delhi to Char Dham taxi](/delhi-to-char-dham-yatra-taxi) from your door. For a Haridwar-only trip from Delhi, see [cab service in Haridwar](/delhi-to-haridwar-cab-service).",
         },
       ],
     },

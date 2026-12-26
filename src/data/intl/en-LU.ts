@@ -94,7 +94,7 @@ export const enLU: InternationalPage = {
       heading: "Family visits across North India",
       blocks: [
         p("Visiting relatives usually means luggage, gifts and several addresses. Tell us the honest number of suitcases; six passengers do not fit comfortably in an Innova with six large cases. A Tempo Traveller or a second car solves it."),
-        p("We drive to [Chandigarh](/delhi-to-chandigarh-cab-service), [Amritsar](/delhi-to-amritsar-cab-service), [Jalandhar](/delhi-to-jalandhar-cab-service), [Dehradun](/delhi-to-dehradun-cab) and many towns between. If parents or an aunt are booking locally on your behalf, give us one person to take decisions so instructions do not cross."),
+        p("We drive to [Chandigarh](/delhi-to-chandigarh-cab), [Amritsar](/delhi-to-amritsar-cab-service), [Jalandhar](/delhi-to-jalandhar-cab-service), [Dehradun](/delhi-to-dehradun-cab-service) and many towns between. If parents or an aunt are booking locally on your behalf, give us one person to take decisions so instructions do not cross."),
         h3("Temples and pilgrimages"),
         p("Haridwar, Vrindavan and Ayodhya are frequent requests. Festival days bring road diversions and long walks from parking areas, so plan slack for older relatives."),
       ],
@@ -103,7 +103,7 @@ export const enLU: InternationalPage = {
       kind: "other",
       heading: "Escaping the heat: hill stations",
       blocks: [
-        p("School summer holidays fall in India's hottest and rainiest months. If that is when you must travel, plan hills. [Nainital](/delhi-to-nainital-cab), [Mussoorie](/delhi-to-mussoorie-cab) and [Shimla](/delhi-to-shimla-cab) offer cooler air, though June weekends are crowded and monsoon rain from July can close roads."),
+        p("School summer holidays fall in India's hottest and rainiest months. If that is when you must travel, plan hills. [Nainital](/delhi-to-nainital-cab-service), [Mussoorie](/delhi-to-mussoorie-cab-service) and [Shimla](/delhi-to-shimla-cab) offer cooler air, though June weekends are crowded and monsoon rain from July can close roads."),
         p("Mountain kilometres are slow. Break long climbs, sit children who feel sick towards the front and avoid arriving after dark."),
       ],
     },

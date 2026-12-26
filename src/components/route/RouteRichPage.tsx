@@ -49,7 +49,20 @@ function FareTable({ slug }: { slug: string }) {
   const doc = routeDoc(slug)!
   return (
     <div className="overflow-x-auto rounded-xl border border-gray-200 my-4">
-      <table className="w-full text-sm">
+      {/* Phones: one card per car, so no column is cut off. */}
+      <ul className="sm:hidden divide-y divide-gray-200">
+        {doc.fareTable.map((row) => (
+          <li key={row.carType} className="p-4">
+            <p className="font-bold text-gray-900">{row.carType} <span className="font-normal text-gray-500">· {row.capacity} seats</span></p>
+            <dl className="mt-2 grid grid-cols-2 gap-x-3 gap-y-2 text-sm">
+              <div><dt className="text-xs text-gray-500">One way</dt><dd className="font-semibold text-primary">{row.oneWay}</dd></div>
+              <div><dt className="text-xs text-gray-500">Round trip</dt><dd className="font-semibold text-primary">{row.roundTrip}</dd></div>
+              <div className="col-span-2"><dt className="text-xs text-gray-500">Extra KM</dt><dd className="text-gray-600">{row.extraKm}</dd></div>
+            </dl>
+          </li>
+        ))}
+      </ul>
+      <table className="hidden sm:table w-full text-sm">
         <caption className="sr-only">Delhi to {doc.destination} cab fare by car type</caption>
         <thead className="bg-primary text-white">
           <tr>
@@ -71,7 +84,7 @@ function FareTable({ slug }: { slug: string }) {
         </tbody>
       </table>
       <p className="text-xs text-gray-500 px-4 py-3 bg-gray-50 border-t border-gray-200">
-        Indicative fares, last updated {LAST_UPDATED}. Tolls, state entry tax, parking and night charges are extra; the exact fare is confirmed at booking.
+        Indicative fares, last updated {doc.updated ?? LAST_UPDATED}. Tolls, state entry tax, parking and night charges are extra; the exact fare is confirmed at booking.
       </p>
     </div>
   )
@@ -79,7 +92,7 @@ function FareTable({ slug }: { slug: string }) {
 
 const hasPrice = (v: string) => /\d/.test(v)
 
-const MAP_DEST: Record<string, string> = { Chandigarh: "Chandigarh", Nainital: "Nainital,+Uttarakhand", Dehradun: "Dehradun,+Uttarakhand", Shimla: "Shimla,+Himachal+Pradesh", Manali: "Manali,+Himachal+Pradesh", Kasol: "Kasol,+Himachal+Pradesh", Haridwar: "Haridwar,+Uttarakhand", Rishikesh: "Rishikesh,+Uttarakhand", Mussoorie: "Mussoorie,+Uttarakhand", "Jim Corbett": "Ramnagar,+Uttarakhand", Auli: "Auli,+Uttarakhand", Kausani: "Kausani,+Uttarakhand", Ranikhet: "Ranikhet,+Uttarakhand", Lansdowne: "Lansdowne,+Uttarakhand", Kullu: "Kullu,+Himachal+Pradesh", Dharamshala: "Dharamshala,+Himachal+Pradesh", McLeodganj: "McLeod+Ganj,+Himachal+Pradesh", Dalhousie: "Dalhousie,+Himachal+Pradesh", Palampur: "Palampur,+Himachal+Pradesh", Chamba: "Chamba,+Himachal+Pradesh", Jammu: "Jammu,+Jammu+and+Kashmir", Katra: "Katra,+Jammu+and+Kashmir", Srinagar: "Srinagar,+Jammu+and+Kashmir" }
+const MAP_DEST: Record<string, string> = { Chandigarh: "Chandigarh", Nainital: "Nainital,+Uttarakhand", Dehradun: "Dehradun,+Uttarakhand", Shimla: "Shimla,+Himachal+Pradesh", Manali: "Manali,+Himachal+Pradesh", Kasol: "Kasol,+Himachal+Pradesh", Haridwar: "Haridwar,+Uttarakhand", Rishikesh: "Rishikesh,+Uttarakhand", Mussoorie: "Mussoorie,+Uttarakhand", "Jim Corbett": "Ramnagar,+Uttarakhand", Auli: "Auli,+Uttarakhand", Kausani: "Kausani,+Uttarakhand", Ranikhet: "Ranikhet,+Uttarakhand", Lansdowne: "Lansdowne,+Uttarakhand", Kullu: "Kullu,+Himachal+Pradesh", Dharamshala: "Dharamshala,+Himachal+Pradesh", McLeodganj: "McLeod+Ganj,+Himachal+Pradesh", Dalhousie: "Dalhousie,+Himachal+Pradesh", Palampur: "Palampur,+Himachal+Pradesh", Chamba: "Chamba,+Himachal+Pradesh", Jammu: "Jammu,+Jammu+and+Kashmir", Katra: "Katra,+Jammu+and+Kashmir", Mathura: "Mathura,+Uttar+Pradesh", Vrindavan: "Vrindavan,+Uttar+Pradesh", Ayodhya: "Ayodhya,+Uttar+Pradesh", Varanasi: "Varanasi,+Uttar+Pradesh", Prayagraj: "Prayagraj,+Uttar+Pradesh", Lucknow: "Lucknow,+Uttar+Pradesh", Ajmer: "Ajmer,+Rajasthan", Pushkar: "Pushkar,+Rajasthan", Udaipur: "Udaipur,+Rajasthan", Jodhpur: "Jodhpur,+Rajasthan", Jaisalmer: "Jaisalmer,+Rajasthan", Amritsar: "Amritsar,+Punjab", Jalandhar: "Jalandhar,+Punjab", Ludhiana: "Ludhiana,+Punjab", Srinagar: "Srinagar,+Jammu+and+Kashmir" }
 
 export async function RouteRichPage({ slug }: { slug: string }) {
   const zones = await getFareZones()
@@ -246,7 +259,7 @@ export async function RouteRichPage({ slug }: { slug: string }) {
         </Container>
       </div>
 
-      {(dest === "Shimla" || dest === "Manali" || dest === "Kasol" || dest === "Haridwar" || dest === "Rishikesh" || dest === "Mussoorie" || dest === "Jim Corbett" || dest === "Auli" || dest === "Kausani" || dest === "Ranikhet" || dest === "Lansdowne" || dest === "Kullu" || dest === "Dharamshala" || dest === "McLeodganj" || dest === "Dalhousie" || dest === "Palampur" || dest === "Chamba" || dest === "Jammu" || dest === "Katra" || dest === "Srinagar") && <RouteVehicleCards doc={doc} />}
+      {(dest === "Shimla" || dest === "Manali" || dest === "Kasol" || dest === "Haridwar" || dest === "Rishikesh" || dest === "Mussoorie" || dest === "Jim Corbett" || dest === "Auli" || dest === "Kausani" || dest === "Ranikhet" || dest === "Lansdowne" || dest === "Kullu" || dest === "Dharamshala" || dest === "McLeodganj" || dest === "Dalhousie" || dest === "Palampur" || dest === "Chamba" || dest === "Jammu" || dest === "Katra" || dest === "Srinagar" || dest === "Mathura" || dest === "Vrindavan" || dest === "Ayodhya" || dest === "Varanasi" || dest === "Prayagraj" || dest === "Lucknow" || dest === "Ajmer" || dest === "Pushkar" || dest === "Udaipur" || dest === "Jodhpur" || dest === "Jaisalmer" || dest === "Amritsar" || dest === "Jalandhar" || dest === "Ludhiana") && <RouteVehicleCards doc={doc} />}
 
       <Container className="py-16">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
@@ -288,7 +301,7 @@ export async function RouteRichPage({ slug }: { slug: string }) {
             )}
 
             <section>
-              <RichText content={doc.intro} linker={linker} keyBase="intro" numbered={dest === "Chandigarh" || dest === "Nainital" || dest === "Dehradun" || dest === "Shimla" || dest === "Manali" || dest === "Kasol" || dest === "Haridwar" || dest === "Rishikesh" || dest === "Mussoorie" || dest === "Jim Corbett" || dest === "Auli" || dest === "Kausani" || dest === "Ranikhet" || dest === "Lansdowne" || dest === "Kullu" || dest === "Dharamshala" || dest === "McLeodganj" || dest === "Dalhousie" || dest === "Palampur" || dest === "Chamba" || dest === "Jammu" || dest === "Katra" || dest === "Srinagar"} />
+              <RichText content={doc.intro} linker={linker} keyBase="intro" numbered={dest === "Chandigarh" || dest === "Nainital" || dest === "Dehradun" || dest === "Shimla" || dest === "Manali" || dest === "Kasol" || dest === "Haridwar" || dest === "Rishikesh" || dest === "Mussoorie" || dest === "Jim Corbett" || dest === "Auli" || dest === "Kausani" || dest === "Ranikhet" || dest === "Lansdowne" || dest === "Kullu" || dest === "Dharamshala" || dest === "McLeodganj" || dest === "Dalhousie" || dest === "Palampur" || dest === "Chamba" || dest === "Jammu" || dest === "Katra" || dest === "Srinagar" || dest === "Mathura" || dest === "Vrindavan" || dest === "Ayodhya" || dest === "Varanasi" || dest === "Prayagraj" || dest === "Lucknow" || dest === "Ajmer" || dest === "Pushkar" || dest === "Udaipur" || dest === "Jodhpur" || dest === "Jaisalmer" || dest === "Amritsar" || dest === "Jalandhar" || dest === "Ludhiana"} />
             </section>
 
             {/* Doc sections, with the fare table under its heading */}
@@ -309,7 +322,7 @@ export async function RouteRichPage({ slug }: { slug: string }) {
                         <figcaption className="mt-2 text-xs text-gray-500">{section.photo.caption}</figcaption>
                       </figure>
                     )}
-                    {section.content && <RichText content={section.content} linker={linker} keyBase={`s${si}`} numbered={dest === "Chandigarh" || dest === "Nainital" || dest === "Dehradun" || dest === "Shimla" || dest === "Manali" || dest === "Kasol" || dest === "Haridwar" || dest === "Rishikesh" || dest === "Mussoorie" || dest === "Jim Corbett" || dest === "Auli" || dest === "Kausani" || dest === "Ranikhet" || dest === "Lansdowne" || dest === "Kullu" || dest === "Dharamshala" || dest === "McLeodganj" || dest === "Dalhousie" || dest === "Palampur" || dest === "Chamba" || dest === "Jammu" || dest === "Katra" || dest === "Srinagar"} />}
+                    {section.content && <RichText content={section.content} linker={linker} keyBase={`s${si}`} numbered={dest === "Chandigarh" || dest === "Nainital" || dest === "Dehradun" || dest === "Shimla" || dest === "Manali" || dest === "Kasol" || dest === "Haridwar" || dest === "Rishikesh" || dest === "Mussoorie" || dest === "Jim Corbett" || dest === "Auli" || dest === "Kausani" || dest === "Ranikhet" || dest === "Lansdowne" || dest === "Kullu" || dest === "Dharamshala" || dest === "McLeodganj" || dest === "Dalhousie" || dest === "Palampur" || dest === "Chamba" || dest === "Jammu" || dest === "Katra" || dest === "Srinagar" || dest === "Mathura" || dest === "Vrindavan" || dest === "Ayodhya" || dest === "Varanasi" || dest === "Prayagraj" || dest === "Lucknow" || dest === "Ajmer" || dest === "Pushkar" || dest === "Udaipur" || dest === "Jodhpur" || dest === "Jaisalmer" || dest === "Amritsar" || dest === "Jalandhar" || dest === "Ludhiana"} />}
                   </div>
                   {section.fareTable && <FareTable slug={slug} />}
                 </section>

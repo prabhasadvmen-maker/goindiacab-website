@@ -63,9 +63,9 @@ export const deAT: InternationalPage = {
           [
             ["[Rishikesh](/delhi-to-rishikesh-cab)", "240 km", "6–7 Std.", "~370 m"],
             ["[Mussoorie](/delhi-to-mussoorie-cab-service)", "290 km", "7–8 Std.", "~2.000 m"],
-            ["[Shimla](/delhi-to-shimla-cab-service)", "350 km", "7–9 Std.", "~2.200 m"],
+            ["[Shimla](/delhi-to-shimla-cab)", "350 km", "7–9 Std.", "~2.200 m"],
             ["[Dharamsala / McLeod Ganj](/delhi-to-mcleodganj-cab)", "480 km", "10–12 Std.", "~1.500–2.000 m"],
-            ["[Manali](/delhi-to-manali-cab-service)", "540 km", "12–14 Std.", "~2.000 m"],
+            ["[Manali](/delhi-to-manali-cab)", "540 km", "12–14 Std.", "~2.000 m"],
           ],
           "Richtwerte; Bergetappen sind langsam und wetterabhängig."
         ),

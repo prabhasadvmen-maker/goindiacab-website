@@ -235,7 +235,7 @@ Because most Delhi–Noida trips are short, the minimum fare often applies. For 
       },
       {
         title: "Onward Trips from Noida",
-        content: `Noida is the starting point of the Yamuna Expressway, so many travellers combine a Noida pickup with a trip to [Agra](/delhi-to-agra-cab-service) or [Mathura](/delhi-to-mathura-cab-service). Others head to [Haridwar](/popular-routes/cab-service-in-haridwar) via Ghaziabad and Meerut. Ask for an outstation quote and we price the full trip from your Noida address.`,
+        content: `Noida is the starting point of the Yamuna Expressway, so many travellers combine a Noida pickup with a trip to [Agra](/delhi-to-agra-cab-service) or [Mathura](/delhi-to-mathura-cab-service). Others head to [Haridwar](/popular-routes/best-cab-service-in-haridwar) via Ghaziabad and Meerut. Ask for an outstation quote and we price the full trip from your Noida address.`,
       },
       {
         title: "Tips for Delhi–Noida Travel",

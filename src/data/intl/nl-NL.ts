@@ -107,7 +107,7 @@ export const nlNL: InternationalPage = {
         ul(
           "**Triund (McLeod Ganj):** dagtocht of overnachting met uitzicht op de Dhauladhar.",
           "**Kasol en de Parvati-vallei:** rustige wandelingen langs de rivier; zie [Delhi–Kasol](/delhi-to-kasol-cab-service).",
-          "**Manali:** vertrekpunt voor hogere tochten; zie [Delhi–Manali](/delhi-to-manali-cab-service).",
+          "**Manali:** vertrekpunt voor hogere tochten; zie [Delhi–Manali](/delhi-to-manali-cab).",
           "**Spiti-vallei:** afgelegen, hoog en alleen in de zomer goed bereikbaar; zie [Delhi–Spiti](/delhi-to-spiti-valley-cab-service).",
           "**Rishikesh:** wandelingen naar watervallen en raften buiten de moesson."
         ),

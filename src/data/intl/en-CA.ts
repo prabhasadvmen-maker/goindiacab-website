@@ -72,7 +72,7 @@ export const enCA: InternationalPage = {
           "Approximate. Village roads off the highway can add time, especially after dark."
         ),
         p("There are good stops on the way, such as the dhabas around Murthal, about an hour north of Delhi, known for parathas. On the return trip, start early so you reach the airport with plenty of time; international check-in at Delhi needs at least three hours, and long Punjab drives can be slowed by roadworks or fog."),
-        p("See the route pages for [Delhi to Chandigarh](/delhi-to-chandigarh-cab-service), [Delhi to Ludhiana](/delhi-to-ludhiana-cab-service), [Delhi to Jalandhar](/delhi-to-jalandhar-cab-service) and [Delhi to Amritsar](/delhi-to-amritsar-cab-service)."),
+        p("See the route pages for [Delhi to Chandigarh](/delhi-to-chandigarh-cab), [Delhi to Ludhiana](/delhi-to-ludhiana-cab-service), [Delhi to Jalandhar](/delhi-to-jalandhar-cab-service) and [Delhi to Amritsar](/delhi-to-amritsar-cab-service)."),
       ],
     },
     {
@@ -101,7 +101,7 @@ export const enCA: InternationalPage = {
         h3("Jaipur"),
         p("About 280 km from Delhi; Amber Fort and the old city. See [Delhi to Jaipur cab](/delhi-to-jaipur-cab)."),
         h3("Himachal Pradesh"),
-        p("From Punjab it is a short hop into the hills: [Dharamshala](/delhi-to-dharamshala-cab-service), [Dalhousie](/delhi-to-dalhousie-cab-service) and [Shimla](/delhi-to-shimla-cab-service) are popular breaks from the wedding rush."),
+        p("From Punjab it is a short hop into the hills: [Dharamshala](/delhi-to-dharamshala-cab-service), [Dalhousie](/delhi-to-dalhousie-cab-service) and [Shimla](/delhi-to-shimla-cab) are popular breaks from the wedding rush."),
         h3("Delhi"),
         p("Gurdwara Bangla Sahib, India Gate, Humayun's Tomb and Chandni Chowk; see [cab service in Delhi](/cab-service-in-delhi)."),
       ],

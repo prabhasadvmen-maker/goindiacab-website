@@ -100,7 +100,7 @@ export const enBG: InternationalPage = {
       "Cover up at shrines, leave shoes outside.",
       "Ask before portraits."),
     s("River ceremonies",
-      "[Haridwar](/delhi-to-haridwar-cab) and [Rishikesh](/delhi-to-rishikesh-cab) offer lamps at dusk.",
+      "[Haridwar](/delhi-to-haridwar-cab-service) and [Rishikesh](/delhi-to-rishikesh-cab) offer lamps at dusk.",
       "Arrive early."),
     s("Yoga",
       "Many courses run in Rishikesh. Check the teacher's standing and your visa.",

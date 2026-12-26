@@ -125,7 +125,7 @@ export const rishikesh: GTPage = {
           [["Delhi to Rishikesh", "≈250 km", "5–6 h"], ["Rishikesh to Delhi", "≈250 km", "5–6 h"], ["Delhi to Agra", "≈230 km", "3.5–4 h"], ["Agra to Jaipur", "≈240 km", "4.5–5 h"], ["Jaipur to Delhi", "≈270–290 km", "4.5–6 h"]],
           "Typical times without long stops.",
         ),
-        P("The published Delhi to Rishikesh distance is about 250 km, as our [Delhi to Rishikesh cab](/delhi-to-rishikesh-cab-service) page shows."),
+        P("The published Delhi to Rishikesh distance is about 250 km, as our [Delhi to Rishikesh cab](/delhi-to-rishikesh-cab) page shows."),
       ],
     },
     {

@@ -142,7 +142,7 @@ export const enCY: InternationalPage = {
       "Stay close to the airport before an early flight. Traffic can double a journey without warning.",
       "Search the car for chargers and glasses, and collect your receipt."),
     s("Second trip ideas",
-      "Look to Shekhawati's painted mansions, the Kumaon lakes around [Nainital](/delhi-to-nainital-cab) or a flight south to Kerala after a short northern loop.",
+      "Look to Shekhawati's painted mansions, the Kumaon lakes around [Nainital](/delhi-to-nainital-cab-service) or a flight south to Kerala after a short northern loop.",
       "Tell us your favourites from the first visit."),
     s("What to send us",
       "Dates, cities, passengers, bags, flight numbers and anything that must happen on a set day.",

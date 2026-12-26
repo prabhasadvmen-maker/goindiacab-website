@@ -119,7 +119,7 @@ export const esCL: InternationalPage = {
       "Los safaris de [Jim Corbett](/delhi-to-jim-corbett-cab-service) se reservan con permiso; el puma que rara vez se deja ver en Torres del Paine tiene aquí su equivalente en el tigre.",
       "Lleve binoculares."),
     s("Nainital y los lagos de altura",
-      "Para una escapada tranquila, [Nainital](/delhi-to-nainital-cab) ofrece un lago entre cerros y botes de colores.",
+      "Para una escapada tranquila, [Nainital](/delhi-to-nainital-cab-service) ofrece un lago entre cerros y botes de colores.",
       "Dos noches alcanzan."),
     s("En familia",
       "Con niños, menos ciudades y más piscina. Cada dos horas, una pausa.",

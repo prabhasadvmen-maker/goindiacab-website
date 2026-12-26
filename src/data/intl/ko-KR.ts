@@ -109,7 +109,7 @@ export const koKR: InternationalPage = {
         h3("리시케시"),
         p("요가와 갠지스 강변의 저녁 의식(강가 아르띠)으로 유명한 [리시케시](/delhi-to-rishikesh-cab)는 델리에서 약 240km입니다."),
         h3("심라·마날리"),
-        p("여름(4~6월) 더위를 피하려면 [심라](/delhi-to-shimla-cab-service)나 [마날리](/delhi-to-manali-cab-service) 같은 산악 휴양지를 추천합니다. 이동 시간이 길어 최소 3~4일이 필요합니다."),
+        p("여름(4~6월) 더위를 피하려면 [심라](/delhi-to-shimla-cab)나 [마날리](/delhi-to-manali-cab) 같은 산악 휴양지를 추천합니다. 이동 시간이 길어 최소 3~4일이 필요합니다."),
       ],
     },
     {

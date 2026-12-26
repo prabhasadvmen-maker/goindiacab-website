@@ -137,7 +137,7 @@ export const huHU: InternationalPage = {
         h3("Dzsaipur"),
         p("Az Amber erőd, a Szelek palotája, a városi palota és a Dzsantar Mantar csillagvizsgáló, bazárok textilekkel és ékszerekkel."),
         h3("Ha több ideje van"),
-        p("Udaipur, a tavak városa ([Delhi–Udaipur](/delhi-to-udaipur-cab-service)), vagy a hegyekben [Mussoorie](/delhi-to-mussoorie-cab-service) és [Shimla](/delhi-to-shimla-cab-service)."),
+        p("Udaipur, a tavak városa ([Delhi–Udaipur](/delhi-to-udaipur-cab-service)), vagy a hegyekben [Mussoorie](/delhi-to-mussoorie-cab-service) és [Shimla](/delhi-to-shimla-cab)."),
       ],
     },
     {

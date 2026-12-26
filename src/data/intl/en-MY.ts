@@ -74,7 +74,7 @@ export const enMY: InternationalPage = {
         h3("Jaipur and Rajasthan"),
         p("Amber Fort, Hawa Mahal and the bazaars of the Pink City make Jaipur the third point of the Golden Triangle. From Jaipur many Malaysian families continue to [Ajmer](/delhi-to-ajmer-cab-service), about 135 km further, for the Dargah of Khwaja Moinuddin Chishti, and to the lake town of Pushkar next door."),
         h3("Shimla, Manali and the hills"),
-        p("From March to June, Malaysians often head to the mountains for cool weather and snow views. [Shimla](/delhi-to-shimla-cab-service) is about 350 km and [Manali](/delhi-to-manali-cab-service) about 540 km from Delhi; both need a full day's drive, so plan an overnight stop or an early start."),
+        p("From March to June, Malaysians often head to the mountains for cool weather and snow views. [Shimla](/delhi-to-shimla-cab) is about 350 km and [Manali](/delhi-to-manali-cab) about 540 km from Delhi; both need a full day's drive, so plan an overnight stop or an early start."),
         h3("Rishikesh and Haridwar"),
         p("For yoga, the Ganga Aarti and a short break from the cities, [Rishikesh](/delhi-to-rishikesh-cab) is about 240 km from Delhi."),
       ],
