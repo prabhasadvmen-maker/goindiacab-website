@@ -11,7 +11,7 @@ import { StatsSection } from "@/src/components/home/StatsSection";
 
 export const metadata: Metadata = {
   title: "About Us – Our Founders | Go India Cab",
-  description: "About Go India Cab, a Delhi taxi company: our story, mission and founders Dharmendra Yadav and Rahul Mishra.",
+  description: "About Go India Cab, a Pan India cab service based in Delhi: our story, mission and founders Dharmendra Yadav and Rahul Mishra.",
   alternates: { canonical: `${siteConfig.url}/about-us` }
 };
 
@@ -84,23 +84,15 @@ export default function AboutPage() {
       </div>
 
       <Container className="py-20">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-24">
-          <div className="order-2 lg:order-1 relative rounded-2xl overflow-hidden shadow-xl h-[400px] md:h-[500px]">
-            <Image 
-              src="https://www.goindiacab.com/Goindia-services.png.webp" 
-              alt="About Go India Cab"
-              fill sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-              className="object-cover"
-            />
-          </div>
-          <div className="order-1 lg:order-2">
+        <div className="max-w-3xl mx-auto mb-24">
+          <div>
             <h2 className="text-3xl font-bold text-dark mb-6">Our Story</h2>
             <div className="w-16 h-1 bg-accent-bright mb-6 rounded-full"></div>
             <p className="text-gray-text mb-4 leading-relaxed">
-              Founded over a decade ago, <strong>Go India Cab</strong> has grown to become one of the most trusted and reliable taxi service providers in Delhi NCR and across North India. What started with a small fleet of cars has now expanded into a comprehensive travel solutions network.
+              Founded over a decade ago, <strong>Go India Cab</strong> has grown to become one of the most trusted and reliable Pan India cab service providers, with its home base in Delhi NCR. What started with a small fleet of cars has now expanded into a comprehensive travel solutions network.
             </p>
             <p className="text-gray-text mb-8 leading-relaxed">
-              We are a unit of Go My Trails Adventures Pvt. Ltd, dedicated to providing safe, comfortable, and affordable mobility solutions. Whether it&apos;s a quick local drop, a corporate trip, or a multi-day outstation tour, we treat every journey with the utmost care and professionalism.
+              We are a unit of Go My Trails Adventures Pvt. Ltd, offering safe, comfortable and affordable cab service across India, from Delhi, Mumbai and Bangalore to Jaipur, Chandigarh and Amritsar. Whether it&apos;s a quick local drop, a corporate trip, or a multi-day outstation tour, we treat every journey with the utmost care and professionalism.
             </p>
 
             <h3 className="text-xl font-bold text-dark mb-4">Mission & Vision</h3>
