@@ -2,17 +2,164 @@ import Link from "next/link";
 import { siteConfig } from "@/src/config/site";
 import { MapPin, Phone, Mail, Headset } from "lucide-react";
 
+// Footer link sections. Long lists show the first VISIBLE_LINKS, the rest open with "See more".
+const VISIBLE_LINKS = 7;
+
+const headingClass = "text-lg font-bold mb-6 pb-3 lg:min-h-[4.75rem] flex items-end relative after:absolute after:left-0 after:bottom-0 after:h-1 after:w-10 after:rounded-full after:bg-accent-bright";
+
+const linkSections: { title: string; links: [string, string][] }[] = [
+  {
+    title: "Taxi Tour Packages",
+    links: [
+      ["/cab-service-in-delhi", "Taxi Package in Delhi"],
+      ["/taxi/punjab-taxi-service-from-delhi", "Punjab Taxi Package from Delhi"],
+      ["/taxi/uttar-pradesh-taxi-service-from-delhi", "Uttar Pradesh Taxi Package from Delhi"],
+      ["/taxi/uttarakhand-taxi-service-from-delhi", "Uttarakhand Taxi Package from Delhi"],
+      ["/taxi/rajasthan-taxi-service-from-delhi", "Rajasthan Taxi Package from Delhi"],
+      ["/taxi/jammu-kashmir-taxi-service-from-delhi", "Jammu & Kashmir Taxi Package from Delhi"],
+      ["/taxi/delhi-to-himachal-taxi-service", "Himachal Tour Package from Delhi"],
+    ],
+  },
+  {
+    title: "Popular Routes",
+    links: [
+      ["/popular-routes/cab-service-in-agra", "Cab Service in Agra"],
+      ["/popular-routes/cab-service-in-ayodhya", "Cab Service in Ayodhya"],
+      ["/popular-routes/cab-service-in-dehradun", "Cab Service in Dehradun"],
+      ["/popular-routes/cab-service-in-jaipur", "Cab Service in Jaipur"],
+      ["/popular-routes/cab-service-in-varanasi", "Cab Service in Varanasi"],
+      ["/popular-routes/cab-service-in-delhi", "Cab Service in Delhi"],
+      ["/popular-routes/cab-service-in-noida", "Cab Service in Noida"],
+      ["/popular-routes/cab-service-in-chandigarh", "Cab Service in Chandigarh"],
+      ["/popular-routes/best-cab-service-in-chandigarh", "Best Cab Service in Chandigarh"],
+      ["/popular-routes/best-cab-service-in-haridwar", "Best Cab Service in Haridwar"],
+      ["/taxi-service-in-gurgaon", "Taxi Service in Gurgaon"],
+      ["/taxi-service-in-ghaziabad", "Taxi Service in Ghaziabad"],
+      ["/taxi-service-in-faridabad", "Taxi Service in Faridabad"],
+    ],
+  },
+  {
+    title: "Out Station Taxi Services",
+    links: [
+      ["/taxi/delhi-to-himachal-taxi-service", "Delhi To Himachal Pradesh Taxi Service"],
+      ["/taxi/uttarakhand-taxi-service-from-delhi", "Delhi To Uttarakhand Taxi Service"],
+      ["/taxi/jammu-kashmir-taxi-service-from-delhi", "Delhi To Jammu Kashmir Taxi Service"],
+      ["/taxi/rajasthan-taxi-service-from-delhi", "Delhi To Rajasthan Taxi Service"],
+      ["/taxi/uttar-pradesh-taxi-service-from-delhi", "Delhi To Uttar Pradesh Taxi Service"],
+      ["/taxi/punjab-taxi-service-from-delhi", "Delhi To Punjab Taxi Service"],
+    ],
+  },
+  {
+    title: "Tempo Traveller in Delhi",
+    links: [
+      ["/tempo-traveller-on-rent-in-delhi", "Tempo Traveller on Rent in Delhi"],
+      ["/9-seater-tempo-traveller-in-delhi", "9 Seater Tempo Traveller"],
+      ["/12-seater-tempo-traveller-in-delhi", "12 Seater Tempo Traveller"],
+      ["/16-seater-tempo-traveller-in-delhi", "16 Seater Tempo Traveller"],
+      ["/20-seater-tempo-traveller-in-delhi", "20 Seater Tempo Traveller"],
+      ["/22-seater-tempo-traveller-in-delhi", "22 Seater Tempo Traveller"],
+      ["/26-seater-tempo-traveller-in-delhi", "26 Seater Tempo Traveller"],
+    ],
+  },
+  {
+    title: "Cabs by City",
+    links: [
+      ["/cab-service-in-mumbai", "Cab Service in Mumbai"],
+      ["/cab-service-in-bangalore", "Cab Service in Bangalore"],
+      ["/outstation-cabs-in-hyderabad", "Cab Service in Hyderabad"],
+      ["/cab-service-in-ahmedabad", "Cab Service in Ahmedabad"],
+      ["/cab-service-in-lucknow", "Cab Service in Lucknow"],
+      ["/cab-service-in-amritsar", "Cab Service in Amritsar"],
+    ],
+  },
+  {
+    title: "Char Dham from Your City",
+    links: [
+      ["/char-dham-yatra-taxi-service", "Char Dham Yatra Taxi Service"],
+      ["/delhi-to-char-dham-yatra-taxi", "Char Dham Yatra from Delhi"],
+      ["/haridwar-to-char-dham-yatra-taxi", "Char Dham Yatra from Haridwar"],
+      ["/dehradun-to-char-dham-yatra-taxi", "Char Dham Yatra from Dehradun"],
+      ["/rishikesh-to-char-dham-yatra-taxi", "Char Dham Yatra from Rishikesh"],
+      ["/char-dham-yatra-taxi-service-from-mumbai", "Char Dham Yatra from Mumbai"],
+      ["/char-dham-yatra-taxi-service-from-ahmedabad", "Char Dham Yatra from Ahmedabad"],
+      ["/char-dham-yatra-taxi-service-from-pune", "Char Dham Yatra from Pune"],
+      ["/char-dham-yatra-taxi-service-from-bangalore", "Char Dham Yatra from Bangalore"],
+      ["/char-dham-yatra-taxi-service-from-hyderabad", "Char Dham Yatra from Hyderabad"],
+      ["/char-dham-yatra-taxi-service-from-jaipur", "Char Dham Yatra from Jaipur"],
+      ["/char-dham-yatra-taxi-service-from-kolkata", "Char Dham Yatra from Kolkata"],
+      ["/char-dham-yatra-taxi-service-from-surat", "Char Dham Yatra from Surat"],
+      ["/char-dham-yatra-taxi-service-from-rajkot", "Char Dham Yatra from Rajkot"],
+      ["/char-dham-yatra-taxi-service-from-agra", "Char Dham Yatra from Agra"],
+    ],
+  },
+  {
+    title: "Golden Triangle Taxi",
+    links: [
+      ["/golden-triangle-with-udaipur-cab", "Golden Triangle with Udaipur"],
+      ["/golden-triangle-with-ranthambore-cab", "Golden Triangle with Ranthambore"],
+      ["/golden-triangle-with-varanasi-cab", "Golden Triangle with Varanasi"],
+      ["/golden-triangle-with-amritsar-cab", "Golden Triangle with Amritsar"],
+      ["/golden-triangle-with-ayodhya-cab", "Golden Triangle with Ayodhya"],
+      ["/golden-triangle-with-jaisalmer-cab", "Golden Triangle with Jaisalmer"],
+      ["/golden-triangle-with-jodhpur-cab", "Golden Triangle with Jodhpur"],
+      ["/golden-triangle-with-rishikesh-cab", "Golden Triangle with Rishikesh"],
+      ["/golden-triangle-with-fatehpur-sikri-cab", "Golden Triangle with Fatehpur Sikri"],
+      ["/golden-triangle-with-pushkar-cab", "Golden Triangle with Pushkar"],
+    ],
+  },
+  {
+    title: "Agra & Jaipur Routes",
+    links: [
+      ["/delhi-to-agra-cab-service", "Delhi to Agra Cab"],
+      ["/delhi-to-agra-same-day-return-taxi", "Delhi Agra Same Day Return Taxi"],
+      ["/delhi-to-agra-tempo-traveller", "Delhi to Agra Tempo Traveller"],
+      ["/noida-to-agra-taxi", "Noida to Agra Taxi"],
+      ["/gurgaon-to-agra-taxi", "Gurgaon to Agra Taxi"],
+      ["/ghaziabad-to-agra-taxi", "Ghaziabad to Agra Taxi"],
+      ["/faridabad-to-agra-taxi", "Faridabad to Agra Taxi"],
+      ["/agra-to-delhi-taxi", "Agra to Delhi Taxi"],
+      ["/agra-to-jaipur-taxi", "Agra to Jaipur Taxi"],
+      ["/delhi-to-jaipur-cab", "Delhi to Jaipur Cab"],
+      ["/jaipur-to-delhi-taxi", "Jaipur to Delhi Taxi"],
+    ],
+  },
+  {
+    title: "Delhi Outstation Cabs",
+    links: [
+      ["/delhi-to-haridwar-cab-service", "Delhi to Haridwar Cab"],
+      ["/delhi-to-shimla-cab", "Delhi to Shimla Cab"],
+      ["/delhi-to-manali-cab", "Delhi to Manali Cab"],
+      ["/delhi-to-nainital-cab-service", "Delhi to Nainital Cab"],
+      ["/delhi-to-mussoorie-cab-service", "Delhi to Mussoorie Cab"],
+      ["/delhi-to-jim-corbett-cab-service", "Delhi to Jim Corbett Cab"],
+      ["/delhi-to-rishikesh-cab", "Delhi to Rishikesh Cab"],
+      ["/delhi-to-amritsar-cab-service", "Delhi to Amritsar Cab"],
+      ["/delhi-to-lucknow-cab-service", "Delhi to Lucknow Cab"],
+      ["/delhi-to-chandigarh-cab", "Delhi to Chandigarh Cab"],
+      ["/delhi-to-khatu-shyam-cab-service", "Delhi to Khatu Shyam Cab"],
+      ["/delhi-to-kasol-cab-service", "Delhi to Kasol Cab"],
+      ["/delhi-to-jalandhar-cab-service", "Delhi to Jalandhar Cab"],
+      ["/delhi-to-ludhiana-cab-service", "Delhi to Ludhiana Cab"],
+      ["/delhi-to-prayagraj-cab-service", "Delhi to Prayagraj Cab"],
+      ["/delhi-to-vrindavan-cab-service", "Delhi to Vrindavan Cab"],
+      ["/delhi-to-mathura-cab-service", "Delhi to Mathura Cab"],
+      ["/delhi-to-pushkar-cab-service", "Delhi to Pushkar Cab"],
+      ["/delhi-to-udaipur-cab-service", "Delhi to Udaipur Cab"],
+    ],
+  },
+];
+
 export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
     <footer className="bg-white text-gray-900 pt-16 border-t-4 border-primary">
       <div className="max-w-[1400px] mx-auto px-4 xl:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-12 gap-y-12 mb-16 relative z-10">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 items-start gap-x-8 gap-y-12 mb-16 relative z-10">
           
           {/* Column 1 - Contact Us */}
           <div>
-            <h3 className="text-lg font-bold mb-8 pb-3 relative after:absolute after:left-0 after:bottom-0 after:h-1 after:w-10 after:rounded-full after:bg-accent-bright">Contact Us</h3>
+            <h3 className={headingClass}>Contact Us</h3>
             <ul className="space-y-4 text-sm font-medium text-gray-600">
               <li className="flex items-start">
                 <MapPin className="w-5 h-5 mr-3 text-primary shrink-0 mt-1" />
@@ -55,64 +202,29 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Column 2 - Taxi Tour Packages */}
-          <div>
-            <h3 className="text-lg font-bold mb-8 pb-3 relative after:absolute after:left-0 after:bottom-0 after:h-1 after:w-10 after:rounded-full after:bg-accent-bright">Taxi Tour Packages</h3>
-            <ul className="space-y-4 text-sm font-medium text-gray-600">
-              <li><Link href="/cab-service-in-delhi" className="hover:text-primary hover:underline underline-offset-4 transition">Taxi Package in Delhi</Link></li>
-              <li><Link href="/taxi/punjab-taxi-service-from-delhi" className="hover:text-primary hover:underline underline-offset-4 transition">Punjab Taxi Package from Delhi</Link></li>
-              <li><Link href="/taxi/uttar-pradesh-taxi-service-from-delhi" className="hover:text-primary hover:underline underline-offset-4 transition">Uttar Pradesh Taxi Package from Delhi</Link></li>
-              <li><Link href="/taxi/uttarakhand-taxi-service-from-delhi" className="hover:text-primary hover:underline underline-offset-4 transition">Uttarakhand Taxi Package from Delhi</Link></li>
-              <li><Link href="/taxi/rajasthan-taxi-service-from-delhi" className="hover:text-primary hover:underline underline-offset-4 transition">Rajasthan Taxi Package from Delhi</Link></li>
-              <li><Link href="/taxi/jammu-kashmir-taxi-service-from-delhi" className="hover:text-primary hover:underline underline-offset-4 transition">Jammu & Kashmir Taxi Package from Delhi</Link></li>
-              <li><Link href="/taxi/delhi-to-himachal-taxi-service" className="hover:text-primary hover:underline underline-offset-4 transition">Himachal Tour Package from Delhi</Link></li>
-            </ul>
-          </div>
-
-          {/* Column 3 - Popular Routes */}
-          <div>
-            <h3 className="text-lg font-bold mb-8 pb-3 relative after:absolute after:left-0 after:bottom-0 after:h-1 after:w-10 after:rounded-full after:bg-accent-bright">Popular Routes</h3>
-            <ul className="space-y-4 text-sm font-medium text-gray-600">
-              <li><Link href="/popular-routes/cab-service-in-agra" className="hover:text-primary hover:underline underline-offset-4 transition">Cab Service in Agra</Link></li>
-              <li><Link href="/popular-routes/cab-service-in-ayodhya" className="hover:text-primary hover:underline underline-offset-4 transition">Cab Service in Ayodhya</Link></li>
-              <li><Link href="/popular-routes/cab-service-in-dehradun" className="hover:text-primary hover:underline underline-offset-4 transition">Cab Service in Dehradun</Link></li>
-              <li>
-                <Link href="/popular-routes/cab-service-in-jaipur" className="block pb-4 border-b border-gray-200 hover:text-primary hover:underline underline-offset-4 transition">Cab Service in Jaipur</Link>
-              </li>
-              <li className="pt-2"><Link href="/popular-routes/cab-service-in-varanasi" className="hover:text-primary hover:underline underline-offset-4 transition">Cab Service in Varanasi</Link></li>
-              <li><Link href="/taxi-service-in-gurgaon" className="hover:text-primary hover:underline underline-offset-4 transition">Taxi Service in Gurgaon</Link></li>
-              <li><Link href="/taxi-service-in-ghaziabad" className="hover:text-primary hover:underline underline-offset-4 transition">Taxi Service in Ghaziabad</Link></li>
-              <li><Link href="/taxi-service-in-faridabad" className="hover:text-primary hover:underline underline-offset-4 transition">Taxi Service in Faridabad</Link></li>
-            </ul>
-          </div>
-
-          {/* Column 4 - Out Station Taxi Services */}
-          <div>
-            <h3 className="text-lg font-bold mb-8 pb-3 relative after:absolute after:left-0 after:bottom-0 after:h-1 after:w-10 after:rounded-full after:bg-accent-bright">Out Station Taxi Services</h3>
-            <ul className="space-y-4 text-sm font-medium text-gray-600">
-              <li><Link href="/taxi/delhi-to-himachal-taxi-service" className="hover:text-primary hover:underline underline-offset-4 transition">Delhi To Himachal Pradesh Taxi Service</Link></li>
-              <li><Link href="/taxi/uttarakhand-taxi-service-from-delhi" className="hover:text-primary hover:underline underline-offset-4 transition">Delhi To Uttarakhand Taxi Service</Link></li>
-              <li><Link href="/taxi/jammu-kashmir-taxi-service-from-delhi" className="hover:text-primary hover:underline underline-offset-4 transition">Delhi To Jammu Kashmir Taxi Service</Link></li>
-              <li><Link href="/taxi/rajasthan-taxi-service-from-delhi" className="hover:text-primary hover:underline underline-offset-4 transition">Delhi To Rajasthan Taxi Service</Link></li>
-              <li><Link href="/taxi/uttar-pradesh-taxi-service-from-delhi" className="hover:text-primary hover:underline underline-offset-4 transition">Delhi To Uttar Pradesh Taxi Service</Link></li>
-              <li><Link href="/taxi/punjab-taxi-service-from-delhi" className="hover:text-primary hover:underline underline-offset-4 transition">Delhi To Punjab Taxi Service</Link></li>
-            </ul>
-          </div>
+          {linkSections.map((section, i) => (
+            <div key={section.title}>
+              <h3 className={headingClass}>{section.title}</h3>
+              {/* CSS-only toggle: every link stays in the HTML for search engines. */}
+              {section.links.length > VISIBLE_LINKS && (
+                <input type="checkbox" id={`footer-more-${i}`} className="peer sr-only" />
+              )}
+              <ul className="space-y-4 text-sm font-medium text-gray-600 peer-checked:[&>li]:list-item">
+                {section.links.map(([href, label], n) => (
+                  <li key={href} className={n >= VISIBLE_LINKS ? "hidden" : undefined}>
+                    <Link href={href} className="hover:text-primary hover:underline underline-offset-4 transition">{label}</Link>
+                  </li>
+                ))}
+              </ul>
+              {section.links.length > VISIBLE_LINKS && (
+                <label htmlFor={`footer-more-${i}`} className="mt-4 inline-flex cursor-pointer items-center rounded-full border border-primary px-4 py-1.5 text-xs font-bold text-primary hover:bg-primary hover:text-white transition peer-focus-visible:ring-2 peer-focus-visible:ring-primary [&>.less]:hidden peer-checked:[&>.less]:inline peer-checked:[&>.more]:hidden">
+                  <span className="more">See more (+{section.links.length - VISIBLE_LINKS})</span>
+                  <span className="less">See less</span>
+                </label>
+              )}
+            </div>
+          ))}
         </div>
-        <nav aria-label="Cab service by city" className="border-t border-gray-200 py-6 text-sm font-medium text-gray-600 flex flex-wrap gap-x-5 gap-y-2">
-          <span className="font-semibold text-gray-900">Cabs by city:</span>
-          <Link href="/cab-service-in-mumbai" className="hover:text-primary hover:underline underline-offset-4 transition">Mumbai</Link>
-          <Link href="/cab-service-in-bangalore" className="hover:text-primary hover:underline underline-offset-4 transition">Bangalore</Link>
-          <Link href="/outstation-cabs-in-hyderabad" className="hover:text-primary hover:underline underline-offset-4 transition">Hyderabad</Link>
-          <Link href="/cab-service-in-ahmedabad" className="hover:text-primary hover:underline underline-offset-4 transition">Ahmedabad</Link>
-          <Link href="/cab-service-in-lucknow" className="hover:text-primary hover:underline underline-offset-4 transition">Lucknow</Link>
-          <Link href="/cab-service-in-kanpur" className="hover:text-primary hover:underline underline-offset-4 transition">Kanpur</Link>
-          <Link href="/cab-service-in-amritsar" className="hover:text-primary hover:underline underline-offset-4 transition">Amritsar</Link>
-          <Link href="/cab-service-in-ludhiana" className="hover:text-primary hover:underline underline-offset-4 transition">Ludhiana</Link>
-          <Link href="/cab-service-in-jalandhar" className="hover:text-primary hover:underline underline-offset-4 transition">Jalandhar</Link>
-          <Link href="/cab-service-in-ambala" className="hover:text-primary hover:underline underline-offset-4 transition">Ambala</Link>
-          <Link href="/cab-service-in-azamgarh" className="hover:text-primary hover:underline underline-offset-4 transition">Azamgarh</Link>
-        </nav>
       </div>
 
       {/* Bottom Bar */}
