@@ -10,9 +10,57 @@ import Link from "next/link";
 import { StatsSection } from "@/src/components/home/StatsSection";
 
 export const metadata: Metadata = {
-  title: "About Us | GoIndiaCab",
-  description: "Learn more about Go India Cab, our mission, vision, and why we are the best taxi service provider in Delhi NCR and across India.",
+  title: "About Us – Our Founders | Go India Cab",
+  description: "About Go India Cab, a Delhi taxi company: our story, mission and founders Dharmendra Yadav and Rahul Mishra.",
   alternates: { canonical: `${siteConfig.url}/about-us` }
+};
+
+const founders: {
+  name: string;
+  role: string;
+  photo: string;
+  text: string[];
+  points: string[];
+  tagline?: string;
+  vision?: string;
+  quote?: string;
+}[] = [
+  {
+    name: "Dharmendra Yadav",
+    role: "Founder",
+    photo: "/team/dharmendra-yadav.jpg",
+    tagline: "Building India's Next Travel-Tech Brand 🇮🇳",
+    text: [
+      "Dharmendra Yadav is the Founder of Go India Cab, with a vision to build India's next travel-tech brand, one that brings technology and genuine hospitality together.",
+      "He believes that booking a ride should be as easy as sending a message: a clear fare, a confirmed driver and support that answers when it matters. Under his leadership, Go India Cab is working towards a simpler, smarter and more transparent way to travel across India.",
+    ],
+    vision: "To make Go India Cab a trusted Indian travel-tech brand for travellers at home and from around the world.",
+    points: [
+      "Technology that makes booking simple",
+      "Transparent and fair pricing",
+      "Reliable drivers and well-maintained vehicles",
+      "Customer support that stays with the journey",
+    ],
+    quote: "We are not just moving people from one place to another. We are building a travel experience India can be proud of.",
+  },
+  {
+    name: "Rahul Mishra",
+    role: "Co-Founder",
+    photo: "/team/rahul-mishra-co-founder.jpg",
+    text: [
+      "Rahul Mishra is the co-founder of Go India Cab and also represents the company in the travel trade, building relationships with people who plan journeys for others.",
+      "From family tours to group travel, the aim is to make booking easy and to keep support within reach before and during the trip.",
+    ],
+    points: ["Travel trade partnerships", "Family and group travel", "Responsive trip support"],
+  },
+];
+
+const founderSchema = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: siteConfig.fullName,
+  url: siteConfig.url,
+  founder: founders.map((f) => ({ "@type": "Person", name: f.name, jobTitle: f.role, image: `${siteConfig.url}${f.photo}` })),
 };
 
 export default function AboutPage() {
@@ -61,6 +109,46 @@ export default function AboutPage() {
             </p>
           </div>
         </div>
+
+        <section id="founders" className="mb-24 scroll-mt-24">
+          <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(founderSchema) }} />
+          <SectionTitle title="Meet Our Founders" subtitle="The people behind Go India Cab." />
+          <div className="max-w-5xl mx-auto space-y-10">
+            {founders.map((f, i) => (
+              <article key={f.name} className={`flex flex-col gap-8 items-center rounded-3xl border border-border bg-gray-50 p-5 sm:p-8 ${i % 2 ? "md:flex-row-reverse" : "md:flex-row"}`}>
+                <div className="relative w-full max-w-xs shrink-0 aspect-[5/8] overflow-hidden rounded-2xl shadow-lg md:w-72">
+                  <Image src={f.photo} alt={`${f.name}, ${f.role} of Go India Cab`} fill sizes="(max-width: 768px) 320px, 288px" className="object-cover object-bottom" />
+                </div>
+                <div className="flex-1">
+                  <span className="inline-block rounded-full bg-primary/10 px-3 py-1 text-xs font-bold uppercase tracking-wide text-primary">{f.role}</span>
+                  <h3 className="mt-3 text-2xl md:text-3xl font-bold text-dark">{f.name}</h3>
+                  {f.tagline && <p className="mt-1 text-lg font-bold text-primary">{f.tagline}</p>}
+                  <div className="my-4 h-1 w-12 rounded-full bg-accent-bright"></div>
+                  {f.text.map((t) => (
+                    <p key={t} className="mb-3 text-gray-text leading-relaxed">{t}</p>
+                  ))}
+                  {f.vision && (
+                    <>
+                      <h4 className="mt-5 text-lg font-bold text-dark">Vision</h4>
+                      <p className="mt-1 text-gray-text leading-relaxed">{f.vision}</p>
+                    </>
+                  )}
+                  {f.vision && <h4 className="mt-5 text-lg font-bold text-dark">Focus areas</h4>}
+                  <ul className="mt-3 space-y-2">
+                    {f.points.map((point) => (
+                      <li key={point} className="flex items-center gap-2 font-semibold text-dark">
+                        <CheckCircle className="w-5 h-5 shrink-0 text-accent" /> {point}
+                      </li>
+                    ))}
+                  </ul>
+                  {f.quote && (
+                    <blockquote className="mt-6 border-l-4 border-accent pl-4 text-lg italic text-dark">&ldquo;{f.quote}&rdquo;</blockquote>
+                  )}
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
 
         <div className="mb-24">
           <SectionTitle title="Why Choose Us" subtitle="We stand out from the competition because we put our customers first." />

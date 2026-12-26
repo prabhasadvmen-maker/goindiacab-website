@@ -67,6 +67,13 @@ export default function Header() {
         {/* Right Nav Links: Blog, Download App, Login */}
         <div className="flex items-center gap-2 sm:gap-4">
           <Link
+            href="/about-us"
+            className="hidden md:inline-block whitespace-nowrap text-xs sm:text-sm font-bold text-gray-700 hover:text-primary transition-colors"
+          >
+            About Us
+          </Link>
+
+          <Link
             href="/blogs"
             className="hidden sm:inline-block text-xs sm:text-sm font-bold text-gray-700 hover:text-primary transition-colors"
           >
