@@ -18,6 +18,7 @@ export const metadata: Metadata = {
 const founders: {
   name: string;
   role: string;
+  otherRole?: string;
   photo: string;
   text: string[];
   points: string[];
@@ -46,12 +47,16 @@ const founders: {
   {
     name: "Rahul Mishra",
     role: "Co-Founder",
-    photo: "/team/rahul-mishra-co-founder.jpg",
+    otherRole: "Founder, Go My Trails Adventures Pvt. Ltd.",
+    photo: "/team/rahul-mishra.jpg",
+    tagline: "Taking Indian Travel to the World 🌍",
     text: [
-      "Rahul Mishra is the co-founder of Go India Cab and also represents the company in the travel trade, building relationships with people who plan journeys for others.",
-      "From family tours to group travel, the aim is to make booking easy and to keep support within reach before and during the trip.",
+      "Rahul Mishra's connection with travel began in 2012 through his family's legacy. In 2018 he co-founded Go India Cab with Dharmendra Yadav, with limited resources and no established network, visiting offices and meeting people in person to earn their trust one relationship at a time.",
+      "That small beginning later led to Go My Trails Adventures Private Limited, which he founded. Today he is working to make travel across India seamless, comfortable and memorable for guests from every corner of the world.",
     ],
-    points: ["Travel trade partnerships", "Family and group travel", "Responsive trip support"],
+    vision: "To build a globally trusted travel and hospitality brand that brings hotels, transport, local guides, personalised itineraries and travel assistance under one roof.",
+    points: ["International travellers", "Global travel partnerships", "Customised itineraries", "Transparent service"],
+    quote: "We started with a dream. We are building it with dedication. And we aspire to take it to the world.",
   },
 ];
 
@@ -107,26 +112,39 @@ export default function AboutPage() {
           <SectionTitle title="Meet Our Founders" subtitle="The people behind Go India Cab." />
           <div className="max-w-5xl mx-auto space-y-10">
             {founders.map((f, i) => (
-              <article key={f.name} className={`flex flex-col gap-8 items-center rounded-3xl border border-border bg-gray-50 p-5 sm:p-8 ${i % 2 ? "md:flex-row-reverse" : "md:flex-row"}`}>
-                <div className="relative w-full max-w-xs shrink-0 aspect-[5/8] overflow-hidden rounded-2xl shadow-lg md:w-72">
-                  <Image src={f.photo} alt={`${f.name}, ${f.role} of Go India Cab`} fill sizes="(max-width: 768px) 320px, 288px" className="object-cover object-bottom" />
+              <article key={f.name} className="rounded-3xl border border-border bg-gray-50 p-5 sm:p-8">
+                <div className={`flex flex-col gap-8 ${i % 2 ? "md:flex-row-reverse" : "md:flex-row"}`}>
+                  <div className="relative w-full max-w-sm mx-auto shrink-0 aspect-[4/5] overflow-hidden rounded-2xl shadow-lg md:mx-0 md:w-80 md:aspect-auto md:self-stretch md:min-h-[420px]">
+                    <Image src={f.photo} alt={`${f.name}, ${f.role} of Go India Cab`} fill sizes="(max-width: 768px) 384px, 320px" className="object-cover object-center" />
+                  </div>
+                  <div className="flex-1">
+                    <span className="inline-block rounded-full bg-primary/10 px-3 py-1 text-xs font-bold uppercase tracking-wide text-primary">{f.role}</span>
+                    <h3 className="mt-3 text-2xl md:text-3xl font-bold text-dark">{f.name}</h3>
+                    {f.otherRole && <p className="mt-1 text-sm font-semibold text-gray-text">{f.otherRole}</p>}
+                    {f.tagline && (
+                      <p className="mt-1 text-lg font-bold text-primary">
+                        {f.tagline.replace(" 🇮🇳", "")}
+                        {f.tagline.includes("🇮🇳") && (
+                          // Windows has no flag emoji, so the flag is drawn here
+                          <span role="img" aria-label="India" className="ml-2 inline-block h-3.5 w-5 rounded-[2px] border border-border bg-[linear-gradient(#ff9933_33%,#fff_33%_66%,#138808_66%)]" />
+                        )}
+                      </p>
+                    )}
+                    <div className="my-4 h-1 w-12 rounded-full bg-accent-bright"></div>
+                    {f.text.map((t) => (
+                      <p key={t} className="mb-3 text-gray-text leading-relaxed">{t}</p>
+                    ))}
+                    {f.vision && (
+                      <>
+                        <h4 className="mt-5 text-lg font-bold text-dark">Vision</h4>
+                        <p className="mt-1 text-gray-text leading-relaxed">{f.vision}</p>
+                      </>
+                    )}
+                  </div>
                 </div>
-                <div className="flex-1">
-                  <span className="inline-block rounded-full bg-primary/10 px-3 py-1 text-xs font-bold uppercase tracking-wide text-primary">{f.role}</span>
-                  <h3 className="mt-3 text-2xl md:text-3xl font-bold text-dark">{f.name}</h3>
-                  {f.tagline && <p className="mt-1 text-lg font-bold text-primary">{f.tagline}</p>}
-                  <div className="my-4 h-1 w-12 rounded-full bg-accent-bright"></div>
-                  {f.text.map((t) => (
-                    <p key={t} className="mb-3 text-gray-text leading-relaxed">{t}</p>
-                  ))}
-                  {f.vision && (
-                    <>
-                      <h4 className="mt-5 text-lg font-bold text-dark">Vision</h4>
-                      <p className="mt-1 text-gray-text leading-relaxed">{f.vision}</p>
-                    </>
-                  )}
-                  {f.vision && <h4 className="mt-5 text-lg font-bold text-dark">Focus areas</h4>}
-                  <ul className="mt-3 space-y-2">
+                <div className="mt-8 border-t border-border pt-6">
+                  <h4 className="text-lg font-bold text-dark">Focus areas</h4>
+                  <ul className="mt-3 grid gap-3 sm:grid-cols-2">
                     {f.points.map((point) => (
                       <li key={point} className="flex items-center gap-2 font-semibold text-dark">
                         <CheckCircle className="w-5 h-5 shrink-0 text-accent" /> {point}
