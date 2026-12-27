@@ -21,6 +21,8 @@ const founders: {
   otherRole?: string;
   photo: string;
   text: string[];
+  story?: { heading?: string; paragraphs: string[] }[];
+  signature?: string[];
   points: string[];
   tagline?: string;
   vision?: string;
@@ -51,10 +53,35 @@ const founders: {
     photo: "/team/rahul-mishra.jpg",
     tagline: "Taking Indian Travel to the World 🌍",
     text: [
-      "Rahul Mishra's connection with travel began in 2012 through his family's legacy. In 2018 he co-founded Go India Cab with Dharmendra Yadav, with limited resources and no established network, visiting offices and meeting people in person to earn their trust one relationship at a time.",
-      "That small beginning later led to Go My Trails Adventures Private Limited, which he founded. Today he is working to make travel across India seamless, comfortable and memorable for guests from every corner of the world.",
+      "My journey in the travel industry is not just a story of building a business; it is a story of belief, determination, relationships and a dream that started long before the company existed.",
+      "My connection with the travel industry goes back to 2012, when I first became familiar with the world of travel through my family’s legacy. What began as an interest gradually developed into a vision to create something meaningful of my own.",
+      "In 2018, alongside my friend and business partner Dharmendra, I took the first step towards that vision by establishing Go India Cab. We had no established network, no marketing support, no big office setup and very limited financial resources. What we had was the courage to start, the willingness to work hard and the determination to earn people’s trust.",
     ],
-    vision: "To build a globally trusted travel and hospitality brand that brings hotels, transport, local guides, personalised itineraries and travel assistance under one roof.",
+    story: [
+      {
+        paragraphs: [
+          "We personally visited offices, met people, walked from one place to another and introduced our services. Every meeting, every challenge and every small opportunity became a building block of our journey.",
+          "With time, that small beginning evolved into a bigger vision, leading to the establishment of Go My Trails Adventures Private Limited, where I serve as the Founder, while also continuing my journey as Co-Founder of Go India Cab.",
+          "Today, our ambition is to make travelling across India a seamless, comfortable and memorable experience for people from every corner of the world.",
+        ],
+      },
+      {
+        heading: "My Vision: Taking Indian Travel to the World",
+        paragraphs: [
+          "I envision building a globally trusted travel and hospitality brand that brings together everything an international traveller needs under one roof — carefully selected hotels, reliable transportation, professional local guides, personalised itineraries and seamless travel assistance.",
+          "I strongly believe that international travellers deserve more than just a holiday package. They deserve authentic experiences, transparent services, genuine hospitality and a team that takes responsibility for every detail of their journey.",
+        ],
+      },
+      {
+        heading: "Beyond Business, A Lifelong Mission",
+        paragraphs: [
+          "I don’t see travel as just an industry or a source of business. I see it as an opportunity to connect cultures, create memories, build relationships and showcase the incredible diversity of India to the world.",
+          "My goal is not simply to build another travel company. It is to create a name that international travellers, travel agencies and global business partners recognise for trust, quality, commitment and excellence.",
+          "The journey that started with limited resources in 2018 continues with an unlimited vision today.",
+        ],
+      },
+    ],
+    signature: ["Rahul Mishra", "Founder, Go My Trails Adventures Private Limited", "Co-Founder, Go India Cab"],
     points: ["International travellers", "Global travel partnerships", "Customised itineraries", "Transparent service"],
     quote: "We started with a dream. We are building it with dedication. And we aspire to take it to the world.",
   },
@@ -142,6 +169,14 @@ export default function AboutPage() {
                     )}
                   </div>
                 </div>
+                {f.story?.map((block) => (
+                  <div key={block.paragraphs[0]} className="mt-6">
+                    {block.heading && <h4 className="mb-2 text-lg font-bold text-dark">{block.heading}</h4>}
+                    {block.paragraphs.map((t) => (
+                      <p key={t} className="mb-3 text-gray-text leading-relaxed">{t}</p>
+                    ))}
+                  </div>
+                ))}
                 <div className="mt-8 border-t border-border pt-6">
                   <h4 className="text-lg font-bold text-dark">Focus areas</h4>
                   <ul className="mt-3 grid gap-3 sm:grid-cols-2">
@@ -153,6 +188,14 @@ export default function AboutPage() {
                   </ul>
                   {f.quote && (
                     <blockquote className="mt-6 border-l-4 border-accent pl-4 text-lg italic text-dark">&ldquo;{f.quote}&rdquo;</blockquote>
+                  )}
+                  {f.signature && (
+                    <p className="mt-4 text-gray-text">
+                      <span className="block font-bold text-dark">— {f.signature[0]}</span>
+                      {f.signature.slice(1).map((line) => (
+                        <span key={line} className="block text-sm">{line}</span>
+                      ))}
+                    </p>
                   )}
                 </div>
               </article>
