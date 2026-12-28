@@ -56,6 +56,8 @@ const nextConfig: NextConfig = {
       { source: '/:path*', has: [{ type: 'host' as const, value: 'goindiacab.com' }], destination: 'https://www.goindiacab.com/:path*', permanent: true },
       // Two Haridwar cab pages competed for the same search; the stronger one stays.
       { source: '/popular-routes/cab-service-in-haridwar', destination: '/popular-routes/best-cab-service-in-haridwar', permanent: true },
+      // Two Jaipur cab pages: the popular-routes one is the page that stays.
+      { source: '/cab-service-in-jaipur', destination: '/popular-routes/cab-service-in-jaipur', permanent: true },
       { source: '/best-cab-service-in-delhi', destination: '/cab-service-in-delhi', permanent: true },
       ...moved.map(([from, to]) => ({
         source: `/${from}/private-car-with-driver-delhi-india`,

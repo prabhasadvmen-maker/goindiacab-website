@@ -10,6 +10,8 @@ export interface LayoutBlog {
   content: string;
   excerpt?: string;
   coverImage?: string;
+  /** Shows a smaller cover beside the introduction instead of across the full width. */
+  coverBeside?: boolean;
   author?: string;
   tags?: string[];
   faqs?: { question: string; answer: string }[];
@@ -144,7 +146,7 @@ export function BlogLayout({ blog, date }: { blog: LayoutBlog; date?: string }) 
 
           <article className="min-w-0">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            {blog.coverImage && <img src={blog.coverImage} alt={blog.title} className="mb-6 h-auto w-full rounded-2xl" />}
+            {blog.coverImage && <img src={blog.coverImage} alt={blog.title} className={`h-auto w-full rounded-2xl ${blog.coverBeside ? "mb-5 sm:float-right sm:ml-6 sm:w-1/2 lg:w-[26rem]" : "mb-6"}`} />}
             <p className="mb-4 text-sm text-gray-text">
               By {blog.author || "GoIndiaCab Team"}
               {date && ` · ${date}`}
@@ -152,7 +154,7 @@ export function BlogLayout({ blog, date }: { blog: LayoutBlog; date?: string }) 
             {blog.excerpt && (
               <p className="mb-6 rounded-r-xl border-l-4 border-primary bg-primary/5 px-4 py-3 italic text-gray-text">{blog.excerpt}</p>
             )}
-            <div className="blog-content [&_h2]:scroll-mt-24" dangerouslySetInnerHTML={{ __html: labelTables(html) }} />
+            <div className={`blog-content [&_h2]:scroll-mt-24 ${blog.coverBeside ? "[&_h2:first-of-type]:clear-both sm:[&_table]:!table" : ""}`} dangerouslySetInnerHTML={{ __html: labelTables(html) }} />
           </article>
         </div>
       </Container>

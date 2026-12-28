@@ -1,5 +1,6 @@
 "use client";
 
+import { openDatePicker } from "@/src/lib/openDatePicker";
 import { useGoogleRating } from "@/src/hooks/useGoogleRating";
 import { formatCount } from "@/src/lib/googleRating";
 
@@ -466,7 +467,7 @@ function Segmented<T extends string>({ name, value, onChange, options, className
   );
 }
 
-export function CabSearchWidget() {
+export function CabSearchWidget({ heading = "India's Top Rated Car Rental Service" }: { heading?: string } = {}) {
   const google = useGoogleRating();
   const router = useRouter();
   const [tab, setTab] = useState<"outstation" | "airport" | "hourly">("outstation");
@@ -833,7 +834,7 @@ export function CabSearchWidget() {
                 <div className={clsx("grid grid-cols-1 gap-1.5", isRoundTrip ? "sm:grid-cols-4" : "sm:grid-cols-3")}>
 
                   {/* DATE */}
-                  <div className="p-1 px-3 bg-[#f8fafc] rounded-xl border border-gray-200 flex items-center gap-2 min-w-0">
+                  <div onClick={openDatePicker} className="p-1 px-3 bg-[#f8fafc] rounded-xl border border-gray-200 flex items-center gap-2 min-w-0 cursor-pointer">
                     <div className="w-7 h-7 rounded-lg bg-accent-100 text-accent flex items-center justify-center flex-shrink-0">
                       <Calendar className="w-3.5 h-3.5" />
                     </div>
@@ -852,7 +853,7 @@ export function CabSearchWidget() {
 
                   {/* RETURN DATE (round trip only) */}
                   {isRoundTrip && (
-                    <div className="p-1 px-3 bg-[#f8fafc] rounded-xl border border-gray-200 flex items-center gap-2 min-w-0">
+                    <div onClick={openDatePicker} className="p-1 px-3 bg-[#f8fafc] rounded-xl border border-gray-200 flex items-center gap-2 min-w-0 cursor-pointer">
                       <div className="w-7 h-7 rounded-lg bg-green-100 text-green-600 flex items-center justify-center flex-shrink-0">
                         <Calendar className="w-3.5 h-3.5" />
                       </div>
@@ -924,8 +925,8 @@ export function CabSearchWidget() {
         {/* Rating Section */}
         <div className="flex flex-col items-center justify-center mt-6 mb-2 z-10 relative">
           <div className="flex items-center gap-3 mb-4">
-            <span className="text-white font-bold text-lg sm:text-xl drop-shadow-md tracking-wide">
-              India&apos;s Top Rated Car Rental Service
+            <span className="text-center text-white font-bold text-lg sm:text-xl drop-shadow-md tracking-wide">
+              {heading}
             </span>
           </div>
 

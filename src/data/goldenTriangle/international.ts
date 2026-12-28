@@ -50,6 +50,7 @@ const foreignTourists: GTPage = {
         {
           t: "ul",
           items: [
+            "Fill in the [e-Arrival Card for India](/blog/india-e-arrival-card) and the Air Suvidha health form at home. Both are free.",
             "Give us a number that works on WhatsApp while you are in India; the driver contacts you there.",
             "Late-night arrival? Many visitors spend the first night at an Aerocity hotel next to the airport and start the circuit next morning.",
             "Details on terminals, waiting time and luggage are on the [Golden Triangle airport transfer](/golden-triangle-airport-transfer) page.",

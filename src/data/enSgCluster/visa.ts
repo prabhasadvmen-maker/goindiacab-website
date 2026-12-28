@@ -125,6 +125,7 @@ export const visa: ClusterPage = {
           "Board with passport, printed ETA and return ticket.",
           "At Delhi Terminal 3, clear immigration, collect bags and walk out to meet your driver."
         ),
+        p("India now also asks every passenger for the free **Air Suvidha** health form. Our [India e-Arrival Card walkthrough](/blog/india-e-arrival-card) covers both forms field by field."),
         p("A simple habit helps: set a phone reminder for three days before departure that says \"e-Arrival card and send flight number to driver\". Both take a few minutes and remove two sources of stress at once."),
       ],
     },

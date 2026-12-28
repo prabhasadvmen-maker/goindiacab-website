@@ -26,6 +26,7 @@ export const pagesE: ClusterPage[] = [
         blocks: [
           p("US citizens need a visa to enter India. Most tourists apply for an e-Visa online, which is issued before departure and presented at immigration. **Apply only on the official government portal,** because many look-alike websites charge extra fees. Rules, fees and processing times change, so check the official site close to your travel date."),
           p("Your passport must be valid for the period the rules require and have blank pages. Make two copies and keep them apart from the original, along with a digital copy in your email. The US State Department publishes travel advisories and a program for enrolling your trip, which many travelers find helpful. Ask your doctor or a travel clinic about vaccines, malaria precautions and prescriptions well before you leave."),
+          p("Within 72 hours before landing, complete the free [India e-Arrival Card](/blog/india-e-arrival-card) and the Air Suvidha health form. The guide shows every field."),
           p("This page offers practical guidance, not legal advice. For visa questions, always rely on the official portal and your airline."),
         ],
       },

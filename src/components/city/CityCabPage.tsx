@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { CUST } from "@/src/data/city/photos"
 import Link from "next/link"
 import Image from "next/image"
 import { siteConfig } from "@/src/config/site"
@@ -14,6 +15,7 @@ import { Star, ShieldCheck, Headphones, Phone, MapPin } from "lucide-react"
 import { inline } from "@/src/components/agra/AgraClusterPage"
 import { GuestPhotoFigure } from "@/src/components/common/GuestPhotoFigure"
 import type { CityPageData } from "@/src/data/city/types"
+import { gujaratLinks, withCityLinks } from "@/src/data/city/gujaratLinks"
 import type { Block } from "@/src/data/enUsCluster/types"
 import { AgraRateList, type AgraRates } from "@/src/components/route/AgraRateList"
 
@@ -83,6 +85,8 @@ function Blocks({ blocks, id }: { blocks: Block[]; id: string }) {
 export function CityCabPage({ c, rates }: { c: CityPageData; rates?: AgraRates | null }) {
   const URL_ = `${siteConfig.url}${c.path}`
   const HERO = c.hero
+  const gujarat = gujaratLinks(c.path)
+  const sections = withCityLinks(c.sections, c.path)
   const anchor = (i: number) => `part-${i + 1}`
   const title = c.metaTitle
   const service = {
@@ -138,12 +142,14 @@ export function CityCabPage({ c, rates }: { c: CityPageData; rates?: AgraRates |
       { badge: "Premium / Group", badgeColor: "bg-primary-100 text-primary-dark", btn: "bg-primary-dark hover:bg-primary text-white", photo: r.newFleet ? "/vehicles/innova-crysta-2024.png" : "/vehicles/innova-crysta-cab.png", zoom: "", title: "Innova Crysta", sub: "Innova Crysta", specs: ["7 Passengers", "Extra Luggage", "Luxury Seats"] },
       ...(r.newFleet ? [{ badge: "Group / Tour", badgeColor: "bg-accent-100 text-accent-ink", btn: "bg-accent hover:bg-accent-dark text-white", photo: "/vehicles/force-urbania-group-van-crop.jpg", zoom: "", cover: true, title: "Tempo Traveller", sub: "Force Urbania or equivalent", specs: ["9 to 16 Passengers", "Large Luggage Space", "Pushback Seats"] }] : []),
     ] as { badge: string; badgeColor: string; btn: string; photo: string; zoom: string; cover?: boolean; title: string; sub: string; specs: string[] }[]
+    const coverPhoto = [HERO, ...Object.values(CUST)].find((p) => p.src === r.cover.src)
+    const tallCover = !r.cover.contain && !!coverPhoto && coverPhoto.height >= coverPhoto.width
     return (
       <div className="bg-white min-h-screen" lang="en-IN">
         <JsonLd data={service} />
         <JsonLd data={webPage} />
         <JsonLd data={article} />
-        <CabSearchWidget />
+        <CabSearchWidget heading={c.heroHeading} />
 
         <div className="bg-white py-12 md:py-16 text-gray-900 border-b border-gray-200">
           <Container>
@@ -163,8 +169,8 @@ export function CityCabPage({ c, rates }: { c: CityPageData; rates?: AgraRates |
                   <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center gap-2 bg-white border border-primary text-primary font-bold text-sm px-5 py-3 rounded-xl hover:bg-primary hover:text-white transition"><Phone className="w-4 h-4" /> {siteConfig.phone.booking1}</a>
                 </div>
               </div>
-              <div className="lg:col-span-5 relative h-[280px] md:h-[380px] rounded-2xl overflow-hidden shadow-2xl">
-                <Image src={r.cover.src} alt={r.cover.alt} fill sizes="(max-width: 768px) 100vw, 42vw" className={r.cover.contain ? "object-contain p-6 bg-gray-50" : "object-cover"} style={r.cover.position ? { objectPosition: r.cover.position } : undefined} priority />
+              <div className={`lg:col-span-5 relative rounded-2xl overflow-hidden shadow-2xl ${tallCover ? `${coverPhoto.height > coverPhoto.width ? "aspect-[4/5]" : "aspect-square"} w-full max-w-[440px] mx-auto` : "h-[280px] md:h-[380px]"}`}>
+                <Image src={r.cover.src} alt={r.cover.alt} fill sizes="(max-width: 768px) 100vw, 42vw" className={r.cover.contain ? "object-contain p-6 bg-gray-50" : "object-cover"} style={r.cover.position && !tallCover ? { objectPosition: r.cover.position } : undefined} priority />
               </div>
             </div>
           </Container>
@@ -224,7 +230,7 @@ export function CityCabPage({ c, rates }: { c: CityPageData; rates?: AgraRates |
                 </ol>
               </nav>
 
-              {c.sections.map((s, i) => (
+              {sections.map((s, i) => (
                 <section key={s.heading} id={anchor(i)} className="flow-root scroll-mt-24">
                   <h2 className="text-2xl sm:text-3xl font-black text-dark mb-4">{s.heading}</h2>
                   {c.photos[i] && <GuestPhotoFigure photo={c.photos[i]} />}
@@ -248,6 +254,32 @@ export function CityCabPage({ c, rates }: { c: CityPageData; rates?: AgraRates |
                       </div>
                     ))}
                   </div>
+                </section>
+              )}
+
+              {gujarat && (
+                <section className="rounded-2xl border border-border p-6 md:p-8">
+                  <h2 className="text-2xl font-black text-dark">Gujarat cab service near {c.name}</h2>
+                  <p className="text-gray-text mt-2 leading-relaxed">The closest cities by road come first. Each page has its own fares, distances and travel advice.</p>
+                  <ul className="grid sm:grid-cols-2 gap-3 mt-5">
+                    {gujarat.near.map((l) => (
+                      <li key={l.href} className="rounded-xl border border-border bg-gray-light px-4 py-3">
+                        <Link href={l.href} className="text-primary hover:underline font-bold">{l.label}</Link>
+                        <span className="block text-sm text-gray-text">{l.note}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  <h3 className="font-bold text-dark mt-7">Other cities in Gujarat</h3>
+                  <ul className="mt-3 space-y-2 text-sm">
+                    {gujarat.regions.map((g) => (
+                      <li key={g.region} className="leading-7">
+                        <span className="font-bold text-dark">{g.region}: </span>
+                        {g.items.map((l, k) => (
+                          <span key={l.href}>{k > 0 && ", "}<Link href={l.href} className="text-primary hover:underline font-semibold">{l.label}</Link></span>
+                        ))}
+                      </li>
+                    ))}
+                  </ul>
                 </section>
               )}
 
@@ -296,7 +328,7 @@ export function CityCabPage({ c, rates }: { c: CityPageData; rates?: AgraRates |
       <JsonLd data={webPage} />
       <JsonLd data={article} />
 
-      <div id="top" className="scroll-mt-20"><CabSearchWidget /></div>
+      <div id="top" className="scroll-mt-20"><CabSearchWidget heading={c.heroHeading} /></div>
 
       <div className="bg-gray-light py-10 md:py-14 border-b border-border">
         <Container>
@@ -304,8 +336,9 @@ export function CityCabPage({ c, rates }: { c: CityPageData; rates?: AgraRates |
           <div className="grid lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-7">
               <h1 className="text-3xl md:text-5xl font-bold text-dark leading-tight">
-                {c.h1} – <span className="text-primary">{c.h1Tagline}</span>
+                {c.h1}
               </h1>
+              <p className="text-primary text-lg md:text-xl font-semibold mt-2">{c.h1Tagline}</p>
               <p className="text-gray-text text-lg mt-4 leading-relaxed">{c.intro}</p>
               <p className="text-sm text-gray-500 mt-3">Updated December 2026 by the {siteConfig.fullName} team</p>
             </div>

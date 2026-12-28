@@ -17,6 +17,7 @@ export function toHtml(source: string): string {
         const [head, ...rest] = lines;
         return `<h3>${inline(head.slice(4))}</h3>` + (rest.length ? `<p>${inline(rest.join(" "))}</p>` : "");
       }
+      if (block.startsWith("<figure")) return block;
       if (block.startsWith("## ")) return `<h2>${inline(block.slice(3))}</h2>`;
       if (block.startsWith("|")) {
         const [head, , ...rows] = lines;

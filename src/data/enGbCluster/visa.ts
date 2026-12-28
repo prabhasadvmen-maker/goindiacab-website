@@ -112,7 +112,7 @@ export const visa: ClusterPage = {
       heading: "The e-arrival card is separate",
       blocks: [
         p("The UK government's advice says foreign nationals must complete an **online e-arrival card** before reaching immigration, and that it can be done up to **72 hours** before arrival. It is **not a visa**, and having one does not replace the other."),
-        p("The same advice also mentions a health **self-declaration** through the Air Suvidha portal, up to 24 hours before arrival. Requirements of this kind change quickly, so read the current gov.uk entry page in the week you fly."),
+        p("The same advice also mentions a health **self-declaration** through the Air Suvidha portal, up to 24 hours before arrival, while the portal itself says up to 72 hours. Requirements of this kind change quickly, so read the current gov.uk entry page in the week you fly. Our guide shows [how to complete the India e-Arrival Card](/blog/india-e-arrival-card) and the health form."),
       ],
     },
     {

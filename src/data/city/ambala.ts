@@ -10,7 +10,7 @@ export const AMBALA: CityPageData = {
   metaDescription:
     "Book a cab service in Ambala for Chandigarh airport drops, Shimla and Kasauli trips, and Delhi journeys. Written fare and driver details first.",
   keywords: ["cab service in ambala", "taxi service in ambala", "ambala to chandigarh airport taxi", "ambala to delhi taxi", "ambala to shimla taxi", "outstation cabs in ambala"],
-  h1: "Cab Service in Ambala",
+  h1: "Ambala Cab Service for Cantt and Hill Trips",
   h1Tagline: "Chandigarh Airport, Hills and Delhi Taxi",
   intro:
     "Ambala is a crossing point. Trains from Delhi split here for Punjab, Himachal and Jammu, the Grand Trunk Road runs through it, and Chandigarh, Panchkula and the Shimla road begin barely an hour away. Because the city is a junction, most cab trips from Ambala are connections: a late train to a hotel, a flight at Chandigarh, a family heading for the hills. Go India Cab arranges these trips with the fare written down first and the driver's details sent before the ride.",

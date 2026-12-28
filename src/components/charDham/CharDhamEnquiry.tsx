@@ -1,5 +1,6 @@
 "use client"
 
+import { openDatePicker } from "@/src/lib/openDatePicker";
 import { useState, type FormEvent } from "react"
 import { track } from "@/src/lib/analytics"
 import { MessageCircle, Phone } from "lucide-react"
@@ -67,7 +68,7 @@ export function CharDhamEnquiry({ pickup = "Delhi", trip = TRIPS[0] }: { pickup?
         </div>
         <div>
           <label htmlFor="cd-date" className={label}>Pickup date</label>
-          <input id="cd-date" name="date" type="date" className={field} />
+          <input onClick={openDatePicker} id="cd-date" name="date" type="date" className={field} />
         </div>
       </div>
       <div className="grid grid-cols-2 gap-3">

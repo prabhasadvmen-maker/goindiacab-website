@@ -8,6 +8,8 @@ export type CityPageData = {
   metaTitle: string
   metaDescription: string
   keywords: string[]
+  /** Line shown over the hero picture, under the booking form. */
+  heroHeading?: string
   h1: string
   h1Tagline: string
   intro: string

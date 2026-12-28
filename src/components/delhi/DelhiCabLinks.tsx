@@ -116,7 +116,9 @@ const GROUPS: { title: string; note: string; links: [href: string, label: string
       ["/popular-routes/cab-service-in-noida", "Cab service in Noida"],
       ["/taxi-service-in-ghaziabad", "Taxi service in Ghaziabad"],
       ["/taxi-service-in-faridabad", "Taxi service in Faridabad"],
+      ["/airport-taxi-in-delhi", "Airport taxi in Delhi"],
       ["/international-cab-service", "Cab service for international travellers"],
+      ["/blog/india-e-arrival-card", "India e-Arrival Card guide"],
     ],
   },
 ];
@@ -128,6 +130,11 @@ export function DelhiCabLinks() {
         <section key={g.title}>
           <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-2">{g.title}</h2>
           <p className="text-gray-600 mb-4">{g.note}</p>
+          {g.title.includes("International") && (
+            <p className="text-gray-600 mb-4">
+              Flying in from abroad? Complete the <Link href="/blog/india-e-arrival-card" className="font-bold text-primary hover:underline">India e-Arrival Card before you fly</Link>, then share your flight number with us for the pickup.
+            </p>
+          )}
           <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-4 gap-y-2.5">
             {g.links.map(([href, label]) => (
               <li key={href}>

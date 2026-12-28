@@ -1,5 +1,6 @@
 "use client";
 
+import { openDatePicker } from "@/src/lib/openDatePicker";
 import { useState } from "react";
 import { track } from "@/src/lib/analytics";
 import { Container } from "../common/Container";
@@ -290,7 +291,7 @@ export function ContactFormSection() {
                         </div>
                         <div>
                           <label htmlFor="contact_date" className={labelCls}>Travel Date</label>
-                          <input id="contact_date" type="date" min={todayStr()} value={form.travelDate} onChange={set("travelDate")} onBlur={blur("travelDate")} aria-invalid={!!showErr("travelDate")} className={fieldCls(!!showErr("travelDate"))} />
+                          <input onClick={openDatePicker} id="contact_date" type="date" min={todayStr()} value={form.travelDate} onChange={set("travelDate")} onBlur={blur("travelDate")} aria-invalid={!!showErr("travelDate")} className={fieldCls(!!showErr("travelDate"))} />
                           <ErrText k="travelDate" />
                         </div>
                         <div>

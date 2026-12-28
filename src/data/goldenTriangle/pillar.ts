@@ -248,6 +248,7 @@ export const pillarPage: GTPage = {
             ["Jaipur or Agra back to Delhi Airport", "≈240–280 km", "4–5.5 h"],
           ],
         },
+        { t: "p", text: "Foreign passport holders and OCI cardholders also need the free [India e-Arrival Card](/blog/india-e-arrival-card) within 72 hours before landing. Our guide explains both arrival forms." },
         { t: "p", text: "Flight tracking, terminal pickup points and luggage planning are explained on the [Golden Triangle airport transfer](/golden-triangle-airport-transfer) page." },
       ],
     },

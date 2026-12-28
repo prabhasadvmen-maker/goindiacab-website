@@ -1,28 +1,101 @@
-import { Metadata } from "next";
+import type { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
+import { Phone, MessageCircle, Users, MapPin } from "lucide-react";
 import { siteConfig } from "@/src/config/site";
 import { Container } from "@/src/components/common/Container";
 import { Breadcrumb } from "@/src/components/common/Breadcrumb";
+import { GuestPhotoFigure } from "@/src/components/common/GuestPhotoFigure";
+import { ScrollLink } from "@/src/components/common/ScrollLink";
 import { BookingForm } from "@/src/components/booking/BookingForm";
 import { FAQSection } from "@/src/components/faq/FAQSection";
+import { CabSearchWidget } from "@/src/components/home/CabSearchWidget";
 import { JsonLd } from "@/src/components/seo/JsonLd";
-import Image from "next/image";
-import Link from "next/link";
-import { Check, Phone, MessageCircle, AlertCircle } from "lucide-react";
+import { TempoNetwork } from "@/src/components/delhi/TempoNetwork";
+import { BlockView, inline } from "@/src/components/agra/AgraClusterPage";
+import type { GuestPhoto } from "@/src/data/intlPhotos";
+import { NINE, nineFaqs, nineFleet, nineQuick, nineSections } from "@/src/data/nineSeater";
+
+const URL_ = `${siteConfig.url}/9-seater-tempo-traveller-in-delhi`;
+const TITLE = "9 Seater Tempo Traveller in Delhi ₹24/km: Cab & Taxi Rent";
+const DESCRIPTION =
+  "9 seater Tempo Traveller in Delhi at ₹24 per km, local day from ₹4,500. Photos, rate list, route prices and 9 seater cab booking. Call 9792-000-555.";
+const WA = "https://wa.me/919792000555?text=Hi%2C%20I%20need%20a%209%20seater%20Tempo%20Traveller%20in%20Delhi";
+
+const COVER: GuestPhoto = {
+  src: "/tempo/young-friends-with-snacks-beside-grey-group-van.jpg", width: 1280, height: 960,
+  caption: "Friends with snacks beside their group van",
+  alt: "Six young friends with snacks beside a grey group van, a typical party for a 9 seater Tempo Traveller in Delhi",
+};
+
+/** Photos by section heading, each beside the text it illustrates. */
+const PHOTOS: Record<string, GuestPhoto> = {
+  "Seating: how nine passengers sit": {
+    src: "/tempo/beige-recliner-seats-cabin-blue-light.jpg", width: 1440, height: 1076,
+    caption: "Single seats on both sides, a bench at the back",
+    alt: "Tempo Traveller cabin with single beige reclining seats on both sides of the aisle and a bench for three at the back",
+  },
+  "Standard, luxury or Maharaja 9 seater": {
+    src: "/tempo/white-leather-seats-elephant-cushions-seat-belts.jpg", width: 1200, height: 1600,
+    caption: "White leather seats with elephant cushions",
+    alt: "White leather seats with seat belts, cup holders and embroidered elephant cushions in a luxury group van",
+  },
+  "Pilgrim groups: Vrindavan, Khatu Shyam and Amritsar": {
+    src: "/guest-photos/tour-group-with-garlands-beside-white-van.jpg", width: 1400, height: 1050,
+    caption: "Eight guests in garlands, one vehicle",
+    alt: "Eight guests in marigold garlands beside a white group van before a pilgrimage from Delhi",
+  },
+  "What you find inside the vehicle": {
+    src: "/tempo/tan-leather-luxury-seats.jpg", width: 960, height: 1280,
+    caption: "Tan single seats with armrests and seat belts",
+    alt: "Inside a group van: tan single seats with armrests, seat belts, blue lights and a wooden finish floor",
+  },
+  "9 seater airport taxi: Delhi Airport pickup and drop": {
+    src: "/guest-photos/delhi-airport-garland-welcome-tempo-traveller.jpg", width: 960, height: 1280,
+    caption: "A night arrival, welcomed with garlands",
+    alt: "Group of guests with garlands and bags beside a white Tempo Traveller at night after an airport pickup",
+  },
+  "Office teams and small delegations": {
+    src: "/guest-photos/family-group-with-force-urbania-at-highway-dhaba.jpg", width: 1400, height: 946,
+    caption: "Group halt at a highway dhaba",
+    alt: "Group of eight travellers in front of a white Force Urbania van during a halt at a highway dhaba",
+  },
+  "Family holidays with children and elders": {
+    src: "/guest-photos/families-with-children-garlands-tourist-tempo-traveller.jpg", width: 1200, height: 1065,
+    caption: "Families with small children before the trip",
+    alt: "Families with small children in marigold garlands in front of a tourist Tempo Traveller",
+  },
+};
 
 export const metadata: Metadata = {
-  title: "9 Seater Tempo Traveller in Delhi on Rent | Go India Cab",
-  description:
-    "Hire a 9 seater Tempo Traveller in Delhi for family trips, airport transfers, weddings and outstation travel. Check availability and get a clear trip quote.",
-  alternates: {
-    canonical: `${siteConfig.url}/9-seater-tempo-traveller-in-delhi`,
-  },
+  title: TITLE,
+  description: DESCRIPTION,
+  keywords: [
+    "9 seater tempo traveller in delhi",
+    "9 seater cab",
+    "9 seater taxi",
+    "9 seater tempo traveller on rent in delhi",
+    "tempo traveller 9 seater per km rate",
+    "tempo traveller 9 seater price in delhi",
+    "nine seater taxi",
+    "9 seater airport taxi",
+    "9 seater car on rent in delhi",
+    "delhi to manali 9 seater tempo traveller",
+  ],
+  alternates: { canonical: URL_ },
   robots: { index: true, follow: true },
+  openGraph: { title: TITLE, description: DESCRIPTION, url: URL_, siteName: siteConfig.fullName, locale: "en_IN", type: "website", images: [{ url: `${siteConfig.url}${COVER.src}`, alt: COVER.alt }] },
 };
 
 const serviceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
   name: "9 Seater Tempo Traveller on Rent in Delhi",
+  serviceType: "9 seater cab and taxi hire with driver",
+  url: URL_,
+  description: DESCRIPTION,
+  image: `${siteConfig.url}${COVER.src}`,
+  areaServed: { "@type": "City", name: "Delhi" },
   provider: {
     "@type": "LocalBusiness",
     name: "Go India Cab",
@@ -38,456 +111,122 @@ const serviceSchema = {
       addressCountry: "IN",
     },
   },
-  areaServed: { "@type": "City", name: "Delhi" },
-  description:
-    "Hire a 9 seater Tempo Traveller in Delhi for family trips, airport transfers, weddings, corporate outings and outstation journeys.",
-  url: `${siteConfig.url}/9-seater-tempo-traveller-in-delhi/`,
+  offers: {
+    "@type": "Offer",
+    priceCurrency: "INR",
+    price: NINE.perKm,
+    priceSpecification: { "@type": "UnitPriceSpecification", price: NINE.perKm, priceCurrency: "INR", unitCode: "KMT", unitText: "per km" },
+    url: URL_,
+  },
 };
 
-const features = [
-  "9 Passengers + 1 Driver",
-  "Pushback / Reclining Seats",
-  "Air Conditioning",
-  "Individual AC Vents",
-  "Charging Points",
-  "Music System / LCD",
-  "Reading Lights",
-  "Curtains",
-  "Luggage Space",
-  "Icebox",
-  "First Aid Kit",
-  "Professional Driver",
-];
-
-const useCases = [
-  {
-    title: "Family Trips and Weekend Getaways",
-    body: "Travel together for city outings, weekend holidays and family gatherings without splitting across multiple cars. Share the number of passengers, luggage count and destination when requesting a quote.",
-  },
-  {
-    title: "Airport Transfers",
-    body: "Arrange group pickup or drop-off at IGI Airport or other Delhi terminals. Share the terminal, flight time, passenger count and luggage details to confirm vehicle suitability before booking.",
-  },
-  {
-    title: "Corporate Travel",
-    body: "Coordinate small-team movement for meetings, conferences and off-site events across Delhi NCR. Provide the full itinerary and expected waiting time for an accurate quote.",
-  },
-  {
-    title: "Weddings and Events",
-    body: "Move guests between hotels, wedding venues and transport hubs according to your event schedule. Share venue addresses, reporting times and number of trips for a quote.",
-  },
-  {
-    title: "Religious and Outstation Tours",
-    body: "Plan group journeys to Haridwar, Mathura, Vrindavan and other confirmed destinations. Confirm route availability, vehicle suitability and minimum running terms before booking.",
-  },
-];
-
-const routes = [
-  { from: "Delhi", to: "Agra", approxKm: "~230 km" },
-  { from: "Delhi", to: "Jaipur", approxKm: "~280 km" },
-  { from: "Delhi", to: "Haridwar", approxKm: "~220 km" },
-  { from: "Delhi", to: "Manali", approxKm: "~540 km" },
-  { from: "Delhi", to: "Shimla", approxKm: "~350 km" },
-  { from: "Delhi", to: "Rishikesh", approxKm: "~250 km" },
-];
-
-const comparison = [
-  { label: "9 Seater", capacity: "9 + 1", suited: "Small groups, light luggage", link: "/9-seater-tempo-traveller-in-delhi" },
-  { label: "12 Seater", capacity: "12 + 1", suited: "Small-medium groups", link: "/12-seater-tempo-traveller-in-delhi" },
-  { label: "16 Seater", capacity: "16 + 1", suited: "Medium groups", link: "/16-seater-tempo-traveller-in-delhi" },
-];
-
-const faqs = [
-  {
-    question: "How many passengers can travel in a 9 seater Tempo Traveller?",
-    answer: "The vehicle is listed as 9 passengers plus 1 driver. Confirm the registered seating layout of the assigned vehicle before booking.",
-  },
-  {
-    question: "What is the price of a 9 seater Tempo Traveller in Delhi?",
-    answer: "Fares vary by trip type, route, date and vehicle. Contact Go India Cab for the current approved rate. Always request a written quote listing the local package, outstation rate per km, minimum daily running, extra-km/hour charges, driver allowance, toll, state taxes, parking and GST.",
-  },
-  {
-    question: "Can I hire a 9 seater Tempo Traveller for local Delhi travel?",
-    answer: "Yes. Local Delhi rentals are available. Confirm the package duration, included kilometres and extra-hour or extra-kilometre charges before paying.",
-  },
-  {
-    question: "Is the 9 seater Tempo Traveller available for outstation trips from Delhi?",
-    answer: "Yes. Outstation travel is available. Confirm route availability, minimum daily running, vehicle suitability and applicable charges with the booking team.",
-  },
-  {
-    question: "Is the 9 seater Tempo Traveller air-conditioned?",
-    answer: "The page describes AC vehicles. Confirm the AC configuration of the specific vehicle assigned to your booking.",
-  },
-  {
-    question: "Does the fare include tolls, parking and state taxes?",
-    answer: "Toll, parking and state taxes are charged as per actuals and are not included in the base fare. Request a written quote that clearly itemises all applicable charges.",
-  },
-  {
-    question: "Can I book a 9 seater Tempo Traveller for airport transfers?",
-    answer: "Airport transfers are a listed use case. Share the terminal, flight time, pickup details, passenger count and luggage quantity when requesting a quote.",
-  },
-  {
-    question: "Can I book it for weddings or corporate travel?",
-    answer: "Yes. These are listed use cases. Confirm vehicle availability, timings, waiting requirements and any event-specific charges before booking.",
-  },
-  {
-    question: "Are luxury features available in every 9 seater Tempo Traveller?",
-    answer: "Amenities can vary by vehicle. Request written confirmation of the exact features available in the assigned vehicle before booking.",
-  },
-  {
-    question: "How do I book a 9 seater Tempo Traveller in Delhi?",
-    answer: "Share your date, pickup point, destination, passenger count and luggage details. Confirm the vehicle, fare breakup, payment terms and cancellation policy before finalising.",
-  },
-];
+const anchor = (i: number) => `part-${i + 1}`;
 
 export default function Seater9Page() {
   return (
     <div className="bg-white min-h-screen">
       <JsonLd data={serviceSchema} />
-      
+      <CabSearchWidget heading="9 Seater Cab & Tempo Traveller on Rent in Delhi" />
 
-      {/* Hero */}
-      <div className="bg-gray-light py-12 md:py-16 border-b border-border">
+      <div className="bg-gray-light py-10 md:py-14 border-b border-border">
         <Container>
-          <Breadcrumb
-            items={[
-              { label: "Tempo Traveller on Rent in Delhi", href: "/tempo-traveller-on-rent-in-delhi" },
-              { label: "9 Seater" },
-            ]}
-          />
-          <h1 className="text-4xl md:text-5xl font-bold text-dark mt-4">
-            9 Seater Tempo Traveller in <span className="text-primary">Delhi</span>
-          </h1>
-          <p className="text-gray-text text-lg mt-4 max-w-2xl">
-            Planning a family holiday, airport transfer, wedding function or
-            outstation trip with a small group? Hire a 9 seater Tempo Traveller
-            in Delhi from Go India Cab and travel together in one vehicle.
-          </p>
-          <div className="flex flex-wrap gap-3 mt-6">
-            <a
-              href={`tel:${siteConfig.phone.booking1}`}
-              className="inline-flex items-center gap-2 bg-primary text-white font-semibold px-6 py-3 rounded-lg hover:bg-primary/90 transition"
-            >
-              <Phone className="w-4 h-4" />
-              Call {siteConfig.phone.booking1}
-            </a>
-            <a
-              href="https://wa.me/919792000555?text=Hi%2C%20I%20need%20a%209%20seater%20Tempo%20Traveller%20in%20Delhi"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-green-600 text-white font-semibold px-6 py-3 rounded-lg hover:bg-green-700 transition"
-            >
-              <MessageCircle className="w-4 h-4" />
-              WhatsApp Us
-            </a>
+          <Breadcrumb items={[{ label: "Tempo Traveller on Rent in Delhi", href: "/tempo-traveller-on-rent-in-delhi" }, { label: "9 Seater" }]} />
+          <div className="mt-4 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div className="lg:col-span-7">
+              <h1 className="text-3xl md:text-5xl font-bold text-dark leading-tight">
+                9 Seater Tempo Traveller in <span className="text-primary">Delhi</span>: Cab and Taxi on Rent
+              </h1>
+              <p className="text-gray-text text-lg mt-4 max-w-2xl">
+                Eight or nine people, one vehicle, one driver and one bill. Below you find the full rate list, photos and prices of every Tempo Traveller size, and the cost of popular trips from Delhi.
+              </p>
+              <div className="flex flex-wrap gap-3 mt-6">
+                <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center gap-2 bg-primary text-white font-semibold px-6 py-3 rounded-lg hover:bg-primary/90 transition">
+                  <Phone className="w-4 h-4" aria-hidden="true" /> Call {siteConfig.phone.booking1}
+                </a>
+                <a href={WA} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 bg-green-600 text-white font-semibold px-6 py-3 rounded-lg hover:bg-green-700 transition">
+                  <MessageCircle className="w-4 h-4" aria-hidden="true" /> WhatsApp Us
+                </a>
+              </div>
+            </div>
+            <div className="lg:col-span-5 relative aspect-[4/3] rounded-2xl overflow-hidden shadow-xl">
+              <Image src={COVER.src} alt={COVER.alt} title={COVER.caption} fill sizes="(max-width: 1024px) 100vw, 42vw" className="object-cover" priority />
+            </div>
           </div>
         </Container>
       </div>
 
-      <Container className="py-16">
+      <Container className="py-14">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
+          <div className="lg:col-span-2 space-y-12 text-gray-text leading-relaxed min-w-0">
+            <aside className="rounded-2xl border border-primary/30 bg-gray-light p-6">
+              <p className="text-sm font-bold uppercase tracking-wide text-primary">Quick answer</p>
+              <p className="text-xl font-bold text-dark mt-2">{nineQuick.q}</p>
+              <p className="text-lg mt-2">{inline(nineQuick.a, "quick")}</p>
+            </aside>
 
-          {/* Main Content */}
-          <div className="lg:col-span-2 space-y-14">
-
-            <div className="relative h-[250px] md:h-[400px] w-full rounded-2xl overflow-hidden border border-border">
-              <Image
-                src="https://www.goindiacab.com/popular-outstation/delhi.jpg.webp"
-                alt="9 seater AC Tempo Traveller available for rent in Delhi"
-                fill
-                sizes="(max-width: 768px) 100vw, 66vw"
-                className="object-cover"
-                priority
-              />
-            </div>
-
-            {/* Hire for Group Travel */}
-            <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">
-                Hire a 9 Seater Tempo Traveller in Delhi for Comfortable Group Travel
-              </h2>
-              <p className="text-gray-text leading-relaxed">
-                A 9-seater Tempo Traveller can be a practical option when a
-                regular sedan or SUV does not provide enough passenger space. It
-                allows a group to travel together and coordinate one pickup and
-                drop-off plan. Browse the full range on the{" "}
-                <Link href="/tempo-traveller-on-rent-in-delhi" className="text-primary underline underline-offset-2 hover:text-primary/80">
-                  Tempo Traveller on Rent in Delhi
-                </Link>{" "}
-                page. It can be considered for local travel within Delhi,
-                airport transfers, family outings, corporate movement,
-                wedding-related transport and selected outstation journeys.
-              </p>
-            </section>
-
-            {/* Seating Capacity */}
-            <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">
-                9 Seater Tempo Traveller Seating Capacity and Vehicle Layout
-              </h2>
-              <p className="text-gray-text leading-relaxed">
-                The vehicle is listed as 9 passengers plus 1 driver. Confirm
-                the exact passenger capacity and seat configuration at the time
-                of booking, because layouts and luggage capacity can vary by
-                vehicle. If you are travelling with children, senior citizens or
-                large suitcases, share those details before confirming the
-                vehicle.
-              </p>
-            </section>
-
-            {/* Features */}
-            <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">
-                Features and Amenities of the 9 Seater Tempo Traveller
-              </h2>
-              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
-                {features.map((item, i) => (
-                  <li key={i} className="flex items-center text-dark font-medium">
-                    <Check className="w-5 h-5 text-accent mr-3 shrink-0" />
-                    {item}
+            <section id="vehicles" className="scroll-mt-24">
+              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-5">Tempo Traveller photos and rates, 9 to 26 seater</h2>
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                {nineFleet.map((v) => (
+                  <li key={v.seats} className={`relative group transition hover:border-primary hover:shadow-md rounded-2xl border bg-white p-5 ${v.seats === 9 ? "border-primary ring-1 ring-primary" : "border-border"}`}>
+                    <div className="relative aspect-[16/10] rounded-xl overflow-hidden">
+                      <Image src={v.photo} alt={v.alt} title={`${v.seats} Seater Tempo Traveller`} fill sizes="(max-width: 640px) 90vw, 30vw" className={`object-cover ${v.top ? "object-[50%_62%]" : ""}`} />
+                    </div>
+                    <h3 className="text-lg font-bold text-dark mt-4">
+                      {v.seats === 9 ? "9 Seater Tempo Traveller" : <Link href={v.href} className="group-hover:text-primary after:absolute after:inset-0 after:z-10">{v.seats} Seater Tempo Traveller</Link>}
+                    </h3>
+                    <p className="text-sm mt-1 space-y-1">
+                      <span className="flex items-center gap-1.5"><Users className="w-4 h-4 text-primary shrink-0" aria-hidden="true" />{v.group}</span>
+                      <span className="flex items-center gap-1.5"><MapPin className="w-4 h-4 text-primary shrink-0" aria-hidden="true" />{v.use}</span>
+                    </p>
+                    <dl className="mt-3 pt-3 border-t border-border text-sm space-y-1">
+                      <div className="flex justify-between gap-3"><dt>Outstation</dt><dd className="font-bold text-dark">₹{v.perKm}/km</dd></div>
+                      <div className="flex justify-between gap-3"><dt>Minimum per day</dt><dd className="font-bold text-dark">{v.day}</dd></div>
+                      <div className="flex justify-between gap-3"><dt>Local, 8 hrs / 80 km</dt><dd className="font-bold text-dark">{v.local}</dd></div>
+                    </dl>
+                    <p className="mt-3 text-sm font-bold text-primary group-hover:underline">{v.seats === 9 ? "You are viewing this page" : "View details →"}</p>
                   </li>
                 ))}
               </ul>
-              <p className="text-gray-text text-sm leading-relaxed">
-                Amenities depend on the specific vehicle assigned to your
-                booking. Ask the team to confirm air conditioning, reclining
-                seats, individual AC vents, charging points, music system,
-                reading lights, curtains and luggage storage. Do not assume
-                every listed feature is standard across all vehicles.
-              </p>
+              <p className="text-sm mt-3">Toll, parking, state tax, driver allowance and GST are extra where they apply. Photos are samples; ask for pictures of the actual vehicle before you book.</p>
             </section>
 
-            {/* Pricing */}
-            <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">
-                9 Seater Tempo Traveller Price in Delhi
-              </h2>
-              <div className="flex gap-3 bg-primary-50 border border-primary-200 rounded-xl p-4 mb-6">
-                <AlertCircle className="w-5 h-5 text-accent-ink shrink-0 mt-0.5" />
-                <p className="text-accent-ink text-sm leading-relaxed">
-                  Fares are subject to change. Contact Go India Cab for the
-                  current approved rate before booking. Always request a written
-                  itemised fare breakup.
-                </p>
-              </div>
-
-              <h3 className="text-xl font-semibold text-dark mb-3">Local Delhi Rental Package</h3>
-              <p className="text-gray-text leading-relaxed mb-5">
-                For local bookings, confirm the included hours and kilometres,
-                extra-kilometre rate, extra-hour rate, parking, entry fees and
-                any late-night charges before paying.
-              </p>
-
-              <h3 className="text-xl font-semibold text-dark mb-3">Outstation Rental Charges</h3>
-              <p className="text-gray-text leading-relaxed mb-5">
-                For outstation bookings, confirm whether a minimum daily
-                kilometre requirement applies and how round-trip distance is
-                calculated. Ask for driver allowance, tolls, state taxes,
-                parking, night charges and route-specific fees in writing.
-              </p>
-
-              <h3 className="text-xl font-semibold text-dark mb-3">Fare Inclusions and Additional Charges</h3>
-              <p className="text-gray-text leading-relaxed">
-                Ask for a written total estimate before booking. Confirm whether
-                GST, driver night allowance, hill-route surcharges and state
-                permits are included in the quoted fare or billed as actuals.
-              </p>
-            </section>
-
-            {/* Use Cases */}
-            <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-6">
-                When Should You Book a 9 Seater Tempo Traveller?
-              </h2>
-              <div className="space-y-6">
-                {useCases.map((uc, i) => (
-                  <div key={i}>
-                    <h3 className="text-xl font-semibold text-dark mb-2">{uc.title}</h3>
-                    <p className="text-gray-text leading-relaxed">{uc.body}</p>
-                  </div>
-                ))}
-              </div>
-            </section>
-
-            {/* Popular Routes */}
-            <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">
-                Popular Trips from Delhi
-              </h2>
-              <p className="text-gray-text leading-relaxed mb-6">
-                Confirm route availability, vehicle suitability, minimum running
-                and hill-route terms for the actual travel date before booking.
-              </p>
-              <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
-                {routes.map((r, i) => (
-                  <div key={i} className="border border-border rounded-xl p-4 text-center">
-                    <p className="font-semibold text-dark text-sm">{r.from} → {r.to}</p>
-                    <p className="text-gray-text text-xs mt-1">{r.approxKm}</p>
-                  </div>
-                ))}
-              </div>
-            </section>
-
-            {/* How to Book */}
-            <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-6">
-                How to Book a 9 Seater Tempo Traveller
-              </h2>
-              <ol className="space-y-4">
-                {[
-                  "Share your travel date and pickup location.",
-                  "Provide destination, trip duration and passenger count.",
-                  "Mention luggage quantity and any special seating needs.",
-                  "Receive the vehicle option and written fare breakup.",
-                  "Confirm availability, inclusions and payment terms.",
-                  "Save the booking confirmation, driver contact and support number.",
-                ].map((step, i) => (
-                  <li key={i} className="flex gap-4">
-                    <span className="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-white font-bold flex items-center justify-center text-sm">
-                      {i + 1}
-                    </span>
-                    <p className="text-gray-text leading-relaxed pt-1">{step}</p>
-                  </li>
+            <nav aria-label="In this guide" className="rounded-2xl border border-border p-6">
+              <h2 className="text-lg font-bold text-dark">In this guide</h2>
+              <ol className="grid sm:grid-cols-2 gap-x-6 gap-y-2 mt-4 text-sm">
+                {nineSections.map((s, i) => (
+                  <li key={s.heading} className="flex gap-2"><span className="font-bold text-primary">{i + 1}.</span><ScrollLink to={anchor(i)} className="text-dark hover:text-primary">{s.heading}</ScrollLink></li>
                 ))}
               </ol>
-            </section>
+            </nav>
 
-            {/* Why Go India Cab */}
-            <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">
-                Why Book Through Go India Cab?
-              </h2>
-              <ul className="space-y-3">
-                {[
-                  "Transparent fare quotes with itemised charges on request.",
-                  "GPS-tracked vehicles and verified, trained drivers.",
-                  "Regularly serviced and sanitised fleet.",
-                  "Emergency replacement support for confirmed bookings.",
-                  "Serving Delhi, NCR, IGI Airport, New Delhi Railway Station and outstation routes.",
-                ].map((point, i) => (
-                  <li key={i} className="flex items-start gap-3 text-gray-text">
-                    <Check className="w-5 h-5 text-accent shrink-0 mt-0.5" />
-                    {point}
-                  </li>
-                ))}
-              </ul>
-              <p className="text-gray-text text-sm mt-4">
-                Verify all operational claims with the booking team before confirming.
-              </p>
-            </section>
+            {nineSections.map((s, i) => (
+              <section key={s.heading} id={anchor(i)} className="flow-root scroll-mt-24">
+                <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">{s.heading}</h2>
+                {PHOTOS[s.heading] && <GuestPhotoFigure photo={PHOTOS[s.heading]} />}
+                {s.blocks.map((b, bi) => <BlockView key={bi} b={b} k={`n${i}b${bi}`} />)}
+              </section>
+            ))}
 
-            {/* Comparison table */}
-            <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">
-                Explore Other Tempo Traveller Seating Options
-              </h2>
-              <p className="text-gray-text leading-relaxed mb-6">
-                If your group is larger, compare the options below. Choose based
-                on actual passenger capacity, luggage space and total fare.
-              </p>
-              <div className="overflow-x-auto mb-4">
-                <table className="w-full text-sm border border-border rounded-xl overflow-hidden">
-                  <thead>
-                    <tr className="bg-primary text-white">
-                      <th className="text-left px-4 py-3 font-semibold">Option</th>
-                      <th className="text-left px-4 py-3 font-semibold">Capacity</th>
-                      <th className="text-left px-4 py-3 font-semibold">Best suited for</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {comparison.map((row, i) => (
-                      <tr key={i} className={i % 2 === 1 ? "bg-gray-light" : "bg-white"}>
-                        <td className="px-4 py-3 font-medium">
-                          <Link href={row.link} className="text-primary underline underline-offset-2 hover:text-primary/80">
-                            {row.label} Tempo Traveller
-                          </Link>
-                        </td>
-                        <td className="px-4 py-3 text-gray-text">{row.capacity}</td>
-                        <td className="px-4 py-3 text-gray-text">{row.suited}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-              <ul className="space-y-2 text-sm">
-                {[
-                  { href: "/tempo-traveller-on-rent-in-delhi", label: "Tempo Traveller on Rent in Delhi", note: "full fleet overview" },
-                  { href: "/20-seater-tempo-traveller-in-delhi", label: "20 Seater Tempo Traveller in Delhi", note: "larger groups" },
-                  { href: "/22-seater-tempo-traveller-in-delhi", label: "22 Seater Tempo Traveller in Delhi", note: "even larger groups" },
-                  { href: "/26-seater-tempo-traveller-in-delhi", label: "26 Seater Tempo Traveller in Delhi", note: "largest Tempo Traveller option" },
-                  { href: "/bus-rental-in-delhi", label: "Bus Rental in Delhi for larger groups", note: "full-size coach options" },
-                ].map((l, i) => (
-                  <li key={i}>
-                    <Link href={l.href} className="text-primary underline underline-offset-2 hover:text-primary/80">
-                      {l.label}
-                    </Link>{" "}— {l.note}
-                  </li>
-                ))}
-              </ul>
-            </section>
-
-            {/* Mid-page CTA */}
-            <div className="bg-primary/5 border border-primary/20 rounded-2xl p-6">
-              <h2 className="text-xl font-bold text-dark mb-2">
-                Book Your 9 Seater Tempo Traveller in Delhi
-              </h2>
-              <p className="text-gray-text text-sm mb-4">
-                Share your travel date, pickup point, destination, passenger
-                count and luggage details to check availability and get a clear
-                quote.
-              </p>
-              <div className="flex flex-wrap gap-3">
-                <a
-                  href={`tel:${siteConfig.phone.booking1}`}
-                  className="inline-flex items-center gap-2 bg-primary text-white font-semibold px-5 py-2.5 rounded-lg hover:bg-primary/90 transition text-sm"
-                >
-                  <Phone className="w-4 h-4" />
-                  {siteConfig.phone.booking1}
-                </a>
-                <a
-                  href="https://wa.me/919792000555?text=Hi%2C%20I%20need%20a%209%20seater%20Tempo%20Traveller%20in%20Delhi"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 bg-green-600 text-white font-semibold px-5 py-2.5 rounded-lg hover:bg-green-700 transition text-sm"
-                >
-                  <MessageCircle className="w-4 h-4" />
-                  WhatsApp
-                </a>
-                <Link
-                  href="/contact-us"
-                  className="inline-flex items-center gap-2 border border-primary text-primary font-semibold px-5 py-2.5 rounded-lg hover:bg-primary/5 transition text-sm"
-                >
-                  Enquiry Form
-                </Link>
-              </div>
-            </div>
+            <TempoNetwork current="/9-seater-tempo-traveller-in-delhi" />
           </div>
 
-          {/* Sidebar */}
           <div className="lg:col-span-1">
-            <div className="sticky top-28 space-y-6">
+            <div className="lg:sticky lg:top-28 lg:max-h-[calc(100vh-8rem)] lg:overflow-y-auto space-y-6">
               <BookingForm variant="sidebar" />
               <div className="border border-border rounded-2xl p-5 space-y-3">
                 <p className="font-semibold text-dark text-sm">Need a quick answer?</p>
-                <a href={`tel:${siteConfig.phone.booking1}`} className="flex items-center gap-2 text-primary font-medium text-sm hover:underline">
-                  <Phone className="w-4 h-4" />{siteConfig.phone.booking1}
-                </a>
-                <a href={`tel:${siteConfig.phone.booking2}`} className="flex items-center gap-2 text-primary font-medium text-sm hover:underline">
-                  <Phone className="w-4 h-4" />{siteConfig.phone.booking2}
-                </a>
-                <a href={`mailto:${siteConfig.email}`} className="flex items-center gap-2 text-primary font-medium text-sm hover:underline">
-                  {siteConfig.email}
-                </a>
+                {[siteConfig.phone.booking1, siteConfig.phone.booking2].map((n) => (
+                  <a key={n} href={`tel:${n}`} className="flex items-center gap-2 text-primary font-medium text-sm hover:underline"><Phone className="w-4 h-4" aria-hidden="true" />{n}</a>
+                ))}
+                <a href={`mailto:${siteConfig.email}`} className="block text-primary font-medium text-sm hover:underline">{siteConfig.email}</a>
               </div>
             </div>
           </div>
         </div>
       </Container>
 
-      <FAQSection
-        faqs={faqs}
-        title="Frequently Asked Questions — 9 Seater Tempo Traveller in Delhi"
-      />
+      <FAQSection faqs={nineFaqs} title="9 Seater Cab and Tempo Traveller in Delhi: Questions and Answers" subtitle="Price, seats, bags and booking, answered briefly." />
     </div>
   );
 }

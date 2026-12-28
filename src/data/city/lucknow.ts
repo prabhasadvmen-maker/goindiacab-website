@@ -6,9 +6,9 @@ export const LUCKNOW: CityPageData = {
   path: "/cab-service-in-lucknow",
   name: "Lucknow",
   state: "Uttar Pradesh",
-  metaTitle: "Lucknow Cab Service from ₹11/km: Airport & Ayodhya Taxi",
+  metaTitle: "Lucknow Cab Service: Innova Crysta ₹16/km",
   metaDescription:
-    "Lucknow taxi from ₹11/km for Amausi airport, Charbagh station, Nawabi sightseeing and Ayodhya trips. See your fare in writing before the 15% advance.",
+    "Lucknow taxi with Innova Crysta at ₹16/km for Amausi airport, Charbagh station, Nawabi sightseeing and Ayodhya trips. Written fare before the 15% advance.",
   keywords: [
     "cab service in lucknow",
     "taxi service in lucknow",
@@ -19,7 +19,7 @@ export const LUCKNOW: CityPageData = {
     "lucknow railway station cab",
     "outstation cabs in lucknow",
   ],
-  h1: "Lucknow Cab Service for Airport, Sightseeing and Ayodhya Trips",
+  h1: "Lucknow Cab Service for Airport and Ayodhya",
   h1Tagline: "Airport, Station, Sightseeing and Outstation Taxi",
   intro:
     "Lucknow is the capital of Uttar Pradesh and a city that rewards a slow day: the great imambaras of the Nawabs, the lanes of Chowk, kebab counters that have run for generations, and wide modern roads around Gomti Nagar. It is also a hub. Ayodhya lies roughly three hours to the east, Kanpur is closer than most people expect, and the expressways to Agra and Varanasi make long journeys easier than they were. This page explains how a booked cab works in Lucknow, which trips travelers ask for, how long they usually take and what a clear fare looks like, so that you can plan before you pay.",

@@ -314,6 +314,10 @@ export default async function GenericCityServicePage({ params }: { params: Promi
                     intro="Travelling from elsewhere in NCR? See"
                     links={[["/delhi-airport-to-agra-taxi", "Delhi Airport to Agra taxi"], ["/noida-to-agra-taxi", "Noida to Agra"], ["/gurgaon-to-agra-taxi", "Gurgaon to Agra"], ["/ghaziabad-to-agra-taxi", "Ghaziabad to Agra"], ["/faridabad-to-agra-taxi", "Faridabad to Agra"], ["/agra-to-delhi-taxi", "Agra to Delhi taxi"], ["/cab-service-in-delhi", "cab service in Delhi"]]}
                   />
+                  <InlineLinks
+                    intro="Visiting the Taj Mahal from abroad? Before your flight, read"
+                    links={[["/blog/india-e-arrival-card", "how to fill in the India e-Arrival Card"]]}
+                  />
                 </div>
               )}
               {cityPage.contentSections && cityPage.contentSections.map((section, index) => (

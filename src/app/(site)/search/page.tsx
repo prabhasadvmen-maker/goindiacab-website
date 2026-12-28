@@ -1,5 +1,6 @@
 "use client";
 
+import { openDatePicker } from "@/src/lib/openDatePicker";
 import { Suspense, useEffect, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { TimeSelect } from "@/src/components/common/TimeSelect";
@@ -368,7 +369,7 @@ function SearchInner() {
                 <input aria-label="From" className={inputCls} value={draft.from} onChange={(e) => setDraft({ ...draft, from: e.target.value })} placeholder="From" />
               )}
               {tripType !== "local" && <input aria-label="To" className={inputCls} value={draft.to} onChange={(e) => setDraft({ ...draft, to: e.target.value })} placeholder="To" />}
-              <input aria-label="Date" type="date" className={inputCls} value={draft.date} onChange={(e) => setDraft({ ...draft, date: e.target.value })} />
+              <input onClick={openDatePicker} aria-label="Date" type="date" className={inputCls} value={draft.date} onChange={(e) => setDraft({ ...draft, date: e.target.value })} />
               <div className={`${inputCls} flex items-center`}><TimeSelect ariaLabel="Pickup time" value={draft.time} onChange={(time) => setDraft({ ...draft, time })} selectClassName="text-sm font-semibold" /></div>
               {tripType !== "local" && <select aria-label="Trip type" className={inputCls} value={draft.tripType} onChange={(e) => setDraft({ ...draft, tripType: e.target.value })}>
                 <option value="oneway">One Way</option>

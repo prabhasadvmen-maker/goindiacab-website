@@ -38,7 +38,7 @@ export const airport: ClusterPage = {
       "Delhi has more than one passenger terminal, and domestic flights may use a different one from your international arrival. If you connect onward to Amritsar or Chandigarh by air, look at both tickets.",
       "If someone else in the family arrives on a domestic flight, give us that terminal too. Meeting points and walking distances differ."),
     S("How long it takes to get out",
-      "Plan on roughly an hour from landing to the kerb, and more when several long-haul flights arrive together or bags are slow. Complete India's **e-Arrival Card** online before you fly to avoid doing it in a queue.",
+      "Plan on roughly an hour from landing to the kerb, and more when several long-haul flights arrive together or bags are slow. Complete India's [e-Arrival Card](/blog/india-e-arrival-card) online before you fly to avoid doing it in a queue.",
       "The driver follows the flight time. If your bags are missing, message him, file the report and keep him informed."),
     S("Fares for onward journeys from the airport",
       outstationRatesTable(),

@@ -10,7 +10,7 @@ export const AMRITSAR: CityPageData = {
   metaDescription:
     "Book a cab service in Amritsar for airport pickups, Golden Temple and Wagah trips, and outstation rides to Delhi and Chandigarh. Written fare upfront.",
   keywords: ["cab service in amritsar", "taxi service in amritsar", "amritsar airport taxi", "amritsar to delhi taxi", "outstation cabs in amritsar", "amritsar wagah border cab"],
-  h1: "Cab Service in Amritsar",
+  h1: "Cab Service in Amritsar for Golden Temple and Wagah",
   h1Tagline: "Airport, Wagah and Outstation Taxi",
   intro:
     "Amritsar is a city people travel to for a reason: the Golden Temple, the evening ceremony at Wagah, the lanes of the old city and a food scene that is hard to beat. It is also a city where a car matters. The airport sits on the edge of town, the border is a half-hour drive out, and the best way to reach the hills of Himachal or the shrine at Katra is a long road journey. Go India Cab books airport transfers, sightseeing days and outstation trips from Amritsar, with the fare written down before you pay and your driver's details sent before the ride.",

@@ -57,6 +57,7 @@ export const airport: ClusterPage = {
           "Walk out to the agreed arrivals point and look for your name or our sign.",
           "Match the car registration with your confirmation, load up and go."
         ),
+        p("Complete the [India e-Arrival Card online](/blog/india-e-arrival-card) and the Air Suvidha health form before you leave home; both are free."),
         p("The whole process commonly takes 45 to 90 minutes. When several long-haul flights arrive together, immigration queues stretch. Do not worry about the clock; keep the driver informed and he will be at the point when you come out."),
       ],
     },

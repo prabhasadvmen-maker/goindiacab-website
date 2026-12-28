@@ -1,5 +1,6 @@
 "use client"
 
+import { openDatePicker } from "@/src/lib/openDatePicker";
 import { useState, type FormEvent } from "react"
 import { track } from "@/src/lib/analytics"
 import { MessageCircle, Phone } from "lucide-react"
@@ -77,7 +78,7 @@ export function GoldenTriangleEnquiry({ trip = GT_TRIPS[0], pickup = "Delhi", dr
       <div className="grid grid-cols-2 gap-3">
         <div className="min-w-0">
           <label htmlFor="gt-date" className={label}>{L.date}</label>
-          <input id="gt-date" name="date" type="date" className={`${field} block h-[42px] min-w-0 appearance-none [&::-webkit-date-and-time-value]:text-left`} />
+          <input onClick={openDatePicker} id="gt-date" name="date" type="date" className={`${field} block h-[42px] min-w-0 appearance-none [&::-webkit-date-and-time-value]:text-left`} />
         </div>
         <div className="min-w-0">
           <label htmlFor="gt-pax" className={label}>{L.pax}</label>

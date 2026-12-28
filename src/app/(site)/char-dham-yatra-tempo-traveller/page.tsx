@@ -1,3 +1,4 @@
+import { TempoNetwork } from "@/src/components/delhi/TempoNetwork"
 import { CharDhamPage, charDhamMetadata } from "@/src/components/charDham/CharDhamPage"
 
 const SLUG = "char-dham-yatra-tempo-traveller"
@@ -10,5 +11,10 @@ export async function generateMetadata() {
 }
 
 export default async function Page() {
-  return <CharDhamPage slug={SLUG} />
+  return (
+    <>
+      <CharDhamPage slug={SLUG} />
+      <TempoNetwork current="/char-dham-yatra-tempo-traveller" wide />
+    </>
+  )
 }

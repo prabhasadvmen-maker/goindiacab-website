@@ -9,7 +9,7 @@ import { CabSearchWidget } from "@/src/components/home/CabSearchWidget";
 import { Users, Phone, MessageCircle } from "lucide-react";
 import Image from "next/image";
 import { ScrollLink } from "@/src/components/common/ScrollLink";
-import { DelhiClusterLinks } from "@/src/components/delhi/DelhiClusterPage";
+import { TempoNetwork } from "@/src/components/delhi/TempoNetwork";
 import { BlockView, inline } from "@/src/components/agra/AgraClusterPage";
 import { tempoQuick, tempoSections, tempoFaqs } from "@/src/data/tempoMain";
 
@@ -198,8 +198,8 @@ export default function TempoTravellerPage() {
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {fleet.map((v) => (
-                  <div key={v.title} className="border border-border rounded-2xl p-5 bg-white shadow-sm flex flex-col">
-                    <h3 className="text-lg font-bold text-dark">{v.title}</h3>
+                  <div key={v.title} className="relative group transition hover:border-primary hover:shadow-md border border-border rounded-2xl p-5 bg-white shadow-sm flex flex-col">
+                    <h3 className="text-lg font-bold text-dark"><Link href={v.link} className="group-hover:text-primary after:absolute after:inset-0 after:z-10">{v.title}</Link></h3>
                     <span className="mt-2 self-start bg-primary/10 text-primary font-bold text-sm px-3 py-1 rounded-full">{v.fare}</span>
                     <div className="flex items-start gap-2 text-sm mt-3">
                       <Users className="w-4 h-4 mt-0.5 shrink-0 text-accent" />
@@ -264,7 +264,7 @@ export default function TempoTravellerPage() {
         </div>
 
         <div className="mt-14 space-y-14">
-          <DelhiClusterLinks group="tempo" title="Tempo Traveller Options in Delhi" />
+          <TempoNetwork current="/tempo-traveller-on-rent-in-delhi" />
 
         {/* CTA */}
         <section className="bg-primary-50 border border-primary-100 rounded-2xl p-8 md:p-12 text-center text-gray-900">

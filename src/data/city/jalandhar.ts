@@ -10,7 +10,7 @@ export const JALANDHAR: CityPageData = {
   metaDescription:
     "Book a cab service in Jalandhar for Delhi and Amritsar airport drops, wedding trips and outstation rides to Chandigarh. Written fare upfront.",
   keywords: ["cab service in jalandhar", "taxi service in jalandhar", "jalandhar to delhi taxi", "jalandhar to amritsar airport cab", "outstation cabs in jalandhar", "jalandhar to chandigarh taxi"],
-  h1: "Cab Service in Jalandhar",
+  h1: "Jalandhar Cab Service for Airport and Family Trips",
   h1Tagline: "Delhi, Airport and Outstation Taxi",
   intro:
     "Jalandhar sits in the middle of the Doaba, the fertile belt between the Beas and the Sutlej, and a great many families here have someone abroad. That shapes the kind of cab trips people book. A relative lands at Delhi at midnight and needs a ride home, a wedding party must reach a village venue on time, or a business owner has a meeting in Chandigarh and wants to be back by evening. Go India Cab arranges these trips from Jalandhar with the fare written down first and your driver's details sent before the ride.",

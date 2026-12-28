@@ -1,3 +1,4 @@
+import { TempoNetwork } from "@/src/components/delhi/TempoNetwork"
 import { CharDhamLongPage, longPageMetadata } from "@/src/components/charDham/CharDhamLongPage"
 import { config } from "./data"
 
@@ -9,5 +10,10 @@ export function generateMetadata() {
 }
 
 export default function Page() {
-  return <CharDhamLongPage c={config} />
+  return (
+    <>
+      <CharDhamLongPage c={config} />
+      <TempoNetwork current="/dehradun-to-char-dham-tempo-traveller" wide />
+    </>
+  )
 }

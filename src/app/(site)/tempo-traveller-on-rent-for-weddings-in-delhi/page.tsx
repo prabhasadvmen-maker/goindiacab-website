@@ -4,6 +4,7 @@ import { Container } from "@/src/components/common/Container";
 import { Breadcrumb } from "@/src/components/common/Breadcrumb";
 import { BookingForm } from "@/src/components/booking/BookingForm";
 import { FAQSection } from "@/src/components/faq/FAQSection";
+import { TempoNetwork } from "@/src/components/delhi/TempoNetwork";
 import { JsonLd } from "@/src/components/seo/JsonLd";
 import Link from "next/link";
 import { Check, Phone, MessageCircle } from "lucide-react";
@@ -443,6 +444,8 @@ export default function WeddingTempoTravellerPage() {
           </div>
         </div>
       </Container>
+
+      <TempoNetwork current="/tempo-traveller-on-rent-for-weddings-in-delhi" wide />
 
       <FAQSection
         faqs={faqs}

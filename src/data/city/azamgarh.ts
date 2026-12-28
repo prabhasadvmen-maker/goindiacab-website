@@ -6,9 +6,9 @@ export const AZAMGARH: CityPageData = {
   path: "/cab-service-in-azamgarh",
   name: "Azamgarh",
   state: "Uttar Pradesh",
-  metaTitle: "Azamgarh Cab Booking from ₹11/km | Varanasi Airport Taxi",
+  metaTitle: "Azamgarh Cab Booking: Ertiga at ₹14/km",
   metaDescription:
-    "Hire an Azamgarh cab from ₹11/km for Varanasi and Gorakhpur airport drops, Purvanchal Expressway trips and weddings. Itemised fare, 4.9 Google rating.",
+    "Hire an Azamgarh Ertiga or Carens at ₹14/km for Varanasi and Gorakhpur airport drops, expressway trips and weddings. Itemised fare, 4.9 Google rating.",
   keywords: [
     "cab service in azamgarh",
     "taxi service in azamgarh",
@@ -19,7 +19,7 @@ export const AZAMGARH: CityPageData = {
     "outstation cabs in azamgarh",
     "azamgarh railway station taxi",
   ],
-  h1: "Azamgarh Cab Booking: Varanasi Airport and Expressway Taxi",
+  h1: "Azamgarh Cab Booking for Airport and Weddings",
   h1Tagline: "Airport Drops, Expressway Trips and Outstation Taxi",
   intro:
     "Azamgarh sits in the Purvanchal region of eastern Uttar Pradesh, on the Tamsa river, in a district known for poets and scholars, for the black pottery of Nizamabad and for weavers whose silk travels to Varanasi. For a long time the district felt far from everything. The Purvanchal Expressway changed that, and Lucknow is now a few hours away by a road built for speed. Even so, flights, big hospitals and many trains are still reached from other cities, which is why a pre-booked car is part of ordinary life here. This page explains the trips people book from Azamgarh, the distances and drive times, and how a written fare is built.",

@@ -20,7 +20,10 @@ const founders: {
   role: string;
   otherRole?: string;
   photo: string;
+  /** Real size of a landscape photo, which is shown whole instead of cropped into the tall frame. */
+  widePhoto?: { width: number; height: number };
   text: string[];
+  opening?: { heading: string; image: { src: string; width: number; height: number; alt: string; caption: string }; paragraphs: string[] };
   story?: { heading?: string; paragraphs: string[] }[];
   signature?: string[];
   points: string[];
@@ -32,12 +35,81 @@ const founders: {
     name: "Dharmendra Yadav",
     role: "Founder",
     photo: "/team/dharmendra-yadav.jpg",
-    tagline: "Building India's Next Travel-Tech Brand 🇮🇳",
+    otherRole: "Co-Founder, Go My Trails Adventures Pvt. Ltd.",
+    tagline: "From One Car in 1995 to a Vision for the World.",
     text: [
-      "Dharmendra Yadav is the Founder of Go India Cab, with a vision to build India's next travel-tech brand, one that brings technology and genuine hospitality together.",
-      "He believes that booking a ride should be as easy as sending a message: a clear fare, a confirmed driver and support that answers when it matters. Under his leadership, Go India Cab is working towards a simpler, smarter and more transparent way to travel across India.",
+      "What began with a father’s hard work became a son’s dream, and today, that dream is reaching towards the world.",
     ],
-    vision: "To make Go India Cab a trusted Indian travel-tech brand for travellers at home and from around the world.",
+    opening: {
+      heading: "1995 – One Car, One Dream, and the Beginning of a Journey",
+      image: { src: "/team/jay-prakash-yadav.jpg", width: 1536, height: 1024, alt: "Mr. Jay Prakash Yadav, father of Go India Cab founder Dharmendra Yadav", caption: "Mr. Jay Prakash Yadav, who started the family’s travel business with one car in 1995" },
+      paragraphs: [
+        "Every great story does not begin with big resources. Some begin with a small step, hard work, and a strong belief in the future.",
+        "My story began in 1995, when my father, Mr. Jay Prakash Yadav, started a travel business with just one car. He personally drove the car, picking up and dropping off passengers at airports and railway stations.",
+        "Those were very different times. There was no internet or online booking. Building personal connections, working hard, and earning customers’ trust were the most important parts of the business.",
+        "My father worked hard to build this small business. Growing up, I watched him manage responsibilities, serve passengers, and remain dedicated to his work.",
+        "At that age, I may not have fully understood it, but I was learning some of life’s most valuable lessons just by watching him.",
+        "He taught me that a car is only a means of transport. The real value of this business lies in the trust a passenger places in you when they choose you for their journey.",
+      ],
+    },
+    story: [
+      {
+        heading: "2015 – Taking Forward My Father’s Legacy",
+        paragraphs: [
+          "As time passed, life brought new responsibilities and opportunities. The year 2015 became an important turning point in my life, as I took responsibility for my father’s travel business.",
+          "For me, this was much more than taking over a business. It was about carrying forward the hard work, struggles, and trust that my father had built over the years, starting with just one car.",
+          "There were many challenges ahead. On one side was the reputation and customer trust built over the years. On the other was my dream of taking the business forward and adapting it to a changing world.",
+          "I started working with dedication, focusing on understanding customers’ needs, making their journeys easier, and providing better travel services.",
+          "Whenever a customer completed a journey and thanked us or appreciated our service, it meant much more to me than just positive feedback. It gave me the feeling that my efforts had made a difference in someone’s life.",
+          "These small but meaningful moments inspired me to think bigger.",
+          "I began asking myself: If we can provide a good and reliable travel experience to a few passengers, why can’t we build a system that offers the same experience to people across India and travellers from around the world?",
+          "That thought became the beginning of a bigger dream.",
+        ],
+      },
+      {
+        heading: "From an Idea to a Digital Travel Platform",
+        paragraphs: [
+          "I understood that technology would play a major role in the future of travel. Passengers do not simply need a car. They also need convenience, clear information, transparent pricing, and reliable service.",
+          "My vision was never limited to putting bookings online. I wanted to build a system where travellers could easily choose a vehicle according to their needs, make a booking, and enjoy dependable service throughout their journey.",
+          "I wanted to take the trust my father had built through personal relationships and bring that same trust to thousands and eventually millions of travellers with the help of technology.",
+          "It was not an easy vision to pursue, but one belief always stayed with me: no matter how small the beginning, a strong determination can lead to a much bigger dream.",
+        ],
+      },
+      {
+        heading: "Rahul Mishra :– Building a Shared Dream",
+        paragraphs: [
+          "Every meaningful journey becomes stronger when you have someone beside you who believes in your vision, not just your business.",
+          "During this journey, my friend Rahul Mishra became an important part of my story. I brought him into the business as my partner.",
+          "Our friendship, mutual trust, and shared passion for the travel industry gave us the strength to move forward together.",
+          "We worked towards developing Go India Cab into a travel brand known for convenience, transparency, and reliable travel services.",
+          "For us, the goal was not simply to grow a business. It was to build a brand that travellers could trust.",
+        ],
+      },
+      {
+        heading: "My Vision: – From India to the World",
+        paragraphs: [
+          "Today, as the Founder of Go India Cab and Co-Founder of Go My Trails Adventures Pvt. Ltd., I continue to work towards the dream that was inspired by my father’s hard work.",
+          "My ambition goes beyond building a cab company. I want to develop a complete travel ecosystem that makes it easier for people from India and around the world to explore India.",
+          "I want every international traveller visiting India to experience not only the country’s beauty, but also its culture, warmth, hospitality, and reliable travel services.",
+          "My goal is to make sure every traveller has access to comfortable vehicles, dependable drivers, transparent prices, and a memorable journey.",
+          "For me, success is not only about building a bigger company or expanding the business. Real success is when a traveller trusts us, begins their journey with us, and reaches their destination with a smile.",
+        ],
+      },
+      {
+        heading: "One Car, One Family’s Hard Work, and a Bigger Dream",
+        paragraphs: [
+          "Whenever I look back, the first thing that comes to my mind is my father’s one car.",
+          "It was not just a vehicle. It was the beginning of our family’s hard work, struggles, hopes, and dreams.",
+          "Whatever I am trying to build today stands on the foundation of my father’s dedication and the values he taught me.",
+          "I feel proud to have the opportunity to carry his hard work forward. My hope is that this journey will become more than just a family or business story. I want it to inspire others who have the courage to start small and dream big.",
+          "Because for us, this is not just a cab business.",
+          "It is a father’s hard work, a son’s responsibility, the strength of friendship, and a journey built around helping millions of travellers reach their destinations with trust and confidence.",
+          "Our story began with one car. Today, our dream is to make travelling in India easier for the world and connect travellers from across the globe with the incredible experiences India has to offer.",
+          "From One Car in 1995 to a Vision for the World.",
+        ],
+      },
+    ],
+    signature: ["Dharmendra Yadav", "Founder, Go India Cab", "Co-Founder, Go My Trails Adventures Pvt. Ltd."],
     points: [
       "Technology that makes booking simple",
       "Transparent and fair pricing",
@@ -50,7 +122,8 @@ const founders: {
     name: "Rahul Mishra",
     role: "Co-Founder",
     otherRole: "Founder, Go My Trails Adventures Pvt. Ltd.",
-    photo: "/team/rahul-mishra.jpg",
+    photo: "/team/rahul-mishra-office.jpg",
+    widePhoto: { width: 1513, height: 1008 },
     tagline: "Taking Indian Travel to the World 🌍",
     text: [
       "My journey in the travel industry is not just a story of building a business; it is a story of belief, determination, relationships and a dream that started long before the company existed.",
@@ -188,13 +261,43 @@ export default function AboutPage() {
           <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(founderSchema) }} />
           <SectionTitle title="Meet Our Founders" subtitle="The people behind Go India Cab." />
           <div className="max-w-5xl mx-auto space-y-10">
-            {founders.map((f, i) => (
+            {founders.map((f, i) => {
+              const story = f.story?.map((block) => (
+                <div key={block.paragraphs[0]} className="mt-6">
+                  {block.heading && <h4 className="mb-2 text-lg font-bold text-dark">{block.heading}</h4>}
+                  {block.paragraphs.map((t) => (
+                    <p key={t} className="mb-3 text-gray-text leading-relaxed">{t}</p>
+                  ))}
+                </div>
+              ));
+              // Text flows around the photo, so the space below it is never empty
+              const wraps = !!f.opening || !!f.widePhoto;
+              return (
               <article key={f.name} className="rounded-3xl border border-border bg-gray-50 p-5 sm:p-8">
-                <div className={`flex flex-col gap-8 ${i % 2 ? "md:flex-row-reverse" : "md:flex-row"}`}>
-                  <div className="relative w-full max-w-sm mx-auto shrink-0 aspect-[4/5] overflow-hidden rounded-2xl shadow-lg md:mx-0 md:w-80 md:aspect-auto md:self-stretch md:min-h-[420px]">
-                    <Image src={f.photo} alt={`${f.name}, ${f.role} of Go India Cab`} fill sizes="(max-width: 768px) 384px, 320px" className="object-cover object-center" />
+                {f.opening && (
+                  <div className="mb-8 flow-root border-b border-border pb-6">
+                    <span className="inline-block rounded-full bg-primary/10 px-3 py-1 text-xs font-bold uppercase tracking-wide text-primary">Where it all began, in {f.name}’s words</span>
+                    <h3 className="mb-4 mt-3 text-xl md:text-2xl font-bold text-dark">{f.opening.heading}</h3>
+                    <figure className="mb-4 w-full max-w-md sm:float-left sm:mr-6">
+                      <Image src={f.opening.image.src} alt={f.opening.image.alt} width={f.opening.image.width} height={f.opening.image.height} sizes="(max-width: 640px) 100vw, 448px" className="h-auto w-full rounded-2xl shadow-lg" />
+                      <figcaption className="mt-2 text-center text-sm text-gray-500">{f.opening.image.caption}</figcaption>
+                    </figure>
+                    {f.opening.paragraphs.map((t) => (
+                      <p key={t} className="mb-3 text-gray-text leading-relaxed">{t}</p>
+                    ))}
                   </div>
-                  <div className="flex-1">
+                )}
+                <div className={wraps ? "flow-root" : `flex flex-col gap-8 ${i % 2 ? "md:flex-row-reverse" : "md:flex-row"}`}>
+                  {f.widePhoto ? (
+                    <div className="mb-6 w-full sm:float-right sm:ml-6 sm:w-1/2">
+                      <Image src={f.photo} alt={`${f.name}, ${f.role} of Go India Cab`} width={f.widePhoto.width} height={f.widePhoto.height} sizes="(max-width: 768px) 100vw, 600px" className="h-auto w-full rounded-2xl shadow-lg" />
+                    </div>
+                  ) : (
+                    <div className={`relative w-full max-w-sm mx-auto shrink-0 aspect-[4/5] overflow-hidden rounded-2xl shadow-lg md:mx-0 md:w-80 ${f.opening ? "mb-8 md:float-left md:mr-8 md:mb-4" : "md:aspect-auto md:self-stretch md:min-h-[420px]"}`}>
+                      <Image src={f.photo} alt={`${f.name}, ${f.role} of Go India Cab`} fill sizes="(max-width: 768px) 384px, 320px" className="object-cover object-center" />
+                    </div>
+                  )}
+                  <div className={wraps ? "" : "flex-1"}>
                     <span className="inline-block rounded-full bg-primary/10 px-3 py-1 text-xs font-bold uppercase tracking-wide text-primary">{f.role}</span>
                     <h3 className="mt-3 text-2xl md:text-3xl font-bold text-dark">{f.name}</h3>
                     {f.otherRole && <p className="mt-1 text-sm font-semibold text-gray-text">{f.otherRole}</p>}
@@ -217,16 +320,10 @@ export default function AboutPage() {
                         <p className="mt-1 text-gray-text leading-relaxed">{f.vision}</p>
                       </>
                     )}
+                    {wraps && story}
                   </div>
                 </div>
-                {f.story?.map((block) => (
-                  <div key={block.paragraphs[0]} className="mt-6">
-                    {block.heading && <h4 className="mb-2 text-lg font-bold text-dark">{block.heading}</h4>}
-                    {block.paragraphs.map((t) => (
-                      <p key={t} className="mb-3 text-gray-text leading-relaxed">{t}</p>
-                    ))}
-                  </div>
-                ))}
+                {!wraps && story}
                 <div className="mt-8 border-t border-border pt-6">
                   <h4 className="text-lg font-bold text-dark">Focus areas</h4>
                   <ul className="mt-3 grid gap-3 sm:grid-cols-2">
@@ -249,7 +346,8 @@ export default function AboutPage() {
                   )}
                 </div>
               </article>
-            ))}
+              );
+            })}
           </div>
         </section>
 

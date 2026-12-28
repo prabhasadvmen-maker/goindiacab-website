@@ -77,7 +77,7 @@ export const enMN: InternationalPage = {
       "Short of time after a teaching or a hospital visit? Agra can be done in one long day: leave Delhi around dawn, see the Taj Mahal and Agra Fort, eat, and return by night. The Taj does not admit visitors on Fridays.",
       "For grandparents, an overnight stay is kinder than a same day return."),
     s("Jaipur and the Thar",
-      "Painted gateways, hill forts and crowded bazaars make [Jaipur](/cab-service-in-jaipur) the usual third point. Further west, the dunes near [Jaisalmer](/delhi-to-jaisalmer-cab-service) offer a desert with camels that you may like to compare with the Gobi and its two humped herds.",
+      "Painted gateways, hill forts and crowded bazaars make [Jaipur](/popular-routes/cab-service-in-jaipur) the usual third point. Further west, the dunes near [Jaisalmer](/delhi-to-jaisalmer-cab-service) offer a desert with camels that you may like to compare with the Gobi and its two humped herds.",
       "Indian camels have one hump, a detail children notice at once."),
     s("Vehicles for families and sangha groups",
       "A **sedan** is enough for two. An **Ertiga** takes a family of four with modest bags. For elders and monks in robes, the higher seats and doors of the **Innova Crysta** help; see the [Agra Innova Crysta option](/delhi-to-agra-innova-crysta-taxi).",

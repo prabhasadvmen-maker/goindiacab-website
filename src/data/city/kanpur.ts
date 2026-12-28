@@ -6,9 +6,9 @@ export const KANPUR: CityPageData = {
   path: "/cab-service-in-kanpur",
   name: "Kanpur",
   state: "Uttar Pradesh",
-  metaTitle: "Kanpur Taxi Service from ₹11/km: Lucknow Airport Cab",
+  metaTitle: "Kanpur Taxi Service: Ertiga Cab at ₹14/km",
   metaDescription:
-    "Book a Kanpur taxi from ₹11/km: Kanpur Central pickups, Lucknow airport drops, Prayagraj and Delhi trips. Written fare, driver details, 15% advance.",
+    "Book a Kanpur taxi, Ertiga or Carens at ₹14/km: Kanpur Central pickups, Lucknow airport drops, Prayagraj and Delhi trips. Written fare, 15% advance.",
   keywords: [
     "cab service in kanpur",
     "taxi service in kanpur",
@@ -19,7 +19,7 @@ export const KANPUR: CityPageData = {
     "outstation cabs in kanpur",
     "kanpur to agra taxi",
   ],
-  h1: "Taxi Service in Kanpur for Lucknow Airport and Outstation Trips",
+  h1: "Kanpur Taxi Service for Lucknow Airport Trips",
   h1Tagline: "Station Pickups, Lucknow Airport and Outstation Taxi",
   intro:
     "Kanpur is the industrial heart of Uttar Pradesh, a long city strung along the Ganga with factories, markets, universities and one of the busiest railway junctions in the north. Its people travel constantly: to Lucknow for flights, to Delhi for work, to Prayagraj for the Sangam and to relatives in a dozen towns in between. Most of those trips begin early or end late, which is exactly when a pre-booked car helps. This page sets out the trips travelers ask for from Kanpur, the distances and times involved, the choice of vehicle and the way a written fare is built.",

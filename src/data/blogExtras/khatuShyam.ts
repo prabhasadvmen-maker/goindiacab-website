@@ -13,7 +13,7 @@ The temple town in Sikar district is about 260 to 300 km from Delhi NCR. Outstat
 | Tempo Traveller 16 seater | 16 | ₹25 | About ₹15,000 |
 | Tempo Traveller 26 seater | 26 | ₹32 | About ₹19,200 |
 
-These are kilometre estimates only. Minimum billing, driver allowance, tolls, parking, state tax, night charges and GST are added according to the written quote. The final number can be higher than the table, so always read the quote.
+These are kilometre estimates only. Minimum billing, driver allowance, tolls, parking, state tax, night charges and GST are added according to the written quote. The final number can be higher than the table, so always read the quote. For the current fare and booking, open our main [Delhi to Khatu Shyam cab service](/delhi-to-khatu-shyam-cab-service) page.
 
 ### How to read a per km quote
 
@@ -223,5 +223,5 @@ No. The cab fare covers transport only.
 
 ## Before you book
 
-Fix your date, count travellers including children, decide between same day and overnight, and ask for a quote that lists every extra. Message us on [WhatsApp](https://wa.me/919792000555) and see our wider [outstation cab options from Delhi](/cab-service-in-delhi).
+Fix your date, count travellers including children, decide between same day and overnight, and ask for a quote that lists every extra. You can [book a Delhi to Khatu Shyam cab](/delhi-to-khatu-shyam-cab-service) for one way or round trip. Message us on [WhatsApp](https://wa.me/919792000555) and see our wider [outstation cab options from Delhi](/cab-service-in-delhi).
 `;

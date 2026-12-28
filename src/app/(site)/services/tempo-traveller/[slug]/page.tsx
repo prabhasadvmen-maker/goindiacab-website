@@ -6,6 +6,7 @@ import { Container } from "@/src/components/common/Container";
 import { BookingForm } from "@/src/components/booking/BookingForm";
 import { Breadcrumb } from "@/src/components/common/Breadcrumb";
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget";
+import { TempoNetwork } from "@/src/components/delhi/TempoNetwork";
 
 // No pages are built ahead of time; each one is rendered on its first visit
 // and then served from the cache instead of being re-rendered on every request.
@@ -58,6 +59,8 @@ export default async function GenericServicePage({ params }: { params: Promise<{
           <BookingForm />
         </div>
       </Container>
+
+      <TempoNetwork wide />
     </div>
   );
 }

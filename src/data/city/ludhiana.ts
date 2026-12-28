@@ -10,7 +10,7 @@ export const LUDHIANA: CityPageData = {
   metaDescription:
     "Book a cab service in Ludhiana for business visits, airport drops and trips to Delhi, Shimla and Amritsar. Written fare and driver details first.",
   keywords: ["cab service in ludhiana", "taxi service in ludhiana", "ludhiana to delhi taxi", "ludhiana to chandigarh cab", "outstation cabs in ludhiana", "ludhiana airport taxi"],
-  h1: "Cab Service in Ludhiana",
+  h1: "Ludhiana Cab Service for Business and Weddings",
   h1Tagline: "Business, Airport and Outstation Taxi",
   intro:
     "Ludhiana is the industrial heart of Punjab, a city of hosiery mills, bicycle makers, machine shops and a very large agricultural university. People travel in and out of it for work more than almost any other reason, and that sets the pattern for the cab trips they book. A buyer lands in Delhi and must be in Focal Point by noon, a family needs a car to Chandigarh airport before dawn, or a group of colleagues heads to Shimla for a long weekend. Go India Cab handles these trips from Ludhiana with the fare written down first and your driver's details sent before the ride.",

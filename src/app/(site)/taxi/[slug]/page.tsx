@@ -10,6 +10,7 @@ import { outstationRoutes } from "@/src/data/routes";
 import { Check, Clock, MapPin } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import { RajasthanCityLinks } from "@/src/components/city/RajasthanCityLinks";
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget";
 import { HUB_DESTINATIONS, hubDestinations } from "@/src/lib/routePages";
 import { getFareZones, zonedFareText } from "@/src/lib/fareZones";
@@ -159,6 +160,8 @@ export default async function OutstationRoutePage({ params }: { params: Promise<
                 </ul>
               </section>
             )}
+
+            {route.slug === "rajasthan-taxi-service-from-delhi" && <RajasthanCityLinks />}
 
             {rich ? (
               <div className="space-y-12">

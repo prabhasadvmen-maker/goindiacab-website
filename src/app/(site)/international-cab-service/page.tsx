@@ -257,6 +257,7 @@ export default function InternationalHubPage() {
           <h2 className="text-xl font-bold text-dark mb-4">Explore More Travel Options in India</h2>
           <div className="flex flex-wrap gap-3">
             {[
+              { label: "India e-Arrival Card Guide", href: "/blog/india-e-arrival-card" },
               { label: "Delhi Airport Taxi", href: "/airport-taxi-in-delhi" },
               { label: "Cab Service in Delhi", href: "/cab-service-in-delhi" },
               { label: "Outstation Taxi Routes", href: "/taxi" },

@@ -5,6 +5,7 @@ import { Container } from "@/src/components/common/Container";
 import { Breadcrumb } from "@/src/components/common/Breadcrumb";
 import { Button } from "@/src/components/common/Button";
 import { FAQSection } from "@/src/components/faq/FAQSection";
+import { TempoNetwork } from "@/src/components/delhi/TempoNetwork";
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget";
 import { Check, Users, Phone } from "lucide-react";
 
@@ -519,6 +520,8 @@ export default function BusRentalPage() {
       </Container>
 
       {/* FAQ */}
+      <TempoNetwork current="/bus-rental-in-delhi" wide />
+
       <FAQSection
         faqs={faqs}
         title="Frequently Asked Questions – Bus Rental in Delhi"

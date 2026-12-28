@@ -49,6 +49,7 @@ export const pagesA: ClusterPage[] = [
             "Exit into the arrivals hall and follow the signs to the pickup area outside the terminal.",
             "Meet your driver, load the bags and confirm your hotel address. Ride with the seat belt on; both front and rear belts are fitted."
           ),
+          p("Two free online forms belong to the arrival: the [e-Arrival Card for India](/blog/india-e-arrival-card) and the Air Suvidha health form. Fill them in at home, not in the line."),
           p("The whole process takes anywhere from 45 minutes to two hours depending on how many flights land together. You do not need to hurry. Your driver sees the same arrival board you do."),
         ],
       },

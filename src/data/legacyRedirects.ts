@@ -71,7 +71,7 @@ export const legacyRedirects: [from: string, to: string][] = [
   ['/taxi-package/uttar-pradesh', '/taxi/uttar-pradesh-taxi-service-from-delhi'],
   ['/top-10-cab-company-in-delhi', '/blog/top-10-cab-company-in-delhi'],
   ['/top-10-hill-stations-of-uttarakhand-a-perfect-hill-getaway', '/taxi/uttarakhand-taxi-service-from-delhi'],
-  ['/top-10-taxi-service-in-jaipur', '/cab-service-in-jaipur'],
+  ['/top-10-taxi-service-in-jaipur', '/popular-routes/cab-service-in-jaipur'],
   ['/top-7-places-to-hang-out-in-delhi', '/cab-service-in-delhi'],
   ['/top-honeymoon-destinations-in-north-india', '/popular-routes'],
   ['/tour-package/corbett-2-night-taxi-package-from-delhi', '/delhi-to-jim-corbett-cab-service'],

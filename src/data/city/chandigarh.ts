@@ -11,7 +11,7 @@ export const CHANDIGARH: CityPageData = {
   metaDescription:
     "Book the best cab service in Chandigarh for airport pickups, tricity sightseeing, hill trips and weddings. Clear fares, verified drivers, 4.9 Google rating.",
   keywords: ["best cab service in chandigarh", "cab service in chandigarh", "chandigarh taxi service", "chandigarh airport taxi", "chandigarh local taxi", "tricity cab service", "outstation cabs in chandigarh"],
-  h1: "Best Cab Service in Chandigarh",
+  h1: "Chandigarh Cab Service for City and Hill Trips",
   h1Tagline: "Airport, Local and Outstation Taxi",
   intro:
     "Chandigarh was designed on paper before it was built, and that shows in the way it works for a visitor. The roads are wide, the sectors are numbered, and the city runs into Mohali and Panchkula without a clear line between them. What the plan did not solve is distance: the airport is on one edge, the hills start at another, and a day of sightseeing can cover three towns. Go India Cab books airport transfers, railway and bus-stand pickups, tricity sightseeing days, weddings and hill trips from Chandigarh, with the fare written down before you pay and your driver's details sent before the ride.",

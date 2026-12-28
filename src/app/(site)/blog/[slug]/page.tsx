@@ -4,6 +4,8 @@ import { siteConfig } from "@/src/config/site";
 import { localBlogs } from "@/src/data/localBlogs";
 import { blogExtras } from "@/src/data/blogExtras";
 import { BlogLayout } from "@/src/components/blog/BlogLayout";
+import { VisitorLinks } from "@/src/components/blog/VisitorLinks";
+import { TempoNetwork } from "@/src/components/delhi/TempoNetwork";
 
 export const revalidate = 3600;
 export const dynamicParams = true;
@@ -33,6 +35,11 @@ const ROUTES: Record<string, { from: string; to: string; facts?: [string, string
     to: "Khatu Shyam",
     facts: [["Distance", "260 to 300 km"], ["Drive time", "5 to 7 hours"], ["Sedan rate", "₹11 per km"], ["Trip type", "One way or round trip"]],
   },
+};
+
+/** A phrase in an admin panel post that should link to its main service page (first mention only). */
+const LEAD_LINKS: Record<string, { phrase: string; href: string }> = {
+  "delhi-to-khatu-shyam-road-trip-by-cab": { phrase: "Delhi to Khatu Shyam Ji cab journey", href: "/delhi-to-khatu-shyam-cab-service" },
 };
 
 const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
@@ -125,11 +132,22 @@ export default async function BlogDetailPage({
   if (!blog) notFound();
 
   const guide = localBlogs.find((b) => b.slug === slug);
-  if (guide) return <BlogLayout blog={{ ...guide, excerpt: undefined }} />;
+  if (guide) {
+    return (
+      <>
+        <BlogLayout blog={{ ...guide, excerpt: undefined }} />
+        {guide.visitor && <VisitorLinks />}
+        {guide.tempo && <TempoNetwork current={`/blog/${slug}`} wide />}
+      </>
+    );
+  }
 
   // The admin panel text comes first, then the fare and vehicle sections kept in code.
   const extra = blogExtras[slug];
-  const content = unwrapCodeBlock(decodeHtml(blog.content || "")) + (extra?.html ?? "");
+  let body = unwrapCodeBlock(decodeHtml(blog.content || ""));
+  const lead = LEAD_LINKS[slug];
+  if (lead) body = body.replace(lead.phrase, `<a href="${lead.href}">${lead.phrase}</a>`);
+  const content = body + (extra?.html ?? "");
 
   return (
     <BlogLayout

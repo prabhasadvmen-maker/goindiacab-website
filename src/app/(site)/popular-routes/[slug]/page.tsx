@@ -7,6 +7,7 @@ import { Breadcrumb } from "@/src/components/common/Breadcrumb";
 import { Button } from "@/src/components/common/Button";
 import { BookingForm } from "@/src/components/booking/BookingForm";
 import { FAQSection } from "@/src/components/faq/FAQSection";
+import { RajasthanCityLinks } from "@/src/components/city/RajasthanCityLinks";
 import { popularRoutes } from "@/src/data/routes";
 import { Check, Clock, MapPin, Car } from "lucide-react";
 import Image from "next/image";
@@ -738,6 +739,8 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
                 </ul>
               </div>
             )}
+
+            {slug === "cab-service-in-jaipur" && <RajasthanCityLinks current="/popular-routes/cab-service-in-jaipur" />}
 
             {slug === "cab-service-in-jaipur" && (
               <div className="pt-8 border-t border-border">

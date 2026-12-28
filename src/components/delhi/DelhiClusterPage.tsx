@@ -9,6 +9,7 @@ import { Breadcrumb } from "@/src/components/common/Breadcrumb"
 import { FAQSection } from "@/src/components/faq/FAQSection"
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget"
 import { BlockView, inline } from "@/src/components/agra/AgraClusterPage"
+import { TempoNetwork } from "@/src/components/delhi/TempoNetwork"
 import { DELHI_CLUSTER, TEMPO_SLUGS, CAR_SLUGS, delhiClusterHref } from "@/src/data/delhiCluster"
 import { TEMPO_MAIN, CAR_MAIN, WA } from "@/src/data/delhiCluster/rates"
 import type { DelhiClusterPage as Page } from "@/src/data/delhiCluster/types"
@@ -187,6 +188,8 @@ export function DelhiClusterPage({ slug }: { slug: string }) {
           </aside>
         </div>
       </Container>
+
+      {p.group === "tempo" && <TempoNetwork current={delhiClusterHref(p.slug)} wide />}
 
       <FAQSection faqs={p.faqs} title={`${p.label} – FAQs`} />
     </div>
