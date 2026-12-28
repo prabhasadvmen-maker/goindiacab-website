@@ -4,7 +4,7 @@ import { Container } from "@/src/components/common/Container";
 import { SectionTitle } from "@/src/components/common/SectionTitle";
 import { Breadcrumb } from "@/src/components/common/Breadcrumb";
 import { Button } from "@/src/components/common/Button";
-import { CheckCircle } from "lucide-react";
+import { CheckCircle, Globe, Headset, MapPin, ShieldCheck } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { StatsSection } from "@/src/components/home/StatsSection";
@@ -68,7 +68,7 @@ const founders: {
       {
         heading: "My Vision: Taking Indian Travel to the World",
         paragraphs: [
-          "I envision building a globally trusted travel and hospitality brand that brings together everything an international traveller needs under one roof — carefully selected hotels, reliable transportation, professional local guides, personalised itineraries and seamless travel assistance.",
+          "I envision building a globally trusted travel and hospitality brand that brings together everything an international traveller needs under one roof carefully selected hotels, reliable transportation, professional local guides, personalised itineraries and seamless travel assistance.",
           "I strongly believe that international travellers deserve more than just a holiday package. They deserve authentic experiences, transparent services, genuine hospitality and a team that takes responsibility for every detail of their journey.",
         ],
       },
@@ -87,6 +87,13 @@ const founders: {
   },
 ];
 
+const heroHighlights = [
+  { icon: MapPin, title: "Delhi NCR Base", text: "Where our journey began" },
+  { icon: Globe, title: "Across India", text: "City rides to multi-day tours" },
+  { icon: ShieldCheck, title: "Professional Drivers", text: "Careful and courteous" },
+  { icon: Headset, title: "Trip Support", text: "From booking to drop" },
+];
+
 const founderSchema = {
   "@context": "https://schema.org",
   "@type": "Organization",
@@ -96,42 +103,85 @@ const founderSchema = {
 };
 
 export default function AboutPage() {
+  const story = [
+    "At Go India Cab, we believe that every journey is more than just travelling from one destination to another it is an experience built on trust, comfort, reliability and memorable moments.",
+    "Established over a decade ago, Go India Cab has evolved from a humble beginning into a growing mobility and travel services brand, with its roots in Delhi NCR and a vision that extends across India. What began with a simple commitment to delivering dependable cab services has grown into a comprehensive travel network, serving individuals, families, corporate travellers and international guests.",
+    "As a travel and mobility brand under Go My Trails Adventures Pvt. Ltd., we bring together professional transportation services, thoughtfully planned journeys and a customer-first approach to make travelling across India seamless and convenient.",
+    "From premium airport transfers and local city rides to intercity transportation, corporate mobility and customised multi-day holiday journeys, our services are designed to meet the diverse travel needs of modern India.",
+    "Our growing network connects travellers to some of India’s most celebrated destinations, including Delhi, Agra, Jaipur, Udaipur, Jodhpur, Jaisalmer, Rishikesh, Manali and beyond.",
+    "What truly defines us is not just where we take you, but how we make you feel along the way. With a strong focus on service quality, transparent communication, professional coordination and passenger comfort, we strive to make every journey a smooth and dependable experience.",
+    "As we continue to expand our reach and strengthen our presence in the Indian travel industry, our vision remains unchanged to set higher standards in mobility, create lasting customer relationships and become a trusted travel partner for people exploring India."
+  ];
+
+  const mission = [
+    "At Go India Cab, our mission is to make every journey across India comfortable, reliable and hassle-free. We are committed to providing quality transportation services that combine professional service, well-maintained vehicles and a genuine understanding of our customers’ travel needs.",
+    "We aim to build long-term relationships through honest pricing, dependable service and attention to every detail. Whether it is a short city ride, an airport transfer, a corporate journey or a complete holiday across India, we believe every customer deserves the same level of care and commitment.",
+    "Our goal is to make travelling easier, bring destinations closer and become a name people trust whenever they plan their next journey."
+  ];
+
   const whyChooseUs = [
-    "100% Guaranteed Lowest Price",
-    "Verified & Experienced Drivers",
-    "No Hidden Charges",
-    "24/7 Customer Support",
-    "Well-Maintained Fleets",
-    "On-Time Service Guarantee"
+    { title: "Reliable Service", text: "We understand the value of your time. Our team works to ensure timely pickups, proper coordination and a hassle-free travel experience." },
+    { title: "Wide Travel Network", text: "From local city transfers to long-distance journeys, we serve multiple destinations across India, helping travellers reach where they need to be." },
+    { title: "Comfortable Vehicles", text: "We offer a range of vehicles to suit different travel requirements, whether you are travelling alone, with family, in a group or for business." },
+    { title: "Professional Drivers", text: "Our focus is on responsible driving, courteous behaviour and making passengers feel comfortable throughout their journey." },
+    { title: "Transparent Pricing", text: "We believe customers should know what they are paying for. Our approach is to maintain clear communication about fares and travel arrangements." },
+    { title: "Personalised Travel Assistance", text: "Every journey is different. Whether you need an airport pickup, a business transfer or a multi-day holiday package, our team helps arrange travel according to your requirements." },
+    { title: "Support When You Need It", text: "From booking confirmation to the completion of your trip, our team remains available to assist with travel-related queries and coordination." },
   ];
 
   return (
     <div className="bg-white">
       {/* Hero Section */}
-      <div className="bg-gray-light py-12 md:py-16 border-b border-border">
+      <div className="border-b border-border bg-gradient-to-br from-primary/10 via-gray-light to-white py-10 md:py-14">
         <Container>
           <Breadcrumb items={[{ label: "About Us" }]} />
-          <h1 className="text-4xl md:text-5xl font-bold text-dark mt-4">About <span className="text-primary">Go India Cab</span></h1>
+          <div className="mt-8 grid gap-10 lg:grid-cols-[1.15fr_1fr] lg:items-center">
+            <div>
+              <span className="inline-block rounded-full bg-white px-4 py-1.5 text-xs font-bold uppercase tracking-wide text-primary shadow-sm">Pan India Cab Service</span>
+              <h1 className="mt-4 text-4xl md:text-5xl font-bold text-dark">About <span className="text-primary">Go India Cab</span></h1>
+              <p className="mt-4 max-w-xl text-lg leading-relaxed text-gray-text">
+                A cab and travel brand with roots in Delhi NCR, helping families, business travellers and international guests move across India with comfort and confidence.
+              </p>
+              <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+                <Link href="#founders">
+                  <Button size="lg" className="w-full sm:w-auto">Meet Our Founders</Button>
+                </Link>
+                <a href={`tel:${siteConfig.phone.booking1}`}>
+                  <Button size="lg" variant="outline" className="w-full sm:w-auto">Call {siteConfig.phone.booking1}</Button>
+                </a>
+              </div>
+            </div>
+            <ul className="grid grid-cols-2 gap-3 sm:gap-4">
+              {heroHighlights.map(({ icon: Icon, title, text }) => (
+                <li key={title} className="rounded-2xl border border-border bg-white p-4 sm:p-5 shadow-sm">
+                  <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                    <Icon className="h-5 w-5" />
+                  </span>
+                  <p className="mt-3 font-bold text-dark">{title}</p>
+                  <p className="mt-1 text-sm text-gray-text">{text}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
         </Container>
       </div>
 
       <Container className="py-20">
         <div className="max-w-3xl mx-auto mb-24">
-          <div>
-            <h2 className="text-3xl font-bold text-dark mb-6">Our Story</h2>
-            <div className="w-16 h-1 bg-accent-bright mb-6 rounded-full"></div>
-            <p className="text-gray-text mb-4 leading-relaxed">
-              Founded over a decade ago, <strong>Go India Cab</strong> has grown to become one of the most trusted and reliable Pan India cab service providers, with its home base in Delhi NCR. What started with a small fleet of cars has now expanded into a comprehensive travel solutions network.
-            </p>
-            <p className="text-gray-text mb-8 leading-relaxed">
-              We are a unit of Go My Trails Adventures Pvt. Ltd, offering safe, comfortable and affordable cab service across India, from Delhi, Mumbai and Bangalore to Jaipur, Chandigarh and Amritsar. Whether it&apos;s a quick local drop, a corporate trip, or a multi-day outstation tour, we treat every journey with the utmost care and professionalism.
-            </p>
+          <h2 className="text-3xl font-bold text-dark mb-3">Our Story</h2>
+          <p className="text-lg font-bold text-primary mb-4">Driven by Trust. Defined by Excellence. Connecting India, One Journey at a Time.</p>
+          <div className="w-16 h-1 bg-accent-bright mb-6 rounded-full"></div>
+          {story.map((t) => (
+            <p key={t} className="text-gray-text mb-4 leading-relaxed">{t}</p>
+          ))}
+          <p className="font-bold text-dark">Go India Cab More Than a Ride, It’s a Better Way to Travel.</p>
 
-            <h3 className="text-xl font-bold text-dark mb-4">Mission & Vision</h3>
-            <p className="text-gray-text leading-relaxed">
-              Our mission is to redefine the travel experience by offering unmatched customer service, transparent pricing, and uncompromising safety standards. We envision becoming the leading choice for mobility across India, connecting people to their destinations with smiles.
-            </p>
-          </div>
+          <h2 className="mt-12 text-3xl font-bold text-dark mb-3">Our Mission</h2>
+          <div className="w-16 h-1 bg-accent-bright mb-6 rounded-full"></div>
+          {mission.map((t) => (
+            <p key={t} className="text-gray-text mb-4 leading-relaxed">{t}</p>
+          ))}
+          <p className="font-bold text-dark">Our Promise: Your Journey, Our Responsibility.</p>
         </div>
 
         <section id="founders" className="mb-24 scroll-mt-24">
@@ -191,7 +241,7 @@ export default function AboutPage() {
                   )}
                   {f.signature && (
                     <p className="mt-4 text-gray-text">
-                      <span className="block font-bold text-dark">— {f.signature[0]}</span>
+                      <span className="block font-bold text-dark">{f.signature[0]}</span>
                       {f.signature.slice(1).map((line) => (
                         <span key={line} className="block text-sm">{line}</span>
                       ))}
@@ -204,14 +254,19 @@ export default function AboutPage() {
         </section>
 
         <div className="mb-24">
-          <SectionTitle title="Why Choose Us" subtitle="We stand out from the competition because we put our customers first." />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
-            {whyChooseUs.map((point, index) => (
-              <div key={index} className="flex items-start p-6 rounded-2xl bg-gray-50 border border-border">
-                <CheckCircle className="w-6 h-6 text-accent shrink-0 mr-4 mt-0.5" />
-                <p className="font-semibold text-dark">{point}</p>
-              </div>
+          <SectionTitle title="Why Choose Go India Cab?" subtitle="Choosing the right travel partner makes all the difference. At Go India Cab, we focus on the things that matter most to our customers — a comfortable ride, dependable service and a smooth travel experience from beginning to end." />
+          <ol className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+            {whyChooseUs.map((item, index) => (
+              <li key={item.title} className="p-6 rounded-2xl bg-gray-50 border border-border">
+                <h3 className="font-bold text-dark">{index + 1}. {item.title}</h3>
+                <p className="mt-2 text-gray-text leading-relaxed">{item.text}</p>
+              </li>
             ))}
+          </ol>
+          <div className="max-w-3xl mx-auto mt-12 text-center">
+            <h3 className="text-2xl font-bold text-dark">Travel With Confidence</h3>
+            <p className="mt-3 text-gray-text leading-relaxed">At Go India Cab, we value the trust our customers place in us. Every booking is an opportunity to serve better, build a lasting relationship and make the journey worth remembering.</p>
+            <p className="mt-3 font-bold text-dark">Go India Cab – Your Trusted Partner on Every Journey.</p>
           </div>
         </div>
 
