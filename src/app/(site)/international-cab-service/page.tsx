@@ -26,7 +26,7 @@ export const metadata: Metadata = {
       "x-default": URL,
       ...Object.fromEntries(
         internationalPages.map((p) => [
-          p.locale,
+          p.hreflang ?? p.locale,
           `${siteConfig.url}${internationalHref(p.locale)}`,
         ])
       ),

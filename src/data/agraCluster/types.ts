@@ -1,6 +1,8 @@
 // Content model for the Delhi → Agra SEO cluster pages.
 // Inline text supports **bold** and [label](/href) links.
 
+import type { GuestPhoto } from "@/src/data/intlPhotos"
+
 export type Block =
   | { t: "p"; text: string }
   | { t: "h3"; text: string }
@@ -11,7 +13,7 @@ export type Block =
   | { t: "map"; title: string; origin: string; destination: string; via?: string }
   | { t: "stops"; title: string; stops: { name: string; km: string; note: string }[] }
 
-export type Section = { id?: string; h2: string; blocks: Block[] }
+export type Section = { id?: string; h2: string; blocks: Block[]; photo?: GuestPhoto }
 
 export type ClusterKind = "booking" | "vehicle" | "location" | "info"
 

@@ -1,35 +1,89 @@
 import { p, h3, ol, table } from "@/src/data/enUsCluster/types"
 import type { GuestPhoto } from "@/src/data/intlPhotos"
 import type { TaxiRich } from "./uttarakhand"
+import { CAR_OUT, DRIVER_ALLOWANCE, est } from "@/src/data/delhiCluster/rates"
+
+const tour = (name: string, days: string, km: number) => [name, days, `about ${km.toLocaleString("en-IN")} km`, est(km, CAR_OUT.sedan), est(km, CAR_OUT.suv), est(km, CAR_OUT.crysta)]
 
 const GUESTS: GuestPhoto = { src: "/uttarakhand-photos/guests-and-driver-beside-white-toyota-go-india-cab.jpg", width: 800, height: 1067, caption: "Guests with a Go India Cab driver before setting out", alt: "Two guests beside their driver and a white Toyota with Go India Cab lettering, ready for a road trip" }
-const SEATS: GuestPhoto = { src: "/hyderabad-photos/urbania-interior-cream-leather-seats-mood-lighting.jpg", width: 800, height: 1067, caption: "Group van seating for long hill journeys", alt: "Cream reclining seats inside a group van used for family trips from Delhi to Himachal Pradesh" }
+const SEATS: GuestPhoto = { src: "/hyderabad-photos/urbania-interior-cream-leather-seats-mood-lighting.jpg", width: 800, height: 1067, caption: "Group van seating for long hill journeys", alt: "Cream reclining seats inside a group van, a comfortable choice for families and offices on long hill journeys" }
 const VAN: GuestPhoto = { src: "/hyderabad-photos/force-urbania-white-group-van-sunset.jpg", width: 1000, height: 750, caption: "A white group van at sunset", alt: "White group van parked at sunset, an option for larger parties travelling from Delhi to the Himachal hills" }
+const SHIMLA: GuestPhoto = { src: "/tour-photos/shimla-hillside-town-under-blue-sky.jpg", width: 447, height: 447, caption: "Shimla, the nearest big hill station from Delhi", alt: "Colourful houses of Shimla on a forested hillside, about 350 km from Delhi by taxi" }
+const MANALI: GuestPhoto = { src: "/tour-photos/manali-snow-valley-with-visitors-and-mountains.jpg", width: 738, height: 414, caption: "Snow near Manali in winter", alt: "Visitors on a snow slope near Manali with Himalayan peaks, a popular stop on a Delhi to Himachal cab tour" }
+const WELCOME: GuestPhoto = { src: "/guest-photos/family-welcomed-with-marigold-garlands-tempo-traveller.jpg", width: 1600, height: 900, caption: "A family welcomed with marigold garlands", alt: "Family with three children wearing marigold garlands beside a Go India Cab tourist van before a road trip" }
+const CRYSTA: GuestPhoto = { src: "/guest-photos/guests-with-driver-in-white-uniform-innova-crysta.jpg", width: 1200, height: 1500, caption: "Guests with their driver and Innova Crysta", alt: "Two guests standing with their driver in white uniform in front of a white Toyota Innova Crysta taxi" }
+const GROUP: GuestPhoto = { src: "/guest-photos/eight-guests-with-marigold-garlands-beside-group-van.jpg", width: 1200, height: 900, caption: "Eight guests, one van, luggage on the roof", alt: "Eight guests with marigold garlands beside a white group van with luggage tied on the roof" }
+const DHABA: GuestPhoto = { src: "/guest-photos/family-group-with-force-urbania-at-highway-dhaba.jpg", width: 1400, height: 946, caption: "A break at a highway dhaba", alt: "Family group beside a white Force Urbania during a stop at a highway dhaba" }
 
 export const himachalRich: TaxiRich = {
   slug: "delhi-to-himachal-taxi-service",
   state: "Himachal Pradesh",
-  fare: { mode: "docs", perKmDoc: "manali-cab", slugs: ["shimla-cab", "manali-cab", "dharamshala-cab-service", "mcleodganj-cab", "dalhousie-cab-service", "kullu-cab", "kasol-cab-service", "chamba-cab-service", "palampur-cab-service", "spiti-valley-cab-service"] },
+  fare: { mode: "docs", roundTripTable: true, perKmDoc: "manali-cab", slugs: ["shimla-cab", "manali-cab", "dharamshala-cab-service", "mcleodganj-cab", "dalhousie-cab-service", "kullu-cab", "kasol-cab-service", "chamba-cab-service", "palampur-cab-service", "spiti-valley-cab-service"] },
   description:
-    "Hire a car with a driver from Delhi for Shimla, Manali, Dharamshala, Dalhousie, Kullu, Kasol and the quieter valleys. Compare the 2027 price list by destination and vehicle, plan your route and see the full fare breakup before you book.",
-  metaTitle: "Delhi to Himachal Taxi Fare 2027: Price List & Routes",
+    "Book a taxi from Delhi to Himachal Pradesh with a driver who knows hill roads. One way cabs to Shimla start from ₹4,500, to Manali and Dharamshala from ₹6,500. Compare fares, distance and travel time, then choose your car.",
+  metaTitle: "Delhi to Himachal Taxi Service: Cab Fare from ₹4,500",
   metaDescription:
-    "Delhi to Himachal taxi for Shimla, Manali, Dharamshala, Dalhousie and more. 2027 price list by car, per km rates, itineraries and hill road tips.",
-  photos: { 4: GUESTS, 8: SEATS, 13: VAN },
+    "Delhi to Himachal taxi from ₹4,500 one way. Compare cab fares, distance in km and travel time for Shimla, Manali, Dharamshala, Dalhousie and Kasol.",
+  updated: "2026-12-29",
+  // Keys are section positions below, counted from 0.
+  hero: WELCOME,
+  photos: { 2: CRYSTA, 6: GUESTS, 7: SHIMLA, 8: MANALI, 15: VAN, 16: SEATS, 17: GROUP, 22: DHABA },
   sections: [
     {
-      heading: "What does a Delhi to Himachal taxi booking give you?",
+      heading: "Delhi to Himachal distance: how far is it by car?",
       blocks: [
-        p("Himachal Pradesh is a state of valleys, and almost every one of them is a different holiday. Shimla is colonial avenues and toy train nostalgia. Manali is rivers, snow and orchards. Dharamshala blends a Tibetan town with a cricket ground under the Dhauladhar. Dalhousie and Chamba are slower and older. A car with a driver lets you reach any of these from your own door without fitting your family around a bus or train timetable."),
-        p("You can take a **one way drop** when you are staying on or returning by another route, a **return booking** when you want the same car throughout, or a **circuit** that joins two or three places. Collection is possible from Delhi, Noida, Ghaziabad, Gurugram, Faridabad, IGI Airport and the main railway stations."),
-        p("This page is the starting point for the whole state. Use it to compare destinations and fares, then open the individual route page for the town you choose, where the road, sights and questions are covered in far more detail."),
+        p("**The distance from Delhi to Himachal Pradesh by road is about 250 to 650 km, depending on the town.** Nahan and Kasauli are the closest at about 250 and 290 km. Shimla is 340 to 350 km, Dharamshala 470 to 480 km and Manali 530 to 540 km. By car, Shimla takes 7 to 9 hours and Manali 10 to 12 hours. Remote Spiti is further still, at 730 km or more."),
+        table(
+          ["Delhi to", "Distance by road", "Time by car", "Sensible trip length"],
+          [
+            ["Nahan", "about 250 km", "about 5 to 6 hours", "2 days"],
+            ["Kasauli", "about 290 km", "about 6 to 7 hours", "2 days"],
+            ["Shimla", "340 to 350 km", "7 to 9 hours", "3 days"],
+            ["Dharamshala", "470 to 480 km", "9 to 11 hours", "4 days"],
+            ["McLeodganj", "480 to 500 km", "9 to 11 hours", "4 days"],
+            ["Kullu", "480 to 520 km", "10 to 12 hours", "5 days"],
+            ["Kasol", "500 to 520 km", "11 to 13 hours", "5 days"],
+            ["Palampur", "500 to 550 km", "10 to 13 hours", "4 to 5 days"],
+            ["Manali", "530 to 540 km", "10 to 12 hours", "5 days"],
+            ["Dalhousie", "560 to 580 km", "10 to 12 hours", "5 days"],
+            ["Chamba", "580 to 650 km", "11 to 14 hours", "5 days"],
+            ["Spiti Valley", "730 to 850 km", "16 to 22 hours", "8 days or more"],
+          ],
+          "Distance from Delhi in km. Your pickup point, the route, traffic and weather change the time."
+        ),
+        p("Why is there no single figure? Himachal is a state, not a town, so a map search for the state shows only one point inside it. Use the row of the place where you will sleep. The first half of the drive, up to Ambala or Chandigarh, is quick highway; the hill section decides when you arrive."),
       ],
     },
     {
       heading: "Delhi to Himachal taxi price list 2027",
       slot: "fares",
       blocks: [
-        p("The table shows distance, driving time and indicative fares from Delhi for each destination. Where a range appears, the final figure follows your dates, pickup area, halt nights and sightseeing. Where it says on request, that car is priced individually for your journey."),
+        p("**A Delhi to Himachal taxi starts from ₹4,500 one way for a sedan to Shimla.** Manali and Dharamshala start from ₹6,500 one way. For a round trip, a sedan starts from ₹7,700 to Shimla, ₹10,500 to Dharamshala and ₹11,900 to Manali."),
+        p("The first table lists one way cab fares, the second round trip fares for sedan, Ertiga, Innova and Tempo Traveller. Where a range appears, the final figure follows your dates, pickup area, halt nights and sightseeing. On request means that the car is priced individually for your journey."),
+      ],
+    },
+    {
+      heading: "What do you get with a cab from Delhi to Himachal?",
+      blocks: [
+        p("A Delhi to Himachal cab service gives you a private car, a driver and a written fare. Himachal Pradesh is a state of valleys, and almost every one of them is a different holiday. Shimla is colonial avenues and toy train nostalgia. Manali is rivers, snow and orchards. Dharamshala blends a Tibetan town with a cricket ground under the Dhauladhar. Dalhousie and Chamba are slower and older. A car with a driver lets you reach any of these from your own door without fitting your family around a bus or train timetable."),
+        p("You can take a **one way drop** when you are staying on or returning by another route, a **return booking** when you want the same car throughout, or a **circuit** that joins two or three places. Collection is possible from Delhi, Noida, Ghaziabad, Gurugram, Faridabad, IGI Airport and the main railway stations."),
+        p("This page is the starting point for the whole state. Use it to compare destinations and fares, then open the individual route page for the town you choose, where the road, sights and questions are covered in far more detail."),
+      ],
+    },
+    {
+      heading: "Himachal cab package from Delhi: what does a tour cost?",
+      blocks: [
+        p("A **Himachal cab package** means one car and one driver for the whole tour, from your door in Delhi and back, with sightseeing on the way. Hotels, meals and entry tickets are not part of it. The running cost is simply the kilometres multiplied by the rate, so you can estimate it yourself."),
+        table(
+          ["Tour from Delhi", "Days", "Kilometres used", "Sedan", "Ertiga", "Innova Crysta"],
+          [
+            tour("Shimla and Kufri", "3", 800),
+            tour("Manali and Solang", "4 to 5", 1150),
+            tour("Shimla and Manali", "5 to 6", 1250),
+          ],
+          "Running cost only: sedan " + "₹" + CAR_OUT.sedan + ", Ertiga ₹" + CAR_OUT.suv + " and Innova Crysta ₹" + CAR_OUT.crysta + " per km. Estimates, not a quote."
+        ),
+        p("Toll, state entry tax, parking, GST and the driver allowance of " + DRIVER_ALLOWANCE + " are added. More days can mean a daily minimum distance, so ask for the total of your own plan. If you begin your holiday in Chandigarh instead, see the [Chandigarh to Himachal taxi tour](/chandigarh-to-himachal-taxi-tour) and the [Shimla Manali tour from Chandigarh](/chandigarh-to-shimla-manali-tour-package)."),
       ],
     },
     {
@@ -288,7 +342,11 @@ export const himachalRich: TaxiRich = {
     },
   ],
   faqs: [
+    { question: "What is the distance from Delhi to Himachal Pradesh?", answer: "It is about 250 to 650 km by road, depending on the town. Shimla is 340 to 350 km, Dharamshala 470 to 480 km and Manali 530 to 540 km from Delhi." },
+    { question: "How many hours does it take from Delhi to Himachal by car?", answer: "Shimla takes about 7 to 9 hours, Dharamshala 9 to 11 hours and Manali 10 to 12 hours. Rain, snow and weekend traffic add time." },
     { question: "What is the taxi fare from Delhi to Himachal Pradesh?", answer: "It depends on the town. Shimla starts around ₹4,500, Manali and Dharamshala around ₹6,500, Kullu around ₹8,000 and Dalhousie around ₹8,500 one way. The price list above shows each route." },
+    { question: "What is the round trip cab fare from Delhi to Himachal?", answer: "A sedan starts from ₹7,700 to Shimla, ₹10,500 to Dharamshala and ₹11,900 to Manali. An Innova Crysta starts from ₹11,200 to Shimla and ₹17,300 to Manali. Toll, taxes and driver allowance are extra." },
+    { question: "What is included in a Himachal cab package from Delhi?", answer: "The car, fuel and driver for your agreed route and days. Hotels, meals and entry tickets are not included, and toll, parking, state tax, driver allowance and GST are listed separately." },
     { question: "Which is the nearest hill station in Himachal from Delhi by road?", answer: "Among the popular ones, Kasauli at about 290 km and Shimla at about 350 km are the closest. Nahan, a quieter lower hill town, is about 250 km away." },
     { question: "Which Himachal destination is best for a two day trip?", answer: "Kasauli or Nahan works for two days. Shimla is possible but feels rushed without a third." },
     { question: "Can one taxi cover Shimla and Manali in a single trip?", answer: "Yes. It is booked as a circuit with a night or more in each place, and priced as one plan." },

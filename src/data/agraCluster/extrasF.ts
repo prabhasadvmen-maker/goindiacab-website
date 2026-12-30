@@ -5,7 +5,7 @@ const p = (h2: string, text: string) => ({ h2, blocks: [{ t: "p" as const, text 
 
 export const extrasF: Record<string, Extra> = {
   "delhi-to-agra-ertiga-taxi": {
-    sections: [p("Ertiga for small office groups", "Teams of four to six colleagues often prefer one Ertiga to two sedans for a client visit or a Saturday outing to Agra. Everyone travels together, the cost per head is lower, and planning is simpler with a single driver. GST invoices are available for company bookings.")],
+    sections: [p("Ertiga for small office groups", "Teams of four to six colleagues often prefer one Ertiga to two sedans for a client visit or a Saturday outing to Agra. Everyone travels together, the cost per head is lower, and planning is simpler with a single driver. GST invoices are available for company bookings. For city meetings, see our [Ertiga cab in Delhi](/delhi/ertiga-cab-service) or the [Kia Carens taxi](/delhi/kia-carens-cab-service).")],
     faqs: [],
   },
   "delhi-to-agra-innova-crysta-taxi": {

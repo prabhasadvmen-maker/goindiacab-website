@@ -17,8 +17,14 @@ import { EN_SG_CLUSTER_SLUGS, enSgClusterHref } from '@/src/data/enSgCluster';
 import { EN_GB_CLUSTER_SLUGS, enGbClusterHref } from '@/src/data/enGbCluster';
 import { EN_CA_CLUSTER_SLUGS, enCaClusterHref } from '@/src/data/enCaCluster';
 import { EN_AU_CLUSTER_SLUGS, enAuClusterHref } from '@/src/data/enAuCluster';
+import { EN_AE_CLUSTER_SLUGS, enAeClusterHref } from '@/src/data/enAeCluster';
+import { EN_LK_CLUSTER_SLUGS, enLkClusterHref } from '@/src/data/enLkCluster';
+import { JA_JP_CLUSTER_SLUGS, jaJpClusterHref } from '@/src/data/jaJpCluster';
+import { EN_MY_CLUSTER_SLUGS, enMyClusterHref } from '@/src/data/enMyCluster';
+import { FR_FR_CLUSTER_SLUGS, frFrClusterHref } from '@/src/data/frFrCluster';
 import { EN_NZ_CLUSTER_SLUGS, enNzClusterHref } from '@/src/data/enNzCluster';
 import { NL_NL_CLUSTER_SLUGS, nlNlClusterHref } from '@/src/data/nlNlCluster';
+import { DE_DE_CLUSTER_SLUGS, deDeClusterHref } from '@/src/data/deDeCluster';
 import { FR_MU_CLUSTER_SLUGS, frMuClusterHref } from '@/src/data/frMuCluster';
 import { EN_US_CLUSTER_SLUGS, enUsClusterHref } from '@/src/data/enUsCluster';
 
@@ -84,8 +90,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...EN_GB_CLUSTER_SLUGS.map(enGbClusterHref),
     ...EN_CA_CLUSTER_SLUGS.map(enCaClusterHref),
     ...EN_AU_CLUSTER_SLUGS.map(enAuClusterHref),
+    ...EN_AE_CLUSTER_SLUGS.map(enAeClusterHref),
+    ...EN_MY_CLUSTER_SLUGS.map(enMyClusterHref),
+    ...EN_LK_CLUSTER_SLUGS.map(enLkClusterHref),
+    ...JA_JP_CLUSTER_SLUGS.map(jaJpClusterHref),
+    ...FR_FR_CLUSTER_SLUGS.map(frFrClusterHref),
     ...EN_NZ_CLUSTER_SLUGS.map(enNzClusterHref),
     ...NL_NL_CLUSTER_SLUGS.map(nlNlClusterHref),
+    ...DE_DE_CLUSTER_SLUGS.map(deDeClusterHref),
     ...FR_MU_CLUSTER_SLUGS.map(frMuClusterHref),
     ...ZH_CLUSTER_SLUGS.map(zhClusterHref),
     '/privacy-policy',

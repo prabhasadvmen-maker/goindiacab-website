@@ -64,6 +64,23 @@ function FareTables({ rich }: { rich: TaxiRich }) {
     const sedan = findCar(doc, "sedan"), ertiga = findCar(doc, "ertiga"), innova = findCar(doc, "innova"), hatch = findCar(doc, "hatchback")
     return [doc.destination, doc.distance, doc.travelTime, hatch?.oneWay ?? "On request", sedan?.oneWay ?? "On request", sedan?.roundTrip ?? "On request", ertiga?.oneWay ?? "On request", innova?.oneWay ?? "On request"]
   })
+  if (rich.fare.roundTripTable) {
+    const cell = (doc: (typeof docs)[number]["doc"], key: string) => findCar(doc, key)?.roundTrip ?? "On request"
+    return (
+      <>
+        <DataTable
+          head={["One way from Delhi to", "Hatchback", "Sedan", "Ertiga", "Innova Crysta"]}
+          rows={rows.map((r) => [r[0], r[3], r[4], r[6], r[7]])}
+          caption="One way cab fares from Delhi, in rupees. Tolls, parking and state taxes are listed separately in your quote."
+        />
+        <DataTable
+          head={["Round trip from Delhi to", "Sedan", "Ertiga", "Innova Crysta", "Tempo Traveller"]}
+          rows={docs.map(({ doc }) => [doc.destination, cell(doc, "sedan"), cell(doc, "ertiga"), cell(doc, "innova"), cell(doc, "tempo")])}
+          caption="Round trip fares from Delhi. Extra days and sightseeing change the amount."
+        />
+      </>
+    )
+  }
   const tempo = docs.map(({ doc }) => ({ doc, t: findCar(doc, "tempo") })).filter((x) => x.t)
   return (
     <>
@@ -138,7 +155,7 @@ export function TaxiRichContent({ rich, url, zones, h1 }: { rich: TaxiRich; url:
     mainEntityOfPage: url,
     image: Object.values(rich.photos).map((p) => `${siteConfig.url}${p.src}`),
     datePublished: "2026-12-23",
-    dateModified: "2026-12-23",
+    dateModified: rich.updated ?? "2026-12-23",
     author: { "@type": "Organization", name: siteConfig.fullName, url: siteConfig.url },
     publisher: { "@type": "Organization", name: siteConfig.fullName, url: siteConfig.url, logo: { "@type": "ImageObject", url: `${siteConfig.url}${siteConfig.logo}` } },
   }

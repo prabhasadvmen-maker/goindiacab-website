@@ -19,7 +19,13 @@ export const rootMetadata: Metadata = {
   title: "Book Cab & Taxi Services Across India | GoIndiaCab",
   description: "Book reliable one-way, round-trip, local and airport taxi services across India with GoIndiaCab. Best cab service in Delhi.",
   icons: {
-    icon: "/Goindiacab favicon logo.jpeg",
+    icon: [
+      { url: "/favicon.ico", sizes: "16x16 32x32 48x48", type: "image/x-icon" },
+      { url: "/favicon-48x48.png", sizes: "48x48", type: "image/png" },
+      { url: "/favicon-96x96.png", sizes: "96x96", type: "image/png" },
+      { url: "/favicon-192x192.png", sizes: "192x192", type: "image/png" },
+    ],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
   },
   verification: {
     google: "_C_mT0ZojV60op4hOr-Mu3Gq99sA90sFPBVEB9JNKK0",

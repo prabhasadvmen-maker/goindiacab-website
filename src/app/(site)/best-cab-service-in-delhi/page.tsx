@@ -678,7 +678,7 @@ export default async function BestCabServiceInDelhiPage() {
                 {[
                   ["Rajasthan", "/taxi/rajasthan-taxi-service-from-delhi"],
                   ["Uttarakhand", "/taxi/uttarakhand-taxi-service-from-delhi"],
-                  ["Himachal Pradesh", "/taxi/delhi-to-himachal-taxi-service"],
+                  ["Himachal", "/taxi/delhi-to-himachal-taxi-service"],
                   ["Uttar Pradesh", "/taxi/uttar-pradesh-taxi-service-from-delhi"],
                   ["Punjab", "/taxi/punjab-taxi-service-from-delhi"],
                   ["Jammu & Kashmir", "/taxi/jammu-kashmir-taxi-service-from-delhi"],

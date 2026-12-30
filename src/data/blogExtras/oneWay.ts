@@ -144,7 +144,7 @@ Start early and expect slow climbing. Some hotels sit on restricted roads where 
 
 ### Delhi to Manali
 
-The longest of these. Plan a break every few hours and a late night arrival only with the hotel informed. Weather can change the plan.
+The longest of these. Plan a break every few hours and a late night arrival only with the hotel informed. Weather can change the plan. Fares for other hill towns are on the [cab from Delhi to Himachal](/taxi/delhi-to-himachal-taxi-service) page.
 
 ## One way airport and station drops
 

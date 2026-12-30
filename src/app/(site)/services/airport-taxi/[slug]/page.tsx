@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { KNOWN_PLACES } from "@/src/lib/knownPlaces";
 import Image from "next/image";
+import Link from "next/link";
 import { Container } from "@/src/components/common/Container";
 import { BookingForm } from "@/src/components/booking/BookingForm";
 import { Breadcrumb } from "@/src/components/common/Breadcrumb";
@@ -44,6 +45,19 @@ export default async function GenericServicePage({ params }: { params: Promise<{
           <p className="text-gray-text mt-4 max-w-2xl text-lg">
             Book reliable and affordable services for {formattedSlug} with GoIndiaCab.
           </p>
+          {slug === "delhi" && (
+            <p className="text-gray-text mt-3 max-w-2xl">
+              Travelling light with up to four people? See our{" "}
+              <Link href="/delhi/sedan-car-rental" className="font-semibold text-primary hover:underline">sedan cab service in Delhi</Link>{" "}
+              or book a <Link href="/delhi/dzire-cab-service" className="font-semibold text-primary hover:underline">Swift Dzire taxi</Link>.
+              Five or six people can take an <Link href="/delhi/ertiga-cab-service" className="font-semibold text-primary hover:underline">Ertiga cab</Link>{" "}
+              or a <Link href="/delhi/kia-carens-cab-service" className="font-semibold text-primary hover:underline">Kia Carens taxi</Link>.{" "}
+              For six people with suitcases, choose an <Link href="/delhi/innova-crysta-cab-service" className="font-semibold text-primary hover:underline">Innova Crysta taxi</Link>{" "}
+              or ask for another <Link href="/delhi/xuv-car-rental" className="font-semibold text-primary hover:underline">SUV on rent</Link>.{" "}
+              Not sure how many can sit? See our <Link href="/delhi/7-seater-innova-crysta-rental" className="font-semibold text-primary hover:underline">7 seater cab</Link> guide.{" "}
+              For a senior guest, request a <Link href="/delhi/luxury-car-rental" className="font-semibold text-primary hover:underline">luxury car with driver</Link>.
+            </p>
+          )}
         
             </div>
             <div className="w-full md:w-1/2 lg:w-2/5 flex justify-end">

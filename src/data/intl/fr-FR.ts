@@ -11,8 +11,9 @@ export const frFR: InternationalPage = {
   lang: "fr",
   inlineLinks: true,
   related: ["fr-BE", "fr-CH", "it-IT", "es-ES"],
-  h1: "Voiture avec chauffeur en Inde pour les voyageurs français",
-  h1Tagline: "Circuit au Rajasthan, Taj Mahal, Varanasi et Rishikesh",
+  h1: "Voiture avec chauffeur",
+  h1Tagline: "en Inde, depuis Delhi",
+  h1Stacked: true,
   metaTitle: "Voiture avec chauffeur en Inde – Circuit Rajasthan au départ de Delhi",
   metaDescription:
     "Voyagez en Inde avec votre propre voiture et chauffeur : accueil à l'aéroport de Delhi, Taj Mahal, circuit au Rajasthan, Rishikesh. Prix fixes en roupies, berline dès ₹11/km.",
@@ -27,7 +28,7 @@ export const frFR: InternationalPage = {
       kind: "intro",
       heading: "L'Inde du Nord à votre rythme",
       blocks: [
-        p("Les voyageurs français aiment construire leur propre circuit : les palais et forteresses du **Rajasthan**, le **Taj Mahal**, la ville sainte de **Varanasi** au bord du Gange, et souvent quelques jours de yoga à **Rishikesh**. Louer une voiture et conduire soi-même n'est pas une bonne idée : on roule à gauche, la circulation est dense et imprévisible, et l'on partage la route avec camions, tracteurs, vaches et rickshaws."),
+        p("Les voyageurs français aiment construire leur propre circuit : les palais et forteresses du **Rajasthan**, le **Taj Mahal**, la ville sainte de **Varanasi** au bord du Gange, et souvent quelques jours de yoga à **Rishikesh**. Pour choisir vos dates, commencez par [quand partir en Inde](/fr-fr/quand-partir-en-inde). Louer une voiture et conduire soi-même n'est pas une bonne idée : on roule à gauche, la circulation est dense et imprévisible, et l'on partage la route avec camions, tracteurs, vaches et rickshaws."),
         p("La solution la plus répandue est la **voiture avec chauffeur**. Vous choisissez l'itinéraire et les arrêts ; le chauffeur s'occupe de la route, des péages et de l'orientation. **Go India Cab** est une compagnie de taxis basée à Delhi. Nous fournissons le véhicule, le chauffeur et un devis écrit en roupies. Nous ne sommes pas une agence de voyages et ne réservons ni hôtels ni visites guidées."),
         p("Notre équipe parle anglais et hindi ; les chauffeurs parlent hindi et un anglais plus ou moins courant, rarement le français. Une application de traduction sur le téléphone est très utile."),
       ],
@@ -80,6 +81,7 @@ export const frFR: InternationalPage = {
           "Indicatif ; nous adaptons l'ordre à vos hôtels et à votre rythme."
         ),
         p("Le chauffeur vous accompagne tout au long du circuit. Son **indemnité journalière** couvre ses repas et son hébergement : vous n'avez rien à réserver pour lui, la plupart des hôtels du Rajasthan disposant de chambres pour chauffeurs. Si le circuit se termine à Udaipur, le retour du véhicule à Delhi est indiqué clairement dans le devis."),
+        p("Pour des programmes de 7, 10 et 15 jours, avec le prix de chaque véhicule, lisez notre guide du [circuit au Rajasthan avec chauffeur](/fr-fr/circuit-rajasthan-avec-chauffeur). Vous avez moins d'une semaine ? Le [Triangle d'or en Inde](/fr-fr/triangle-d-or-inde) relie Delhi, Agra et Jaipur en trois à six jours."),
         p("Étapes détaillées : [Delhi–Jaipur](/delhi-to-jaipur-cab), [Delhi–Jodhpur](/delhi-to-jodhpur-cab-service), [Delhi–Jaisalmer](/delhi-to-jaisalmer-cab-service), [Delhi–Udaipur](/delhi-to-udaipur-cab-service), [Delhi–Pushkar](/delhi-to-pushkar-cab-service)."),
         outstationRates(FR_RATES),
       ],
@@ -91,7 +93,7 @@ export const frFR: InternationalPage = {
         h3("Delhi"),
         p("Le Vieux Delhi avec la Jama Masjid et Chandni Chowk, le Fort Rouge, le tombeau d'Humayun, le Qutub Minar et la Porte de l'Inde. Voir [taxi à Delhi](/cab-service-in-delhi)."),
         h3("Agra et le Taj Mahal"),
-        p("Environ 230 km par l'autoroute Yamuna. **Le Taj Mahal est fermé le vendredi.** Les étrangers paient ₹1 100, plus ₹200 pour entrer dans le mausolée principal. Programme dans le [guide de l'excursion d'une journée à Agra](/delhi-to-agra-one-day-trip-guide)."),
+        p("Environ 230 km par l'autoroute Yamuna. **Le Taj Mahal est fermé le vendredi.** Les étrangers paient ₹1 100, plus ₹200 pour entrer dans le mausolée principal. Programme dans le [guide de l'excursion d'une journée à Agra](/delhi-to-agra-one-day-trip-guide), ou avec Jaipur dans notre page [Delhi, Agra et Jaipur](/fr-fr/triangle-d-or-inde)."),
         h3("Varanasi"),
         p("Environ 820 km de Delhi : la plupart des voyageurs prennent l'avion puis une voiture sur place pour les ghats et Sarnath. Voir [taxi à Varanasi](/popular-routes/cab-service-in-varanasi)."),
         h3("Rishikesh et Haridwar"),
@@ -120,6 +122,7 @@ export const frFR: InternationalPage = {
           "**Foire de Pushkar (généralement novembre) :** très photogénique, à réserver tôt.",
           "**Holi (février ou mars) :** fête des couleurs ; portez des vêtements sans valeur."
         ),
+        p("Températures mois par mois, dates des fêtes 2027 et budget pour deux ou trois semaines : voir [climat, mousson et prix d'un voyage en Inde](/fr-fr/quand-partir-en-inde)."),
       ],
     },
     {
@@ -156,6 +159,7 @@ export const frFR: InternationalPage = {
           "**Guides :** le chauffeur n'est pas guide ; des guides agréés sont disponibles à l'entrée des monuments.",
           "**Espèces :** prévoyez des roupies pour les petits achats."
         ),
+        p("Prix officiels, documents, délais, e-Arrival Card et déclaration de santé sont expliqués dans notre guide du [visa Inde pour les Français](/fr-fr/visa-inde-pour-francais)."),
       ],
     },
     {
@@ -176,7 +180,7 @@ export const frFR: InternationalPage = {
       heading: "Varanasi et Rishikesh : prolonger le circuit",
       blocks: [
         p("Beaucoup de voyageurs français terminent leur circuit par une étape plus spirituelle. Pour **Varanasi**, le plus simple est de prendre un vol intérieur depuis Delhi, Jaipur ou Udaipur selon les liaisons du moment, puis une voiture sur place pour les ghats, la promenade en barque à l'aube et Sarnath. Pour **Rishikesh**, à environ 240 km de Delhi, la voiture reste la meilleure option : comptez six à sept heures de route, avec un arrêt possible à [Haridwar](/delhi-to-haridwar-cab-service) pour la cérémonie du soir."),
-        p("Les cours de yoga et les ashrams se réservent directement ; nous nous occupons uniquement du trajet. Dans ces villes saintes, la viande et l'alcool sont limités."),
+        p("Les cours de yoga et les ashrams se réservent directement ; nous nous occupons uniquement du trajet. Dans ces villes saintes, la viande et l'alcool sont limités. L'itinéraire complet de Delhi à Varanasi, avec Agra et Khajuraho, se trouve dans notre [circuit en Inde du Nord](/fr-fr/circuit-inde-du-nord)."),
       ],
     },
     {

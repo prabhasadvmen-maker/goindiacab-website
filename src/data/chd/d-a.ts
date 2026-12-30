@@ -87,7 +87,7 @@ export const HIMACHAL = mk({
         ["7", "Chandigarh, Shimla, Manali, Dharamshala, back", "about 950 km", "Add the Tibetan town"],
         ["9", "Chandigarh, Shimla, Manali, Dharamshala, Dalhousie, back", "about 1,250 km", "A full loop"],
       ], "Approximate figures; your route may differ."),
-      p("These are starting points. We adjust the days, the stops and the order to match your plans."),
+      p("These are starting points. We adjust the days, the stops and the order to match your plans. Starting in the capital instead? See our [Delhi to Himachal taxi service](/taxi/delhi-to-himachal-taxi-service)."),
     ]},
     { heading: "Three days: Kasauli and Shimla", blocks: [
       ol("**Day 1:** Chandigarh to Kasauli, a quiet walk and an overnight stay.", "**Day 2:** Kasauli to Shimla, the Ridge and the Mall.", "**Day 3:** Kufri or Naldehra in the morning, then back to Chandigarh."),

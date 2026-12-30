@@ -20,6 +20,8 @@ export interface InternationalPage {
   flag: string;
   h1: string;
   h1Tagline: string;
+  /** Tagline on its own coloured line that continues the H1 (no dash). */
+  h1Stacked?: boolean;
   metaTitle: string;
   metaDescription: string;
   metaDescriptionShort: string;
@@ -29,6 +31,8 @@ export interface InternationalPage {
   faqs: { question: string; answer: string }[];
   dir?: "ltr" | "rtl";
   lang?: string;
+  /** Set when the text language differs from the locale in the address (default: locale). */
+  hreflang?: string;
   /** Text under the H1 (defaults to an English sentence). */
   intro?: string;
   /** Translated page chrome; English defaults are used for anything missing. */

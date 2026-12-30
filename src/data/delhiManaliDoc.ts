@@ -21,7 +21,8 @@ const newTime = (t: string) => t.replace(/11–13 hours/g, "10–12 hours").repl
 export function delhiManaliDoc(base: RouteDocContent): RouteDocContent {
   return {
     ...base,
-    h1: "From Delhi's Heat to Manali's Snow Line, by Private Car",
+    h1: "Delhi to Manali Cab: Fare, Route & Booking",
+    heroImage: { src: "/tour-photos/manali-snow-valley-with-visitors-and-mountains.jpg", alt: "Visitors playing in a snow-covered valley near Manali with mountains behind", position: "40% 50%" },
     metaTitle: "Delhi to Manali Cab & Taxi 2027 | One Way from ₹6,500",
     metaDescription: "Delhi to Manali taxi: 530–540 km, 10–12 hours via Kiratpur four-lane. One way cab from ₹6,500, IGI pickup, Atal Tunnel tips, route map and 2027 fare.",
     metaKeywords: [

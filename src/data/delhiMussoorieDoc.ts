@@ -7,8 +7,9 @@ const h3 = (title: string, content: string) => ({ title, level: 3, content })
 export function delhiMussoorieDoc(base: RouteDocContent): RouteDocContent {
   return {
     ...base,
-    h1: "Queen of Hills Getaway with a Chauffeur from Delhi NCR",
-    tagline: "One Way, Weekend and Honeymoon Taxi to the Queen of Hills of Uttarakhand",
+    h1: "Delhi to Mussoorie Taxi & Cab Service",
+    heroImage: { src: "/guest-photos/friends-with-snack-basket-innova-crysta-hill-trip.jpg", alt: "Six Go India Cab guests with a snack basket beside a white Innova Crysta on a hill trip", position: "50% 60%" },
+    tagline: "One Way & Round Trip Car for Weekends and Family Trips",
     distance: "250–290 km",
     travelTime: "5–7 hours",
     roads: ["Delhi → Baghpat → Saharanpur → Dehradun → Mussoorie"],

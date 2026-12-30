@@ -188,7 +188,7 @@ export const extrasA: Record<string, Extra> = {
       {
         h2: "Sedan for business travel",
         blocks: [
-          { t: "p", text: "A sedan is ideal for one or two business travellers visiting Agra's footwear, leather and handicraft units. It is quiet enough for calls, economical for the company, and can be booked with a GST invoice. For client visits where presentation matters, consider an [Innova Crysta](/delhi-to-agra-innova-crysta-taxi)." },
+          { t: "p", text: "A sedan is ideal for one or two business travellers visiting Agra's footwear, leather and handicraft units. It is quiet enough for calls, economical for the company, and can be booked with a GST invoice. For client visits where presentation matters, consider an [Innova Crysta](/delhi-to-agra-innova-crysta-taxi). For meetings within the capital, see our [sedan cab service in Delhi](/delhi/sedan-car-rental) or book a [Swift Dzire taxi](/delhi/dzire-cab-service)." },
         ],
       },
       {
@@ -222,7 +222,7 @@ export const extrasA: Record<string, Extra> = {
             ["Boot with all seats up", "Small", "Moderate"],
             ["Rate", `₹${RATE.suv}/km`, `₹${RATE.crysta}/km`],
           ] },
-          { t: "p", text: "If your group has more than two elderly passengers, or every adult carries a large suitcase, the Crysta is worth the extra ₹" + (RATE.crysta - RATE.suv) + " per km." },
+          { t: "p", text: "If your group has more than two elderly passengers, or every adult carries a large suitcase, the Crysta is worth the extra ₹" + (RATE.crysta - RATE.suv) + " per km. Seats, bags and other routes are on our [Innova Crysta taxi in Delhi](/delhi/innova-crysta-cab-service) page." },
         ],
       },
       {

@@ -7,11 +7,15 @@ export function FleetSection() {
       name: "Sedan",
       desc: "A practical choice for smaller groups and everyday intercity travel. Confirm the assigned model and luggage capacity before booking.",
       seats: "Up to 4 passengers",
+      link: "/delhi/sedan-car-rental",
+      linkLabel: "Sedan Cab Service in Delhi",
     },
     {
       name: "SUV",
       desc: "Consider an SUV for a larger group or additional luggage, subject to actual vehicle configuration and route availability.",
       seats: "Up to 6 passengers",
+      link: "/delhi/ertiga-cab-service",
+      linkLabel: "Ertiga Cab in Delhi",
     },
     {
       name: "Tempo Traveller",

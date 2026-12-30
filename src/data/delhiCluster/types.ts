@@ -8,6 +8,8 @@ export type DelhiGroup = "tempo" | "car"
 
 export type DelhiClusterPage = {
   slug: string
+  /** Parent page in the breadcrumb; defaults to the group's main page. */
+  main?: { label: string; href: string }
   group: DelhiGroup
   /** Primary keyword; one per page, no overlap between pages. */
   keyword: string
@@ -18,7 +20,8 @@ export type DelhiClusterPage = {
   metaDescription: string
   h1: string
   intro: string[]
-  image: { src: string; alt: string }
+  /** With width and height the hero shows the whole photo, uncropped. */
+  image: { src: string; alt: string; width?: number; height?: number; caption?: string }
   facts: [string, string][]
   sections: Section[]
   faqs: { question: string; answer: string }[]

@@ -7,8 +7,9 @@ const h3 = (title: string, content: string) => ({ title, level: 3, content })
 export function delhiRishikeshDoc(base: RouteDocContent): RouteDocContent {
   return {
     ...base,
-    h1: "Yoga, Rafting and the Ganga: Your Ride to Rishikesh",
-    tagline: "One Way, Weekend and Round Trip Taxi to the Yoga Capital",
+    h1: "Delhi to Rishikesh Taxi Service & Cab Fare",
+    heroImage: { src: "/tour-photos/laxman-jhula-rishikesh-bridge-over-the-ganga.jpg", alt: "Laxman Jhula bridge over the green Ganga in Rishikesh with temples and hills behind", position: "55% 50%" },
+    tagline: "Private Car for Rafting, Yoga, Neelkanth and Ganga Aarti",
     distance: "240–250 km",
     travelTime: "5–6 hours",
     metaTitle: "Delhi to Rishikesh Cab & Taxi 2027 | One Way from ₹3,800",

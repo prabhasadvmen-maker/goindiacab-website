@@ -9,12 +9,13 @@ import { Breadcrumb } from "@/src/components/common/Breadcrumb"
 import { FAQSection } from "@/src/components/faq/FAQSection"
 import { CabSearchWidget } from "@/src/components/home/CabSearchWidget"
 import { BlockView, inline } from "@/src/components/agra/AgraClusterPage"
+import { GuestPhotoFigure } from "@/src/components/common/GuestPhotoFigure"
 import { TempoNetwork } from "@/src/components/delhi/TempoNetwork"
 import { DELHI_CLUSTER, TEMPO_SLUGS, CAR_SLUGS, delhiClusterHref } from "@/src/data/delhiCluster"
 import { TEMPO_MAIN, CAR_MAIN, WA } from "@/src/data/delhiCluster/rates"
 import type { DelhiClusterPage as Page } from "@/src/data/delhiCluster/types"
 
-const mainOf = (p: Page) => (p.group === "tempo" ? TEMPO_MAIN : CAR_MAIN)
+const mainOf = (p: Page) => p.main ?? (p.group === "tempo" ? TEMPO_MAIN : CAR_MAIN)
 
 export function delhiClusterMetadata(slug: string): Metadata {
   const p = DELHI_CLUSTER[slug]
@@ -87,7 +88,7 @@ export function DelhiClusterPage({ slug }: { slug: string }) {
 
       <section className="bg-white border-b border-gray-200 py-10 md:py-14">
         <Container>
-          <Breadcrumb items={[{ label: "Home", href: "/" }, { label: main.label, href: main.href }, { label: p.label }]} />
+          <Breadcrumb items={[{ label: main.label, href: main.href }, { label: p.label }]} />
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mt-6">
             <div className="lg:col-span-7 space-y-4">
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-tight">{p.h1}</h1>
@@ -104,9 +105,15 @@ export function DelhiClusterPage({ slug }: { slug: string }) {
                 </a>
               </div>
             </div>
-            <div className="lg:col-span-5 relative h-[220px] sm:h-[300px] rounded-2xl overflow-hidden border border-gray-200">
+            <figure className="lg:col-span-5">
+            <div
+              className={`relative rounded-2xl overflow-hidden border border-gray-200 ${p.image.width ? "" : "h-[220px] sm:h-[300px]"}`}
+              style={p.image.width ? { aspectRatio: `${p.image.width} / ${p.image.height}` } : undefined}
+            >
               <Image src={p.image.src} alt={p.image.alt} fill sizes="(max-width: 1024px) 100vw, 40vw" className="object-cover" priority />
             </div>
+            {p.image.caption && <figcaption className="text-sm text-gray-500 text-center mt-2">{p.image.caption}</figcaption>}
+            </figure>
           </div>
           <dl className="grid grid-cols-2 md:grid-cols-4 gap-3 mt-8">
             {p.facts.map(([k, v]) => (
@@ -123,8 +130,9 @@ export function DelhiClusterPage({ slug }: { slug: string }) {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-10 lg:gap-12">
           <article className="lg:col-span-2 text-gray-700 leading-relaxed">
             {p.sections.map((s, si) => (
-              <section key={s.h2} id={s.id} className="mb-12 scroll-mt-24">
+              <section key={s.h2} id={s.id} className="mb-12 scroll-mt-24 flow-root">
                 <h2 className="text-2xl font-extrabold text-gray-900 mb-4">{s.h2}</h2>
+                {s.photo && <GuestPhotoFigure photo={s.photo} />}
                 {s.blocks.map((b, bi) => <BlockView key={bi} b={b} k={`s${si}b${bi}`} />)}
               </section>
             ))}
@@ -154,7 +162,7 @@ export function DelhiClusterPage({ slug }: { slug: string }) {
 
           <aside className="space-y-6 lg:sticky lg:top-24 self-start">
             <div className="rounded-2xl border border-primary-100 bg-primary-50 p-6">
-              <p className="text-lg font-bold text-gray-900">Book a {p.label.replace(/ in Delhi$/, "")}</p>
+              <p className="text-lg font-bold text-gray-900">Book {/^([AEIOU]|XUV)/.test(p.label) ? "an" : "a"} {p.label.replace(/ in Delhi$/, "")}</p>
               <p className="text-sm text-gray-600 mt-1">Call or WhatsApp with your trip details.</p>
               <div className="mt-4 space-y-2">
                 {[siteConfig.phone.booking1, siteConfig.phone.booking2].map((ph) => (

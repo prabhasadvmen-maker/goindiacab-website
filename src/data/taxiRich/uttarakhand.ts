@@ -11,6 +11,8 @@ export type FareConfig = {
   slugs: string[]
   /** A destination doc whose per-km rates are shown in the "perkm" table. */
   perKmDoc: string
+  /** In "docs" mode: one-way and round trip fares in two tables, with Tempo Traveller in the second. */
+  roundTripTable?: boolean
   /** Destinations that also get a full per-vehicle table when mode is "cards". */
   fullDocs?: string[]
 }
@@ -22,6 +24,10 @@ export type TaxiRich = {
   description: string
   metaTitle: string
   metaDescription: string
+  /** Hero photo, shown uncropped, in place of the route banner. */
+  hero?: GuestPhoto
+  /** Date of the last content change, for the Article schema. */
+  updated?: string
   photos: Record<number, GuestPhoto>
   sections: RichSection[]
   faqs: FAQ[]

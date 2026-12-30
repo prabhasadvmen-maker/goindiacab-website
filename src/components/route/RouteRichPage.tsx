@@ -226,7 +226,7 @@ export async function RouteRichPage({ slug }: { slug: string }) {
           />
           <div className={doc.heroImage ? "grid grid-cols-1 lg:grid-cols-5 gap-8 items-center" : undefined}>
           <div className={doc.heroImage ? "lg:col-span-3 min-w-0" : undefined}>
-          <h1 className={`${doc.heroImage ? "text-3xl md:text-4xl" : "text-3xl md:text-4xl lg:text-5xl"} font-bold text-gray-900 mt-4 leading-tight`}>{h1}</h1>
+          <h1 className={`${doc.heroImage ? "text-3xl md:text-4xl" : "text-3xl md:text-4xl lg:text-5xl"} font-bold text-gray-900 mt-4 leading-tight text-balance`}>{h1}</h1>
           <p className="text-lg font-semibold text-primary mt-2">
             {doc.tagline}{fare ? ` – from ${fare}` : ""}
           </p>

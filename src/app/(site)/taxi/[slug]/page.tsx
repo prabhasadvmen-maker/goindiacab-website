@@ -46,7 +46,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     openGraph: {
       title,
       description,
-      images: [{ url: route.image }],
+      images: [{ url: rich?.hero?.src ?? route.image }],
     },
   };
 }
@@ -110,10 +110,11 @@ export default async function OutstationRoutePage({ params }: { params: Promise<
               </div>
             </div>
 
-            <div className="relative h-[300px] md:h-[400px] rounded-2xl overflow-hidden shadow-lg border border-white/20">
+            <div className={`relative ${rich?.hero ? "aspect-video" : "h-[300px] md:h-[400px]"} rounded-2xl overflow-hidden shadow-lg border border-white/20`}>
               <Image
-                src={route.image}
-                alt={h1}
+                src={rich?.hero?.src ?? route.image}
+                alt={rich?.hero?.alt ?? h1}
+                title={rich?.hero?.caption}
                 fill
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 className="object-cover"

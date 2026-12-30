@@ -11,6 +11,14 @@
 - [About Go India Cab](https://www.goindiacab.com/about-us): company background and service standards
 - [Contact Us](https://www.goindiacab.com/contact-us): phone, WhatsApp, email and enquiry form
 - [Best Cab Service in Delhi](https://www.goindiacab.com/cab-service-in-delhi): local packages, airport and outstation cabs from Delhi
+- [Sedan Cab Service in Delhi](https://www.goindiacab.com/delhi/sedan-car-rental): Dzire or Etios class taxi with driver, ₹2,000 for 8 hours / 80 km, ₹11/km outstation
+- [Swift Dzire Taxi in Delhi](https://www.goindiacab.com/delhi/dzire-cab-service): Dzire fare, CNG or petrol, luggage space and route costs at ₹11/km
+- [Ertiga Cab in Delhi](https://www.goindiacab.com/delhi/ertiga-cab-service): 6 passengers, ₹2,500 for 8 hours / 80 km, ₹14/km outstation
+- [Kia Carens Taxi in Delhi](https://www.goindiacab.com/delhi/kia-carens-cab-service): three-row car, 5 or 6 passengers by layout, ₹14/km outstation
+- [Innova Crysta Taxi in Delhi](https://www.goindiacab.com/delhi/innova-crysta-cab-service): 6 passengers, ₹3,500 for 8 hours / 80 km, ₹4,000 for 10 hours / 100 km, ₹16/km outstation
+- [7 Seater Innova Crysta on Rent in Delhi](https://www.goindiacab.com/delhi/7-seater-innova-crysta-rental): seven seats including the driver, so 6 passengers; ₹3,500 for 8 hours / 80 km, ₹16/km outstation; options for 7 or more people
+- [Luxury Car Rental in Delhi](https://www.goindiacab.com/delhi/luxury-car-rental): chauffeur-driven Mercedes, BMW or Audi on request; model, photos and fare confirmed in writing
+- [SUV and XUV Car Rental in Delhi](https://www.goindiacab.com/delhi/xuv-car-rental): Innova Crysta ₹16/km, Ertiga ₹14/km; Mahindra XUV on request with written quote
 - [Taxi Service in Gurgaon](https://www.goindiacab.com/taxi-service-in-gurgaon): local and airport cabs in Gurugram
 - [Char Dham Yatra Taxi Service](https://www.goindiacab.com/char-dham-yatra-taxi-service): Yamunotri, Gangotri, Kedarnath and Badrinath taxis
 - [Delhi to Agra Taxi Fare](https://www.goindiacab.com/delhi-to-agra-taxi-fare): fares by vehicle for the Delhi–Agra route
@@ -331,7 +339,7 @@ Destinations: Haridwar, Rishikesh, Dehradun, Mussoorie, Nainital, Jim Corbett,
 
 ### Delhi to Himachal Pradesh
 URL: https://www.goindiacab.com/taxi/delhi-to-himachal-taxi-service
-Distance: ~350 km to Shimla
+Distance: 340-350 km to Shimla, 470-480 km to Dharamshala, 530-540 km to Manali
 Starting fare: ₹4,500
 Destinations: Shimla, Manali, Dharamshala, Kasauli, Dalhousie, Kasol, Spiti Valley
 

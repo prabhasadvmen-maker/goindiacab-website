@@ -29,7 +29,9 @@ export function delhiShimlaDoc(base: RouteDocContent): RouteDocContent {
   }))
   return {
     ...base,
-    h1: "Shimla Bound? Reserve Your Delhi Pickup and Driver",
+    h1: "Delhi to Shimla Taxi: Cab Fare & Booking",
+    tagline: "Private Car with Driver for Mall Road, Kufri and Family Trips",
+    heroImage: { src: "/tour-photos/shimla-snow-covered-hillside-houses-among-deodars.jpg", alt: "Snow-covered houses among tall deodar trees on a Shimla hillside", position: "45% 50%" },
     metaTitle: "Delhi to Shimla Cab & Taxi 2027 | One Way from ₹4,500",
     metaDescription: "Delhi to Shimla taxi: 340–350 km, 7–9 hours via Kalka. One way cab from ₹4,500, Delhi airport pickup, route map, Mall Road tips and 2027 fare guide.",
     metaKeywords: [

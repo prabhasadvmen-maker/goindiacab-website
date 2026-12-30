@@ -7,8 +7,9 @@ const h3 = (title: string, content: string) => ({ title, level: 3, content })
 export function delhiHaridwarDoc(base: RouteDocContent): RouteDocContent {
   return {
     ...base,
-    h1: "Ganga Darshan by Car: Haridwar Trips Starting in Delhi",
-    tagline: "One Way, Same Day and Round Trip Taxi to the Gateway of the Gods",
+    h1: "Delhi to Haridwar Cab: Fare & Same Day Taxi",
+    heroImage: { src: "/tour-photos/har-ki-pauri-haridwar-clock-tower-by-day.jpg", alt: "Har Ki Pauri ghat in Haridwar with the clock tower, the red bridge and pilgrims along the Ganga", position: "50% 45%" },
+    tagline: "Private Car for Har Ki Pauri, Ganga Aarti and Family Visits",
     travelTime: "4.5–6 hours",
     metaTitle: "Delhi to Haridwar Cab & Taxi 2027 | One Way from ₹3,500",
     metaDescription: "Delhi to Haridwar taxi from ₹3,500 one way: 220–250 km, 4.5–6 hours. Same day and airport cab, Ardh Kumbh 2027 travel tips, route map and fare list.",

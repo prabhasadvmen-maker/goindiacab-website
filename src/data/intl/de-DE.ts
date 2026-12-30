@@ -20,14 +20,14 @@ export const deDE: InternationalPage = {
   primaryKeyword: "Privatfahrer Indien",
   secondaryKeywords: ["Indien Rundreise mit Fahrer", "Auto mit Fahrer Indien", "Flughafentransfer Delhi", "Rajasthan Rundreise individuell"],
   intro:
-    "Sie fliegen aus Frankfurt, München oder Berlin nach Delhi? Buchen Sie ein Auto mit Fahrer für den Flughafentransfer, den Taj Mahal oder Ihre eigene Rajasthan-Rundreise – mit schriftlichem Festpreis vor der Reise. Preise im Suchfeld oben oder [per WhatsApp anfragen](" + WA + ").",
+    "Sie fliegen aus Frankfurt, München oder Berlin nach Delhi? Buchen Sie ein Auto mit Fahrer für den [Flughafentransfer in Delhi](/de-de/flughafen-delhi-taxi), den Taj Mahal oder Ihre eigene Rajasthan-Rundreise – mit schriftlichem Festpreis vor der Reise. Preise im Suchfeld oben oder [per WhatsApp anfragen](" + WA + ").",
   ui: DE_UI,
   sections: [
     {
       kind: "intro",
       heading: "Indien individuell: Rundreise mit eigenem Fahrer",
       blocks: [
-        p("Deutsche Reisende planen Indien gern selbst: drei Wochen, eine Route durch **Rajasthan**, der **Taj Mahal**, dazu ein paar Tage Yoga in **Rishikesh** oder die Ghats von **Varanasi**. Pauschalreisen mit festem Busprogramm passen nicht zu diesem Stil, ein Mietwagen zum Selbstfahren aber auch nicht: In Indien herrscht Linksverkehr, auf den Straßen teilen sich Lkw, Traktoren, Motorräder, Kühe und Rikschas die Fahrbahn, und Verkehrsregeln werden sehr frei ausgelegt."),
+        p("Deutsche Reisende planen Indien gern selbst: eine [Nordindien-Rundreise](/de-de/nordindien-rundreise) von drei Wochen, eine Route durch [Rajasthan](/de-de/rajasthan-rundreise-mit-fahrer), der [Taj Mahal](/de-de/taxi-delhi-agra), dazu ein paar Tage Yoga in **Rishikesh** oder die Ghats von **Varanasi**. Pauschalreisen mit festem Busprogramm passen nicht zu diesem Stil, ein Mietwagen zum Selbstfahren aber auch nicht: In Indien herrscht Linksverkehr, auf den Straßen teilen sich Lkw, Traktoren, Motorräder, Kühe und Rikschas die Fahrbahn, und Verkehrsregeln werden sehr frei ausgelegt."),
         p("Die bewährte Lösung ist ein **Auto mit Fahrer**. Sie bestimmen Route und Tempo, der Fahrer übernimmt Verkehr, Maut und Wegfindung. **Go India Cab** ist ein Taxiunternehmen mit Sitz in Delhi. Wir stellen Fahrzeug, Fahrer und ein schriftliches Angebot in Rupien. Wir sind kein Reiseveranstalter und buchen keine Hotels oder Eintrittskarten."),
         p("Unser Buchungsteam arbeitet auf Englisch und Hindi; die Fahrer sprechen Hindi und unterschiedlich gutes Englisch, Deutsch in der Regel nicht. Eine Übersetzungs-App auf dem Handy ist hilfreich. Wenn Ihnen gutes Englisch wichtig ist, sagen Sie es bei der Buchung."),
       ],
@@ -50,14 +50,14 @@ export const deDE: InternationalPage = {
       kind: "airport",
       heading: "Ankunft am Flughafen Delhi",
       blocks: [
-        p("Flüge aus Deutschland, direkt oder mit Umstieg am Golf, landen am **Terminal 3 des Indira Gandhi International Airport**. Viele Ankünfte liegen nachts oder am frühen Morgen. Nennen Sie uns bei der Buchung Ihre Flugnummer, die Zahl der Reisenden und Gepäckstücke."),
+        p("Flüge aus Deutschland, direkt oder mit Umstieg am Golf, landen am **Terminal 3 des Indira Gandhi International Airport**. Viele Ankünfte liegen nachts oder am frühen Morgen. Nennen Sie uns bei der Buchung Ihre Flugnummer, die Zahl der Reisenden und Gepäckstücke. Preise, Fahrzeiten und Treffpunkt erklärt der Ratgeber [Taxi am Flughafen Delhi](/de-de/flughafen-delhi-taxi)."),
         ol(
-          "Einreise mit dem E-Visum (ausgedruckt oder auf dem Handy) und Gepäck abholen.",
+          "Einreise mit dem ausgedruckten E-Visum und Gepäck abholen.",
           "Im Flughafen-WLAN dem Fahrer per WhatsApp schreiben; die Nummer steht in der Bestätigung.",
           "Treffpunkt ist der Abholbereich vor der Ankunftshalle.",
           "Bis zu Hotels im Zentrum von Delhi dauert es je nach Verkehr 30 bis 60 Minuten."
         ),
-        p("Indien ist Deutschland im Winter **4 Stunden 30 Minuten voraus**, während der Sommerzeit 3 Stunden 30 Minuten. Direkt weiter nach Agra? Siehe [Taxi vom Flughafen Delhi nach Agra](/delhi-airport-to-agra-taxi)."),
+        p("Indien ist Deutschland im Winter **4 Stunden 30 Minuten voraus**, während der Sommerzeit 3 Stunden 30 Minuten. Vor dem Abflug hilft der Ratgeber [Indien-Visum für Deutsche](/de-de/indien-visum-fuer-deutsche). Direkt weiter nach Agra? Siehe [Taxi vom Flughafen Delhi nach Agra](/delhi-airport-to-agra-taxi)."),
       ],
     },
     {
@@ -81,7 +81,7 @@ export const deDE: InternationalPage = {
           "Richtwerte; wir passen die Route an Ihre Hotels und Ihr Tempo an."
         ),
         p("Ihr Fahrer begleitet Sie die ganze Rundreise. Die **tägliche Fahrerpauschale** deckt seine Verpflegung und Unterkunft; viele Hotels in Rajasthan haben Fahrerzimmer, Sie müssen nichts für ihn buchen. Endet die Reise in Udaipur, weisen wir die Rückfahrt des Wagens nach Delhi offen im Angebot aus."),
-        p("Einzelne Strecken finden Sie auf unseren Seiten [Delhi–Jaipur](/delhi-to-jaipur-cab), [Delhi–Udaipur](/delhi-to-udaipur-cab-service), [Delhi–Jodhpur](/delhi-to-jodhpur-cab-service), [Delhi–Jaisalmer](/delhi-to-jaisalmer-cab-service) und [Delhi–Pushkar](/delhi-to-pushkar-cab-service)."),
+        p("Einzelne Strecken finden Sie auf unseren Seiten [Delhi–Jaipur](/delhi-to-jaipur-cab), [Delhi–Udaipur](/delhi-to-udaipur-cab-service), [Delhi–Jodhpur](/delhi-to-jodhpur-cab-service), [Delhi–Jaisalmer](/delhi-to-jaisalmer-cab-service) und [Delhi–Pushkar](/delhi-to-pushkar-cab-service). Routen für 10, 14 und 16 Tage mit Kosten stehen im Ratgeber [Rajasthan-Rundreise mit Fahrer](/de-de/rajasthan-rundreise-mit-fahrer)."),
         outstationRates(DE_RATES),
       ],
     },
@@ -92,11 +92,11 @@ export const deDE: InternationalPage = {
         h3("Delhi"),
         p("Alt-Delhi mit Jama Masjid und Chandni Chowk, das Rote Fort, Humayun-Mausoleum, Qutub Minar, India Gate und der Akshardham-Tempel. Für einen ganzen Tag eignet sich ein Stundenpaket; siehe [Taxi in Delhi](/cab-service-in-delhi)."),
         h3("Agra und der Taj Mahal"),
-        p("Rund 230 km über den Yamuna Expressway. **Der Taj Mahal ist freitags geschlossen.** Ausländer zahlen ₹1.100 Eintritt plus ₹200 für das Hauptmausoleum. Zeitplan im [Tagesausflug-Ratgeber Delhi–Agra](/delhi-to-agra-one-day-trip-guide), Tipps zur Tageszeit unter [beste Zeit für den Taj Mahal](/best-time-to-visit-taj-mahal-from-delhi)."),
+        p("Rund 230 km über den Yamuna Expressway. **Der Taj Mahal ist freitags geschlossen.** Ausländer zahlen ₹1.100 Eintritt plus ₹200 für das Hauptmausoleum. Preise, Zeitplan und Eintritt im Ratgeber [Taxi von Delhi nach Agra](/de-de/taxi-delhi-agra), Tipps zur Tageszeit unter [beste Zeit für den Taj Mahal](/best-time-to-visit-taj-mahal-from-delhi)."),
         h3("Varanasi"),
         p("Die heilige Stadt am Ganges liegt rund 820 km von Delhi entfernt. Die meisten Reisenden fliegen und nutzen vor Ort ein Auto für Ghats und Sarnath; siehe [Taxi in Varanasi](/popular-routes/cab-service-in-varanasi)."),
         h3("Rishikesh und Haridwar"),
-        p("Yoga, Ashrams und die abendliche Ganga Aarti, rund 240 km nördlich von Delhi; siehe [Delhi–Rishikesh](/delhi-to-rishikesh-cab)."),
+        p("Yoga, Ashrams und die abendliche Ganga Aarti, rund 240 km nördlich von Delhi; siehe [Rishikesh-Reise ab Delhi](/de-de/rishikesh-reise-ab-delhi)."),
         h3("Himalaya"),
         p("[Shimla](/delhi-to-shimla-cab), [Manali](/delhi-to-manali-cab) und [McLeod Ganj](/delhi-to-mcleodganj-cab) bei Dharamsala sind lange, aber lohnende Fahrten in die Berge."),
       ],
@@ -121,6 +121,7 @@ export const deDE: InternationalPage = {
           "**Pushkar-Kamelmarkt (meist November):** sehr fotogen, früh buchen.",
           "**Holi (Februar/März):** Farbenfest; Kleidung tragen, die schmutzig werden darf."
         ),
+        p("Wetter und Klima für jeden Monat und jede Region finden Sie im Ratgeber [beste Reisezeit für Indien](/de-de/beste-reisezeit-indien)."),
       ],
     },
     {
@@ -150,7 +151,7 @@ export const deDE: InternationalPage = {
       heading: "Praktische Hinweise",
       blocks: [
         ul(
-          "**Visum:** Deutsche brauchen ein Visum; das E-Visum nur über das offizielle Portal indianvisaonline.gov.in beantragen und die aktuellen Regeln prüfen.",
+          "**Visum:** Deutsche brauchen ein Visum. Kosten, Fristen und Antrag erklärt unser Ratgeber [Indien-Visum für Deutsche](/de-de/indien-visum-fuer-deutsche).",
           "**Trinkgeld:** keine Pflicht; nach einer mehrtägigen Rundreise ist ein Trinkgeld für den Fahrer üblich, wenn Sie zufrieden waren.",
           "**Wasser:** nur abgefülltes oder gefiltertes Wasser trinken.",
           "**Kleidung:** in Tempeln, Moscheen und Gurdwaras Schultern und Knie bedecken, Schuhe ausziehen.",
@@ -176,8 +177,8 @@ export const deDE: InternationalPage = {
       kind: "other",
       heading: "Yoga, Ayurveda und Varanasi als Verlängerung",
       blocks: [
-        p("Viele Reisende aus Deutschland hängen an die Rajasthan-Rundreise eine ruhigere Woche an. **Rishikesh** ist die bekannteste Adresse für Yoga: Ashrams und Schulen rund um Laxman Jhula und Tapovan bieten Kurse von einem Tag bis zu mehreren Wochen. Einige Bereiche sind autofrei; der Fahrer hält am nächsten Parkplatz, das letzte Stück gehen Sie zu Fuß. Kurse und Unterkünfte buchen Sie direkt, wir übernehmen nur den Transfer."),
-        p("**Varanasi** ist mit rund 820 km Straße zu weit für eine bequeme Autofahrt. Die übliche Lösung: Flug von Delhi nach Varanasi und vor Ort ein Wagen für die Ghats, den Sonnenaufgang auf dem Ganges und Sarnath, wo Buddha seine erste Lehrrede hielt. Wer die Strecke trotzdem fahren möchte, plant zwei Tage mit Übernachtung in Lucknow oder Agra."),
+        p("Viele Reisende aus Deutschland hängen an die Rajasthan-Rundreise eine ruhigere Woche an. **Rishikesh** ist die bekannteste Adresse für Yoga: Ashrams und Schulen rund um Laxman Jhula und Tapovan bieten Kurse von einem Tag bis zu mehreren Wochen. Einige Bereiche sind autofrei; der Fahrer hält am nächsten Parkplatz, das letzte Stück gehen Sie zu Fuß. Kurse und Unterkünfte buchen Sie direkt, wir übernehmen nur den Transfer. Preise und Reisepläne: [Rishikesh ab Delhi](/de-de/rishikesh-reise-ab-delhi)."),
+        p("**Varanasi** ist mit rund 820 km Straße zu weit für eine bequeme Autofahrt. Die übliche Lösung: Flug von Delhi nach Varanasi und vor Ort ein Wagen für die Ghats, den Sonnenaufgang auf dem Ganges und Sarnath, wo Buddha seine erste Lehrrede hielt. Wer die Strecke trotzdem fahren möchte, plant zwei Tage mit Übernachtung in Lucknow oder Agra. Wie Varanasi und Rishikesh in einen Reiseplan passen, zeigt der Ratgeber [Nordindien-Rundreise](/de-de/nordindien-rundreise)."),
       ],
     },
     {

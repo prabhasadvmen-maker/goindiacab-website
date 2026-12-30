@@ -9,8 +9,9 @@ export function delhiCorbettDoc(base: RouteDocContent): RouteDocContent {
 
   return {
     ...base,
-    h1: "Safari Weekend Transport: Delhi NCR to Corbett's Gates",
-    tagline: "Taxi to Ramnagar for Safari Trips, Weekends and Family Holidays",
+    h1: "Delhi to Jim Corbett Cab & Ramnagar Taxi",
+    heroImage: { src: "/guest-photos/family-with-white-innova-crysta-in-pine-forest.jpg", alt: "Family of four with a white Innova Crysta taxi among tall pine trees", position: "50% 65%" },
+    tagline: "One Way & Weekend Car for Safari Trips and Family Holidays",
     distance: "240–260 km",
     travelTime: "5–6 hours",
     roads: ["Delhi → Ghaziabad → Hapur → Moradabad → Kashipur → Ramnagar"],

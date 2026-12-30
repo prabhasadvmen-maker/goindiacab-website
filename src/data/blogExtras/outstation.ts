@@ -155,7 +155,7 @@ Weekend queues on the climb can add hours. Ask your hotel where a cab can actual
 
 ### Manali
 
-Split the journey if elders or small children are travelling. Keep one spare day against weather.
+Split the journey if elders or small children are travelling. Keep one spare day against weather. For all hill towns in one place, see the [Delhi to Himachal taxi](/taxi/delhi-to-himachal-taxi-service) price list.
 
 ## Worked example: a three day Shimla trip
 

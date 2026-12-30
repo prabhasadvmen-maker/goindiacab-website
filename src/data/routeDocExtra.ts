@@ -754,7 +754,7 @@ For every hill destination, see [Delhi to Himachal taxi service](/taxi/delhi-to-
     tagline: "One Way & Round Trip Taxi from Delhi, Priced in Writing",
     metaTitle: "Delhi to Nainital Cab from ₹11/km | One Way & Round Trip Taxi",
     metaDescription: "Book a Delhi to Nainital cab from ₹11/km: one-way and round-trip taxi, 287 km, about 6 to 7 hours. Sedan, Ertiga, Innova Crysta, live rate list, written fare.",
-    h1: "Delhi to Nainital Cab: One Way and Round Trip Taxi Service",
+    h1: "Delhi to Nainital Cab Booking & Taxi Fare",
     heroImage: { src: "/guest-photos/nainital-lake-view-hotel-terrace-at-dusk.jpg", alt: "Naini Lake and the hills of Nainital at dusk, the destination of a Delhi to Nainital cab trip", position: "center 55%" },
     intro: "Looking for a **Delhi to Nainital cab** that is booked in minutes and priced in writing before you pay? Go India Cab runs **one-way and round-trip Delhi to Nainital taxi service** every day, with sedan, Ertiga and Innova Crysta cars, drivers who know the Haldwani and Kathgodam ghat roads, and doorstep pickup anywhere in Delhi NCR. The distance is about 287 km and the drive takes around six to seven hours, so a morning start puts you beside Naini Lake by the afternoon.\n\nThis page covers the **Delhi to Nainital distance and route**, the **taxi fare** and what it includes, the right vehicle for your group, a one-way versus round-trip comparison, a day plan, Nainital sightseeing, nearby day trips and the best time to go. Book on the form, or call +91-9792-000-555.",
     distance: "287 km",
