@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, L, HUB, WA, img, type LkPage } from "./shared"
 
 // Vehicle prices: published rate × 250 km a day + ₹500 a day. Hotel, food and flight figures are our own estimates and are marked as such.
@@ -7,11 +8,10 @@ export const tourCost: LkPage = {
   slug: "india-tour-packages-from-sri-lanka",
   navTitle: "India tour packages and cost from Sri Lanka",
   navNote: "Package or own plan, budgets for a couple, a family and a group, five routes and questions to ask",
-  metaTitle: "India Tour Packages from Sri Lanka: Real Cost in LKR",
-  metaDescription:
-    "India tour packages from Sri Lanka explained: what is included, a real budget in LKR for couples, families and groups, five North India routes and red flags.",
-  h1: "India Tour Packages",
-  h1Tagline: "from Sri Lanka: LKR Cost",
+  metaTitle: "India Tour Packages 2027 from Sri Lanka: Cab Cost in LKR",
+  metaDescription: "India tour packages from Sri Lanka in 2027: what is included, hotel classes, and the real cab and van cost in LKR for couples, families and groups.",
+  h1: "India Tour Packages 2027",
+  h1Tagline: "Cab and Van Cost in LKR",
   h1Stacked: true,
   h1Plain: true,
   guide: true,
@@ -41,6 +41,11 @@ export const tourCost: LkPage = {
         "Ask for this list in writing. A good agent answers within a day."
       ),
       "Three words deserve special care: \"from\", \"optional\" and \"subject to\". They are honest words, but they belong to the seller and not to you."
+    ),
+    S("Private cab instead of a package: 2027 price per vehicle",
+      "A package hides the transport cost in one sum. Here it stands alone, so you can hold it against any agency offer.",
+      fleetTable("lk", [5, 8], "2027 rates per vehicle with 250 km a day and ₹500 a day for the driver. ₹1 is about LKR 3.576. Tolls, parking, state tax and GST are extra."),
+      "Multiply the days, divide by your group and add hotels and food. If the package is still cheaper, look closely at the hotel area and the number of shopping stops."
     ),
     S("Package tour or own plan: which one suits you?",
       h3("Choose a guided package if"),

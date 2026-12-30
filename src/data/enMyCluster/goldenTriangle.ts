@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, HUB, WA, img, type MyPage } from "./shared"
 
 // Car prices: 250 km per day at the approved rate per km plus ₹500 driver allowance per day. Ajmer fares as published. ₹22.40 per ringgit.
@@ -7,11 +8,10 @@ export const goldenTriangle: MyPage = {
   slug: "golden-triangle-tour-from-malaysia",
   navTitle: "Golden Triangle tour from Malaysia",
   navNote: "Delhi, Agra, Jaipur and Ajmer: 4 to 7 day routes, halal food and prices",
-  metaTitle: "Golden Triangle India Tour from Malaysia: 5-Day Car Plan",
-  metaDescription:
-    "Golden Triangle India tour from Malaysia: Delhi, Agra, Jaipur and Ajmer by private car. 5 days from ₹16,250 (RM725) per car, with halal food tips and FAQs.",
-  h1: "Golden Triangle India",
-  h1Tagline: "Tour from Malaysia by Car",
+  metaTitle: "Golden Triangle India 2027 from Malaysia: 5-Day Taxi Tour",
+  metaDescription: "Golden Triangle India 2027 for Malaysians: Delhi, Agra and Jaipur by taxi in 5 days, with cab prices in ringgit for 2 to 24 people, tickets and food.",
+  h1: "Golden Triangle India 2027",
+  h1Tagline: "5-Day Taxi Tour from Delhi",
   h1Stacked: true,
   h1Plain: true,
   primaryKeyword: "golden triangle india tour",
@@ -51,17 +51,8 @@ export const goldenTriangle: MyPage = {
       "You will see offers for the loop in three days. It can be done, but breakfast, photos and prayers all become a race. If you only have three days, see Delhi and Agra properly and keep Jaipur for next time.",
       "Route pages with more detail: [4 days](/golden-triangle-4-days), [5 days](/golden-triangle-5-days) and [6 days](/golden-triangle-6-days)."
     ),
-    S("Golden Triangle tour price: car and driver in ringgit",
-      table(
-        ["Car", "4 days", "5 days", "6 days"],
-        [
-          ["Sedan, up to 4", "₹13,000 (RM580)", "₹16,250 (RM725)", "₹19,500 (RM871)"],
-          ["Ertiga, up to 6", "₹16,000 (RM714)", "₹20,000 (RM893)", "₹24,000 (RM1,071)"],
-          ["Innova Crysta, 6 to 7", "₹18,000 (RM804)", "₹22,500 (RM1,004)", "₹27,000 (RM1,205)"],
-          ["Tempo Traveller, 12 seats", "₹24,000 (RM1,071)", "₹30,000 (RM1,339)", "₹36,000 (RM1,607)"],
-        ],
-        "250 km per day at ₹11, ₹14, ₹16 or ₹22 per km plus ₹500 driver allowance per day. Tolls, parking, state tax, GST, hotels and tickets are extra. RM1 = ₹22.40."
-      ),
+    S("Golden Triangle taxi price 2027: car list in ringgit",
+      fleetTable("my", [4, 5, 6], "2027 rates per car with 250 km a day and ₹500 a day for the driver. RM1 is about ₹22.40. Tolls, parking, state tax and GST are extra."),
       "These prices are for the **car, not per person**. Six people in an Ertiga for five days pay about RM149 each. Twelve people in a tempo traveller pay about RM112 each.",
       "Why a daily minimum of 250 km? The car stays with you even on the day you only visit Jaipur. With the minimum you know the base price before you leave home. The driver pays for his own food and room.",
       "Compare every offer with the same question: does it include tolls, parking, Rajasthan entry tax and driver allowance? A cheap number without these is not a price yet."

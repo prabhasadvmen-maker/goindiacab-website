@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, HUB, WA, type DePage } from "./shared"
 
 // Fares: published Delhi–Agra fares of this site. Tickets: tajmahal.gov.in (checked 29 December 2026).
@@ -6,11 +7,10 @@ export const taxiAgra: DePage = {
   slug: "taxi-delhi-agra",
   navTitle: "Taxi Delhi–Agra",
   navNote: "Preise, Fahrzeit, Tagesplan und Eintritt am Taj Mahal",
-  metaTitle: "Taxi Delhi–Agra ab ₹3.774: Preis, Fahrzeit & Taj Mahal",
-  metaDescription:
-    "Taxi von Delhi nach Agra: einfache Fahrt ab ₹3.774, Tagesausflug zum Taj Mahal ab ₹5.311. Fahrzeit, Entfernung, Maut, Eintritt, Tagesplan und FAQ.",
-  h1: "Taxi von Delhi nach Agra",
-  h1Tagline: "Preis, Fahrzeit & Taj Mahal",
+  metaTitle: "Taxi Delhi–Agra 2027 ab ₹4.284: Preis und Taj Mahal",
+  metaDescription: "Taxi von Delhi nach Agra 2027: einfache Fahrt ab ₹4.284, Tagesausflug zum Taj Mahal ab ₹6.048. Fahrzeugliste, Fahrzeit, Maut, Eintritt und Tagesplan.",
+  h1: "Taxi Delhi–Agra 2027",
+  h1Tagline: "Preise zum Taj Mahal",
   h1Stacked: true,
   primaryKeyword: "taxi delhi agra",
   ctaHeading: "Taxi Delhi–Agra anfragen",
@@ -18,7 +18,7 @@ export const taxiAgra: DePage = {
     "Von Delhi bis zum Taj Mahal sind es rund 230 Kilometer. Mit einem **Taxi von Delhi nach Agra** werden Sie am Hotel oder Flughafen abgeholt und bestimmen Abfahrt und Pausen selbst. Hier finden Sie Preise, Fahrzeit, einen Tagesplan und die aktuellen Eintrittspreise.",
   quick: {
     q: "Was kostet ein Taxi von Delhi nach Agra?",
-    a: "Eine Limousine kostet **₹3.774 für die einfache Fahrt** und **₹5.311 für Hin- und Rückfahrt am selben Tag**. Der Tagesausflug kostet mit einem Ertiga ₹6.464 und mit einem Innova Crysta ₹8.385. Maut, Parken und Eintritt kommen dazu. Die Fahrt dauert **drei bis vier Stunden** pro Richtung. **Freitags ist der Taj Mahal geschlossen.**",
+    a: "Eine Limousine kostet **₹4.284 für die einfache Fahrt** und **₹6.048 für Hin- und Rückfahrt am selben Tag**. Der Tagesausflug kostet mit einem Ertiga ₹7.371 und mit einem Innova Crysta ₹9.576. Maut, Parken und Eintritt kommen dazu. Die Fahrt dauert **drei bis vier Stunden** pro Richtung. **Freitags ist der Taj Mahal geschlossen.**",
   },
   hero: { src: "/tour-photos/taj-mahal-agra-four-guests-in-the-gardens.jpg", width: 1400, height: 1050, caption: "Vier Gäste in den Gärten des Taj Mahal, Agra", alt: "Ein Mann und drei Frauen stehen auf dem Weg vor grünem Rasen, dahinter das weiße Taj Mahal unter blauem Himmel" },
   sections: [
@@ -26,17 +26,22 @@ export const taxiAgra: DePage = {
       table(
         ["Buchung", "Fahrzeug", "Preis"],
         [
-          ["Einfache Fahrt", "Limousine (Dzire oder Etios)", "₹3.774"],
-          ["Hin und zurück am selben Tag", "Limousine", "₹5.311"],
-          ["Hin und zurück am selben Tag", "Ertiga", "₹6.464"],
-          ["Hin und zurück am selben Tag", "Innova Crysta", "₹8.385"],
+          ["Einfache Fahrt", "Limousine (Dzire oder Etios)", "₹4.284"],
+          ["Hin und zurück am selben Tag", "Limousine", "₹6.048"],
+          ["Hin und zurück am selben Tag", "Ertiga", "₹7.371"],
+          ["Hin und zurück am selben Tag", "Innova Crysta", "₹9.576"],
           ["Gruppe ab 7 Personen", "Tempo Traveller", "auf Anfrage"],
         ],
         "Veröffentlichte Preise in indischen Rupien. Verbindlich ist Ihr schriftliches Angebot."
       ),
-      "Der Preis gilt für das ganze Auto, nicht pro Person. Zu dritt teilen Sie sich beim Tagesausflug mit der Limousine also rund ₹1.770 pro Kopf, ohne Maut und Eintritt.",
+      "Der Preis gilt für das ganze Auto, nicht pro Person. Zu dritt teilen Sie sich beim Tagesausflug mit der Limousine also rund ₹2.020 pro Kopf, ohne Maut und Eintritt.",
       "Die einfache Fahrt kostet mehr als die Hälfte der Rückfahrt. Das liegt daran, dass der Wagen oft ohne Gäste nach Delhi zurückfährt. Wenn Sie am Abend ohnehin wieder in Delhi sein möchten, ist die Buchung mit Rückfahrt deshalb deutlich günstiger als zwei einzelne Fahrten.",
       "Eine Buchung bestätigen Sie mit 15 % Anzahlung. Die Einzelheiten zur Zahlung stehen auf unserer Hauptseite [Privatfahrer in Indien](" + HUB + ")."),
+    S("Alle Fahrzeuge für Delhi, Agra und weiter: Taxi-Tarife 2027",
+      "Bleiben Sie über Nacht in Agra oder fahren Sie nach Jaipur weiter, rechnen wir nach Tagen. Diese Liste zeigt vom kleinen Taxi bis zum Kleinbus jeden Tarif.",
+      fleetTable("deEu", [2, 5], "Preise 2027 pro Fahrzeug, 250 km pro Tag und ₹500 Fahrerpauschale enthalten, umgerechnet mit rund ₹99,75 für 1 Euro. Maut, Parken, Steuern und GST kommen dazu."),
+      "Zwei Tage mit Übernachtung kosten in der Limousine ₹6.500 und damit nur wenig mehr als der Tagesausflug. Dafür sehen Sie den Taj Mahal bei Sonnenaufgang."
+    ),
     S("Was zum Fahrpreis noch dazukommt",
       table(
         ["Posten", "Richtwert", "Hinweis"],
@@ -55,15 +60,15 @@ export const taxiAgra: DePage = {
       table(
         ["Posten", "Zwei Erwachsene"],
         [
-          ["Limousine, hin und zurück", "₹5.311"],
+          ["Limousine, hin und zurück", "₹6.048"],
           ["Maut, beide Richtungen", "rund ₹830"],
           ["Taj Mahal mit Mausoleum", "₹2.600"],
           ["Agra Fort nach dem Taj Mahal", "₹1.200"],
-          ["Summe", "rund ₹9.940"],
+          ["Summe", "rund ₹10.680"],
         ],
         "Ohne Parken, Steuern, Essen, Guide und Trinkgeld."
       ),
-      "Pro Person sind das knapp ₹5.000. Fahren Sie zu dritt, verteilt sich der Anteil für Auto und Maut auf mehr Schultern. Den Betrag in Euro berechnet Ihre Bank nach dem Kurs am Zahlungstag."),
+      "Pro Person sind das rund ₹5.340. Fahren Sie zu dritt, verteilt sich der Anteil für Auto und Maut auf mehr Schultern. Den Betrag in Euro berechnet Ihre Bank nach dem Kurs am Zahlungstag."),
     S("Entfernung Delhi–Agra und Fahrzeit",
       table(
         ["Start", "Übliche Fahrzeit bis Agra", "Bemerkung"],
@@ -297,7 +302,7 @@ export const taxiAgra: DePage = {
     Q("Ist die Taj-Mahal-Tour an einem Tag machbar?", "Ja. Rechnen Sie mit rund vier Stunden Fahrt pro Richtung und starten Sie früh am Morgen."),
     Q("Wie weit ist es von Delhi nach Agra?", "Rund 230 Kilometer, je nach Startpunkt in Delhi."),
     Q("Wie lange dauert die Fahrt von Delhi nach Agra?", "Meist drei bis vier Stunden pro Richtung. Bei Nebel oder dichtem Verkehr dauert es länger."),
-    Q("Was kostet das Taxi von Delhi nach Agra?", "₹3.774 für die einfache Fahrt mit der Limousine und ₹5.311 für Hin- und Rückfahrt am selben Tag, zuzüglich Maut und Parken."),
+    Q("Was kostet das Taxi von Delhi nach Agra?", "₹4.284 für die einfache Fahrt mit der Limousine und ₹6.048 für Hin- und Rückfahrt am selben Tag, zuzüglich Maut und Parken."),
     Q("Gilt der Preis pro Person?", "Nein, er gilt für das ganze Fahrzeug."),
     Q("Kann man den Taj Mahal an einem Tag ab Delhi besuchen?", "Ja. Starten Sie gegen sechs Uhr, dann sind Sie am Abend gegen 20 Uhr zurück."),
     Q("Wann ist der Taj Mahal geschlossen?", "Jeden Freitag. Das Agra Fort ist auch freitags geöffnet."),

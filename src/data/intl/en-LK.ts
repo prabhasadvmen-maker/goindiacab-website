@@ -1,4 +1,5 @@
 import type { InternationalPage } from "@/src/data/internationalPages"
+import { fleetTable } from "./fleet"
 import { p, h3, ol, table, localRates, outstationRates, EN_RATES, WA } from "./helpers"
 
 // Read 29 December 2026. SAARC ticket prices: tajmahal.gov.in. e-Tourist Visa fee: indianvisaonline.gov.in fee list. Pilgrim visa: High Commission
@@ -13,11 +14,10 @@ export const enLK: InternationalPage = {
   inlineLinks: true,
   related: ["en-NP", "en-MV", "th-TH", "vi-VN"],
   h1: "Car with Driver in India",
-  h1Tagline: "from Sri Lanka",
+  h1Tagline: "2027 Taxi Rates in LKR",
   h1Stacked: true,
-  metaTitle: "Car with Driver in India from Sri Lanka | Dambadiva & Delhi",
-  metaDescription:
-    "Dambadiva tour, Delhi trip or Taj Mahal from Sri Lanka: private car with driver, SAARC ticket prices, India visa help and fares in INR and LKR. Sedan ₹11/km.",
+  metaTitle: "Car with Driver in India 2027 from Sri Lanka: Taxi Rates",
+  metaDescription: "Car with driver in India 2027 for Sri Lankans: taxi service from Delhi for Dambadiva, Taj Mahal and Shimla, SAARC tickets, visa and rates in LKR.",
   metaDescriptionShort: "Dambadiva, Delhi and the Taj Mahal by private car for Sri Lankan visitors",
   primaryKeyword: "car with driver India",
   secondaryKeywords: ["dambadiva tour", "dambadiva vandana", "india tour packages from Sri Lanka", "indian visa Sri Lanka", "Colombo to Delhi", "Bodh Gaya", "Varanasi", "Taj Mahal", "Shimla Manali tour package"],
@@ -31,6 +31,15 @@ export const enLK: InternationalPage = {
         p("Sri Lankans come to North India for a few clear reasons. Many come for **Dambadiva Vandana**, the pilgrimage to the places where the Buddha was born, attained enlightenment, taught and passed away. Others want the Taj Mahal, the markets of Delhi, snow in Manali, or a doctor's appointment in the capital. What these trips share is distance: the places are far apart, and changing buses with elderly parents and heavy bags is hard work."),
         p("**Go India Cab** is a taxi company in Delhi. We provide the vehicle, a professional driver and a fare in Indian rupees agreed in advance. We are not a tour operator, so we do not sell flights, hotels, guides or monastery rooms. You keep control of the plan, and we take care of the road."),
         p("One small comfort: India and Sri Lanka share the same clock, UTC+5:30. There is no jet lag, and your family at home is awake when you are."),
+      ],
+    },
+    {
+      kind: "other",
+      heading: "Taxi service in India: 2027 rate list in LKR",
+      blocks: [
+        p("**Go India Cab is a taxi company in Delhi.** We carry couples in sedans and whole temple groups in Tempo Travellers, always with a driver."),
+        fleetTable("lk", [5, 10], "2027 rates per vehicle with 250 km a day and ₹500 a day for the driver. ₹1 is about LKR 3.576. Tolls, parking, state tax and GST are extra."),
+        p("The price is for the vehicle. Three people in a sedan share about LKR 11,620 a day, which is roughly LKR 3,870 each."),
       ],
     },
     {

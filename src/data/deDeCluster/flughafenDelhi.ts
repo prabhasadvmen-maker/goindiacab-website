@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, HUB, WA, type DePage } from "./shared"
 
 // City transfer guide price: site blog "best taxi" (₹600–₹900). Day packages: delhiCluster/rates.ts. One-way fares: route pages.
@@ -6,11 +7,10 @@ export const flughafenDelhi: DePage = {
   slug: "flughafen-delhi-taxi",
   navTitle: "Taxi am Flughafen Delhi",
   navNote: "Abholung am Terminal 3, Preise und Fahrzeiten",
-  metaTitle: "Flughafen Delhi Taxi: Abholung, Preise & Transfer",
-  metaDescription:
-    "Taxi am Flughafen Delhi buchen: Abholung am Terminal 3, Preise ins Zentrum, Fahrzeiten, Nachtankunft, Metro im Vergleich und Schutz vor Betrug.",
-  h1: "Taxi am Flughafen Delhi",
-  h1Tagline: "Abholung, Preise & Ablauf",
+  metaTitle: "Taxi Flughafen Delhi 2027: Abholung, Transfer und Preise",
+  metaDescription: "Taxi am Flughafen Delhi 2027: Abholung mit Namensschild, Transfer ins Hotel oder nach Agra. Preisliste für Limousine, Ertiga, Innova Crysta und Kleinbus.",
+  h1: "Taxi Flughafen Delhi 2027",
+  h1Tagline: "Abholung, Preise, Ablauf",
   h1Stacked: true,
   primaryKeyword: "flughafen delhi",
   ctaHeading: "Abholung am Flughafen Delhi anfragen",
@@ -40,6 +40,11 @@ export const flughafenDelhi: DePage = {
       ),
       "Der **Flughafentransfer in Delhi** wird nach Ihrer Adresse berechnet. Ein Hotel in Aerocity liegt fast nebenan, eines in Noida auf der anderen Seite der Stadt. Schicken Sie uns deshalb Name und Adresse des Hotels und nicht nur den Stadtteil.",
       "Fragen Sie bei jedem Anbieter nach vier Punkten: Parkgebühr, Nachtzuschlag, kostenlose Wartezeit und Steuer. Diese Angaben sollten schriftlich vorliegen, bevor Sie ins Flugzeug steigen."),
+    S("Taxi-Preisliste 2027: vom Flughafen direkt auf Rundreise",
+      "Viele Gäste steigen am Terminal 3 ein und behalten denselben Wagen für die ganze Reise. Dann gilt nicht der Transferpreis, sondern dieser Tagessatz.",
+      fleetTable("deEu", [3, 7], "Preise 2027 pro Fahrzeug, 250 km pro Tag und ₹500 Fahrerpauschale enthalten, umgerechnet mit rund ₹99,75 für 1 Euro. Maut, Parken, Steuern und GST kommen dazu."),
+      "Reisen Sie zu zweit mit großen Koffern, genügt die Limousine. Ab vier Personen nach einem Langstreckenflug raten wir zum Innova Crysta."
+    ),
     S("So läuft die Abholung am Flughafen Delhi ab",
       ol(
         "**Landung:** Schalten Sie das Handy ein und schreiben Sie dem Fahrer kurz, dass Sie da sind.",
@@ -153,7 +158,7 @@ export const flughafenDelhi: DePage = {
       table(
         ["Ziel", "Entfernung", "Fahrzeit", "Limousine, einfache Fahrt"],
         [
-          ["Agra", "230 km", "4 Std. oder mehr", "₹3.774"],
+          ["Agra", "230 km", "4 Std. oder mehr", "₹4.284"],
           ["Jaipur", "280 km", "5–6 Std.", "₹3.500–₹5.000"],
           ["Haridwar", "220 km", "4,5–6 Std.", "₹4.500–₹6.000"],
           ["Rishikesh", "250 km", "5–6 Std.", "₹5.000–₹6.500"],
@@ -318,7 +323,7 @@ export const flughafenDelhi: DePage = {
     Q("Wie viel Zeit brauche ich für Einreise und Gepäck?", "Meistens 60 bis 120 Minuten."),
     Q("Kann ich in Euro bezahlen?", "Unsere Preise gelten in Rupien. Bei Kartenzahlung rechnet Ihre Bank in Euro um."),
     Q("Holt mich jemand mit Namensschild ab?", "Ja, wenn Sie es bei der Buchung wünschen. Prüfen Sie zusätzlich das Kennzeichen."),
-    Q("Kann ich vom Flughafen direkt nach Agra fahren?", "Ja. Die einfache Fahrt kostet mit der Limousine ₹3.774 und dauert mindestens vier Stunden."),
+    Q("Kann ich vom Flughafen direkt nach Agra fahren?", "Ja. Die einfache Fahrt kostet mit der Limousine ₹4.284 und dauert mindestens vier Stunden."),
     Q("Gibt es Kindersitze im Taxi?", "In der Regel nicht. Bringen Sie bitte einen eigenen mit."),
     Q("Welches Auto passt für vier Personen mit vier Koffern?", "Ein Innova Crysta."),
     Q("Wie früh muss ich vor dem Rückflug losfahren?", "Aus dem Zentrum von Delhi etwa viereinhalb Stunden vor einem internationalen Abflug."),

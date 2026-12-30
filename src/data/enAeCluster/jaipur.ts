@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, HUB, WA, img, type AePage } from "./shared"
 
 // Fares: published and approved Go India Cab rates. ₹25.30 per AED. City Palace hours: citypalace.org.
@@ -7,11 +8,10 @@ export const jaipur: AePage = {
   slug: "jaipur-trip-from-dubai",
   navTitle: "Jaipur trip from Dubai",
   navNote: "Direct flight or Delhi first, places to visit in Jaipur, tickets and a two-day plan",
-  metaTitle: "Dubai to Jaipur Trip: Flights, Places to Visit & Car Cost",
-  metaDescription:
-    "Planning Dubai to Jaipur? Compare a direct flight with Delhi plus car from ₹3,500 (AED 138), see the best places to visit in Jaipur, tickets and plans.",
-  h1: "Dubai to Jaipur Trip",
-  h1Tagline: "Flights, Places and Cost",
+  metaTitle: "Dubai to Jaipur Trip 2027: Flights, Delhi Taxi, Places",
+  metaDescription: "Dubai to Jaipur in 2027: direct flight or Delhi to Jaipur taxi, places to visit, two-day plan and cab rates per day in AED for all car sizes.",
+  h1: "Dubai to Jaipur Trip 2027",
+  h1Tagline: "Direct Flight or Delhi Taxi",
   h1Stacked: true,
   primaryKeyword: "dubai to jaipur",
   ctaHeading: "Plan your car for Jaipur",
@@ -36,6 +36,11 @@ export const jaipur: AePage = {
       ),
       "The direct **Dubai to Jaipur flight** is the natural choice for a two-night break. Delhi makes sense when you want to add Agra, when school holidays push fares up, or when you travel with elderly parents who need a choice of flight times.",
       "There is a third way that many people overlook: fly **into Jaipur and home from Delhi**. You see the Pink City first, then drive to Agra and finish in the capital. You never cover the same road twice."
+    ),
+    S("Jaipur by cab from Delhi: 2027 rates for every group size",
+      "Keep the cab in Jaipur and you can reach Amber Fort before the crowds and Nahargarh at sunset without bargaining at the gate.",
+      fleetTable("ae", [2, 3], "2027 rates per car with 250 km a day and ₹500 a day for the driver. AED 1 is about ₹25.30. Tolls, parking, state tax and GST are extra."),
+      "Landing in Jaipur directly? Then a car from Delhi makes little sense for one day. It pays off when you also want Agra or Delhi."
     ),
     S("Delhi to Jaipur by car: fare, distance and stops",
       table(
@@ -302,7 +307,7 @@ export const jaipur: AePage = {
     Q("Why is Jaipur called the Pink City?", "The buildings of the old city are painted in a warm pink-orange. The tradition is linked to a royal visit in the 19th century."),
     Q("How much is the Amber Fort ticket for foreigners?", "Local press reports ₹1,000 since January 2026. Indian visitors pay ₹200. Please confirm at the counter."),
     Q("Can I go inside Jal Mahal?", "Normally no. Visitors enjoy the view from the shore road."),
-    Q("Is Jaipur possible as a day trip from Delhi?", "Yes, but you spend ten hours or more in the car. See our [same-day Jaipur tour](/delhi-jaipur-same-day-tour) if you have no other choice."),
+    Q("Is Jaipur possible as a day trip from Delhi?", "Yes, but you spend ten hours or more in the car. Choose our same-day Jaipur tour only if you have no other choice."),
     Q("Can I combine Jaipur and the Taj Mahal?", "Yes. Agra is five to six hours by car from Jaipur. Allow one night in Agra and avoid Friday."),
     Q("Is Jaipur safe for a family from the UAE?", "Yes, with normal care. Keep valuables close in the bazaars and use a known car in the evening."),
     Q("Do people speak English in Jaipur?", "In hotels, shops and at monuments, yes. Drivers speak Hindi and some English. Tell us if English is important to you."),

@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, HUB, WA, L, img, type FrPage } from "./shared"
 
 // Fares: approved rates per km, 250 km per day plus ₹500 driver allowance; about ₹100 per euro (ECB rate of 30 Nov 2026: 100.56).
@@ -7,11 +8,10 @@ export const triangle: FrPage = {
   slug: "triangle-d-or-inde",
   navTitle: "Triangle d'or : Delhi, Agra, Jaipur",
   navNote: "Programme de 3 à 6 jours, billets du Taj Mahal, trajets et prix de la voiture",
-  metaTitle: "Triangle d'or Inde : Delhi, Agra, Jaipur en 3 à 6 jours",
-  metaDescription:
-    "Triangle d'or en Inde avec chauffeur : Delhi, Taj Mahal, Jaipur. Programme de 3 à 6 jours, billets, trajet Delhi–Agra et prix dès ₹9 750 la voiture.",
+  metaTitle: "Triangle d'or Inde 2027 : taxi Delhi, Agra, Jaipur, prix",
+  metaDescription: "Triangle d'or en Inde 2027 : Delhi, Agra et Jaipur en taxi privé, 3 à 6 jours. Programme, billets du Taj Mahal, liste des véhicules et prix en euros.",
   h1: "Triangle d'or en Inde",
-  h1Tagline: "Delhi, Agra et Jaipur",
+  h1Tagline: "Taxi privé, tarifs 2027",
   h1Stacked: true,
   primaryKeyword: "triangle d'or inde",
   ctaHeading: "Réservez votre voiture pour le Triangle d'or",
@@ -63,17 +63,8 @@ export const triangle: FrPage = {
       "Trois jours conviennent à une escale ou à un voyage d'affaires prolongé. C'est intense, avec 750 km en trois jours. Avec des enfants, ne descendez pas sous cinq jours.",
       "Vous avez dix jours ou plus ? N'étirez pas le triangle. Ajoutez une région : [le Rajasthan jusqu'à Udaipur](" + L.raj + ") ou [Varanasi et Rishikesh](" + L.nord + ")."
     ),
-    S("Prix de la voiture avec chauffeur",
-      table(
-        ["Véhicule", "3 jours", "4 jours", "5 jours", "6 jours"],
-        [
-          ["Berline", "₹9 750 (98 €)", "₹13 000 (130 €)", "₹16 250 (163 €)", "₹19 500 (195 €)"],
-          ["Ertiga", "₹12 000 (120 €)", "₹16 000 (160 €)", "₹20 000 (200 €)", "₹24 000 (240 €)"],
-          ["Innova Crysta", "₹13 500 (135 €)", "₹18 000 (180 €)", "₹22 500 (225 €)", "₹27 000 (270 €)"],
-          ["Tempo Traveller 12 places", "₹18 000 (180 €)", "₹24 000 (240 €)", "₹30 000 (300 €)", "₹36 000 (360 €)"],
-        ],
-        "Par véhicule, 250 km par jour et indemnité du chauffeur inclus. Conversion à environ ₹100 pour 1 €."
-      ),
+    S("Taxi Delhi, Agra, Jaipur : tous les prix 2027 par véhicule",
+      fleetTable("frEu", [3, 4, 5, 6], "Tarifs 2027 par véhicule : 250 km par jour et ₹500 pour le chauffeur compris, à environ ₹100 pour 1 €. Péages, parking, taxes et GST en plus."),
       "Péages, stationnement, taxes d'État et GST viennent en plus. L'autoroute entre Delhi et Agra est payante ; les montants figurent sur notre page [péages Delhi–Agra](/delhi-to-agra-toll-charges).",
       "Pour deux personnes, la berline de cinq jours revient à environ **81 € chacune**. À cinq, prenez l'Innova Crysta : 45 € par personne, et tout le monde a de la place pour les jambes."
     ),
@@ -154,7 +145,7 @@ export const triangle: FrPage = {
           ["Aller-retour le même jour en voiture", "12 à 14 h au total", "Voyageurs pressés"],
         ]
       ),
-      "Une excursion d'une journée depuis Delhi coûte **₹5 311 en berline**, environ 53 €, et ₹8 385 en Innova Crysta. Le départ se fait vers 3 h du matin pour voir le lever du soleil. C'est long, mais faisable si votre temps est compté.",
+      "Une excursion d'une journée depuis Delhi coûte **₹6 048 en berline**, environ 61 €, et ₹9 576 en Innova Crysta. Le départ se fait vers 3 h du matin pour voir le lever du soleil. C'est long, mais faisable si votre temps est compté.",
       "Le train est une bonne solution pour Agra seule. Dès que vous ajoutez Fatehpur Sikri et Jaipur, la voiture redevient plus simple. Notre page [Delhi–Agra en une journée](/delhi-to-agra-one-day-trip-guide) donne le déroulement heure par heure."
     ),
     S("Une journée à Agra, heure par heure",
@@ -296,7 +287,7 @@ export const triangle: FrPage = {
     Q("Combien coûte l'entrée du Taj Mahal ?", "₹1 100 pour un visiteur étranger, plus ₹200 pour entrer dans le mausolée. Gratuit avant 15 ans."),
     Q("Quel jour le Taj Mahal est-il fermé ?", "Le vendredi, toute la journée pour les touristes."),
     Q("Combien de temps dure le trajet Delhi–Agra ?", "Environ 3 h 30 à 4 h en voiture par l'autoroute, avec une pause."),
-    Q("Peut-on voir le Taj Mahal en un jour depuis Delhi ?", "Oui. Comptez 12 à 14 heures au total et ₹5 311 en berline."),
+    Q("Peut-on voir le Taj Mahal en un jour depuis Delhi ?", "Oui. Comptez 12 à 14 heures au total et ₹6 048 en berline."),
     Q("Peut-on partir directement de l'aéroport de Delhi ?", "Oui, si vous atterrissez le matin ou en début d'après-midi. Après 20 h, dormez à Delhi."),
     Q("Vaut-il mieux Agra ou Jaipur en premier ?", "Agra en premier convient à la plupart des voyages. Si le jour prévu est un vendredi, inversez."),
     Q("Faut-il un guide à Agra ?", "Pas obligatoire, mais utile au Taj Mahal et à Fatehpur Sikri. Demandez une carte officielle."),

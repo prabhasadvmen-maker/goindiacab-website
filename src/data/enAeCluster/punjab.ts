@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, HUB, WA, img, type AePage } from "./shared"
 
 // Fares: published Go India Cab route fares (Chandigarh, Ludhiana, Jalandhar, Amritsar). ₹25.30 per AED.
@@ -7,11 +8,10 @@ export const punjab: AePage = {
   slug: "delhi-airport-to-punjab-taxi",
   navTitle: "Delhi Airport to Punjab taxi",
   navNote: "Fares to Chandigarh, Ludhiana, Jalandhar and Amritsar for families from the UAE",
-  metaTitle: "Delhi Airport to Punjab Taxi: Fares for UAE Families",
-  metaDescription:
-    "Delhi Airport taxi to Punjab for UAE families: Chandigarh from ₹3,000 (AED 119), Ludhiana ₹5,928, Amritsar ₹8,896. Night pickup, luggage, village drops.",
-  h1: "Delhi to Punjab Taxi",
-  h1Tagline: "from Delhi Airport to Home",
+  metaTitle: "Delhi Airport to Punjab Taxi 2027: Cab Fares for UAE",
+  metaDescription: "Delhi Airport to Punjab taxi 2027: cab fares to Amritsar, Ludhiana, Jalandhar and villages, luggage advice and a car rate list in AED for UAE families.",
+  h1: "Delhi to Punjab Taxi 2027",
+  h1Tagline: "from the Airport to Home",
   h1Stacked: true,
   h1Plain: true,
   primaryKeyword: "delhi airport taxi to punjab",
@@ -36,6 +36,11 @@ export const punjab: AePage = {
       ),
       "An Ertiga or an Innova Crysta costs more than a sedan. For a family with airport luggage it is still often the cheaper answer, because the alternative is two cars.",
       "City pages with more detail: [Delhi to Chandigarh](/delhi-to-chandigarh-cab), [Delhi to Ludhiana](/delhi-to-ludhiana-cab-service), [Delhi to Jalandhar](/delhi-to-jalandhar-cab-service) and [Delhi to Amritsar](/delhi-to-amritsar-cab-service)."
+    ),
+    S("Car for a longer family visit in Punjab: taxi rates 2027",
+      "Two weeks at home, five villages to visit and a shopping day in Ludhiana? Keep the taxi, and your cousin does not have to drive.",
+      fleetTable("ae", [3, 7], "2027 rates per car with 250 km a day and ₹500 a day for the driver. AED 1 is about ₹25.30. Tolls, parking, state tax and GST are extra."),
+      "If the car would stand still for days, book two one-way rides instead. We say so before you ask, because a parked car still costs its daily minimum."
     ),
     S("Patiala, Moga, Hoshiarpur, Bathinda and village addresses",
       "Most homes are not in the four big cities. They are in Phagwara, Nakodar, Nawanshahr, Khanna, Malerkotla, Tarn Taran or a village that no airline has heard of. That is normal work for us.",

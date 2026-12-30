@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, HUB, WA, img, type AePage } from "./shared"
 
 // Fares: 250 km per day at the approved rate per km plus ₹500 driver allowance per day. ₹25.30 per AED.
@@ -7,11 +8,10 @@ export const indiaTrip: AePage = {
   slug: "india-trip-from-dubai",
   navTitle: "India trip from Dubai",
   navNote: "Best places, routes for 3 to 14 days, budget in dirhams and the right season",
-  metaTitle: "India Trip from Dubai: Best Places, Routes & Budget in AED",
-  metaDescription:
-    "Plan an India trip from Dubai: best places to visit in India, routes for 3 to 14 days, best time, budget in AED and private car costs from AED 128 a day.",
-  h1: "India Trip from Dubai",
-  h1Tagline: "Best Places, Routes & Cost",
+  metaTitle: "India Trip from Dubai 2027: Routes, Budget, Taxi Rates",
+  metaDescription: "India trip from Dubai in 2027: best places, 3 to 14-day routes, budget in AED and a taxi rate list with driver for sedan, SUV and Tempo Traveller.",
+  h1: "India Trip from Dubai 2027",
+  h1Tagline: "Routes, Cost and Cab Rates",
   h1Stacked: true,
   guide: true,
   primaryKeyword: "india trip",
@@ -37,6 +37,11 @@ export const indiaTrip: AePage = {
       ),
       "Take away half a day at each end for flights, airport queues and sleep. Five days of leave with a weekend on both sides makes nine calendar days, and about seven real travel days."
     ),
+    S("Your India trip by private taxi: 2027 car and price list",
+      "One taxi with one driver can carry your whole plan, from the airport to the last hotel. Choose the car by people and suitcases, then multiply the day rate.",
+      fleetTable("ae", [7, 14], "2027 rates per car with 250 km a day and ₹500 a day for the driver. AED 1 is about ₹25.30. Tolls, parking, state tax and GST are extra."),
+      "For a budget check: seven days in a sedan come to about AED 450 per person for two, before tolls and taxes. Four friends pay half of that each."
+    ),
     S("Best places to visit in India, sorted by what you like",
       "A ranking of the **best places to visit in India** is of little help, because your grandmother and your gym partner want different things. This list starts with the wish.",
       ol(
@@ -58,7 +63,7 @@ export const indiaTrip: AePage = {
         "**Day 2:** Agra by car, Taj Mahal and Agra Fort, back at night.",
         "**Day 3:** shopping, lunch and an evening flight."
       ),
-      "Three days in a sedan cost about ₹9,750, or AED 385. If Delhi is only a base and the car is needed for one day, a same-day return to Agra is ₹5,311.",
+      "Three days in a sedan cost about ₹9,750, or AED 385. If Delhi is only a base and the car is needed for one day, a same-day return to Agra is ₹6,048.",
       "The Taj Mahal is **closed on Fridays**, so put Agra on Saturday or Sunday. All details are in the [Taj Mahal tour from Dubai](/en-ae/taj-mahal-tour-from-dubai), and the capital is covered in [places to visit in Delhi](/en-ae/places-to-visit-in-delhi)."
     ),
     S("5-day India trip: the Golden Triangle",

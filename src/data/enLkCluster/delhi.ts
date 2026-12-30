@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, L, HUB, WA, img, type LkPage } from "./shared"
 
 // City fares: published local packages. ₹1 = LKR 3.576 (29 December 2026). Weekly closing days are the usual ones and can change on holidays.
@@ -7,11 +8,10 @@ export const delhi: LkPage = {
   slug: "delhi-trip-from-sri-lanka",
   navTitle: "Delhi trip from Sri Lanka",
   navNote: "Colombo to Delhi flight, a 3-day plan, Sarojini Nagar and Chandni Chowk shopping, food and hotels",
-  metaTitle: "Delhi Trip from Sri Lanka: 3-Day Plan, Shopping & Car Cost",
-  metaDescription:
-    "Colombo to Delhi made easy: a 3-day Delhi trip plan, Chandni Chowk and Sarojini Nagar shopping days, food, hotel areas and a car from ₹2,000 (LKR 7,150).",
+  metaTitle: "Delhi Trip from Sri Lanka 2027: Taxi, 3-Day Plan, Shops",
+  metaDescription: "Delhi trip from Sri Lanka in 2027: 3-day plan with a taxi and driver, shopping markets, Colombo flights and a car rate list in rupees and LKR.",
   h1: "Delhi Trip from Sri Lanka",
-  h1Tagline: "3-Day Tour & Shopping",
+  h1Tagline: "Taxi, Tour, Shopping 2027",
   h1Stacked: true,
   primaryKeyword: "delhi trip",
   ctaHeading: "Book a car for your Delhi days",
@@ -35,6 +35,11 @@ export const delhi: LkPage = {
       ),
       "Compare the **baggage allowance** as carefully as the fare. For a shopping trip, ten extra kilos are worth more than a small discount. Fill in your free e-Arrival Card in the three days before you land, and have the visa printed. Our [India visa guide for Sri Lankans](" + L.visa + ") covers both.",
       "At the airport, change about ₹2,000 for tea, tips and toilets, and exchange the rest in the city."
+    ),
+    S("Delhi and one trip outside: taxi rates 2027 in LKR",
+      "Shopping days run on a city package. Add Agra, Haridwar or Jaipur, and your taxi moves to the day rate below.",
+      fleetTable("lk", [2, 4], "2027 rates per vehicle with 250 km a day and ₹500 a day for the driver. ₹1 is about LKR 3.576. Tolls, parking, state tax and GST are extra."),
+      "Shoppers, a word of warning: the bags grow every evening. If you plan to buy sarees for the whole village, start with an Ertiga."
     ),
     { photo: img("jp/delhi-airport-traveller-name-sign", 960, 1280, "A guest meets our greeter at Delhi Airport", "Man with a grey suitcase holding a white welcome board next to a greeter with flowers in the arrivals hall"), ...S("Delhi Airport to your hotel: pickup and transfer",
       "The arrivals gate in Delhi is a small theatre. A man says your hotel has burned down. Another says the road is closed because of a festival. A third has a \"government office\" where you must register. None of it is true.",

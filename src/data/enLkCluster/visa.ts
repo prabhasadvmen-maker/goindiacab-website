@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, L, HUB, WA, img, type LkPage } from "./shared"
 
 // All read 29 December 2026: indianvisaonline.gov.in e-Visa page and country fee list (Sri Lanka: US$10/25/25/25); press note of the High
@@ -7,11 +8,10 @@ export const visa: LkPage = {
   slug: "india-visa-for-sri-lankans",
   navTitle: "India visa for Sri Lankans",
   navNote: "e-Visa fee in LKR, the free pilgrim visa, land-border rule, documents and mistakes to avoid",
-  metaTitle: "India Visa for Sri Lankans: e-Visa Fee, Pilgrim Visa, Steps",
-  metaDescription:
-    "India visa for Sri Lankan passport holders: e-Tourist Visa from US$10, the free pilgrim visa for groups of 10, documents, land-border rule and how to apply.",
+  metaTitle: "India Visa for Sri Lankans 2027: e-Visa Fee, Delhi Taxi",
+  metaDescription: "India visa for Sri Lankans in 2027: e-Visa fee, free pilgrim visa, steps and photo rules, plus Delhi airport taxi service with a rate list in LKR.",
   h1: "India Visa for Sri Lankans",
-  h1Tagline: "Fee, e-Visa & Pilgrim Visa",
+  h1Tagline: "e-Visa 2027 and Delhi Taxi",
   h1Stacked: true,
   guide: true,
   primaryKeyword: "india visa for sri lankans",
@@ -39,6 +39,11 @@ export const visa: LkPage = {
       ),
       "Look at the second and third rows again. From July to March, the 30-day, one-year and five-year visas have the same listed price for Sri Lanka. If there is any chance that you will return, the longer visa is simply better value.",
       "Go India Cab is a taxi company in Delhi. We do not sell visas, and we earn nothing from the links on this page."
+    ),
+    S("From visa to road: Delhi taxi service rates 2027",
+      "Pilgrim visa or tourist visa, your road begins in Delhi. We send a taxi to the airport and stay with you to Sanchi, Agra or the hills if you wish.",
+      fleetTable("lk", [3, 7], "2027 rates per vehicle with 250 km a day and ₹500 a day for the driver. ₹1 is about LKR 3.576. Tolls, parking, state tax and GST are extra."),
+      "Visa forms are between you and the Indian High Commission. We need only your dates, the number of people and the places you want to see."
     ),
     S("30 days, one year or five years: which one should I pick?",
       h3("The 30-day visa"),

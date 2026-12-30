@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, HUB, WA, type DePage } from "./shared"
 
 export const reisezeit: DePage = {
@@ -6,11 +7,10 @@ export const reisezeit: DePage = {
   guide: true,
   navTitle: "Beste Reisezeit Indien",
   navNote: "Wetter nach Monaten und Regionen, Monsun und Feste 2027",
-  metaTitle: "Beste Reisezeit Indien: Wetter, Klima & Monsun",
-  metaDescription:
-    "Beste Reisezeit für Indien: Oktober bis März. Wetter nach Monaten, Klima der Regionen von Rajasthan bis Kerala, Monsun, Feste 2027 und Tipps zur Planung.",
-  h1: "Beste Reisezeit für Indien",
-  h1Tagline: "Wetter, Klima & Regionen",
+  metaTitle: "Beste Reisezeit Indien 2027: Wetter, Monsun, Taxi-Preise",
+  metaDescription: "Beste Reisezeit für Indien 2027: Klima nach Monaten und Regionen, Monsun, Feste. Dazu die Taxi-Preisliste ab Delhi für jede Gruppengröße.",
+  h1: "Reisezeit Indien 2027",
+  h1Tagline: "Wetter und Taxi-Preise",
   h1Stacked: true,
   primaryKeyword: "beste reisezeit indien",
   ctaHeading: "Reisezeit gewählt? Fahrer anfragen",
@@ -43,6 +43,11 @@ export const reisezeit: DePage = {
         "Übersicht nach üblichem Klima. Das Wetter kann in einzelnen Jahren deutlich abweichen."
       ),
       "Die Tabelle zeigt, warum eine Reise durch das ganze Land schwer zu planen ist. Entscheiden Sie sich zuerst für eine Region und danach für den Monat. Ist Ihr Urlaub schon festgelegt, gehen Sie umgekehrt vor und suchen die Region, die dann ihre gute Zeit hat."),
+    S("Was kostet das Taxi mit Fahrer 2027 in jeder Saison?",
+      "Unser Kilometerpreis ist im Juli derselbe wie im Dezember. Teurer werden im Winter vor allem die Hotels, nicht das Taxi.",
+      fleetTable("deEu", [5, 10], "Preise 2027 pro Fahrzeug, 250 km pro Tag und ₹500 Fahrerpauschale enthalten, umgerechnet mit rund ₹99,75 für 1 Euro. Maut, Parken, Steuern und GST kommen dazu."),
+      "Im Mai und Juni zählt die Klimaanlage mehr als der Platz im Kofferraum. Planen Sie dann kurze Etappen am Morgen; der Wagen wartet mittags im Schatten."
+    ),
     S("Klima in Indien: die vier Jahreszeiten",
       "Das **Klima in Indien** folgt nicht unserem Frühling, Sommer, Herbst und Winter. Der indische Wetterdienst teilt das Jahr in Winter, Vormonsun, Südwestmonsun und Nachmonsun ein.",
       ol(

@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, L, HUB, WA, img, type LkPage } from "./shared"
 
 // SAARC/BIMSTEC and foreigner ticket prices: tajmahal.gov.in, read 29 December 2026. Fares: published day-trip fares and 250 km a day + ₹500
@@ -7,11 +8,10 @@ export const tajMahal: LkPage = {
   slug: "taj-mahal-tour-from-sri-lanka",
   navTitle: "Taj Mahal, Agra and Jaipur from Sri Lanka",
   navNote: "The ₹540 SAARC ticket, sunrise plan, Agra day trip, five-day route to Jaipur and car fares",
-  metaTitle: "Taj Mahal Agra Tour from Sri Lanka: ₹540 Ticket & Cost",
-  metaDescription:
-    "Taj Mahal ticket price for Sri Lankans is ₹540 plus ₹200, not ₹1,100. Sunrise tips, Delhi to Agra by car, a 5-day route to Jaipur and costs in LKR.",
-  h1: "Taj Mahal Agra Tour",
-  h1Tagline: "from Sri Lanka by Car",
+  metaTitle: "Taj Mahal Agra Cab 2027 from Sri Lanka: Fares, ₹540 Ticket",
+  metaDescription: "Taj Mahal by cab in 2027 for Sri Lankans: the ₹540 SAARC ticket, Delhi to Agra taxi fare from ₹6,048 return, opening hours and car list in LKR.",
+  h1: "Taj Mahal Agra Cab 2027",
+  h1Tagline: "Fares for Sri Lankans",
   h1Stacked: true,
   h1Plain: true,
   primaryKeyword: "taj mahal ticket price for sri lankan",
@@ -19,7 +19,7 @@ export const tajMahal: LkPage = {
   intro: "A **Taj Mahal tour from Sri Lanka** is easy to plan: fly from Colombo to Delhi, then drive about 230 km to **Agra**. With a Sri Lankan passport the **Taj Mahal ticket price** is ₹540, not ₹1,100. This guide covers tickets, opening hours, the sunrise visit, **Agra Fort**, car fares in LKR and a five-day **Delhi, Agra and Jaipur** route.",
   quick: {
     q: "What does the Taj Mahal cost for Sri Lankans, and how do I get there?",
-    a: "With a Sri Lankan passport you pay the **SAARC rate: ₹540 (LKR 1,930)** for the grounds plus **₹200 (LKR 720)** for the main mausoleum. Other foreigners pay ₹1,100 plus ₹200. Fly from **Colombo to Delhi**, then drive **230 km to Agra** in about four hours. A same-day return by private sedan costs **₹5,311 (LKR 18,990)** for the car, before tolls and parking. The Taj Mahal is **closed on Fridays**.",
+    a: "With a Sri Lankan passport you pay the **SAARC rate: ₹540 (LKR 1,930)** for the grounds plus **₹200 (LKR 720)** for the main mausoleum. Other foreigners pay ₹1,100 plus ₹200. Fly from **Colombo to Delhi**, then drive **230 km to Agra** in about four hours. A same-day return by private sedan costs **₹6,048 (LKR 21,630)** for the car, before tolls and parking. The Taj Mahal is **closed on Fridays**.",
   },
   hero: { src: "/tour-photos/taj-mahal-agra-young-travellers-by-the-pool.jpg", width: 1024, height: 682, caption: "A travel group at the Taj Mahal, Agra", alt: "Group of cheerful young travellers standing together beside the long pool with the white Taj Mahal behind them" },
   sections: [
@@ -40,6 +40,11 @@ export const tajMahal: LkPage = {
       ),
       "For two adults who visit the Taj Mahal, the fort and Fatehpur Sikri, the difference is **₹3,360, about LKR 12,020**. That pays for a very good dinner. Children under 15 enter the Taj Mahal free, but carry their passports as proof of age.",
       "Say \"SAARC\" at the counter, and show the **original passport**. A photo on the phone may not be accepted. If you buy online, select the SAARC/BIMSTEC category yourself, because the page does not guess your nationality."
+    ),
+    S("Agra cab with driver: 2027 rates for two and three days",
+      "Is one day too short for your group? Keep the cab overnight. Your driver parks near the hotel and is ready before sunrise.",
+      fleetTable("lk", [2, 3], "2027 rates per vehicle with 250 km a day and ₹500 a day for the driver. ₹1 is about LKR 3.576. Tolls, parking, state tax and GST are extra."),
+      "Ten people share one 12-seat van for two days at about LKR 4,290 each. Two separate cars would cost more and split the family."
     ),
     S("Opening hours, Fridays and full-moon nights",
       "The gates open about half an hour before **sunrise** and close about half an hour before **sunset**. The times therefore move through the year. In December you may enter near 6:45 am, in June before 5:30.",
@@ -170,9 +175,9 @@ export const tajMahal: LkPage = {
       table(
         ["Car", "Agra and back, same day", "Golden Triangle, 5 days"],
         [
-          ["Sedan, 4 seats", "₹5,311 (LKR 18,990)", "₹16,250 (LKR 58,110)"],
-          ["Ertiga, 6 seats", "₹6,464 (LKR 23,120)", "₹20,000 (LKR 71,520)"],
-          ["Innova Crysta, 6 seats", "₹8,385 (LKR 29,980)", "₹22,500 (LKR 80,460)"],
+          ["Sedan, 4 seats", "₹6,048 (LKR 21,630)", "₹16,250 (LKR 58,110)"],
+          ["Ertiga, 6 seats", "₹7,371 (LKR 26,360)", "₹20,000 (LKR 71,520)"],
+          ["Innova Crysta, 6 seats", "₹9,576 (LKR 34,240)", "₹22,500 (LKR 80,460)"],
           ["Tempo Traveller, 12 seats", "On request", "₹30,000 (LKR 107,280)"],
         ],
         "Per vehicle. The five-day price counts 250 km and ₹500 driver allowance per day. Tolls, parking, state tax and GST are extra."

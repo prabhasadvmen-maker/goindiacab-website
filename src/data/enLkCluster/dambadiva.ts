@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, L, HUB, WA, img, type LkPage } from "./shared"
 
 // Read 29 December 2026: e-Visa entry points and land-border rule (indianvisaonline.gov.in), Mahabodhi rules (Bihar Tourism), pilgrim visa
@@ -8,11 +9,10 @@ export const dambadiva: LkPage = {
   slug: "dambadiva-tour-from-sri-lanka",
   navTitle: "Dambadiva Vandana tour from Sri Lanka",
   navNote: "The eight sacred places, an 8-day and a 12-day route, the Lumbini visa trap and vehicle costs",
-  metaTitle: "Dambadiva Tour from Sri Lanka: Route, Days, Cost & Tips",
-  metaDescription:
-    "Plan a Dambadiva tour from Sri Lanka: Bodh Gaya, Sarnath, Kushinagar and Lumbini, 8 and 12-day routes, visa rules at the Nepal border and costs in LKR.",
-  h1: "Dambadiva Vandana Tour",
-  h1Tagline: "from Sri Lanka by Car",
+  metaTitle: "Dambadiva Tour 2027 from Sri Lanka: Taxi, Van and Cost",
+  metaDescription: "Dambadiva tour 2027 from Sri Lanka by car, van or taxi: the sacred places, 8 and 10-day routes, group rates in LKR, rooms, food and what to pack.",
+  h1: "Dambadiva Tour 2027",
+  h1Tagline: "by Car, Van or Taxi",
   h1Stacked: true,
   h1Plain: true,
   primaryKeyword: "dambadiva tour",
@@ -41,6 +41,11 @@ export const dambadiva: LkPage = {
         "The first four are the places named by the Buddha."
       ),
       "Nobody loses merit by leaving out a site. A group that sits quietly for two hours at Buddhagaya takes home more than a group that runs through eight gates with a stopwatch. Decide on your four or five, and let the rest wait for another year."
+    ),
+    S("Dambadiva taxi and van hire: 2027 day rates in LKR",
+      "Use this list if your route is shorter or longer than the usual ten days. A small family can go by taxi, a temple group by van.",
+      fleetTable("lk", [8, 10], "2027 rates per vehicle with 250 km a day and ₹500 a day for the driver. ₹1 is about LKR 3.576. Tolls, parking, state tax and GST are extra."),
+      "These figures count 250 km a day. Our ten-day package price further down uses the real route of about 2,700 km, so it is a little higher."
     ),
     S("Dambadiva map: how the holy places are grouped",
       "People often picture the sites as beads on one string. In reality they form two clusters with a gap between them.",

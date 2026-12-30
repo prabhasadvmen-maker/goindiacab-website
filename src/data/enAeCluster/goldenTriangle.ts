@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, HUB, WA, img, type AePage } from "./shared"
 
 // Fares: 250 km per day at the approved rate per km plus ₹500 driver allowance per day. ₹25.30 per AED.
@@ -8,11 +9,10 @@ export const goldenTriangle: AePage = {
   slug: "golden-triangle-tour-from-dubai",
   navTitle: "Golden Triangle tour from Dubai",
   navNote: "Delhi, Agra and Jaipur in 3, 4 or 5 days, with car prices in dirhams",
-  metaTitle: "Golden Triangle India Tour from Dubai: 3 to 5 Day Routes",
-  metaDescription:
-    "Golden Triangle India tour from Dubai: Delhi, Agra and Jaipur by private car. 4 days from ₹13,000 (AED 514) per car, day plans, tickets and FAQs.",
-  h1: "Golden Triangle Tour India",
-  h1Tagline: "from Dubai: 3 to 5 Days",
+  metaTitle: "Golden Triangle Tour 2027 from Dubai: Private Cab, Prices",
+  metaDescription: "Golden Triangle tour 2027 from Dubai by private cab: Delhi, Agra, Jaipur in 3 to 5 days, with a price list for sedan, Ertiga, Innova and van in AED.",
+  h1: "Golden Triangle Tour 2027",
+  h1Tagline: "Private Cab for UAE Guests",
   h1Stacked: true,
   h1Plain: true,
   primaryKeyword: "golden triangle india",
@@ -50,17 +50,8 @@ export const goldenTriangle: AePage = {
       "Many sellers offer the loop in two days. It can be driven, but you will remember the car seat better than the monuments. If you only have a weekend, visit one place well. Our page about a [Taj Mahal tour from Dubai](/en-ae/taj-mahal-tour-from-dubai) shows how to do that.",
       "Detailed English route pages for each length are here: [3 days](/golden-triangle-3-days), [4 days](/golden-triangle-4-days), [5 days](/golden-triangle-5-days) and [6 days](/golden-triangle-6-days)."
     ),
-    S("Golden Triangle tour price: what the car costs",
-      table(
-        ["Car", "3 days", "4 days", "5 days"],
-        [
-          ["Sedan, up to 4 people", "₹9,750 (AED 385)", "₹13,000 (AED 514)", "₹16,250 (AED 642)"],
-          ["Ertiga, up to 6 people", "₹12,000 (AED 474)", "₹16,000 (AED 632)", "₹20,000 (AED 791)"],
-          ["Innova Crysta, 6–7 people", "₹13,500 (AED 534)", "₹18,000 (AED 711)", "₹22,500 (AED 889)"],
-          ["Tempo Traveller, 12 seats", "₹18,000 (AED 711)", "₹24,000 (AED 949)", "₹30,000 (AED 1,186)"],
-        ],
-        "250 km per day at ₹11, ₹14, ₹16 or ₹22 per km, plus ₹500 driver allowance per day. Tolls, parking, state tax, GST, hotels and tickets are extra. Dirhams at about ₹25.30."
-      ),
+    S("Golden Triangle cab price 2027: every car and van",
+      fleetTable("ae", [3, 4, 5], "2027 rates per car with 250 km a day and ₹500 a day for the driver. AED 1 is about ₹25.30. Tolls, parking, state tax and GST are extra."),
       "The price is **for the car, not per person**. Four friends in a sedan for four days share ₹13,000, so each pays ₹3,250, or about AED 128. Six people in an Ertiga pay about ₹2,667 each.",
       "Why 250 km per day? An outstation car leaves its home city and cannot take other work while you are sightseeing. The daily minimum covers that. For this loop, the real distance and the minimum are close to each other over three days, so you are not paying for thin air."
     ),

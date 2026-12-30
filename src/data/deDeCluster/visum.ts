@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, HUB, WA, type DePage } from "./shared"
 
 // Checked 29 December 2026: indianvisaonline.gov.in (instructions, FAQ, e-Tourist fee list: Germany 10/25/40/200 US$)
@@ -11,11 +12,10 @@ export const visum: DePage = {
   guide: true,
   navTitle: "Indien-Visum für Deutsche",
   navNote: "E-Visum: Kosten, Antrag, Fristen und Einreise",
-  metaTitle: "Indien-Visum für Deutsche: E-Visum, Kosten & Antrag",
-  metaDescription:
-    "Indien-Visum für Deutsche: E-Visum ab 10 US-Dollar, Kosten, Fristen, Passfoto und Antrag Schritt für Schritt, dazu e-Arrival Card und Einreise in Delhi.",
+  metaTitle: "Indien-Visum für Deutsche 2027: Kosten, Antrag, Taxi",
+  metaDescription: "Indien-Visum für Deutsche 2027: Kosten, Antrag, Fristen und e-Arrival Card. Dazu das Taxi ab Flughafen Delhi mit Preisliste für alle Fahrzeuge.",
   h1: "Indien-Visum für Deutsche",
-  h1Tagline: "Kosten, Fristen & Antrag",
+  h1Tagline: "Kosten 2027, Taxi ab Delhi",
   h1Stacked: true,
   primaryKeyword: "indien visum",
   ctaHeading: "Visum erledigt? Fahrer anfragen",
@@ -48,6 +48,11 @@ export const visum: DePage = {
         "Stand: 29. Dezember 2026, nach indischem Visaportal und Auswärtigem Amt."
       ),
       "Einreiseregeln können sich kurzfristig ändern. Prüfen Sie deshalb vor dem Bezahlen das [offizielle Visaportal](" + PORTAL + ") und vor dem Abflug die [Reisehinweise des Auswärtigen Amts](" + AA + "). Verbindlich sind allein die Angaben der indischen Behörden."),
+    S("Visum fertig? Taxi mit Fahrer ab Delhi, Preise 2027",
+      "Das Visum öffnet die Tür, der Weg dahinter beginnt am Flughafen Delhi. Wir holen Sie dort mit einem Taxi ab und fahren Sie auf Wunsch die ganze Reise.",
+      fleetTable("deEu", [5, 10], "Preise 2027 pro Fahrzeug, 250 km pro Tag und ₹500 Fahrerpauschale enthalten, umgerechnet mit rund ₹99,75 für 1 Euro. Maut, Parken, Steuern und GST kommen dazu."),
+      "Buchen Sie den Wagen erst, wenn der Status Ihres Visums auf „Granted“ steht. Für die Anfrage selbst brauchen wir keine Passdaten."
+    ),
     S("Brauchen Deutsche ein Visum für Indien?",
       "Ja. Für die Einreise nach Indien benötigen Sie einen Reisepass und ein gültiges **Visum**. Das gilt für zwei Tage in Delhi genauso wie für eine sechswöchige Rundreise. Ohne Genehmigung lässt Sie meist schon die Fluggesellschaft in Deutschland nicht an Bord.",
       "Für Urlaub, Besichtigungen und den Besuch bei Freunden oder Verwandten ist das **Touristenvisum** gedacht. Für Arbeit, Journalismus oder Freiwilligenarbeit brauchen Sie eine andere Visumart. Das Auswärtige Amt weist darauf hin, dass Reisende immer wieder ausgewiesen werden, weil ihre Tätigkeit nicht zum Touristenvisum passt.",

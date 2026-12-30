@@ -1,4 +1,5 @@
 import type { InternationalPage } from "@/src/data/internationalPages"
+import { fleetTable } from "./fleet"
 import { p, h3, ul, ol, table, localRates, outstationRates, EN_RATES, WA } from "./helpers"
 
 export const enMY: InternationalPage = {
@@ -10,12 +11,11 @@ export const enMY: InternationalPage = {
   lang: "en",
   inlineLinks: true,
   related: ["en-SG", "id-ID", "th-TH", "en-AU"],
-  h1: "Private Car with Driver",
-  h1Tagline: "in India from Malaysia",
+  h1: "India Taxi Service 2027",
+  h1Tagline: "for Visitors from Malaysia",
   h1Stacked: true,
-  metaTitle: "Private Car with Driver in India from Malaysia: Fares",
-  metaDescription:
-    "Malaysians visiting India: book a private car with driver from Delhi Airport for the Golden Triangle, Ajmer Sharif and the Himalayas. Sedan from ₹11/km.",
+  metaTitle: "India Taxi Service 2027 for Malaysians: Car with Driver",
+  metaDescription: "India taxi service 2027 for Malaysians: private car with driver from Delhi Airport to Agra, Jaipur, Ajmer and Manali. Car list and day rates in ringgit.",
   metaDescriptionShort: "Golden Triangle and Ajmer by private car for Malaysian visitors",
   primaryKeyword: "private car with driver India",
   secondaryKeywords: ["India private driver", "India tour package from Malaysia", "trip to India", "Delhi airport", "Golden Triangle India", "Taj Mahal Agra", "Manali India", "Varanasi India"],
@@ -30,6 +30,15 @@ export const enMY: InternationalPage = {
         p("Malaysia is one of India's largest sources of visitors, and most Malaysian travellers we meet are on one of three kinds of trip: a first visit to the **Golden Triangle** of Delhi, Agra and Jaipur, a family trip that includes **Ajmer Sharif** and the Mughal monuments, or a cooler-weather escape to **Shimla and Manali**. All three start the same way: a long drive out of Delhi on busy highways, which is exactly where a private car with a driver makes the trip calmer."),
         p("**Go India Cab** is a Delhi-based taxi company. We provide a car, a professional driver and a written fare. We do not sell flights or hotels, and we do not invent package extras: you choose the route and the stops, and we drive you. That makes us a good fit for Malaysians who like to plan their own itinerary but do not want to drive on Indian roads themselves."),
         p("India is 2 hours 30 minutes behind Malaysia (IST is UTC+5:30, Malaysian time is UTC+8). If your flight lands late at night, a pre-booked airport pickup means you do not have to negotiate with taxi touts after a flight of almost six hours. Our [Delhi trip guide for Malaysians](/en-my/delhi-trip-from-malaysia) covers the flight, the airport and the first two days."),
+      ],
+    },
+    {
+      kind: "other",
+      heading: "India cab service price list 2027 in ringgit",
+      blocks: [
+        p("We run a **cab service from Delhi**: airport pickup, city days and long routes with one driver. This is what each vehicle costs."),
+        fleetTable("my", [5, 7], "2027 rates per car with 250 km a day and ₹500 a day for the driver. RM1 is about ₹22.40. Tolls, parking, state tax and GST are extra."),
+        p("A family of four with four large bags is happier in an Innova Crysta than in a sedan. The difference is about RM56 a day for the whole car."),
       ],
     },
     {
@@ -183,12 +192,12 @@ export const enMY: InternationalPage = {
           ["Full days", "Plan", "Sedan, whole car", "Guide"],
           [
             ["2", "Delhi city with one evening market", "₹4,000 (RM179)", "[Delhi](/en-my/delhi-trip-from-malaysia)"],
-            ["3", "Delhi and a day in Agra", "₹9,311 (RM416)", "[Taj Mahal](/en-my/taj-mahal-tour-from-malaysia)"],
+            ["3", "Delhi and a day in Agra", "₹10,048 (RM449)", "[Taj Mahal](/en-my/taj-mahal-tour-from-malaysia)"],
             ["5", "Delhi, Agra, Jaipur", "₹16,250 (RM725)", "[Golden Triangle](/en-my/golden-triangle-tour-from-malaysia)"],
             ["6", "Ayodhya, Varanasi, Prayagraj", "about ₹22,800 (RM1,018)", "[Yatra](/en-my/varanasi-ayodhya-tour-from-malaysia)"],
             ["7", "Shimla and Manali", "₹22,750 (RM1,016)", "[Hills](/en-my/manali-shimla-tour-from-malaysia)"],
           ],
-          "Two and three days: city packages of ₹2,000 per day plus the published same-day Agra return of ₹5,311. Longer trips: 250 km per day or the real distance at ₹11 per km plus ₹500 driver allowance per day. Tolls, parking, state tax and GST are extra. RM1 = ₹22.40, end of December 2026."
+          "Two and three days: city packages of ₹2,000 per day plus the published same-day Agra return of ₹6,048. Longer trips: 250 km per day or the real distance at ₹11 per km plus ₹500 driver allowance per day. Tolls, parking, state tax and GST are extra. RM1 = ₹22.40, end of December 2026."
         ),
         p("Two short trips do not always make one good long trip. A week with one theme, such as forts, temples or mountains, stays in the memory much better than a week with a new hotel every night."),
       ],
@@ -215,13 +224,13 @@ export const enMY: InternationalPage = {
         table(
           ["Item", "Couple, 3 days, Delhi and Agra", "Family of six, 5 days, Golden Triangle"],
           [
-            ["Car", "Sedan ₹9,311", "Innova Crysta ₹22,500"],
+            ["Car", "Sedan ₹10,048", "Innova Crysta ₹22,500"],
             ["Tolls, parking, state tax", "about ₹1,500", "about ₹3,500"],
             ["Hotels", "3 nights, ₹10,500", "4 nights, 3 rooms, ₹42,000"],
             ["Monument tickets", "about ₹5,000", "about ₹20,000"],
             ["Food", "about ₹6,000", "about ₹24,000"],
-            ["Total", "about ₹32,300 (RM1,442)", "about ₹1,12,000 (RM5,000)"],
-            ["Per person", "about RM721", "about RM833"],
+            ["Total", "about ₹33,000 (RM1,473)", "about ₹1,12,000 (RM5,000)"],
+            ["Per person", "about RM737", "about RM833"],
           ],
           "Estimates of December 2026. Children under 15 enter the Taj Mahal free, so families with children pay less."
         ),

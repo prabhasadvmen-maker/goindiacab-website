@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, HUB, WA, img, type AePage } from "./shared"
 
 // Tickets, hours and rules: tajmahal.gov.in, checked 29 December 2026. Fares: published Go India Cab rates.
@@ -9,18 +10,17 @@ export const tajMahal: AePage = {
   slug: "taj-mahal-tour-from-dubai",
   navTitle: "Taj Mahal tour from Dubai",
   navNote: "Weekend plan, ticket prices, Delhi to Agra by car and the full cost in dirhams",
-  metaTitle: "Taj Mahal Tour from Dubai: Weekend Plan & Cost in AED",
-  metaDescription:
-    "Taj Mahal tour from Dubai: fly to Delhi, drive to Agra and return the same day from ₹5,311 (AED 210) per car. Tickets, timings, weekend plan and FAQs.",
+  metaTitle: "Taj Mahal Tour from Dubai 2027: Delhi Agra Taxi Fare",
+  metaDescription: "Taj Mahal tour from Dubai in 2027: Delhi to Agra taxi and back the same day from ₹6,048 (AED 239) per car. Tickets, timings, weekend plan and car list.",
   h1: "Taj Mahal Tour from Dubai",
-  h1Tagline: "Weekend Plan and Costs",
+  h1Tagline: "Delhi Agra Taxi Fare 2027",
   h1Stacked: true,
   primaryKeyword: "taj mahal tour",
   ctaHeading: "Book your car for the Taj Mahal",
   intro: "A **Taj Mahal tour from Dubai** fits into one weekend: fly to Delhi on Friday evening, drive to Agra on Saturday and be back at your desk on Monday. This guide covers the flight, the **Delhi to Agra** road, the **Taj Mahal ticket price**, timings and the total budget in dirhams. One rule first: **the Taj Mahal is closed on Fridays**.",
   quick: {
     q: "How do I visit the Taj Mahal from Dubai?",
-    a: "Fly to **Delhi**, a little over three hours, and continue by car to **Agra**, about 230 km or 3.5 to 4.5 hours. A same-day return by private sedan costs **from ₹5,311 (about AED 210) per car**, plus tolls and parking. The **Taj Mahal ticket** is ₹1,100 for foreign visitors, plus ₹200 for the main mausoleum. Plan **two nights in Delhi** for a relaxed weekend.",
+    a: "Fly to **Delhi**, a little over three hours, and continue by car to **Agra**, about 230 km or 3.5 to 4.5 hours. A same-day return by private sedan costs **from ₹6,048 (about AED 239) per car**, plus tolls and parking. The **Taj Mahal ticket** is ₹1,100 for foreign visitors, plus ₹200 for the main mausoleum. Plan **two nights in Delhi** for a relaxed weekend.",
   },
   hero: AE("women-in-saris-taj-mahal-agra", 1080, 720, "A group of friends in saris at the Taj Mahal, Agra", "Group of nine women in colourful saris posing in front of the Taj Mahal in Agra"),
   sections: [
@@ -37,6 +37,11 @@ export const tajMahal: AePage = {
         "Approximate values. Fog, holidays and city traffic change the driving time."
       ),
       "The **Delhi to Agra distance** depends on your starting point. From Noida or Greater Noida you reach the Yamuna Expressway quickly. From Gurgaon or the airport, crossing the city can take an hour in the evening. That is why an early start matters more than a fast car."
+    ),
+    S("Longer than one day? Delhi Agra Jaipur cab rates 2027",
+      "The same-day fare covers Agra only. If you sleep there or go on to Jaipur, your taxi is charged by the day.",
+      fleetTable("ae", [2, 4], "2027 rates per car with 250 km a day and ₹500 a day for the driver. AED 1 is about ₹25.30. Tolls, parking, state tax and GST are extra."),
+      "A two-day sedan at ₹6,500 costs only ₹452 more than the same-day return. For that you get the Taj Mahal at sunrise and a calm dinner."
     ),
     S("Taj Mahal trip from Dubai: day trip, weekend or longer?",
       table(
@@ -94,13 +99,13 @@ export const tajMahal: AePage = {
       table(
         ["Car", "Same-day return", "About in AED", "Per person when full"],
         [
-          ["Sedan, up to 4 people", "₹5,311", "AED 210", "₹1,328"],
-          ["Ertiga, up to 6 people", "₹6,464", "AED 255", "₹1,077"],
-          ["Innova Crysta, 6 people", "₹8,385", "AED 331", "₹1,398"],
+          ["Sedan, up to 4 people", "₹6,048", "AED 239", "₹1,512"],
+          ["Ertiga, up to 6 people", "₹7,371", "AED 291", "₹1,229"],
+          ["Innova Crysta, 6 people", "₹9,576", "AED 378", "₹1,596"],
         ],
         "Published same-day fares per car. Tolls, parking and state entry tax are extra. Your written quote is the final price."
       ),
-      "Only going one way? **Delhi to Agra one way** is ₹3,774 in a sedan, about AED 149. That is useful if you continue to Jaipur with another booking or take a train back.",
+      "Only going one way? **Delhi to Agra one way** is ₹4,284 in a sedan, about AED 169. That is useful if you continue to Jaipur with another booking or take a train back.",
       "If you stay one night, we calculate two days with at least 250 km per day. In a sedan that is 500 km x ₹11, plus ₹1,000 driver allowance, so **₹6,500**. An Ertiga comes to ₹8,000 and an Innova Crysta to ₹9,000, before tolls and taxes. The driver arranges his own room.",
       "Compare details on our pages for the [Delhi to Agra cab](/delhi-to-agra-cab-service), the [same-day return taxi](/delhi-to-agra-same-day-return-taxi) and the direct [Delhi Airport to Agra taxi](/delhi-airport-to-agra-taxi)."
     ),
@@ -108,12 +113,12 @@ export const tajMahal: AePage = {
       table(
         ["Item", "Couple, sedan", "Parents and two children under 15, Ertiga", "Six adults, Innova Crysta"],
         [
-          ["Car, same-day return", "₹5,311", "₹6,464", "₹8,385"],
+          ["Car, same-day return", "₹6,048", "₹7,371", "₹9,576"],
           ["Expressway toll, both ways", "about ₹830", "about ₹830", "about ₹830"],
           ["Taj Mahal with mausoleum", "₹2,600", "₹2,600", "₹7,800"],
           ["Agra Fort after the Taj Mahal", "₹1,200", "₹1,200", "₹3,600"],
-          ["Total", "about ₹9,940", "about ₹11,090", "about ₹20,610"],
-          ["In dirhams", "about AED 393", "about AED 438", "about AED 815"],
+          ["Total", "about ₹10,680", "about ₹12,000", "about ₹21,810"],
+          ["In dirhams", "about AED 422", "about AED 474", "about AED 862"],
         ],
         "For foreign passport holders. Parking, entry tax, lunch, a guide, flights and hotels are not included."
       ),
@@ -263,7 +268,7 @@ export const tajMahal: AePage = {
     Q("Can I do a Taj Mahal day trip from Delhi?", "Yes. The drive is about 230 km each way. Leave early, visit the Taj Mahal and Agra Fort, and return in the evening."),
     Q("Can I visit the Taj Mahal from Dubai in one day?", "It is possible with a night flight to Delhi and an evening flight home, but you spend about eight hours in the car. Two nights in Delhi are much more comfortable."),
     Q("Is there a direct flight from Dubai to Agra?", "Most travellers fly to Delhi and continue by road. Check current schedules, but do not count on a direct flight."),
-    Q("How much is a Taj Mahal tour by car from Delhi?", "A same-day return starts at ₹5,311 for a sedan, about AED 210 per car. Tolls, parking, entry tax and tickets are extra."),
+    Q("How much is a Taj Mahal tour by car from Delhi?", "A same-day return starts at ₹6,048 for a sedan, about AED 239 per car. Tolls, parking, entry tax and tickets are extra."),
     Q("What is the Taj Mahal ticket price for foreigners?", "₹1,100 per adult, plus ₹200 if you want to enter the main mausoleum. Children under 15 enter free."),
     Q("Do UAE residents with an Indian passport pay ₹50?", "The Indian ticket is ₹50, but one official table groups NRIs with foreign visitors. Carry your passport and ask at the counter before you pay."),
     Q("Which day is the Taj Mahal closed?", "Every Friday. It is open on Saturday and Sunday."),

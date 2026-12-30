@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, HUB, WA, img, type AePage } from "./shared"
 
 // City transfers are quoted to the address; day packages and route fares are the approved, published rates. ₹25.30 per AED.
@@ -7,10 +8,9 @@ export const airport: AePage = {
   slug: "delhi-airport-taxi-from-dubai",
   navTitle: "Delhi airport taxi for Dubai travellers",
   navNote: "Terminal 3 step by step, night arrivals, onward fares and airport tips",
-  metaTitle: "Delhi Airport Taxi for Dubai Flights: Terminal 3 Pickup",
-  metaDescription:
-    "Dubai to Delhi flight booked? Reserve a Delhi airport taxi with Terminal 3 pickup, flight tracking, night arrivals and fares to Agra, Jaipur and Punjab.",
-  h1: "Delhi Airport Taxi",
+  metaTitle: "Delhi Airport Taxi 2027 for Dubai Flights: Terminal 3 Cab",
+  metaDescription: "Delhi Airport taxi 2027 for flights from Dubai: Terminal 3 pickup, cab fares to hotels, Agra and Jaipur, and a full car list with day rates in AED.",
+  h1: "Delhi Airport Taxi 2027",
   h1Tagline: "for Dubai to Delhi Flights",
   h1Stacked: true,
   h1Plain: true,
@@ -36,6 +36,11 @@ export const airport: AePage = {
         "Examples with a flight of 3 hours 10 minutes. Your ticket shows the exact local time."
       ),
       "Always send the **landing date and time in India**. If you only write \"Friday night flight\", the driver could wait 24 hours too early. We check the flight number as well, but clear words are the best protection."
+    ),
+    S("Keep the airport cab for your whole trip: 2027 day rates",
+      "Many Dubai guests land on a Thursday night and do not want a new driver every morning. The same airport cab can stay with you, and then these day rates apply.",
+      fleetTable("ae", [3, 5], "2027 rates per car with 250 km a day and ₹500 a day for the driver. AED 1 is about ₹25.30. Tolls, parking, state tax and GST are extra."),
+      "Two people with cabin bags are fine in a sedan. If you are bringing gifts for half the family, take the Innova and save yourself the roof-rack debate."
     ),
     S("Delhi Airport Terminal 3 and the other terminals",
       "**Delhi Airport Terminal 3** is the main international terminal, and most flights from Dubai, Abu Dhabi and Sharjah arrive there. The other terminals are used mainly for domestic traffic. Airlines move from time to time, so look at the terminal on your ticket and check again on the day before departure.",
@@ -77,7 +82,7 @@ export const airport: AePage = {
         ["From Delhi, sedan", "Distance", "Published fare", "About in AED"],
         [
           ["Full day in Delhi, 8 hours, 80 km", "80 km", "₹2,000", "AED 79"],
-          ["Agra, one way", "about 230 km", "₹3,774", "AED 149"],
+          ["Agra, one way", "about 230 km", "₹4,284", "AED 169"],
           ["Chandigarh, one way", "about 250 km", "from ₹3,000", "from AED 119"],
           ["Jaipur, one way", "about 280 km", "₹3,500–₹5,000", "AED 138–198"],
           ["Rishikesh, one way", "about 240 km", "₹5,000–₹6,500", "AED 198–257"],

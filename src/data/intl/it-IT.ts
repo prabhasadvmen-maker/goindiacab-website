@@ -14,12 +14,11 @@ export const itIT: InternationalPage = {
   lang: "it",
   inlineLinks: true,
   related: ["it-CH", "es-ES", "fr-FR", "de-DE"],
-  h1: "Viaggio in India",
-  h1Tagline: "in gruppo, con autista",
+  h1: "Viaggio in India 2027",
+  h1Tagline: "Taxi e minibus con autista",
   h1Stacked: true,
-  metaTitle: "Viaggi di gruppo in India: minibus e auto con autista",
-  metaDescription:
-    "Viaggio in India in gruppo, in famiglia o in coppia: minibus da 9 a 26 posti o auto con autista da Delhi. Prezzi in euro, itinerari, visto e consigli.",
+  metaTitle: "Viaggio in India 2027: taxi, auto e minibus con autista",
+  metaDescription: "Viaggio in India 2027 con autista da Delhi: taxi privato per coppie, auto per famiglie e minibus da 9 a 26 posti. Prezzi in euro, itinerari e visto.",
   metaDescriptionShort: "Minibus e auto con autista per gruppi, famiglie e coppie",
   primaryKeyword: "viaggi di gruppo India",
   secondaryKeywords: ["viaggio in India", "viaggi organizzati India", "tour India del Nord", "tour Rajasthan", "Triangolo d'Oro India", "visto India", "minibus con autista India", "auto con autista India"],
@@ -29,7 +28,7 @@ export const itIT: InternationalPage = {
   sections: [
     {
       kind: "intro",
-      heading: "Quanto costa un viaggio di gruppo in India con autista?",
+      heading: "Quanto costa un viaggio di gruppo in India nel 2027?",
       blocks: [
         p("**In breve:** un minibus da 12 posti con autista costa circa **₹60.000 per dieci giorni, cioè 602 €**. Diviso per dieci persone fa **60 € a testa**. Il conto comprende 250 km al giorno, carburante e indennità dell'autista. Pedaggi, parcheggi, tasse degli Stati e GST sono a parte."),
         table(
@@ -163,7 +162,7 @@ export const itIT: InternationalPage = {
           "Distanze e tempi indicativi. Il rientro del veicolo a Delhi, circa 600 km, rientra nel minimo di 2.500 km dei dieci giorni."
         ),
         p("Con **15 giorni** aggiungete Jaisalmer e il deserto del Thar, oppure volate a Varanasi per tre notti. Con **8 giorni** togliete Udaipur e chiudete l'anello a Jaipur. Se il quarto giorno cade di venerdì, invertite le tappe: il Taj Mahal è chiuso."),
-        p("Volete un solo tratto? Vedi [Delhi–Jaipur](/delhi-to-jaipur-cab), [Delhi–Udaipur](/delhi-to-udaipur-cab-service), [Delhi–Jodhpur](/delhi-to-jodhpur-cab-service) e [Delhi–Jaisalmer](/delhi-to-jaisalmer-cab-service)."),
+        p("Itinerari di 7, 10 e 15 giorni con i prezzi sono nella guida al [tour Rajasthan con autista](/it-it/tour-rajasthan-con-autista). Volete un solo tratto? Vedi [Delhi–Jaipur](/delhi-to-jaipur-cab), [Delhi–Udaipur](/delhi-to-udaipur-cab-service), [Delhi–Jodhpur](/delhi-to-jodhpur-cab-service) e [Delhi–Jaisalmer](/delhi-to-jaisalmer-cab-service)."),
       ],
     },
     {
@@ -188,7 +187,7 @@ export const itIT: InternationalPage = {
           "**Quarto giorno:** Forte Amber, City Palace e acquisti.",
           "**Quinto giorno:** rientro a Delhi, 280 km, e volo notturno."
         ),
-        p("Per dieci persone in un minibus da 12, cinque giorni costano circa ₹30.000: **30 € a testa**, extra esclusi. Il programma dettagliato è nella pagina [Triangolo d'Oro in 5 giorni](/golden-triangle-5-days), in inglese. Chi vuole respirare può scegliere la versione da [6 giorni](/golden-triangle-6-days)."),
+        p("Per dieci persone in un minibus da 12, cinque giorni costano circa ₹30.000: **30 € a testa**, extra esclusi. Il programma dettagliato è nella pagina [Triangolo d'Oro in 5 giorni](/it-it/triangolo-d-oro-india). Chi vuole respirare può scegliere la versione da [6 giorni](/golden-triangle-6-days)."),
       ],
     },
     {
@@ -203,7 +202,7 @@ export const itIT: InternationalPage = {
           "Datevi un punto d'incontro fuori dal cancello: dentro il gruppo si disperde sempre.",
           "Non fotografate all'interno della camera sepolcrale."
         ),
-        p("Altri biglietti ad **Agra**: Forte Rosso ₹650, Itimad-ud-Daulah ₹310, Fatehpur Sikri ₹610. Se avete un giorno solo, leggete la [guida ad Agra in giornata](/delhi-to-agra-one-day-trip-guide). Il viaggio andata e ritorno da Delhi in berlina costa ₹5.311, circa 53 €, più pedaggi."),
+        p("Altri biglietti ad **Agra**: Forte Rosso ₹650, Itimad-ud-Daulah ₹310, Fatehpur Sikri ₹610. Se avete un giorno solo, leggete la [guida ad Agra in giornata](/delhi-to-agra-one-day-trip-guide). Il viaggio andata e ritorno da Delhi in berlina costa ₹6.048, circa 61 €, più pedaggi."),
       ],
     },
     {
@@ -267,7 +266,7 @@ export const itIT: InternationalPage = {
           "Il visto da 30 giorni si chiede da 120 a 4 giorni prima dell'arrivo.",
           "Nelle 72 ore prima del volo compilate la **e-Arrival Card**, gratuita. Ecco la [guida passo per passo](/blog/india-e-arrival-card), in inglese."
         ),
-        p("In gruppo, ogni persona ha la propria domanda, bambini compresi. Date una scadenza comune, per esempio tre settimane prima, e fate controllare i dati a un secondo paio d'occhi. Se il programma comprende il **Nepal**, rientrate in India in aereo: con l'e-Visa non si entra via terra."),
+        p("In gruppo, ogni persona ha la propria domanda, bambini compresi. Date una scadenza comune, per esempio tre settimane prima, e fate controllare i dati a un secondo paio d'occhi. Se il programma comprende il **Nepal**, rientrate in India in aereo: per l'e-Visa la Farnesina indica solo gli ingressi via aerea. Tutti i passaggi, la foto e le domande difficili del modulo sono nella guida al [visto India per italiani](/it-it/visto-india)."),
       ],
     },
     {

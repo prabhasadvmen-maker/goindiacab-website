@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, HUB, WA, type DePage } from "./shared"
 
 // Fares: published fare table on /delhi-to-rishikesh-cab (hatchback fares left out). Per-km rates, 250 km daily minimum, ₹500 driver allowance.
@@ -6,11 +7,10 @@ export const rishikesh: DePage = {
   slug: "rishikesh-reise-ab-delhi",
   navTitle: "Rishikesh-Reise ab Delhi",
   navNote: "Anfahrt, Yoga, Ashrams und Reisepläne",
-  metaTitle: "Rishikesh-Reise ab Delhi: Anfahrt, Yoga & Kosten",
-  metaDescription:
-    "Rishikesh-Reise ab Delhi planen: 250 km Anfahrt mit Fahrer, Preise, Yoga und Ashrams, Ganga Aarti, Rafting, Reisepläne für 2 bis 5 Tage und FAQ.",
-  h1: "Rishikesh-Reise ab Delhi",
-  h1Tagline: "Yoga, Ashram & Anfahrt",
+  metaTitle: "Taxi Delhi–Rishikesh 2027: Preis, Fahrzeit, Yoga, Ashram",
+  metaDescription: "Taxi von Delhi nach Rishikesh 2027: Preise, 240 km Strecke, Fahrzeit, Yoga und Ashrams. Mit Fahrzeugliste für Paare, Familien und Yogagruppen.",
+  h1: "Taxi Delhi–Rishikesh 2027",
+  h1Tagline: "Yoga, Ashram und Anfahrt",
   h1Stacked: true,
   primaryKeyword: "rishikesh",
   ctaHeading: "Fahrt nach Rishikesh anfragen",
@@ -39,6 +39,11 @@ export const rishikesh: DePage = {
       ),
       "Der genaue Preis hängt von Datum, Abholort und Dauer des Aufenthalts ab. Maut, Parken, Steuern der Bundesstaaten, Fahrerpauschale und GST kommen hinzu, wenn sie im Angebot nicht als enthalten genannt sind.",
       "Bleiben Sie zwei oder drei Nächte, lohnt sich der Vergleich: Der Wagen kann vor Ort warten, oder Sie buchen **zwei einfache Fahrten**. Wer einen Yogakurs besucht und das Auto dazwischen nicht braucht, fährt mit zwei Einzelfahrten meistens günstiger."),
+    S("Yoga-Reise mit eigenem Taxi: Tagespreise 2027 nach Fahrzeug",
+      "Für einen langen Aufenthalt im Ashram reicht die einfache Fahrt. Wollen Sie dagegen Haridwar, Devprayag und Landour sehen, behalten Sie das Taxi für mehrere Tage.",
+      fleetTable("deEu", [3, 5], "Preise 2027 pro Fahrzeug, 250 km pro Tag und ₹500 Fahrerpauschale enthalten, umgerechnet mit rund ₹99,75 für 1 Euro. Maut, Parken, Steuern und GST kommen dazu."),
+      "Yogagruppen fahren meist im Tempo Traveller: Matten und Taschen passen hinein, und alle kommen gleichzeitig zur ersten Stunde an."
+    ),
     S("Entfernung und Fahrzeit von Delhi nach Rishikesh",
       table(
         ["Startpunkt", "Strecke ca.", "Fahrzeit"],

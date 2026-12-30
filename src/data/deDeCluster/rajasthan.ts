@@ -1,15 +1,15 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, HUB, WA, type DePage } from "./shared"
 
 export const rajasthan: DePage = {
   slug: "rajasthan-rundreise-mit-fahrer",
   navTitle: "Rajasthan-Rundreise mit Fahrer",
   navNote: "Routen für 10, 14 und 16 Tage, Kosten pro Kilometer und beste Reisezeit",
-  metaTitle: "Rajasthan-Rundreise mit Fahrer: Route & Kosten",
-  metaDescription:
-    "Rajasthan-Rundreise mit Fahrer ab Delhi: Routen für 10, 14 und 16 Tage, beste Reisezeit und Kosten ab ₹11/km. Jaipur, Jodhpur, Udaipur individuell erleben.",
+  metaTitle: "Rajasthan-Rundreise 2027: Taxi mit Fahrer, Route, Kosten",
+  metaDescription: "Rajasthan-Rundreise 2027 mit Taxi und Fahrer ab Delhi: Routen für 10, 14 und 16 Tage. Jaipur, Jodhpur, Udaipur, dazu Fahrzeuge und Preise ab ₹11/km.",
   h1: "Rajasthan-Rundreise",
-  h1Tagline: "Route, Fahrer & Kosten",
+  h1Tagline: "Taxi, Fahrer, Kosten 2027",
   h1Stacked: true,
   primaryKeyword: "rajasthan rundreise",
   ctaHeading: "Ihre Rajasthan-Rundreise anfragen",
@@ -119,18 +119,8 @@ export const rajasthan: DePage = {
       ),
       "Achten Sie bei Tag 15 auf den Wochentag. **Der Taj Mahal ist freitags geschlossen.** Fällt der Besuch auf einen Freitag, verschieben Sie einfach einen Ruhetag in Jaipur oder Udaipur.",
       "Haben Sie eine **Indien-Rundreise von 3 Wochen** vor sich, passen zusätzlich zwei Tage im Ranthambore-Nationalpark und einige Tage in Varanasi oder Rishikesh dazu. Für Varanasi empfehlen wir den Flug ab Delhi. Für Yoga am Ganges siehe [Rishikesh-Reise ab Delhi](/de-de/rishikesh-reise-ab-delhi)."),
-    S("Was kostet eine Rajasthan-Rundreise mit Fahrer?",
-      table(
-        ["Fahrzeug", "Sitze", "Preis pro km"],
-        [
-          ["Limousine (Dzire oder Etios)", "4", "₹11"],
-          ["Ertiga oder Carens", "6", "₹14"],
-          ["Innova Crysta", "6–7", "₹16"],
-          ["Tempo Traveller", "12", "₹22"],
-          ["Force Urbania", "auf Anfrage", "Angebot nach Datum und Route"],
-        ],
-        "Überlandpreise in indischen Rupien. Fahrerpauschale, Maut, Parken, Steuern der Bundesstaaten und GST werden separat ausgewiesen."
-      ),
+    S("Was kostet das Taxi für eine Rajasthan-Rundreise 2027?",
+      fleetTable("deEu", [10, 14], "Preise 2027 pro Fahrzeug, 250 km pro Tag und ₹500 Fahrerpauschale enthalten, umgerechnet mit rund ₹99,75 für 1 Euro. Maut, Parken, Steuern und GST kommen dazu."),
       table(
         ["Route", "Kilometer ca.", "Limousine", "Ertiga", "Innova Crysta"],
         [

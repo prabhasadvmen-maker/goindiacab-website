@@ -1,4 +1,5 @@
 import type { InternationalPage } from "@/src/data/internationalPages"
+import { fleetTable } from "./fleet"
 import { p, h3, ol, table, localRates, outstationRates, WA } from "./helpers"
 import { DE_RATES, DE_UI } from "./de-rates"
 
@@ -11,12 +12,11 @@ export const deDE: InternationalPage = {
   lang: "de",
   inlineLinks: true,
   related: ["de-AT", "de-CH", "nl-NL", "pl-PL"],
-  h1: "Privatfahrer in Indien",
-  h1Tagline: "mit Auto ab Delhi",
+  h1: "Privatfahrer Indien 2027",
+  h1Tagline: "Taxi-Service ab Delhi",
   h1Stacked: true,
-  metaTitle: "Privatfahrer Indien: Auto mit Fahrer ab Delhi & Preise",
-  metaDescription:
-    "Privatfahrer in Indien buchen: Auto mit Fahrer für Rajasthan, Taj Mahal und Nordindien. Limousine ab ₹11/km, Kosten, Routen, Visum und Reisezeit.",
+  metaTitle: "Privatfahrer Indien 2027: Taxi mit Fahrer ab Delhi, Preise",
+  metaDescription: "Privatfahrer in Indien 2027: Taxi und Auto mit Fahrer ab Delhi für Agra, Jaipur und Rajasthan. Preisliste für Limousine, SUV und Kleinbus ab 33 € pro Tag.",
   metaDescriptionShort: "Individuelle Rajasthan- und Nordindien-Rundreise mit Fahrer",
   primaryKeyword: "Privatfahrer Indien",
   secondaryKeywords: ["Indien Rundreise mit Fahrer", "Auto mit Fahrer Indien", "Flughafentransfer Delhi", "Rajasthan Rundreise individuell"],
@@ -63,10 +63,10 @@ export const deDE: InternationalPage = {
     },
     {
       kind: "other",
-      heading: "Was kostet ein Privatfahrer in Indien?",
+      heading: "Was kostet ein Taxi mit Privatfahrer in Indien 2027?",
       blocks: [
         p("Ein **Privatfahrer in Indien** kostet mit einer Limousine **₹3.250 pro Tag, rund 33 Euro**. Darin stecken 250 Kilometer zu ₹11 und die Fahrerpauschale von ₹500. Kraftstoff ist enthalten. Maut, Parken, Steuern der Bundesstaaten und GST stehen einzeln im Angebot."),
-        table(["Fahrzeug","Personen","Pro Tag","7 Tage","14 Tage"], [["Limousine","1–3","₹3.250 (33 €)","₹22.750 (228 €)","₹45.500 (456 €)"],["Ertiga","3–5","₹4.000 (40 €)","₹28.000 (281 €)","₹56.000 (561 €)"],["Innova Crysta","4–6","₹4.500 (45 €)","₹31.500 (316 €)","₹63.000 (632 €)"],["Tempo Traveller, 12 Sitze","7–11","₹6.000 (60 €)","₹42.000 (421 €)","₹84.000 (842 €)"]], "Preis pro Fahrzeug, mindestens 250 km pro Tag. Umgerechnet mit rund ₹99,75 für 1 Euro; der Kurs ändert sich täglich."),
+        fleetTable("deEu", [7, 14], "Preise 2027 pro Fahrzeug, 250 km pro Tag und ₹500 Fahrerpauschale enthalten, umgerechnet mit rund ₹99,75 für 1 Euro. Maut, Parken, Steuern und GST kommen dazu."),
         p("Zu viert in einer Innova Crysta sind das für zwei Wochen etwa **158 Euro pro Person**. Der Preis gilt pro Auto. Je mehr Plätze Sie sinnvoll nutzen, desto günstiger wird die Fahrt für jeden."),
       ],
     },
@@ -101,7 +101,7 @@ export const deDE: InternationalPage = {
       kind: "other",
       heading: "Taxi Delhi–Agra und Taj Mahal Eintritt",
       blocks: [
-        p("Die schnellste erste Tour ist ein Tagesausflug. Das **Taxi von Delhi nach Agra** kostet als Limousine **₹5.311 hin und zurück am selben Tag**, eine einfache Fahrt ₹3.774. Für die rund 230 Kilometer brauchen Sie etwa vier Stunden pro Richtung."),
+        p("Die schnellste erste Tour ist ein Tagesausflug. Das **Taxi von Delhi nach Agra** kostet als Limousine **₹6.048 hin und zurück am selben Tag**, eine einfache Fahrt ₹4.284. Für die rund 230 Kilometer brauchen Sie etwa vier Stunden pro Richtung."),
         p("Der **Taj Mahal Eintritt** beträgt für Gäste aus Deutschland ₹1.100, das Hauptmausoleum kostet ₹200 extra. Zusammen sind das ungefähr 13 Euro. Kaufen Sie Karten über die offizielle Website und nehmen Sie den Reisepass mit. Den Zeitplan für einen Tag zeigt der Ratgeber [Taxi Delhi–Agra](/de-de/taxi-delhi-agra)."),
       ],
     },

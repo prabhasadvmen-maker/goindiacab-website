@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, HUB, WA, img, type AePage } from "./shared"
 
 // Fares: published Delhi to Ajmer fares of Go India Cab. ₹25.30 per AED. Urs: follows Rajab (moon sighting); flag ceremony 6 Dec 2026 per newsonair.gov.in.
@@ -8,10 +9,9 @@ export const ajmer: AePage = {
   slug: "ajmer-sharif-from-dubai",
   navTitle: "Ajmer Sharif from Dubai",
   navNote: "Ziyarat plan by road from Jaipur or Delhi, fares, Urs dates and Pushkar",
-  metaTitle: "Ajmer Sharif from Dubai: Ziyarat by Car via Jaipur or Delhi",
-  metaDescription:
-    "Ajmer Sharif Dargah from Dubai: fly to Jaipur or Delhi and go by private car. Delhi to Ajmer from ₹9,217 (AED 364), Urs dates, hotels, etiquette, FAQs.",
-  h1: "Ajmer Sharif Dargah",
+  metaTitle: "Ajmer Sharif Taxi 2027 from Delhi: Ziyarat Trip from Dubai",
+  metaDescription: "Ajmer Sharif from Dubai in 2027: taxi via Delhi or Jaipur, Urs notes, dargah manners, and a cab rate list in AED for couples, families and groups.",
+  h1: "Ajmer Sharif by Taxi 2027",
   h1Tagline: "Ziyarat Trip from Dubai",
   h1Stacked: true,
   primaryKeyword: "ajmer sharif",
@@ -37,6 +37,11 @@ export const ajmer: AePage = {
       ),
       "If your parents tire easily, the Jaipur route is worth a slightly higher air fare. The road is straight and wide, and you reach your hotel before lunch.",
       "If you are a group of eight or ten, Delhi is usually more practical. More seats are available on the planes, and everybody can meet at one airport. You can also visit the dargah of **Nizamuddin Auliya** in Delhi before or after Ajmer."
+    ),
+    S("Ziyarat cab service from Delhi: 2027 rates by car",
+      "Our taxi service brings you from Delhi to Ajmer, waits while you pray, and drives on to Pushkar or Jaipur if you wish. You pay for the car and not per head.",
+      fleetTable("ae", [2, 3], "2027 rates per car with 250 km a day and ₹500 a day for the driver. AED 1 is about ₹25.30. Tolls, parking, state tax and GST are extra."),
+      "Families often travel with elders, so ask for a car with a higher seat. During the Urs, book early: roads near the dargah close and drivers are in short supply."
     ),
     S("Delhi to Ajmer: car fares in rupees and dirhams",
       table(

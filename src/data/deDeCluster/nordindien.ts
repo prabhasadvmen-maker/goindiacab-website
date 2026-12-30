@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, HUB, WA, type DePage } from "./shared"
 
 // Costs use the published outstation rule: rate per km, 250 km minimum per day, driver allowance ₹500 per day.
@@ -6,11 +7,10 @@ export const nordindien: DePage = {
   slug: "nordindien-rundreise",
   navTitle: "Nordindien-Rundreise",
   navNote: "Routen für 1, 2 und 3 Wochen mit Fahrzeiten und Kosten",
-  metaTitle: "Nordindien-Rundreise: Routen für 1, 2 & 3 Wochen",
-  metaDescription:
-    "Nordindien-Rundreise mit Fahrer planen: Routen für 1, 2 und 3 Wochen, Goldenes Dreieck, Varanasi, Rishikesh und Himalaya, Fahrzeiten, Kosten und FAQ.",
-  h1: "Nordindien-Rundreise",
-  h1Tagline: "Routen für 1–3 Wochen",
+  metaTitle: "Nordindien-Rundreise 2027 mit Taxi und Fahrer: 3 Routen",
+  metaDescription: "Nordindien-Rundreise 2027 im Taxi mit Fahrer: Routen für 1, 2 und 3 Wochen, Fahrzeugliste, Preise pro Tag in Rupien und Euro, beste Reisezeit.",
+  h1: "Nordindien-Rundreise 2027",
+  h1Tagline: "Mit Taxi und Fahrer",
   h1Stacked: true,
   primaryKeyword: "nordindien rundreise",
   ctaHeading: "Nordindien-Rundreise anfragen",
@@ -130,17 +130,8 @@ export const nordindien: DePage = {
       ),
       "Bei zehn Urlaubstagen empfehlen wir das Dreieck mit genau **einer** Ergänzung. Wählen Sie nach Stimmung: Varanasi, wenn Sie das religiöse Leben interessiert, Ranthambore für Tiere oder Rishikesh, wenn Sie am Ende ausruhen möchten.",
       "Zwei Ergänzungen sind erst ab etwa zwei Wochen angenehm. Sonst verbringen Sie die schönsten Stunden des Tages auf der Straße oder am Flughafen."),
-    S("Was kostet eine Nordindien-Rundreise mit Fahrer?",
-      table(
-        ["Fahrzeug", "Empfohlene Personenzahl", "Preis pro km"],
-        [
-          ["Limousine (Dzire oder Etios)", "1–3", "₹11"],
-          ["Ertiga", "3–5", "₹14"],
-          ["Innova Crysta", "4–6", "₹16"],
-          ["Tempo Traveller, 12 Sitze", "7–11", "₹22"],
-        ],
-        "Überlandpreise in indischen Rupien. Abgerechnet werden mindestens 250 Kilometer pro Reisetag mit Auto."
-      ),
+    S("Was kostet ein Taxi mit Fahrer in Nordindien? Preisliste 2027",
+      fleetTable("deEu", [7, 14], "Preise 2027 pro Fahrzeug, 250 km pro Tag und ₹500 Fahrerpauschale enthalten, umgerechnet mit rund ₹99,75 für 1 Euro. Maut, Parken, Steuern und GST kommen dazu."),
       table(
         ["Route", "Autotage", "Kilometer für die Rechnung", "Limousine", "Innova Crysta", "Fahrerpauschale"],
         [

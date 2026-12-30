@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, HUB, WA, L, img, type FrPage } from "./shared"
 
 // Climate: same averages and monsoon dates as the German season guide (India Meteorological Department). Festivals 2027 as there.
@@ -10,11 +11,10 @@ export const quand: FrPage = {
   guide: true,
   navTitle: "Quand partir en Inde ?",
   navNote: "Climat mois par mois, mousson, fêtes 2027, sécurité et budget pour 2 ou 3 semaines",
-  metaTitle: "Quand partir en Inde ? Climat, mousson et budget 2027",
-  metaDescription:
-    "Quand partir en Inde ? D'octobre à mars pour le Nord. Climat mois par mois, mousson, fêtes 2027, sécurité, vaccins et budget pour 2 ou 3 semaines.",
+  metaTitle: "Quand partir en Inde en 2027 ? Climat, mousson, prix taxi",
+  metaDescription: "Quand partir en Inde en 2027 : climat mois par mois, mousson, fêtes et budget. Avec les tarifs de taxi depuis Delhi pour chaque taille de groupe.",
   h1: "Quand partir en Inde ?",
-  h1Tagline: "Climat, mousson et budget",
+  h1Tagline: "Climat et taxi en 2027",
   h1Stacked: true,
   primaryKeyword: "quand partir en inde",
   ctaHeading: "Vos dates sont fixées ? Parlons du trajet",
@@ -47,6 +47,11 @@ export const quand: FrPage = {
       ),
       "Ce sont des moyennes. En mai, certains jours dépassent 44 °C. En janvier, il fait parfois moins de 4 °C au petit matin, et beaucoup de chambres d'hôtel n'ont pas de chauffage.",
       "Si vous avez le choix, visez la période entre le **10 février et le 20 mars**. Les journées sont longues, le brouillard est parti et la grande chaleur n'est pas encore là."
+    ),
+    S("Tarifs taxi 2027 : le même prix toute l'année",
+      "Nos tarifs de taxi ne changent pas avec la saison. En décembre, ce sont les hôtels qui augmentent ; en juillet, ils baissent souvent.",
+      fleetTable("frEu", [7, 15], "Tarifs 2027 par véhicule : 250 km par jour et ₹500 pour le chauffeur compris, à environ ₹100 pour 1 €. Péages, parking, taxes et GST en plus."),
+      "En pleine chaleur, réservez un véhicule plus grand que nécessaire : la climatisation refroidit mieux quand la cabine n'est pas pleine."
     ),
     S("La meilleure période selon la région",
       table(

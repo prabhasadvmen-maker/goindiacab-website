@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, HUB, WA, L, img, type FrPage } from "./shared"
 
 // Fares: 250 km per day at the approved rate per km plus ₹500 driver allowance per day. About ₹100 per euro (ECB rate of 30 Nov 2026: 100.56).
@@ -7,11 +8,10 @@ export const rajasthan: FrPage = {
   slug: "circuit-rajasthan-avec-chauffeur",
   navTitle: "Circuit au Rajasthan avec chauffeur",
   navNote: "Itinéraires de 7, 10 et 15 jours, distances, villes et prix de la voiture",
-  metaTitle: "Circuit Rajasthan avec chauffeur : 10 ou 15 jours, prix",
-  metaDescription:
-    "Circuit Rajasthan avec chauffeur au départ de Delhi : itinéraires de 7, 10 et 15 jours, étapes, durées de route et prix dès ₹3 250 par jour (environ 33 €).",
-  h1: "Circuit Rajasthan",
-  h1Tagline: "avec chauffeur privé",
+  metaTitle: "Circuit Rajasthan 2027 : taxi avec chauffeur, 10 ou 15 jours",
+  metaDescription: "Circuit au Rajasthan 2027 en taxi avec chauffeur : Jaipur, Jodhpur, Jaisalmer, Udaipur en 10 ou 15 jours. Véhicules de 4 à 26 places et prix en euros.",
+  h1: "Circuit Rajasthan 2027",
+  h1Tagline: "Taxi et chauffeur privé",
   h1Stacked: true,
   primaryKeyword: "circuit rajasthan",
   ctaHeading: "Recevez votre devis pour le Rajasthan",
@@ -84,17 +84,8 @@ export const rajasthan: FrPage = {
       "Deux nuits à Jaipur, une nuit dans un village ou près d'un lac en chemin, trois nuits à Udaipur. C'est la version douce, idéale en couple. Vous voyez moins de monuments et davantage de matins calmes.",
       "Dans les deux cas, sept jours de berline coûtent environ ₹22 750, soit 228 €, avant péages et taxes. Demandez un devis pour un trajet qui se termine loin de Delhi."
     ),
-    S("Prix d'une voiture avec chauffeur au Rajasthan",
-      table(
-        ["Véhicule", "Par jour", "7 jours", "10 jours", "15 jours"],
-        [
-          ["Berline, 2–3 voyageurs", "₹3 250 (33 €)", "₹22 750 (228 €)", "₹32 500 (325 €)", "₹48 750 (488 €)"],
-          ["Ertiga, 3–4 voyageurs", "₹4 000 (40 €)", "₹28 000 (280 €)", "₹40 000 (400 €)", "₹60 000 (600 €)"],
-          ["Innova Crysta, 4–6 voyageurs", "₹4 500 (45 €)", "₹31 500 (315 €)", "₹45 000 (450 €)", "₹67 500 (675 €)"],
-          ["Tempo Traveller, 12 places", "₹6 000 (60 €)", "₹42 000 (420 €)", "₹60 000 (600 €)", "₹90 000 (900 €)"],
-        ],
-        "250 km par jour au tarif de ₹11, ₹14, ₹16 ou ₹22 par km, plus ₹500 par jour pour le chauffeur. Prix par véhicule, à environ ₹100 pour 1 €."
-      ),
+    S("Prix 2027 du taxi avec chauffeur au Rajasthan",
+      fleetTable("frEu", [7, 10, 15], "Tarifs 2027 par véhicule : 250 km par jour et ₹500 pour le chauffeur compris, à environ ₹100 pour 1 €. Péages, parking, taxes et GST en plus."),
       "Ne sont pas compris : péages, stationnement, taxe d'entrée au Rajasthan, GST, hôtels, repas et billets. Un kilomètre au-delà du forfait est facturé au même tarif.",
       "À quatre dans une Innova Crysta, quinze jours reviennent à environ **169 € par personne** pour le transport. Vous partagez le prix, et quelqu'un d'autre s'occupe de la circulation.",
       "Pour estimer le voyage complet avec hôtels et repas, consultez notre page [quand partir en Inde et avec quel budget](" + L.quand + ")."

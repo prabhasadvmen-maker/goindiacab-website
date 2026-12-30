@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, L, HUB, WA, img, type LkPage } from "./shared"
 
 // Fares: 250 km a day at the published rate + ₹500 a day for the driver. ₹1 = LKR 3.576 (29 December 2026). Rohtang permit: rohtangpermits.hp.gov.in.
@@ -7,11 +8,10 @@ export const hills: LkPage = {
   slug: "shimla-manali-tour-from-sri-lanka",
   navTitle: "Shimla and Manali tour from Sri Lanka",
   navNote: "Snow months, a 7-day route, clothes to pack, Atal Tunnel and Rohtang, Kashmir compared, fares",
-  metaTitle: "Shimla Manali Tour from Sri Lanka: Snow, 7-Day Plan, Cost",
-  metaDescription:
-    "Shimla Manali tour from Sri Lanka: when snow is likely, a 7-day road plan from Delhi, what to pack, Kashmir compared and car fares from LKR 81,350.",
-  h1: "Shimla Manali Tour",
-  h1Tagline: "from Sri Lanka: Snow Guide",
+  metaTitle: "Shimla Manali Taxi 2027 from Sri Lanka: Snow, 7-Day Plan",
+  metaDescription: "Shimla Manali by taxi in 2027 from Sri Lanka: when snow is likely, a 7-day road plan from Delhi, what to pack and cab fares in LKR for each car.",
+  h1: "Shimla Manali Taxi 2027",
+  h1Tagline: "Snow Tour from Sri Lanka",
   h1Stacked: true,
   h1Plain: true,
   primaryKeyword: "shimla manali tour package",
@@ -38,6 +38,11 @@ export const hills: LkPage = {
         "Travel times by car in normal weather."
       ),
       "Remember that Pidurutalagala, our highest mountain, reaches 2,524 metres. In Manali you sleep almost that high, and the walls around you go up to twice as much. If you have only four days, take Shimla and enjoy it. If snow is the whole reason for the trip, give your time to Manali."
+    ),
+    S("Hill taxi rates 2027: Delhi to Shimla, Manali and back",
+      "Shimla alone needs about four days, Manali five, and both together seven. The taxi and driver stay with you in the hills.",
+      fleetTable("lk", [4, 5, 7], "2027 rates per vehicle with 250 km a day and ₹500 a day for the driver. ₹1 is about LKR 3.576. Tolls, parking, state tax and GST are extra."),
+      "In January ask for the Innova Crysta. Snow points beyond Solang need a local 4x4, which you hire and pay for on the spot."
     ),
     S("Manali snow: when will I see it?",
       "Nobody can promise it, and you should be careful with anyone who does. Here is what a normal year looks like.",

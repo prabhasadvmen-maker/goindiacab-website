@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, L, HUB, WA, img, type JpPage } from "./shared"
 
 // Safety facts and phone numbers: MOFA Japan (危険情報 16 Nov 2026, 安全対策基礎データ). Visa fee: indianvisaonline.gov.in.
@@ -7,10 +8,10 @@ export const costSafety: JpPage = {
   slug: "india-travel-cost-safety-from-japan",
   navTitle: "インド旅行の費用と治安",
   navNote: "予算の内訳、危険情報、詐欺の手口、女性の一人旅、持ち物、緊急連絡先",
-  metaTitle: "インド旅行の費用と治安｜5日間の予算・注意点・女性一人旅",
-  metaDescription: "インド旅行の費用はいくら？ 2人5日間の現地費用の内訳、外務省の危険情報、睡眠薬強盗や詐欺の手口、女性の一人旅、持ち物、緊急連絡先を初めての方向けに解説します。",
-  h1: "インド旅行の費用と治安",
-  h1Tagline: "予算・注意点・一人旅",
+  metaTitle: "インド旅行の費用と治安2027｜タクシー料金と5日間の予算",
+  metaDescription: "2027年のインド旅行の費用と治安。2人5日間の内訳、現地の物価、女性の一人旅の注意点、車種別のタクシー料金と1日の専用車代をまとめました。",
+  h1: "インド旅行の費用2027",
+  h1Tagline: "治安とタクシー料金",
   h1Stacked: true,
   h1Plain: true,
   guide: true,
@@ -39,6 +40,11 @@ export const costSafety: JpPage = {
       ),
       "宿を1泊2,500ルピーにすれば約8,000ルピー下がり、1泊10,000ルピーの館に泊まれば約22,000ルピー上がります。つまり、**旅の費用を決めるのは車ではなく宿**です。4人で行けば車代は半分になります。",
       `日程の組み方は[ゴールデントライアングルの5日間](${L.golden})をご覧ください。`
+    ),
+    S("タクシーと専用車はいくら？ 2027年の車種別料金表",
+      "その場で拾うタクシーは値段の交渉が必要です。専用車は出発前に金額を書面で受け取れるので、予算が立てやすくなります。",
+      fleetTable("ja", [5, 8], "2027年の1台あたりの料金です。1日250kmと運転手の手当500ルピーを含みます。1ルピー=約1.74円。高速料金、駐車料金、州税、GSTは別です。"),
+      "女性の一人旅では、夜の移動だけでも事前に車を決めておくと安心です。運転手の名前と車の番号は出発前にお伝えします。"
     ),
     S("日本で払うお金：航空券、ビザ、保険",
       table(

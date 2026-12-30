@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, HUB, WA, img, type MyPage } from "./shared"
 
 // City packages: published Go India Cab rates (8 h/80 km). ₹22.40 per ringgit. Monument hours can change; the page says so.
@@ -7,11 +8,10 @@ export const delhi: MyPage = {
   slug: "delhi-trip-from-malaysia",
   navTitle: "Delhi trip from Malaysia",
   navNote: "KL to Delhi flight, airport pickup, weather, places to visit, food and shopping",
-  metaTitle: "Delhi Trip from Malaysia: Weather, Places & Halal Food",
-  metaDescription:
-    "Delhi trip from Malaysia: KL to Delhi flight time, airport pickup, weather by month, places to visit, halal food, shopping and a city car from ₹2,000 (RM89).",
+  metaTitle: "Delhi Trip from Malaysia 2027: City Cab, Weather, Food",
+  metaDescription: "Delhi trip from Malaysia in 2027: KL flights, weather by month, halal food, sights by city cab, and taxi rates in ringgit for couples and groups.",
   h1: "Delhi Trip from Malaysia",
-  h1Tagline: "Weather, Places & Car",
+  h1Tagline: "City Cab and Weather 2027",
   h1Stacked: true,
   primaryKeyword: "delhi india",
   ctaHeading: "Book a car for your days in Delhi",
@@ -36,6 +36,11 @@ export const delhi: MyPage = {
         ]
       ),
       "Many flights leave KL in the evening and land at night. You gain two and a half hours, so 10 pm in Delhi feels like half past midnight. Do not plan anything after landing except a shower and a bed."
+    ),
+    S("Leaving Delhi for a few days? Taxi rates 2027 in ringgit",
+      "Inside the city you book a taxi for eight hours. For Agra, Jaipur or Rishikesh the driver stays with you overnight, and this list applies.",
+      fleetTable("my", [2, 4], "2027 rates per car with 250 km a day and ₹500 a day for the driver. RM1 is about ₹22.40. Tolls, parking, state tax and GST are extra."),
+      "Friends travelling as six or seven should compare two sedans with one nine-seat van. The van costs less and nobody gets lost in Delhi traffic."
     ),
     { photo: img("four-guests-goindiacab-sign-delhi-airport", 946, 946, "Four guests with our sign at Delhi Airport", "Four smiling women with bags holding a GoIndiaCab sign shaped like a car in front of a glass airport building"), ...S("Delhi airport pickup without stress",
       "**Delhi airport** is modern, clean and very long. From the plane to immigration you may walk for fifteen minutes. Carry a jacket, because the halls are as cold as a shopping mall in KL.",

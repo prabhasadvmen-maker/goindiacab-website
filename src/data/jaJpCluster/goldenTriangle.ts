@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, L, HUB, WA, img, type JpPage } from "./shared"
 
 // Car prices: 250 km per day at the published rate per km plus ₹500 driver allowance per day. ₹1 = ¥1.74 (29 December 2026).
@@ -6,10 +7,10 @@ export const goldenTriangle: JpPage = {
   slug: "golden-triangle-tour-from-japan",
   navTitle: "ゴールデントライアングルとジャイプール",
   navNote: "デリー、アグラ、ジャイプールを巡る5日間の日程、距離、費用",
-  metaTitle: "ゴールデントライアングル｜インド5日間の日程とジャイプール観光",
-  metaDescription: "デリー、アグラ、ジャイプールを巡るインドのゴールデントライアングル。5日間の日程、約750kmの距離、車代16,250ルピー（約28,280円）から、ジャイプール観光まで解説。",
+  metaTitle: "ゴールデントライアングル2027｜専用車・タクシーで5日間",
+  metaDescription: "2027年のゴールデントライアングルを専用車・タクシーで。デリー、アグラ、ジャイプール5日間の日程、距離、車種別の料金表を円の目安つきで掲載。",
   h1: "ゴールデントライアングル",
-  h1Tagline: "インド観光5日間コース",
+  h1Tagline: "2027年タクシー5日間",
   h1Stacked: true,
   h1Plain: true,
   primaryKeyword: "ジャイプール",
@@ -33,6 +34,11 @@ export const goldenTriangle: JpPage = {
       ),
       "東京から岡山までが約670km。それより少し長い道のりを、三回に分けて走ると考えてください。列車でも回れますが、アグラとジャイプールの間にある名所は、車でなければ寄れません。この区間こそ、車の旅を選ぶ理由です。",
       "回る向きは**デリー、アグラ、ジャイプール、デリー**の順をおすすめします。先にタージ・マハルを見て、最後に買い物の街ジャイプールへ行くと、増えた荷物を持ち歩かずに済みます。"
+    ),
+    S("ゴールデントライアングルのタクシー料金：2027年版",
+      "三都市を一台のタクシーで回る場合の料金です。3日、5日、6日のうち、休みの日数に合うところをご覧ください。",
+      fleetTable("ja", [3, 5, 6], "2027年の1台あたりの料金です。1日250kmと運転手の手当500ルピーを含みます。1ルピー=約1.74円。高速料金、駐車料金、州税、GSTは別です。"),
+      "5日間のセダンは1台16,250ルピーです。2人なら1人あたり約14,140円になります。"
     ),
     S("ゴールデントライアングル5日間のモデルコース",
       h3("1日目：デリー"),

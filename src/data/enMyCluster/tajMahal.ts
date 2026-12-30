@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, HUB, WA, img, type MyPage } from "./shared"
 
 // Tickets, hours and rules: tajmahal.gov.in, checked 29 December 2026. Fares: published Go India Cab rates. ₹22.40 per ringgit (rate of 29 December 2026).
@@ -7,11 +8,10 @@ export const tajMahal: MyPage = {
   slug: "taj-mahal-tour-from-malaysia",
   navTitle: "Taj Mahal tour from Malaysia",
   navNote: "Tickets, hours, history, Agra stops and the car from Delhi in ringgit",
-  metaTitle: "Taj Mahal Tour from Malaysia: Tickets, Timings & Car Cost",
-  metaDescription:
-    "Taj Mahal tour from Malaysia: fly KL to Delhi, then 230 km to Agra by private car from ₹5,311 (RM237) return. Ticket prices, timings, history and FAQs.",
-  h1: "Taj Mahal India Tour",
-  h1Tagline: "from Malaysia by Car",
+  metaTitle: "Taj Mahal by Cab 2027 from Malaysia: Tickets and Fares",
+  metaDescription: "Taj Mahal by cab in 2027 for Malaysians: Delhi to Agra and back from ₹6,048 (RM270) per car. Ticket price, timings, history, car list and FAQs.",
+  h1: "Taj Mahal by Cab 2027",
+  h1Tagline: "Guide for Malaysians",
   h1Stacked: true,
   h1Plain: true,
   primaryKeyword: "taj mahal",
@@ -19,7 +19,7 @@ export const tajMahal: MyPage = {
   intro: "The **Taj Mahal in Agra, India** is about 230 km from Delhi, so a trip from Malaysia means a flight from KL to Delhi and four hours by road. This guide gives you the **Taj Mahal ticket price** in ringgit, opening hours, the closed day, a one-day plan, the history of the building and the cost of a private car.",
   quick: {
     q: "How do I visit the Taj Mahal from Malaysia?",
-    a: "Fly from **Kuala Lumpur to Delhi**, about five and a half to six hours. The Taj Mahal is in **Agra, about 230 km from Delhi**, or 3.5 to 4.5 hours by car. A same-day return by private car costs **₹5,311 (about RM237) for a sedan** and ₹8,385 (RM374) for an Innova Crysta, plus tolls and parking. Foreign visitors pay **₹1,100 entry**, and ₹200 more for the mausoleum. It is **closed every Friday**.",
+    a: "Fly from **Kuala Lumpur to Delhi**, about five and a half to six hours. The Taj Mahal is in **Agra, about 230 km from Delhi**, or 3.5 to 4.5 hours by car. A same-day return by private car costs **₹6,048 (about RM270) for a sedan** and ₹9,576 (RM428) for an Innova Crysta, plus tolls and parking. Foreign visitors pay **₹1,100 entry**, and ₹200 more for the mausoleum. It is **closed every Friday**.",
   },
   hero: img("tour-group-front-of-taj-mahal-agra", 1200, 900, "A tour group in front of the Taj Mahal, Agra", "Large group of travellers of different ages standing and kneeling on the stone path in front of the Taj Mahal"),
   sections: [
@@ -36,6 +36,11 @@ export const tajMahal: MyPage = {
         "Typical values. Fog and city traffic can add an hour or more."
       ),
       "Most of the road is the **Yamuna Expressway**, wide and straight like a quiet part of the PLUS highway. The slow part is leaving Delhi. A start at 6 am saves more time than any fast car."
+    ),
+    S("Taj Mahal and more: 2027 cab rates for two to four days",
+      "Add a night in Agra, or continue to Fatehpur Sikri and Jaipur. Your cab and driver stay the same, only the number of days changes.",
+      fleetTable("my", [2, 4], "2027 rates per car with 250 km a day and ₹500 a day for the driver. RM1 is about ₹22.40. Tolls, parking, state tax and GST are extra."),
+      "Prayer stops and halal lunch are easy to plan by car. Tell the driver in the morning, and he will choose a stop on the way."
     ),
     S("Taj Mahal ticket price for Malaysians",
       table(
@@ -66,14 +71,14 @@ export const tajMahal: MyPage = {
       table(
         ["Car", "Same-day return", "In ringgit", "Per person when full"],
         [
-          ["Sedan, up to 4", "₹5,311", "RM237", "about RM59"],
-          ["Ertiga, up to 6", "₹6,464", "RM289", "about RM48"],
-          ["Innova Crysta, 6", "₹8,385", "RM374", "about RM62"],
+          ["Sedan, up to 4", "₹6,048", "RM270", "about RM68"],
+          ["Ertiga, up to 6", "₹7,371", "RM329", "about RM55"],
+          ["Innova Crysta, 6", "₹9,576", "RM428", "about RM71"],
         ],
         "Published fares per car. Tolls, parking and state entry tax are extra."
       ),
       "The fare is for the **whole car**. A couple and a family of four pay the same for a sedan. The expressway toll adds roughly ₹830 for both directions.",
-      "Do you want to sleep in Agra? Then we count two days with 250 km each. That is about **₹6,500 (RM290) in a sedan, ₹8,000 (RM357) in an Ertiga and ₹9,000 (RM402) in an Innova Crysta**, including the driver allowance. A one-way drop in a sedan is ₹3,774, or RM168.",
+      "Do you want to sleep in Agra? Then we count two days with 250 km each. That is about **₹6,500 (RM290) in a sedan, ₹8,000 (RM357) in an Ertiga and ₹9,000 (RM402) in an Innova Crysta**, including the driver allowance. A one-way drop in a sedan is ₹4,284, or RM191.",
       "Other details are on our pages for the [Delhi to Agra cab](/delhi-to-agra-cab-service) and the [same-day return taxi](/delhi-to-agra-same-day-return-taxi)."
     ),
     S("One-day Taj Mahal tour from Delhi",
@@ -191,12 +196,12 @@ export const tajMahal: MyPage = {
       table(
         ["Item", "Two adults, two children under 15"],
         [
-          ["Ertiga, same-day return", "₹6,464"],
+          ["Ertiga, same-day return", "₹7,371"],
           ["Expressway toll, both ways", "about ₹830"],
           ["Taj Mahal with mausoleum, two adults", "₹2,600"],
           ["Agra Fort, two adults", "₹1,200"],
           ["Lunch and tea", "about ₹2,000"],
-          ["Total", "about ₹13,100, or RM585"],
+          ["Total", "about ₹14,000, or RM625"],
         ],
         "Our estimate for foreign passport holders. Children's mausoleum tickets, parking, entry tax and a guide are extra."
       ),
@@ -277,7 +282,7 @@ export const tajMahal: MyPage = {
     Q("How much is the Taj Mahal ticket for Malaysians?", "₹1,100 per adult, about RM49, plus ₹200 for the main mausoleum. Children under 15 enter free."),
     Q("Is the Taj Mahal closed on Friday?", "Yes, every Friday. All other days of the week it is open for visitors."),
     Q("What are the Taj Mahal opening hours?", "From 30 minutes before sunrise to 30 minutes before sunset."),
-    Q("How much is a car from Delhi to the Taj Mahal and back?", "From ₹5,311 for a sedan, about RM237 for the whole car, plus tolls, parking and entry tax."),
+    Q("How much is a car from Delhi to the Taj Mahal and back?", "From ₹6,048 for a sedan, about RM270 for the whole car, plus tolls, parking and entry tax."),
     Q("How many hours do I need at the Taj Mahal?", "Plan two to two and a half hours. With Agra Fort and lunch, the stop in Agra takes six hours."),
     Q("Who is buried in the Taj Mahal?", "Mumtaz Mahal and her husband, the Mughal emperor Shah Jahan."),
     Q("Can Muslims pray at the Taj Mahal mosque?", "On Fridays the mosque is reserved for local worshippers. On other days, follow the staff's directions or use a mosque in the city."),

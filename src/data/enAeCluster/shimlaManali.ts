@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, HUB, WA, img, type AePage } from "./shared"
 
 // Fares: 250 km per day at the approved rate per km plus ₹500 driver allowance per day; one-way fares as published on the site. ₹25.30 per AED.
@@ -7,11 +8,10 @@ export const shimlaManali: AePage = {
   slug: "shimla-manali-tour-from-dubai",
   navTitle: "Shimla and Manali tour from Dubai",
   navNote: "Six-day hill route, snow months, Rohtang permits and car prices in dirhams",
-  metaTitle: "Shimla Manali Tour from Dubai: 6-Day Plan, Snow & Car Cost",
-  metaDescription:
-    "Shimla Manali tour from Dubai: 6 days by private car from ₹19,500 (AED 771) per car. Snow months, tourist places, Rohtang permit, routes and FAQs.",
-  h1: "Shimla Manali Tour",
-  h1Tagline: "from Dubai: 6-Day Car Plan",
+  metaTitle: "Shimla Manali Tour 2027 from Dubai: 6 Days by Cab, Cost",
+  metaDescription: "Shimla Manali tour 2027 from Dubai: a 6-day cab plan from Delhi, snow months, Rohtang and Atal Tunnel, plus taxi prices for each car size in AED.",
+  h1: "Shimla Manali Tour 2027",
+  h1Tagline: "6 Days by Cab from Delhi",
   h1Stacked: true,
   h1Plain: true,
   primaryKeyword: "shimla manali tour package",
@@ -52,17 +52,8 @@ export const shimlaManali: AePage = {
         ]
       )
     ),
-    S("Shimla Manali tour price: car from Delhi",
-      table(
-        ["Car", "Shimla only, 4 days", "Manali only, 5 days", "Both, 6 days"],
-        [
-          ["Sedan", "₹13,000 (AED 514)", "₹16,250 (AED 642)", "₹19,500 (AED 771)"],
-          ["Ertiga", "₹16,000 (AED 632)", "₹20,000 (AED 791)", "₹24,000 (AED 949)"],
-          ["Innova Crysta", "₹18,000 (AED 711)", "₹22,500 (AED 889)", "₹27,000 (AED 1,067)"],
-          ["Tempo Traveller, 12 seats", "₹24,000 (AED 949)", "₹30,000 (AED 1,186)", "₹36,000 (AED 1,423)"],
-        ],
-        "250 km per day at ₹11, ₹14, ₹16 or ₹22 per km plus ₹500 driver allowance per day. Tolls, parking, state tax, GST, local taxis and permits are extra."
-      ),
+    S("Shimla Manali cab price 2027: car and van list from Delhi",
+      fleetTable("ae", [4, 5, 6], "Four days suit Shimla only, five Manali only, six both. 2027 rates per car with 250 km a day and ₹500 a day for the driver. AED 1 is about ₹25.30. Tolls, parking, state tax and GST are extra."),
       "Going up only? One-way sedan fares start from **₹4,500 to Shimla** and **₹6,500 to Manali**, about AED 178 and AED 257. This works if you return by bus or stay for weeks.",
       "For a family of four with winter clothes, we prefer the **Innova Crysta** in the hills. It has more ground clearance, a stronger engine and space for four large bags. A sedan reaches both towns on normal roads, but you will feel every curve."
     ),

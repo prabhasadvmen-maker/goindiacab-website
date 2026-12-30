@@ -1,4 +1,5 @@
 import type { InternationalPage } from "@/src/data/internationalPages"
+import { fleetTable } from "./fleet"
 import { p, h3, ul, ol, table, localRates, outstationRates, WA } from "./helpers"
 import { FR_RATES, FR_UI } from "./fr-rates"
 
@@ -11,11 +12,11 @@ export const frCH: InternationalPage = {
   lang: "fr",
   inlineLinks: true,
   related: ["de-CH", "it-CH", "fr-FR", "fr-BE"],
-  h1: "Voiture avec chauffeur en Inde pour les voyageurs de Suisse romande",
-  h1Tagline: "Dharamsala, Rishikesh, Taj Mahal et missions professionnelles",
-  metaTitle: "Voiture avec chauffeur en Inde depuis la Suisse – Dharamsala et Delhi",
-  metaDescription:
-    "Voyageurs de Genève, Lausanne et Suisse romande : voiture avec chauffeur depuis Delhi vers Dharamsala, Rishikesh, le Taj Mahal ou vos rendez-vous professionnels. Prix en roupies.",
+  h1: "Chauffeur privé en Inde",
+  h1Tagline: "Taxi Delhi–Dharamsala 2027",
+  h1Stacked: true,
+  metaTitle: "Taxi avec chauffeur en Inde 2027 : Delhi et Dharamsala",
+  metaDescription: "Taxi avec chauffeur en Inde 2027 pour la Suisse romande : de Delhi à Dharamsala, Rishikesh et Agra. Liste des véhicules, prix par jour en francs.",
   metaDescriptionShort: "Dharamsala, Rishikesh et déplacements professionnels avec chauffeur",
   primaryKeyword: "voiture avec chauffeur Inde",
   secondaryKeywords: ["Delhi Dharamsala en voiture", "retraite yoga Rishikesh", "transfert aéroport Delhi", "chauffeur Delhi"],
@@ -29,6 +30,15 @@ export const frCH: InternationalPage = {
       blocks: [
         p("La Suisse accueille l'une des plus anciennes communautés tibétaines d'Europe, et beaucoup de Romands connaissent le bouddhisme tibétain, la méditation ou le yoga avant même leur premier voyage en Inde. Il n'est donc pas surprenant que deux destinations reviennent souvent dans leurs projets : **McLeod Ganj**, au-dessus de Dharamsala, siège de l'administration tibétaine en exil, et **Rishikesh**, au bord du Gange. Genève, ville d'organisations internationales, envoie aussi de nombreux professionnels en mission à Delhi."),
         p("Ces trajets demandent de longues heures de route, souvent en montagne. Une **voiture avec chauffeur** réservée à l'avance est la façon la plus sereine de les faire. **Go India Cab** est une compagnie de taxis basée à Delhi : véhicule, chauffeur et devis écrit en roupies. Nous ne réservons ni monastères, ni retraites, ni hôtels. Notre équipe parle anglais et hindi ; les chauffeurs parlent hindi et un anglais variable."),
+      ],
+    },
+    {
+      kind: "other",
+      heading: "Taxi avec chauffeur en Inde : tarifs 2027 en francs",
+      blocks: [
+        p("**Go India Cab est une compagnie de taxis de Delhi.** Le même chauffeur peut vous conduire de l'aéroport à Dharamsala, puis à Rishikesh, sans changer de voiture."),
+        fleetTable("fr", [7, 12], "Tarifs 2027 par véhicule : 250 km par jour et ₹500 pour le chauffeur compris. Change indicatif : 1 CHF = ₹108. Péages, parking, taxes et GST en plus."),
+        p("À deux dans une berline, comptez environ 15 francs par personne et par jour, hors péages et taxes. Pour la montagne, l'Innova Crysta reste notre premier choix."),
       ],
     },
     {
@@ -128,7 +138,7 @@ export const frCH: InternationalPage = {
       heading: "Conseils pratiques",
       blocks: [
         ul(
-          "**Visa :** les Suisses ont besoin d'un visa ; e-Visa uniquement via indianvisaonline.gov.in.",
+          "**Visa :** les Suisses ont besoin d'un visa ; e-Visa uniquement via indianvisaonline.gov.in. Prix et étapes : [visa Inde pour les Suisses](/fr-ch/visa-inde-suisse).",
           "**Altitude :** McLeod Ganj est vers 1 800–2 000 m ; montez progressivement si vous continuez plus haut.",
           "**Mal des transports :** routes très sinueuses ; prévoyez des comprimés et demandez des pauses.",
           "**Saisons :** plaines d'octobre à mars ; montagne de mars à juin et de septembre à novembre.",

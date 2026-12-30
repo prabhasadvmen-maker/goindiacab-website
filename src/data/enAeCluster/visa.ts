@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, HUB, WA, img, type AePage } from "./shared"
 
 // Checked on 29 December 2026 against indembassyuae.gov.in (visa on arrival, general guidelines, notice of 5 July 2026),
@@ -9,11 +10,10 @@ export const visa: AePage = {
   slug: "india-visa-for-uae-residents",
   navTitle: "India visa for UAE residents",
   navNote: "Who needs a visa, official fees in dirhams, e-Visa steps and visa on arrival for Emiratis",
-  metaTitle: "India Visa for UAE Residents: Fees, e-Visa & Rules 2026",
-  metaDescription:
-    "India visa for UAE residents: 30-day e-Visa US$25 (about AED 92), visa on arrival for Emiratis ₹2,000. Who needs one, documents, steps and FAQs.",
-  h1: "India Visa from Dubai",
-  h1Tagline: "for UAE Residents & Citizens",
+  metaTitle: "India Visa for UAE Residents 2027: Fees, e-Visa and Cab",
+  metaDescription: "India visa from the UAE in 2027: e-Visa fees, documents, visa on arrival for Emiratis, and a Delhi airport cab rate list for your first day in India.",
+  h1: "India Visa from Dubai 2027",
+  h1Tagline: "Fees and Delhi Airport Cab",
   h1Plain: true,
   h1Stacked: true,
   guide: true,
@@ -46,6 +46,11 @@ export const visa: AePage = {
       ),
       "Read the table by **nationality**, not by where you live. A Filipino nurse in Sharjah and a Filipino teacher in Manila follow the same e-Visa rules. Living in the UAE matters mainly for one thing: it lets you hand in a **regular visa** application here instead of in your home country.",
       "Go India Cab is a taxi company in Delhi. We do not issue, sell or process visas, and we earn nothing from any link to an official site on this page."
+    ),
+    S("Visa approved: book a Delhi cab with these 2027 rates",
+      "Once the e-Visa is in your inbox, the next question is who meets you at Terminal 3. Our taxi service covers the airport, Delhi city and trips across North India.",
+      fleetTable("ae", [3, 5], "2027 rates per car with 250 km a day and ₹500 a day for the driver. AED 1 is about ₹25.30. Tolls, parking, state tax and GST are extra."),
+      "We do not process visas and never ask for a card PIN. Send only your flight number, the number of people and your route."
     ),
     S("India visa fees for UAE nationals and residents",
       table(

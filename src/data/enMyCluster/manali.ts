@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, HUB, WA, img, type MyPage } from "./shared"
 
 // Travel advisory: High Commission of Malaysia, New Delhi, 26 December 2026. UPDATE when it is withdrawn or replaced.
@@ -8,11 +9,10 @@ export const manali: MyPage = {
   slug: "manali-shimla-tour-from-malaysia",
   navTitle: "Manali and Shimla tour from Malaysia",
   navNote: "Snow months, the winter advisory, a 7-day route, permits and costs in RM",
-  metaTitle: "Manali Shimla Tour from Malaysia: Snow, 7-Day Route & Cost",
-  metaDescription:
-    "Manali and Shimla tour from Malaysia: when to see snow, the December 2026 travel advisory, a 7-day route from Delhi, car cost from ₹22,750 (RM1,016) and FAQs.",
-  h1: "Manali & Shimla Tour",
-  h1Tagline: "from Malaysia: Snow & Cost",
+  metaTitle: "Manali Shimla Cab 2027 from Malaysia: Snow, 7-Day Route",
+  metaDescription: "Manali and Shimla by cab in 2027: snow months, safety advisory, a 7-day route from Delhi and taxi fares in ringgit for sedan, Ertiga, Innova and van.",
+  h1: "Manali & Shimla Cab 2027",
+  h1Tagline: "Snow Tour from Malaysia",
   h1Stacked: true,
   h1Plain: true,
   primaryKeyword: "manali india",
@@ -82,17 +82,8 @@ export const manali: MyPage = {
       "Most packages from KL squeeze this into five or six days. The difference is one night in Chandigarh and one on the way down. It costs less than a dinner for four, and nobody arrives green in the face.",
       "Add **one free day in Delhi** before the flight home. From December to March that day is not a luxury. It is your insurance."
     ),
-    S("Manali trip cost: car from Delhi in ringgit",
-      table(
-        ["Car", "Shimla, 4 days", "Manali, 5 days", "Both, 7 days"],
-        [
-          ["Sedan", "₹13,000 (RM580)", "₹16,250 (RM725)", "₹22,750 (RM1,016)"],
-          ["Ertiga", "₹16,000 (RM714)", "₹20,000 (RM893)", "₹28,000 (RM1,250)"],
-          ["Innova Crysta", "₹18,000 (RM804)", "₹22,500 (RM1,004)", "₹31,500 (RM1,406)"],
-          ["Tempo Traveller, 12 seats", "₹24,000 (RM1,071)", "₹30,000 (RM1,339)", "₹42,000 (RM1,875)"],
-        ],
-        "250 km per day at ₹11, ₹14, ₹16 or ₹22 per km plus ₹500 driver allowance per day. Tolls, parking, state tax, GST, permits and local 4x4 taxis are extra."
-      ),
+    S("Manali and Shimla cab cost 2027: car list in ringgit",
+      fleetTable("my", [4, 5, 7], "Four days suit Shimla, five Manali, seven both. 2027 rates per car with 250 km a day and ₹500 a day for the driver. RM1 is about ₹22.40. Tolls, parking, state tax and GST are extra."),
       "One-way sedan fares start at **₹4,500 to Shimla**, about RM201, and **₹6,500 to Manali**, about RM290. Route details are on the pages [Delhi to Shimla](/delhi-to-shimla-cab) and [Delhi to Manali](/delhi-to-manali-cab).",
       "If snow closes a road and you stay longer, each extra day is charged like a normal day: ₹3,250 for a sedan or ₹4,500 for an Innova Crysta. Ask for this in writing, so that a storm does not end in a discussion."
     ),

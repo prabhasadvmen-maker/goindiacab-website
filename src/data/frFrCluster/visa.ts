@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, HUB, WA, L, img, type FrPage } from "./shared"
 
 // Checked 29 December 2026: indianvisaonline.gov.in (instructions, e-Tourist fee list of 8 September 2026: France 10/25/40/200 US$)
@@ -11,11 +12,10 @@ export const visa: FrPage = {
   guide: true,
   navTitle: "Visa Inde pour les Français",
   navNote: "Prix de l'e-Visa, délais, documents, formalités d'arrivée et erreurs à éviter",
-  metaTitle: "Visa Inde pour Français : prix, e-Visa et démarches 2026",
-  metaDescription:
-    "Visa Inde pour Français : e-Visa 30 jours à 25 $ (10 $ d'avril à juin), site officiel, documents, délais, e-Arrival Card et déclaration de santé.",
+  metaTitle: "Visa Inde pour Français 2027 : prix, e-Visa et taxi à Delhi",
+  metaDescription: "Visa Inde pour Français en 2027 : prix de l'e-Visa, documents, délais, e-Arrival Card. Et le taxi à l'aéroport de Delhi, avec la liste des tarifs.",
   h1: "Visa Inde pour Français",
-  h1Tagline: "Prix, e-Visa et démarches",
+  h1Tagline: "Prix 2027 et taxi à Delhi",
   h1Stacked: true,
   primaryKeyword: "visa inde",
   ctaHeading: "Visa obtenu ? Réservez votre voiture à Delhi",
@@ -43,6 +43,11 @@ export const visa: FrPage = {
         "Sources : portail officiel indien et France Diplomatie, décembre 2026."
       ),
       "Les règles changent parfois en quelques jours. Avant de payer, ouvrez le [portail officiel indien](" + PORTAL + "). Avant de partir, relisez la page [Inde de France Diplomatie](" + FD + "). En cas de différence avec notre texte, ces deux sites ont raison."
+    ),
+    S("Après le visa : votre taxi à Delhi, tarifs 2027",
+      "Visa accordé, billet en poche : il reste le trajet depuis l'aéroport. Notre service de taxi vous attend à Delhi et peut vous accompagner pendant tout le séjour.",
+      fleetTable("frEu", [5, 10], "Tarifs 2027 par véhicule : 250 km par jour et ₹500 pour le chauffeur compris, à environ ₹100 pour 1 €. Péages, parking, taxes et GST en plus."),
+      "Réservez la voiture une fois le visa reçu. Pour un devis, le numéro de vol, les dates et le nombre de valises suffisent."
     ),
     S("Prix du visa pour l'Inde : le tarif officiel",
       table(

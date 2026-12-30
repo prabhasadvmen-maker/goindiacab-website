@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, HUB, WA, img, type AePage } from "./shared"
 
 // India Biennale pass: Time Out Delhi, 7 December 2026 (valid 4 Dec 2026 to 21 Mar 2027). Akshardham: akshardham.com, read 29 Dec 2026.
@@ -7,11 +8,10 @@ export const delhiPlaces: AePage = {
   slug: "places-to-visit-in-delhi",
   navTitle: "Places to visit in Delhi",
   navNote: "15 sights by area, two day plans, the 2026–27 monument pass and car prices",
-  metaTitle: "15 Places to Visit in Delhi: 2-Day Plan for UAE Visitors",
-  metaDescription:
-    "15 places to visit in Delhi in two easy days: Red Fort, Qutub Minar, Lotus Temple and more, with the new monument pass, closed days and car from AED 79.",
+  metaTitle: "15 Places to Visit in Delhi 2027: Day Cab Plan and Prices",
+  metaDescription: "15 places to visit in Delhi in 2027 with a day cab: a 2-day plan for UAE visitors, opening days, tickets, and taxi rates for every group size in AED.",
   h1: "15 Places to Visit in Delhi",
-  h1Tagline: "in Two Easy Days by Car",
+  h1Tagline: "Day Cab and 2027 Prices",
   h1Plain: true,
   h1Stacked: true,
   primaryKeyword: "places to visit in delhi",
@@ -46,6 +46,11 @@ export const delhiPlaces: AePage = {
         "Times are our suggestions. Special events can close a monument without much notice."
       ),
       "You do not need all fifteen. Choose eight for two days. The rest is a good reason to come back."
+    ),
+    S("Going beyond Delhi? Cab rates 2027 for the days after",
+      "City sightseeing runs on an hourly package. As soon as you leave for Agra, Jaipur or the hills, the outstation rate counts instead.",
+      fleetTable("ae", [2, 4], "2027 rates per car with 250 km a day and ₹500 a day for the driver. AED 1 is about ₹25.30. Tolls, parking, state tax and GST are extra."),
+      "You can mix both. Two city days first, then the same driver takes you out of town on the third morning."
     ),
     S("New until March 2027: the India Biennale pass",
       "This is the detail most travel pages do not mention yet. During the **India Biennale**, from **4 December 2026 to 21 March 2027**, single tickets at eleven protected monuments in Delhi are suspended. You enter with a Biennale pass.",
@@ -294,7 +299,7 @@ export const delhiPlaces: AePage = {
     Q("Can non-Muslims visit Jama Masjid?", "Yes, outside prayer times, in modest clothes and without shoes."),
     Q("Are phones allowed in Akshardham?", "No. Phones and cameras must stay outside."),
     Q("What are good places in Delhi for children?", "Lodhi Garden, the railway museum, a rickshaw ride in Chandni Chowk and the open space near India Gate."),
-    Q("Can we see the Taj Mahal from Delhi in one day?", "Yes. It is about 230 km each way. A same-day sedan costs from ₹5,311. Do not go on a Friday."),
+    Q("Can we see the Taj Mahal from Delhi in one day?", "Yes. It is about 230 km each way. A same-day sedan costs from ₹6,048. Do not go on a Friday."),
     Q("Do I need a guide in Delhi?", "Not for everything. A licensed guide is most useful at the Red Fort, Humayun's Tomb and in Old Delhi."),
     Q("Which area is best to stay in for two days?", "Central or South Delhi for sightseeing, Aerocity for late arrivals and early flights."),
   ],

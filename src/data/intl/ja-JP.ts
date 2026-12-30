@@ -1,4 +1,5 @@
 import type { InternationalPage } from "@/src/data/internationalPages"
+import { fleetTable } from "./fleet"
 import type { RateLabels } from "./helpers"
 import { p, h3, ul, ol, table, localRates, outstationRates, WA } from "./helpers"
 
@@ -24,12 +25,11 @@ export const jaJP: InternationalPage = {
   lang: "ja",
   inlineLinks: true,
   related: ["ko-KR", "en-SG", "th-TH", "vi-VN"],
-  h1: "インド運転手付き専用車",
-  h1Tagline: "出張・観光・仏跡巡礼に",
+  h1: "インドの専用車とタクシー",
+  h1Tagline: "運転手付き・2027年料金",
   h1Stacked: true,
-  metaTitle: "インドの運転手付きハイヤー｜デリー発 出張・仏跡巡礼・タージ・マハル",
-  metaDescription:
-    "日本からの出張者・旅行者向け。デリー空港送迎、グルガオンやニムラナ工業団地への移動、タージ・マハル日帰り、仏跡巡礼に運転手付き専用車。料金はルピーで事前に書面確定。",
+  metaTitle: "インドの専用車・タクシー2027｜運転手付きデリー発の料金",
+  metaDescription: "2027年のインド専用車・タクシー手配。デリー空港送迎、グルガオンやニムラナへの出張、タージ・マハル、仏跡巡礼に運転手付きで。車種一覧と1日料金を円の目安つきで掲載。",
   metaDescriptionShort: "出張・仏跡巡礼・観光に使える運転手付き専用車",
   primaryKeyword: "インド 運転手付き 車",
   secondaryKeywords: ["デリー 空港送迎", "インド出張 車 手配", "ニムラナ 移動", "タージマハル 日帰り デリー"],
@@ -55,6 +55,15 @@ export const jaJP: InternationalPage = {
     },
     {
       kind: "other",
+      heading: "インドのタクシー・専用車の料金表 2027年版",
+      blocks: [
+        p("**Go India Cab**はデリーのタクシー会社です。空港送迎、市内の観光、数日間の旅まで、運転手付きの車を1台単位でご用意します。"),
+        fleetTable("ja", [3, 5], "2027年の1台あたりの料金です。1日250kmと運転手の手当500ルピーを含みます。1ルピー=約1.74円。高速料金、駐車料金、州税、GSTは別です。"),
+        p("料金は人数ではなく車1台で決まります。3人でセダンを1日使うと、1人あたり約1,890円です。"),
+      ],
+    },
+    {
+      kind: "other",
       heading: "日数で選ぶ、日本からのインド旅行プラン",
       blocks: [
         p("日本の休みは短いものです。まず使える日数を決め、そこから行き先を選ぶと、無理のない計画になります。下の表の料金は、運転手付きの**車1台**の目安です。"),
@@ -62,7 +71,7 @@ export const jaJP: InternationalPage = {
           ["現地の日数", "おすすめの行き先", "セダンの目安", "くわしいガイド"],
           [
             ["1日", "デリー市内", "2,000ルピー（約3,480円）", "[デリー空港とデリー観光](/ja-jp/delhi-airport-sightseeing-from-japan)"],
-            ["1日", "アグラのタージ・マハル", "5,311ルピー（約9,240円）", "[タージ・マハル日帰り](/ja-jp/taj-mahal-tour-from-japan)"],
+            ["1日", "アグラのタージ・マハル", "6,048ルピー（約10,520円）", "[タージ・マハル日帰り](/ja-jp/taj-mahal-tour-from-japan)"],
             ["1日", "ニムラナの工業団地", "約3,250ルピー（約5,660円）", "[インド出張の移動](/ja-jp/india-business-trip-from-japan)"],
             ["5日", "デリー、アグラ、ジャイプール", "約16,250ルピー（約28,280円）", "[ゴールデントライアングル](/ja-jp/golden-triangle-tour-from-japan)"],
             ["6〜10日", "ブッダガヤ、サールナート、バラナシ", "10日で約34,700ルピー（約60,380円）", "[仏跡巡礼とバラナシ](/ja-jp/buddhist-pilgrimage-from-japan)"],
@@ -198,7 +207,7 @@ export const jaJP: InternationalPage = {
         table(
           ["旅の形", "車種", "車代の目安", "1人あたり"],
           [
-            ["夫婦でタージ・マハル日帰り", "セダン", "5,311ルピー（約9,240円）", "約4,620円"],
+            ["夫婦でタージ・マハル日帰り", "セダン", "6,048ルピー（約10,520円）", "約5,260円"],
             ["家族5人で三都市5日間", "エルティガ", "約20,000ルピー（約34,800円）", "約6,960円"],
             ["出張者3人、グルガオンで会議", "イノーバ・クリスタ", "3,500ルピー（約6,090円）", "約2,030円"],
             ["お寺の団体10人で10日間の巡礼", "テンポトラベラー12席", "約64,400ルピー（約112,060円）", "約11,210円"],

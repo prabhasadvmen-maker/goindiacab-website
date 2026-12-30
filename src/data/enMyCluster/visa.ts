@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, HUB, WA, img, type MyPage } from "./shared"
 
 // Sources, all read 29 December 2026: High Commission of India KL press release (gratis e-Tourist visa to 31 Dec 2026),
@@ -8,11 +9,10 @@ export const visa: MyPage = {
   slug: "india-visa-for-malaysians",
   navTitle: "India visa for Malaysians",
   navNote: "e-Visa fee, the free 30-day visa and its end date, documents and arrival card",
-  metaTitle: "India Visa for Malaysians: e-Visa Fee, Rules & Arrival Card",
-  metaDescription:
-    "India visa for Malaysian citizens: the 30-day e-Tourist visa is free until 31 December 2026. Fees, documents, photo rules, e-Arrival Card, steps and FAQs.",
+  metaTitle: "India Visa for Malaysians 2027: Fees, Rules, Airport Taxi",
+  metaDescription: "India visa for Malaysians in 2027: e-Visa fee, photo, arrival card and common mistakes, plus Delhi airport taxi service and cab rates in ringgit.",
   h1: "India Visa for Malaysians",
-  h1Tagline: "e-Visa Fee & Arrival Card",
+  h1Tagline: "2027 Fees and Airport Taxi",
   h1Stacked: true,
   guide: true,
   primaryKeyword: "india visa for malaysian",
@@ -38,6 +38,11 @@ export const visa: MyPage = {
       ),
       "For a trip to see the Taj Mahal, visit temples or enjoy the hills, the first row is what most Malaysians choose. If you go to India for family events every few months, compare it with the one-year visa.",
       "Go India Cab is a taxi company in Delhi. We do not sell or process visas, and nobody pays us for the links on this page."
+    ),
+    S("Airport taxi and cab service after your visa: 2027 rates",
+      "With the visa done, sort out the first ride. We provide taxi service from Delhi Airport and a car with driver for the rest of the trip.",
+      fleetTable("my", [5, 7], "2027 rates per car with 250 km a day and ₹500 a day for the driver. RM1 is about ₹22.40. Tolls, parking, state tax and GST are extra."),
+      "We do not apply for visas. Use the official government site for that, and send us only your flight details and route."
     ),
     S("India visa fee: the free visa ends on 31 December 2026",
       "India started the free 30-day e-Tourist visa for Malaysians on 1 July 2024 and later extended it. The [notice of the High Commission of India](https://www.hcikl.gov.in/home/Visa-Consular/VISA-Information-Visa-Services/Gratis-e-Tourist-visa--30day-) names **31 December 2026** as the last day.",

@@ -1,4 +1,5 @@
 import type { InternationalPage } from "@/src/data/internationalPages"
+import { fleetTable } from "./fleet"
 import type { RateLabels } from "./helpers"
 import { p, h3, ol, table, localRates, outstationRates, WA } from "./helpers"
 
@@ -27,12 +28,11 @@ export const esES: InternationalPage = {
   lang: "es",
   inlineLinks: true,
   related: ["es-MX", "pt-PT", "it-IT", "fr-FR"],
-  h1: "Coche con conductor",
-  h1Tagline: "para recorrer India",
+  h1: "India con conductor 2027",
+  h1Tagline: "Taxi privado desde Delhi",
   h1Stacked: true,
-  metaTitle: "Coche con conductor en India: precios, rutas y visado",
-  metaDescription:
-    "Viaje a India por libre con coche y conductor desde Delhi: precio en euros, rutas de 5, 10 y 15 días por Rajastán, visado, Taj Mahal y Holi. Desde ₹11/km.",
+  metaTitle: "India con conductor 2027: taxi privado, precios y rutas",
+  metaDescription: "Coche o taxi con conductor en India 2027 desde Delhi: lista de vehículos y precios en euros, rutas de 5, 10 y 15 días por Rajastán, visado y Taj Mahal.",
   metaDescriptionShort: "Ruta por Rajastán y el norte de India con conductor privado",
   primaryKeyword: "coche con conductor India",
   secondaryKeywords: ["viaje a India", "viajar a India por libre", "viaje organizado India", "visado India", "Rajastán", "triángulo de oro India", "Taj Mahal", "Holi India", "minibús India"],
@@ -50,20 +50,10 @@ export const esES: InternationalPage = {
   sections: [
     {
       kind: "intro",
-      heading: "¿Cuánto cuesta un coche con conductor en India?",
+      heading: "¿Cuánto cuesta un taxi con conductor en India en 2027?",
       blocks: [
         p("**Respuesta rápida:** un sedán con conductor sale por unas **₹3.250 al día, unos 33 €**, para un máximo de cuatro personas. El cálculo es sencillo: 250 km diarios a ₹11 por kilómetro, más ₹500 de dietas del conductor. El combustible va incluido. Peajes, aparcamiento, impuestos estatales y GST se suman aparte."),
-        table(
-          ["Vehículo", "5 días", "10 días", "15 días"],
-          [
-            ["Sedán, hasta 4", "₹16.250 (163 €)", "₹32.500 (326 €)", "₹48.750 (489 €)"],
-            ["Ertiga, hasta 6", "₹20.000 (201 €)", "₹40.000 (401 €)", "₹60.000 (602 €)"],
-            ["Innova Crysta, hasta 6", "₹22.500 (226 €)", "₹45.000 (451 €)", "₹67.500 (677 €)"],
-            ["Tempo Traveller, 12 plazas", "₹30.000 (301 €)", "₹60.000 (602 €)", "₹90.000 (902 €)"],
-            ["Tempo Traveller, 16 plazas", "₹33.750 (338 €)", "₹67.500 (677 €)", "₹101.250 (1.015 €)"],
-          ],
-          "Precio por vehículo, no por persona, con el mínimo de 250 km al día. Cambio del 29 de diciembre de 2026: 1 € = ₹99,75."
-        ),
+        fleetTable("es", [5, 10, 15], "Precios de 2027 por vehículo: 250 km al día y ₹500 para el conductor incluidos. Cambio aproximado: 1 € = ₹99,75. Peajes, aparcamiento, impuestos y GST aparte."),
         p("Pasar de **rupias a euros** es fácil con el cambio actual: divide entre cien. ₹2.000 son unos 20 €. Si la ruta supera la media de 250 km diarios, cobramos los kilómetros reales."),
         p("**Go India Cab** es una empresa de taxis de Delhi. Ponemos el vehículo, el conductor y un presupuesto por escrito. No vendemos vuelos, hoteles ni visitas guiadas, y preferimos decirlo desde la primera línea."),
       ],
@@ -227,7 +217,7 @@ export const esES: InternationalPage = {
       heading: "Taj Mahal: entradas, horario y cómo ir desde Delhi",
       blocks: [
         p("La **entrada al Taj Mahal** cuesta **₹1.100 para extranjeros, unos 11 €**. Subir al mausoleo principal son ₹200 más. Los menores de 15 años no pagan. Abre desde poco antes del amanecer hasta poco antes de la puesta de sol y **cierra los viernes**. Los precios oficiales están en [tajmahal.gov.in](https://www.tajmahal.gov.in/ticketing.aspx)."),
-        p("Agra está a unos 230 km de Delhi por la autopista Yamuna: entre tres horas y media y cuatro y media. La excursión de ida y vuelta en el día cuesta **₹5.311, unos 53 €**, en sedán, más peajes y aparcamiento. Se puede hacer, pero dormir en Agra te regala el amanecer."),
+        p("Agra está a unos 230 km de Delhi por la autopista Yamuna: entre tres horas y media y cuatro y media. La excursión de ida y vuelta en el día cuesta **₹6.048, unos 61 €**, en sedán, más peajes y aparcamiento. Se puede hacer, pero dormir en Agra te regala el amanecer."),
         ol(
           "Compra la entrada en la web oficial la tarde anterior.",
           "Entra por la puerta este, que suele tener menos cola.",
@@ -426,7 +416,7 @@ export const esES: InternationalPage = {
     { question: "¿Hay que pagar el hotel y la comida del conductor?", answer: "No. Las dietas de ₹500 al día cubren sus gastos en los viajes de varios días." },
     { question: "¿Cuándo es Holi en 2027?", answer: "El lunes 22 de marzo según el calendario hindú de Delhi, aunque algunas listas de festivos indican el martes 23. En ambos casos coincide con la Semana Santa." },
     { question: "¿Cuánto cuesta la entrada al Taj Mahal?", answer: "₹1.100 para extranjeros, unos 11 €, y ₹200 más para el mausoleo. Cierra los viernes." },
-    { question: "¿Cómo se va de Delhi al Taj Mahal?", answer: "En coche son unos 230 km y cuatro horas. La ida y vuelta en el día cuesta desde ₹5.311 (53 €) en sedán, más peajes." },
+    { question: "¿Cómo se va de Delhi al Taj Mahal?", answer: "En coche son unos 230 km y cuatro horas. La ida y vuelta en el día cuesta desde ₹6.048 (61 €) en sedán, más peajes." },
     { question: "¿Es buena idea viajar a India en agosto?", answer: "Sí, si aceptas lluvia y humedad. Rajastán es una buena elección; evita las carreteras del Himalaya por los desprendimientos." },
     { question: "¿Ofrecéis viajes organizados a India?", answer: "No vendemos paquetes con vuelos, hoteles o guía. Ofrecemos el vehículo con conductor para la ruta que tú decidas." },
     { question: "¿Tenéis minibús para grupos?", answer: "Sí, Tempo Traveller de 9 a 26 plazas con conductor. Conviene dejar una o dos plazas libres para el equipaje." },

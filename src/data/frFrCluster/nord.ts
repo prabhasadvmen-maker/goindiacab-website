@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, HUB, WA, L, img, type FrPage } from "./shared"
 
 // Fares: approved rates per km, 250 km per day plus ₹500 driver allowance; about ₹100 per euro (ECB rate of 30 Nov 2026: 100.56).
@@ -7,11 +8,10 @@ export const nord: FrPage = {
   slug: "circuit-inde-du-nord",
   navTitle: "Circuit en Inde du Nord",
   navNote: "Delhi, Agra, Khajuraho, Varanasi et Rishikesh en 10 à 15 jours",
-  metaTitle: "Circuit Inde du Nord : 10 à 15 jours, Varanasi, Rishikesh",
-  metaDescription:
-    "Circuit Inde du Nord avec chauffeur : Delhi, Agra, Khajuraho, Varanasi et Rishikesh en 10 ou 15 jours. Étapes, durées de route, budget et conseils.",
-  h1: "Circuit Inde du Nord",
-  h1Tagline: "10 ou 15 jours en voiture",
+  metaTitle: "Circuit Inde du Nord 2027 en taxi avec chauffeur, 15 jours",
+  metaDescription: "Circuit en Inde du Nord 2027 en taxi avec chauffeur : programmes de 10 et 15 jours, Varanasi, Rishikesh, liste des véhicules et tarifs en euros.",
+  h1: "Inde du Nord en taxi 2027",
+  h1Tagline: "Circuit de 10 ou 15 jours",
   h1Stacked: true,
   primaryKeyword: "circuit inde du nord",
   ctaHeading: "Construisons votre circuit en Inde du Nord",
@@ -93,17 +93,8 @@ export const nord: FrPage = {
       "La voiture gagne chaque fois qu'il y a quelque chose à voir en chemin. Elle perd dès que la journée dépasse sept heures.",
       "Pour le train, la classe **AC 2-Tier** ou **AC Chair Car** convient bien. Les places partent vite et le site officiel demande un peu de patience. France Diplomatie signale des vols de bagages sur les lignes Varanasi–Delhi et Agra–Delhi : attachez votre valise et gardez les papiers sur vous. Refusez aussi la nourriture offerte par un inconnu."
     ),
-    S("Prix d'un circuit en Inde du Nord avec chauffeur",
-      table(
-        ["Véhicule", "Par jour", "9 jours en route", "12 jours"],
-        [
-          ["Berline, 2–3 personnes", "₹3 250 (33 €)", "₹29 250 (293 €)", "₹39 000 (390 €)"],
-          ["Ertiga, 3–4 personnes", "₹4 000 (40 €)", "₹36 000 (360 €)", "₹48 000 (480 €)"],
-          ["Innova Crysta, 4–6 personnes", "₹4 500 (45 €)", "₹40 500 (405 €)", "₹54 000 (540 €)"],
-          ["Tempo Traveller, 12 places", "₹6 000 (60 €)", "₹54 000 (540 €)", "₹72 000 (720 €)"],
-        ],
-        "Avec 250 km par jour et l'indemnité du chauffeur de ₹500. Prix par véhicule, à environ ₹100 pour 1 €."
-      ),
+    S("Prix 2027 d'un taxi avec chauffeur en Inde du Nord",
+      fleetTable("frEu", [9, 12], "Tarifs 2027 par véhicule : 250 km par jour et ₹500 pour le chauffeur compris, à environ ₹100 pour 1 €. Péages, parking, taxes et GST en plus."),
       "À ajouter : péages, stationnement, taxes de chaque État traversé et GST. Si la voiture finit loin de Delhi, par exemple à Khajuraho, le retour du véhicule figure sur le devis.",
       "Un **voyage sur mesure en Inde** n'a donc rien d'un luxe. À quatre dans une Innova Crysta, neuf jours de route coûtent environ **101 € par personne**. L'hôtel et les vols pèsent plus lourd que la voiture. Le calcul complet se trouve dans [quand partir en Inde, saisons et budget](" + L.quand + ")."
     ),

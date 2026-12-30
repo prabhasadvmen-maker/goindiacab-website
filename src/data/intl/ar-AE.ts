@@ -1,4 +1,5 @@
 import type { InternationalPage } from "@/src/data/internationalPages"
+import { fleetTable } from "./fleet"
 import { p, h3, ul, ol, table, localRates, outstationRates, EN_RATES, WA } from "./helpers"
 
 // UAE page, written in English for residents and citizens of the UAE. The address stays /ar-ae/ (it is live and
@@ -15,12 +16,11 @@ export const arAE: InternationalPage = {
   lang: "en",
   inlineLinks: true,
   related: ["ar", "ar-SA", "ar-QA", "ar-OM", "en-GB", "en-SG"],
-  h1: "Car Rental in Delhi",
-  h1Tagline: "for UAE Travellers",
+  h1: "Car Rental in Delhi 2027",
+  h1Tagline: "Taxi with Driver for UAE",
   h1Stacked: true,
-  metaTitle: "Car Rental in Delhi with Driver for UAE Travellers, ₹11/km",
-  metaDescription:
-    "Car rental in Delhi with a driver for travellers from Dubai and Abu Dhabi: airport pickup, Taj Mahal, Jaipur, Manali from ₹11/km. Prices, visa and routes.",
+  metaTitle: "Car Rental in Delhi 2027: Taxi with Driver for UAE Guests",
+  metaDescription: "Car rental in Delhi 2027 with a driver for UAE travellers: airport taxi, Taj Mahal, Jaipur and Manali cab service, car list and rates from ₹11/km in AED.",
   metaDescriptionShort: "Delhi car rental with a driver for short trips from Dubai, Abu Dhabi and Sharjah",
   primaryKeyword: "car rental delhi",
   secondaryKeywords: [
@@ -38,6 +38,15 @@ export const arAE: InternationalPage = {
         p("**Can I visit the Taj Mahal on a weekend trip from Dubai?** Yes. Agra is about 230 km from Delhi, so you can go and return on the same day. Choose Saturday or Sunday, because the Taj Mahal is closed on Fridays."),
         p("**Do UAE residents need a visa for India?** It depends on your passport, not on your Emirates ID. Indian passport holders need no visa. Most other nationalities apply online for an e-Visa before travel."),
         p("**How do I book?** Send your flight number, dates and number of bags on WhatsApp. A 15% advance confirms the car, and the driver's details reach you before the trip."),
+      ],
+    },
+    {
+      kind: "other",
+      heading: "Taxi and car rental price list 2027 in dirhams",
+      blocks: [
+        p("Go India Cab is a taxi service in Delhi with cars for two people and vans for twenty-four. **Every rate below includes the driver and fuel.**"),
+        fleetTable("ae", [3, 7], "2027 rates per car with 250 km a day and ₹500 a day for the driver. AED 1 is about ₹25.30. Tolls, parking, state tax and GST are extra."),
+        p("Not sure which line is yours? Count the suitcases first and the people second. That order avoids most problems at the airport."),
       ],
     },
     {
@@ -129,8 +138,8 @@ export const arAE: InternationalPage = {
         table(
           ["Trip in a sedan", "Distance one way", "Published fare", "About in AED"],
           [
-            ["Delhi to Agra, one way", "230 km", "₹3,774", "AED 149"],
-            ["Delhi to Agra, same-day return", "230 km", "from ₹5,311", "from AED 210"],
+            ["Delhi to Agra, one way", "230 km", "₹4,284", "AED 169"],
+            ["Delhi to Agra, same-day return", "230 km", "from ₹6,048", "from AED 239"],
             ["Delhi to Jaipur, one way", "280 km", "₹3,500–₹5,000", "AED 138–198"],
             ["Delhi to Rishikesh, one way", "240 km", "₹5,000–₹6,500", "AED 198–257"],
             ["Delhi to Shimla, one way", "350 km", "from ₹4,500", "from AED 178"],

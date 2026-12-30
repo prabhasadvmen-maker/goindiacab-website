@@ -6,9 +6,9 @@ export const AZAMGARH: CityPageData = {
   path: "/cab-service-in-azamgarh",
   name: "Azamgarh",
   state: "Uttar Pradesh",
-  metaTitle: "Azamgarh Cab Booking: Ertiga at ₹14/km",
+  metaTitle: "Azamgarh Cab Booking 2027: Taxi Service from ₹11/km",
   metaDescription:
-    "Hire an Azamgarh Ertiga or Carens at ₹14/km for Varanasi and Gorakhpur airport drops, expressway trips and weddings. Itemised fare, 4.9 Google rating.",
+    "Azamgarh cab booking with driver: sedan ₹11/km, Ertiga ₹14/km. Taxi to Varanasi airport, Lucknow, Gorakhpur and Delhi. Itemised fare, 4.9 Google rating.",
   keywords: [
     "cab service in azamgarh",
     "taxi service in azamgarh",
@@ -19,10 +19,10 @@ export const AZAMGARH: CityPageData = {
     "outstation cabs in azamgarh",
     "azamgarh railway station taxi",
   ],
-  h1: "Azamgarh Cab Booking for Airport and Weddings",
+  h1: "Taxi Service in Azamgarh",
   h1Tagline: "Airport Drops, Expressway Trips and Outstation Taxi",
   intro:
-    "Azamgarh sits in the Purvanchal region of eastern Uttar Pradesh, on the Tamsa river, in a district known for poets and scholars, for the black pottery of Nizamabad and for weavers whose silk travels to Varanasi. For a long time the district felt far from everything. The Purvanchal Expressway changed that, and Lucknow is now a few hours away by a road built for speed. Even so, flights, big hospitals and many trains are still reached from other cities, which is why a pre-booked car is part of ordinary life here. This page explains the trips people book from Azamgarh, the distances and drive times, and how a written fare is built.",
+    "Book a cab in Azamgarh with a driver for Varanasi airport, Gorakhpur, Lucknow, Ayodhya or Delhi. Our outstation taxi rate starts at ₹11 per km for a sedan, ₹14 for an Ertiga and ₹16 for an Innova Crysta, and you see the full fare in writing before you pay. Varanasi airport is about 110 to 130 km away, and Lucknow is around 270 km by the Purvanchal Expressway. This page lists the routes, drive times, cars and every line of the fare.",
   quick: {
     q: "Which airport is best for travelers from Azamgarh?",
     a: "Most travelers use **Lal Bahadur Shastri Airport in Varanasi**, roughly 110 to 130 km away, or **Gorakhpur airport**, about 130 km away. **Lucknow** is further, around 270 km, but the expressway makes it practical for a wider choice of flights. Azamgarh has its own airfield at Manduri, so check the airline for current schedules, and share your **flight number** when you book.",
@@ -32,7 +32,7 @@ export const AZAMGARH: CityPageData = {
   layout: "route",
   route: {
     badge: "Go India Cab – Azamgarh",
-    cover: { src: "/guest-photos/delhi-airport-welcome-sign-guests-with-driver.jpg", alt: "Guests posing with their Go India Cab driver before a trip from Azamgarh", position: "50% 30%" },
+    cover: { src: "/guest-photos/family-group-with-force-urbania-at-highway-dhaba.jpg", alt: "Seven travellers standing in front of a white group van at a highway food stop", position: "50% 40%" },
     mapFrom: "New+Delhi,+Delhi",
     mapTo: "Azamgarh,+Uttar+Pradesh",
     mapTitle: "Delhi to Azamgarh Route Map",
@@ -55,12 +55,12 @@ export const AZAMGARH: CityPageData = {
     {
       heading: "Cab service in Azamgarh: the trips people book",
       blocks: [
-        p("Azamgarh is a district of many small towns and villages, and its families travel for a few well-defined reasons: flights from a bigger city, treatment at a hospital in Varanasi or Lucknow, weddings, exams and visits to relatives who have moved to Delhi, Mumbai or the Gulf. Public transport covers some of these journeys, but not at the hours people need."),
+        p("Azamgarh is a district of many small towns and villages, and its families travel for a few well-defined reasons: flights from a bigger city, treatment at a hospital in Varanasi or Lucknow, exams and visits to relatives who have moved to Delhi, Mumbai or the Gulf. Public transport covers some of these journeys, but not at the hours people need."),
         ol(
           "**Airport drops and pickups.** Varanasi, Gorakhpur or Lucknow, timed to the flight.",
           "**Railway station transfers.** Azamgarh, Mau, Aunrihar and Varanasi stations.",
           "**Hospital and medical trips.** A comfortable car with a driver who waits.",
-          "**Wedding and family travel.** Several cars for guests, or one group van.",
+          "**Family and group travel.** One Ertiga or Innova, or a van for 9 to 16 people.",
           "**Pilgrimage and day trips.** Varanasi, Ayodhya, Prayagraj and local ashrams.",
           "**Long-distance journeys.** Lucknow, Kanpur, Delhi and beyond."
         ),
@@ -153,17 +153,17 @@ export const AZAMGARH: CityPageData = {
             ["Sedan", "1 to 3 people; airport and station rides", "Two medium bags; comfortable for a day trip"],
             ["Ertiga or Carens", "Joint families of five or six", "Room for bags and for an elder who needs to stretch a leg"],
             ["Innova Crysta", "Long drives and medical trips", "Higher seats and good legroom on stretches of four hours or more"],
-            ["Tempo Traveller or Force Urbania", "Baraat, pilgrim and village-group parties of 9 to 16", "Ask for the exact seat count on your date"],
+            ["Tempo Traveller or Force Urbania", "Pilgrim, family and village groups of 9 to 16", "Ask for the exact seat count on your date"],
           ],
           "The final model is named at the time we accept the booking."
         ),
-        p("For a patient traveling to Varanasi or Lucknow, we suggest a car with a higher seat and a driver who drives smoothly. For a wedding, one Tempo Traveller is easier to manage than several small cars, because everyone arrives at the venue together."),
+        p("For a patient traveling to Varanasi or Lucknow, we suggest a car with a higher seat and a driver who drives smoothly. For a group, one Tempo Traveller is easier to manage than several small cars, because everyone travels and arrives together."),
       ],
     },
     {
-      heading: "Weddings, hospital trips and family travel",
+      heading: "Azamgarh taxi for hospital, exam and family trips",
       blocks: [
-        p("Weddings in the district are a major reason to book cars in groups, with guests arriving from Delhi, Mumbai and abroad on several flights. A family host can send us the list of arrival times, the station or airport for each person and the venue, and we plan the vehicles around it."),
+        p("Relatives often come home from Delhi, Mumbai or the Gulf on different flights and trains. Send us the list of arrival times with the station or airport for each person, and we plan one car or several around it."),
         p("Medical trips need extra care. If the traveler is unwell, tell us in advance, and we send a car with easy entry, a driver who avoids sudden braking and a plan for stops. We can also pick up at the hospital gate for the return trip once the appointment ends."),
         p("Students traveling for exams share a car and split the cost. A booking for a fixed day and time, with the exam centre address, helps the driver reach the gate in good time."),
       ],
@@ -193,7 +193,7 @@ export const AZAMGARH: CityPageData = {
             ["November to February", "Pleasant days, chilly nights", "Fog at dawn on roads and the expressway; start a little later"],
             ["March to June", "Hot and dry; temperatures can be very high", "Travel in the morning or evening; carry water"],
             ["July to September", "Monsoon; fields are green", "Waterlogged lanes in towns; slower traffic"],
-            ["Wedding and festival season", "Heavy travel around Diwali, Chhath and Holi", "Trains are full; book the car when you book the ticket"],
+            ["Festival season", "Heavy travel around Diwali, Chhath and Holi", "Trains are full; book the car when you book the ticket"],
           ],
           "General patterns; festival dates change every year."
         ),
@@ -228,7 +228,7 @@ export const AZAMGARH: CityPageData = {
     { question: "Can I book a taxi from Azamgarh to Varanasi for a hospital visit?", answer: "Yes. Tell us the hospital and the appointment time, and we choose a car with easy seats and a smooth driver. The driver waits and takes you home once the visit ends, if you book a round trip." },
     { question: "Do you offer pickups at Azamgarh, Mau and Aunrihar stations?", answer: "Yes. Send the train number and the station name, and the driver follows the running status. We confirm the exact meeting point before the trip." },
     { question: "How far is Ayodhya from Azamgarh?", answer: "About 150 km, and the drive takes three to four hours. A one-day round trip is common. On festival days, the driver advises on where to park and where to meet you." },
-    { question: "Can you arrange a vehicle for a wedding in Azamgarh?", answer: "Yes. Send the number of guests, the arrival times and the venue, and we propose a Tempo Traveller or several cars on one timetable. Seats differ by model, so we confirm them at acceptance." },
+    { question: "Can I book a Tempo Traveller for a group in Azamgarh?", answer: "Yes. Send the number of people, the date and the route, and we propose a Tempo Traveller or several cars on one timetable. Seats differ by model, so we confirm them at acceptance." },
     { question: "Are tolls and parking included in the fare?", answer: "The quote lists tolls, parking and any state charge on their own lines at current rates. Tolls on the expressway change from time to time, and this page does not print amounts." },
     { question: "Is it possible to book a one-way taxi from Azamgarh to Delhi?", answer: "Yes. Delhi is about 780 to 800 km away, and the drive takes twelve to fourteen hours. We recommend a night halt for safety, and the quote includes the driver's allowance for the period." },
     { question: "What if my train arrives late?", answer: "Share the train number. We follow the status and the driver moves the pickup time, so you are met on arrival. Any waiting terms are shown in the fare before you accept." },

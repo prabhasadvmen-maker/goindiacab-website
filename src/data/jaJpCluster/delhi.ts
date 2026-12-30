@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, L, HUB, WA, img, type JpPage } from "./shared"
 
 // City packages: published Go India Cab rates (8 h/80 km). Airport crime notes: MOFA Japan. Flights: JAL release for Narita–Delhi.
@@ -7,10 +8,10 @@ export const delhi: JpPage = {
   slug: "delhi-airport-sightseeing-from-japan",
   navTitle: "デリー空港とデリー観光",
   navNote: "空港の到着から市内への行き方、観光地、1日コース、食事と買い物",
-  metaTitle: "デリー空港から市内への行き方とデリー観光｜1日モデルコース",
-  metaDescription: "デリー空港（T3）の到着手順、市内への移動時間、客引きの避け方、デリー観光のおすすめ、休館日、1日と2日のコース、8時間2,000ルピー（約3,480円）からの車を解説。",
-  h1: "デリー観光と空港ガイド",
-  h1Tagline: "市内への行き方・1日コース",
+  metaTitle: "デリー空港タクシー2027｜市内への行き方とデリー観光",
+  metaDescription: "2027年版デリー空港から市内への行き方。タクシー、メトロ、専用車の比較、1日観光コース、車種一覧と運転手付きの料金を円の目安つきで紹介。",
+  h1: "デリー空港タクシー2027",
+  h1Tagline: "市内への行き方と観光",
   h1Stacked: true,
   h1Plain: true,
   primaryKeyword: "デリー 空港",
@@ -36,6 +37,11 @@ export const delhi: JpPage = {
         "時刻は季節で変わります。予約した航空会社の案内で確認してください。"
       ),
       "成田線の開設時の発表では、デリー着が午前3時ごろの便もあります。この時間に着くなら、その夜の宿も予約しておくこと。朝の4時にロビーで眠ろうとするより、エアロシティの部屋で5時間休むほうが、翌日を二倍楽しめます。[成田〜デリー線の記事](https://honichi.com/news/2026/01/26/jal_india/)も参考にしてください。"
+    ),
+    S("空港からそのまま旅へ：2027年のタクシー・専用車料金",
+      "空港で迎えた車で、翌日からアグラやジャイプールへ向かうこともできます。市外へ出る日は次の1日料金です。",
+      fleetTable("ja", [2, 4], "2027年の1台あたりの料金です。1日250kmと運転手の手当500ルピーを含みます。1ルピー=約1.74円。高速料金、駐車料金、州税、GSTは別です。"),
+      "深夜に着く便なら、まず空港近くのホテルで休み、朝から同じ車で出発する方法が体に楽です。"
     ),
     { photo: img("four-guests-airport-sign", "到着の喜びを分かち合う4人", "ガラス張りの空港ビルの前で、車の形をしたGoIndiaCabの札を持って笑う女性4人"), ...S("デリー空港（T3）に到着してから出口まで",
       ol(

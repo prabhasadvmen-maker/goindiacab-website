@@ -1,4 +1,5 @@
 import type { InternationalPage } from "@/src/data/internationalPages"
+import { fleetTable } from "./fleet"
 import { p, h3, ol, table, localRates, outstationRates, WA } from "./helpers"
 import { FR_RATES, FR_UI } from "./fr-rates"
 
@@ -12,11 +13,10 @@ export const frFR: InternationalPage = {
   inlineLinks: true,
   related: ["fr-BE", "fr-CH", "it-IT", "es-ES"],
   h1: "Voiture avec chauffeur",
-  h1Tagline: "en Inde, depuis Delhi",
+  h1Tagline: "Taxi en Inde, prix 2027",
   h1Stacked: true,
-  metaTitle: "Voiture avec chauffeur en Inde : prix et circuits",
-  metaDescription:
-    "Voiture avec chauffeur en Inde : Rajasthan, Taj Mahal et Inde du Nord au départ de Delhi. Berline dès ₹11/km, prix en euros, circuits, visa et saison.",
+  metaTitle: "Voiture avec chauffeur en Inde 2027 : taxi, prix, circuits",
+  metaDescription: "Voiture avec chauffeur en Inde 2027 : taxi privé depuis Delhi vers Agra, Jaipur et le Rajasthan. Liste des véhicules, prix par jour dès 33 €, visa, saison.",
   metaDescriptionShort: "Circuit sur mesure au Rajasthan et en Inde du Nord avec chauffeur",
   primaryKeyword: "voiture avec chauffeur Inde",
   secondaryKeywords: ["chauffeur privé Inde", "circuit Rajasthan avec chauffeur", "transfert aéroport Delhi", "Delhi Agra en voiture"],
@@ -63,10 +63,10 @@ export const frFR: InternationalPage = {
     },
     {
       kind: "other",
-      heading: "Prix d'une voiture avec chauffeur en Inde",
+      heading: "Taxi et voiture avec chauffeur en Inde : prix 2027",
       blocks: [
         p("Le **prix d'une voiture avec chauffeur en Inde** est d'environ **₹3 250 par jour en berline, soit 33 €**. Ce montant couvre 250 km à ₹11, le carburant et l'indemnité du chauffeur, ₹500 par jour. Les péages, le stationnement, les taxes des États et la GST figurent à part."),
-        table(["Véhicule","Voyageurs","Par jour","7 jours","15 jours"], [["Berline","1 à 3","₹3 250 (33 €)","₹22 750 (228 €)","₹48 750 (489 €)"],["Ertiga","3 à 5","₹4 000 (40 €)","₹28 000 (281 €)","₹60 000 (602 €)"],["Innova Crysta","4 à 6","₹4 500 (45 €)","₹31 500 (316 €)","₹67 500 (677 €)"],["Tempo Traveller, 12 places","7 à 11","₹6 000 (60 €)","₹42 000 (421 €)","₹90 000 (902 €)"]], "Prix par véhicule, avec un minimum de 250 km par jour. Conversion à environ ₹99,75 pour 1 € ; le taux change chaque jour."),
+        fleetTable("frEu", [7, 15], "Tarifs 2027 par véhicule : 250 km par jour et ₹500 pour le chauffeur compris, à environ ₹100 pour 1 €. Péages, parking, taxes et GST en plus."),
         p("Le tarif s'entend **par voiture**. À quatre dans une Innova Crysta, quinze jours de route représentent environ 169 € par personne. C'est souvent moins que le vol intérieur et les taxis que l'on prendrait à la place."),
       ],
     },
@@ -102,7 +102,7 @@ export const frFR: InternationalPage = {
       heading: "Taj Mahal : prix du billet et excursion depuis Delhi",
       blocks: [
         p("Le **prix du Taj Mahal** pour un visiteur français est de ₹1 100, plus ₹200 pour entrer dans le mausolée. Cela fait environ 13 €. Gardez votre passeport avec vous et achetez le billet sur le site officiel des monuments."),
-        p("Si votre temps est compté, l'aller-retour depuis Delhi dans la journée coûte **₹5 311 en berline**, péages non compris. Il faut près de quatre heures de route dans chaque sens. Partez tôt : la lumière est plus douce, la file est plus courte et vous rentrez avant la nuit."),
+        p("Si votre temps est compté, l'aller-retour depuis Delhi dans la journée coûte **₹6 048 en berline**, péages non compris. Il faut près de quatre heures de route dans chaque sens. Partez tôt : la lumière est plus douce, la file est plus courte et vous rentrez avant la nuit."),
       ],
     },
     {

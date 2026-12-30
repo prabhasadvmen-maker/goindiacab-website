@@ -1,4 +1,5 @@
 import { h3, ol, table } from "@/src/data/enUsCluster/types"
+import { fleetTable } from "@/src/data/intl/fleet"
 import { S, Q, HUB, WA, img, type MyPage } from "./shared"
 
 // Fares: published Delhi to Varanasi and Delhi to Ayodhya fares; loop estimate = 1,800 km at the approved rate per km + ₹500 driver allowance x 6 days. ₹22.40 per ringgit.
@@ -7,11 +8,10 @@ export const varanasi: MyPage = {
   slug: "varanasi-ayodhya-tour-from-malaysia",
   navTitle: "Varanasi and Ayodhya yatra from Malaysia",
   navNote: "Kashi, Ram Mandir, Haridwar and Rishikesh: routes, rites, days and car fares",
-  metaTitle: "Varanasi Ayodhya Tour from Malaysia: Kashi Yatra by Car",
-  metaDescription:
-    "Varanasi and Ayodhya tour from Malaysia: Kashi Vishwanath, Ram Mandir, Haridwar and Rishikesh. Days, routes, rites, darshan tips, car fares in RM and FAQs.",
-  h1: "Varanasi & Ayodhya Tour",
-  h1Tagline: "Kashi Yatra from Malaysia",
+  metaTitle: "Varanasi Ayodhya Taxi 2027: Kashi Yatra from Malaysia",
+  metaDescription: "Varanasi and Ayodhya by taxi in 2027: Kashi yatra plan from Malaysia, darshan tips, temple hours and cab fares in ringgit for families and groups.",
+  h1: "Varanasi & Ayodhya Taxi",
+  h1Tagline: "Kashi Yatra 2027, Malaysia",
   h1Stacked: true,
   primaryKeyword: "varanasi",
   ctaHeading: "Plan your family yatra with us",
@@ -37,6 +37,11 @@ export const varanasi: MyPage = {
         "Distances by road, approximate."
       ),
       "Two groups come out of this table. **East:** Ayodhya, Varanasi and Prayagraj. **North:** Haridwar and Rishikesh. With one week, choose one group. With ten days or more, do both."
+    ),
+    S("Kashi yatra by taxi: full 2027 vehicle list",
+      "A yatra often means three generations in one vehicle. Choose by the number of knees that need space, not only by the number of seats.",
+      fleetTable("my", [4, 6], "2027 rates per car with 250 km a day and ₹500 a day for the driver. RM1 is about ₹22.40. Tolls, parking, state tax and GST are extra."),
+      "Temple groups from one taman or sangam usually take the 12 or 16-seat van. Everyone hears the same bhajan and arrives at the ghat together."
     ),
     S("Delhi to Varanasi: flight, train or car?",
       table(
