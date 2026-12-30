@@ -7,22 +7,21 @@ export const tajMahal: LkPage = {
   slug: "taj-mahal-tour-from-sri-lanka",
   navTitle: "Taj Mahal, Agra and Jaipur from Sri Lanka",
   navNote: "The ₹540 SAARC ticket, sunrise plan, Agra day trip, five-day route to Jaipur and car fares",
-  metaTitle: "Taj Mahal Tour from Sri Lanka: ₹540 Ticket, Agra & Jaipur",
+  metaTitle: "Taj Mahal Agra Tour from Sri Lanka: ₹540 Ticket & Cost",
   metaDescription:
     "Taj Mahal ticket price for Sri Lankans is ₹540 plus ₹200, not ₹1,100. Sunrise tips, Delhi to Agra by car, a 5-day route to Jaipur and costs in LKR.",
-  h1: "Sunrise at the Taj,",
-  h1Tagline: "Sunset in Jaipur",
+  h1: "Taj Mahal Agra Tour",
+  h1Tagline: "from Sri Lanka by Car",
   h1Stacked: true,
   h1Plain: true,
   primaryKeyword: "taj mahal ticket price for sri lankan",
   ctaHeading: "Plan your Agra and Jaipur drive",
-  intro:
-    "There is a moment under the great gate of the **Taj Mahal** when everybody stops talking. You have seen the picture on biscuit tins and calendars all your life, and then it is simply there, white and enormous and somehow light. This guide helps Sri Lankan travellers reach that moment at the right hour and at the right price, and continue to **Agra Fort** and pink **Jaipur** without wasting a day.",
+  intro: "A **Taj Mahal tour from Sri Lanka** is easy to plan: fly from Colombo to Delhi, then drive about 230 km to **Agra**. With a Sri Lankan passport the **Taj Mahal ticket price** is ₹540, not ₹1,100. This guide covers tickets, opening hours, the sunrise visit, **Agra Fort**, car fares in LKR and a five-day **Delhi, Agra and Jaipur** route.",
   quick: {
     q: "What does the Taj Mahal cost for Sri Lankans, and how do I get there?",
     a: "With a Sri Lankan passport you pay the **SAARC rate: ₹540 (LKR 1,930)** for the grounds plus **₹200 (LKR 720)** for the main mausoleum. Other foreigners pay ₹1,100 plus ₹200. Fly from **Colombo to Delhi**, then drive **230 km to Agra** in about four hours. A same-day return by private sedan costs **₹5,311 (LKR 18,990)** for the car, before tolls and parking. The Taj Mahal is **closed on Fridays**.",
   },
-  hero: img("uae/parents-and-children-taj-mahal-agra", 1400, 1000, "A family morning at the Taj Mahal, Agra", "Parents with a teenage son and a daughter wearing a flower headband in front of the white Taj Mahal and its long pool"),
+  hero: { src: "/tour-photos/taj-mahal-agra-young-travellers-by-the-pool.jpg", width: 1024, height: 682, caption: "A travel group at the Taj Mahal, Agra", alt: "Group of cheerful young travellers standing together beside the long pool with the white Taj Mahal behind them" },
   sections: [
     S("Taj Mahal ticket price for Sri Lankans: ₹540, not ₹1,100",
       "Many Sri Lankan families overpay in Agra because the first board they read says \"Foreign Tourist\". There is a separate category for citizens of **SAARC and BIMSTEC** countries, and we belong to it. These are the prices on the [official Taj Mahal website](https://www.tajmahal.gov.in/ticketing.aspx):",
@@ -52,7 +51,7 @@ export const tajMahal: LkPage = {
       ),
       "The full-moon slot is short, the distance is long, and clouds do not refund tickets. For a first visit, sunrise is the better gift."
     ),
-    S("From Colombo to Agra: every way compared",
+    S("Delhi to Agra by car, train or bus: compared",
       table(
         ["Way", "Time from Delhi", "Good", "Less good"],
         [
@@ -65,7 +64,7 @@ export const tajMahal: LkPage = {
       "There is no non-stop flight from Colombo to Agra. You land in **Delhi**, clear immigration there and continue by road. The **Yamuna Expressway** is a smooth six-lane road with clean food courts, and for people used to the Kandy road it feels like a runway.",
       "A direct airport run is possible for early arrivals. If your flight lands at 7 am, you can be in Agra for lunch, rest, and see the Taj the next morning. We describe that option on [Delhi Airport to Agra taxi](/delhi-airport-to-agra-taxi)."
     ),
-    S("A day trip from Delhi, hour by hour",
+    S("Taj Mahal day trip from Delhi, hour by hour",
       table(
         ["Time", "What you do"],
         [
@@ -83,7 +82,7 @@ export const tajMahal: LkPage = {
       "It works, and thousands do it. It is also fifteen hours long. With grandparents or toddlers, stay a night. You then have the Taj at sunrise instead of at noon, and the whole trip changes its character.",
       "Our [one-day guide from Delhi to Agra](/delhi-to-agra-one-day-trip-guide) has more timing advice."
     ),
-    S("Sunrise: why it is worth a 5 am alarm",
+    S("Taj Mahal at sunrise: worth the 5 am alarm",
       "At noon, the Taj Mahal is white. At dawn it is grey, then blue, then the pink inside a seashell, and for a few minutes gold. The marble is slightly see-through, so it drinks the light instead of only reflecting it.",
       ol(
         "Buy the ticket the evening before, online, to save the first queue.",
@@ -95,13 +94,13 @@ export const tajMahal: LkPage = {
       "In late December and January, fog can hide the dome until ten. If the morning is white, have breakfast first and come back later. If you still see nothing, remember that you have an excuse to visit again.",
       "A quiet alternative is **Mehtab Bagh**, the garden across the river. In the evening the dome glows beyond the water, and with the SAARC ticket it costs ₹25."
     ),
-    S("The story you should know before you enter",
+    S("Taj Mahal history: the story to know before you enter",
       "Mumtaz Mahal, wife of the emperor **Shah Jahan**, died in 1631 after the birth of her fourteenth child. The emperor, people said, turned grey within months. He ordered a tomb that would look like paradise as the Quran describes it: a garden, four streams, a house of light.",
       "About twenty thousand people worked on it, and the main building took some two decades. The stone came from Makrana in Rajasthan, and the inlays from half of Asia. Old lists of the gems mention **sapphires from Sri Lanka**. When you bend over a marble flower, a small piece of our island may be looking back at you.",
       "Shah Jahan spent his last years as a prisoner of his own son in **Agra Fort**. From a balcony there, he could see the tomb down the river. He lies beside Mumtaz today, and his grave is the only thing in the whole complex that is not symmetrical.",
       "Look for three details: the lettering around the arches grows larger towards the top so that it seems even; the four towers lean slightly outward; and the flowers in the stone are cut so finely that you cannot feel the joints."
     ),
-    { photo: img("uae/travellers-group-agra-fort-gate", 1032, 688, "Visitors at the gate of Agra Fort", "Group of travellers in summer dresses and shirts standing before the massive red sandstone gate towers of Agra Fort"), ...S("Agra Fort: the palace behind the red walls",
+    { photo: img("uae/travellers-group-agra-fort-gate", 1032, 688, "Visitors at the gate of Agra Fort", "Group of travellers in summer dresses and shirts standing before the massive red sandstone gate towers of Agra Fort"), ...S("Agra Fort: what to see behind the red walls",
       "After the Taj, many people are tired and skip the fort. Please do not. It costs ₹90 with your passport, and it explains everything you saw in the morning.",
       "Outside it is a machine for war, with walls more than twenty metres high. Inside it turns soft: marble pavilions, mirror rooms, a mosque like a string of pearls, and a garden once planted for the women of the court. From the **Musamman Burj**, the tower where Shah Jahan is said to have died, the Taj Mahal floats in the distance.",
       ol(
@@ -130,7 +129,7 @@ export const tajMahal: LkPage = {
       "A rooftop with a \"Taj view\" is lovely in October and invisible in foggy January. Pay for it in the right month.",
       "For food, look for busy vegetarian restaurants with an open kitchen. Mughlai dishes such as korma are rich and mild. Ask for \"chilli separate\" and season your own plate, as you like it."
     ),
-    S("Fatehpur Sikri: a royal city without people",
+    S("Fatehpur Sikri: the empty royal city near Agra",
       "On the way from Agra to Jaipur, about 40 km out, a ridge carries a whole city of red stone. Emperor Akbar built **Fatehpur Sikri** in the 1570s and left it after some fifteen years, perhaps because the water failed.",
       "You walk through empty courtyards, past a five-storey pavilion, a hall with one astonishing pillar and a pond where musicians once played on an island. Next door, in the mosque, stands the white tomb of the saint Salim Chishti, where visitors tie threads and make a wish.",
       ol(
@@ -146,7 +145,7 @@ export const tajMahal: LkPage = {
       "**Hawa Mahal**, the Palace of Winds, is really a tall screen. Behind its 953 small windows, the royal women watched processions without being seen. Come in the morning, when the sun is on the front, and take your picture from the café across the road.",
       "In the **City Palace**, look for the Peacock Gate. In the royal observatory, **Jantar Mantar**, a stone sundial as high as a house shows the time to within a few seconds. Both are a short walk from Hawa Mahal.",
       "The bazaars sell exactly what suitcases are made for: block-printed cotton, quilts, bangles of lac, leather slippers and blue pottery. Jaipur is also a gem city. If you come from Ratnapura you already know the rule: no certificate, no serious money.") },
-    { photo: img("uae/friends-jal-mahal-lake-jaipur", 1024, 683, "At Man Sagar lake with Jal Mahal behind", "Two men and two women with arms around each other at a pink railing, with the water palace Jal Mahal in the lake behind them"), ...S("Amber Fort without the queue, and the palace in the lake",
+    { photo: img("uae/friends-jal-mahal-lake-jaipur", 1024, 683, "At Man Sagar lake with Jal Mahal behind", "Two men and two women with arms around each other at a pink railing, with the water palace Jal Mahal in the lake behind them"), ...S("Amber Fort and Jal Mahal: go early",
       "**Amber Fort** lies 11 km outside Jaipur on a honey-coloured hill. Be there at eight, when it opens. You can walk up in fifteen minutes or take a jeep. We suggest leaving the elephants in peace.",
       "Its most famous room is the **Sheesh Mahal**, covered with thousands of small mirrors. A single candle was enough to fill it with stars. Go there first, before the groups arrive, and see the courtyards afterwards.",
       "On the way back, stop at the **Jal Mahal**, a palace that seems to swim in Man Sagar lake. You cannot go inside, so five minutes and a photo are enough. Street sellers here offer good roasted corn and bad sunglasses.",
@@ -167,7 +166,7 @@ export const tajMahal: LkPage = {
       "Check that day 3 is not a Friday. If it is, begin a day later or turn the circle around. The loop is known as the **Golden Triangle**, and our page [Golden Triangle in 5 days](/golden-triangle-5-days) lists the stops in more detail.",
       "With two extra days, add Ranthambore for tigers, or spend them on markets with our [Delhi trip guide](" + L.delhi + ")."
     ),
-    S("Car fares in rupees and LKR",
+    S("Taj Mahal tour price: car fares in rupees and LKR",
       table(
         ["Car", "Agra and back, same day", "Golden Triangle, 5 days"],
         [
@@ -181,7 +180,7 @@ export const tajMahal: LkPage = {
       "Four friends in a sedan pay about LKR 14,530 each for five days of transport. The [toll page for Delhi to Agra](/delhi-to-agra-toll-charges) shows what the expressway adds.",
       "The driver arranges their own food and room, so you do not have to think about it. A tip at the end is your choice and not a duty."
     ),
-    S("How to photograph the Taj Mahal without two hundred strangers",
+    S("Taj Mahal photos without two hundred strangers",
       "Everybody takes the same picture from the same spot under the gate. Take it too, and then try these places.",
       ol(
         "**The left side of the garden:** trees frame the dome, and few people walk there.",
@@ -219,7 +218,7 @@ export const tajMahal: LkPage = {
       ),
       "Large pieces can be shipped, but a promise is not a receipt. Pay by card, photograph the piece with the seller beside it, and write the item number on the bill."
     ),
-    S("Mistakes we see every month",
+    S("Agra tour mistakes we see every month",
       ol(
         "**Arriving on a Friday.** The gate is shut, and no guide can open it.",
         "**Wearing shoes with many laces.** You need covers or bare feet on the marble platform.",
@@ -245,12 +244,26 @@ export const tajMahal: LkPage = {
       ),
       "School holidays in **April** and **August** are possible with an early rhythm: monuments from six to ten, a pool or a nap at midday, bazaars after five. If you dream of cool air at that time, combine Agra with the hills instead. See [Shimla and Manali from Sri Lanka](" + L.hills + ")."
     ),
-    S("Before you book: papers, budget and a car",
+    S("Delhi Agra Jaipur tour package or private car?",
+      "A **Delhi Agra Jaipur tour package** sells one price for hotels, transport, a guide and some meals. Read which entry tickets are included, and at which rate: with a Sri Lankan passport you should pay the SAARC price, so a package calculated with the foreigner ticket is too expensive.",
+      "With a private car you choose the hotels yourself and decide how long to stay at the **Taj Mahal in Agra**. For a family of four this is often the calmer way. For one person, a shared group tour normally costs less."
+    ),
+    S("Taj Mahal, Agra: a two-day tour for families",
+      "One day is enough to see the monument. Two days are enough to enjoy the town. This is how we would plan **Agra** for a family with children or parents:",
+      ol("**Day 1, 8:00:** leave Delhi after breakfast. Reach Agra before lunch and check in.", "**Day 1, 15:00:** Agra Fort first, because its walls give you a distant view of the marble dome.", "**Day 1, 17:00:** Mehtab Bagh, the garden across the river, for the evening light. It is quiet and has its own ticket.", "**Day 2, sunrise:** the Taj Mahal, if it is not a Friday. Go back to the hotel for breakfast.", "**Day 2, 11:00:** return to Delhi, or continue to Jaipur by way of Fatehpur Sikri."),
+      "The car stays with you on both days. At the minimum of 250 km per day, a sedan costs **₹6,500 for two days, about LKR 23,250**, including the driver's allowance. Tolls, parking and state tax are extra."
+    ),
+    S("What is included in an Agra tour by private car?",
+      "Included in our written quote are the vehicle, fuel, the driver and the agreed kilometres. The driver's daily allowance is listed. **Not included** are monument tickets, a guide, meals, hotel rooms and tips.",
+      "Ask for the toll and tax amounts before you confirm. Two offers can look alike until you see that one of them has left these lines out."
+    ),
+    S("How to book your Taj Mahal and Agra tour",
       "Apply for the visa about three weeks ahead. Our [India visa guide](" + L.visa + ") explains the US$10 and US$25 fees. For the total cost of a trip with hotels and food, see [India tour packages from Sri Lanka](" + L.cost + ").",
       "Then send us your dates on [WhatsApp](" + WA + "). We check them against the Friday rule, suggest a start time and reply with a written fare. A 15% advance confirms the car. All vehicles and general conditions are on the main page, [car with driver in India for Sri Lankans](" + HUB + ")."
     ),
   ],
   faqs: [
+    Q("Which car is best for an Agra tour with four people?", "An Ertiga works for four people with small bags. Choose an Innova Crysta if you carry large suitcases or travel with older parents."),
     Q("What is the Taj Mahal ticket price for Sri Lankan citizens?", "₹540 for the grounds and ₹200 more for the main mausoleum, a total of ₹740 or about LKR 2,650."),
     Q("Do I have to show my passport for the SAARC ticket?", "Yes. Bring the original passport for every adult, and for children as proof of age."),
     Q("Is the Taj Mahal open on Poya days?", "Poya is not a closing day in India. Only Fridays are closed, so check the weekday."),

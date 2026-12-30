@@ -64,7 +64,7 @@ export function EnMyClusterPage({ slug }: { slug: string }) {
     description: page.metaDescription,
     inLanguage: "en-MY",
     isPartOf: { "@type": "WebSite", name: siteConfig.fullName, url: siteConfig.url },
-    about: page.guide ? { "@type": "Country", name: "India" } : { "@type": "Service", name: page.h1 },
+    about: page.guide ? { "@type": "Country", name: "India" } : { "@type": "Service", name: [page.h1, page.h1Tagline].filter(Boolean).join(" ") },
     datePublished: PUBLISHED,
     dateModified: PUBLISHED,
     image: photos.map((p) => ({ "@type": "ImageObject", contentUrl: abs(p.src), caption: p.alt, width: p.width, height: p.height })),
@@ -72,7 +72,7 @@ export function EnMyClusterPage({ slug }: { slug: string }) {
   const service = {
     "@context": "https://schema.org",
     "@type": "Service",
-    name: page.h1,
+    name: [page.h1, page.h1Tagline].filter(Boolean).join(" "),
     serviceType: "Private car with driver",
     url,
     areaServed: { "@type": "Country", name: "India" },
@@ -83,7 +83,7 @@ export function EnMyClusterPage({ slug }: { slug: string }) {
   const article = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: page.h1,
+    headline: [page.h1, page.h1Tagline].filter(Boolean).join(" "),
     description: page.metaDescription,
     inLanguage: "en-MY",
     mainEntityOfPage: { "@id": `${url}#webpage` },

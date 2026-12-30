@@ -10,19 +10,18 @@ export const shimlaManali: AePage = {
   metaTitle: "Shimla Manali Tour from Dubai: 6-Day Plan, Snow & Car Cost",
   metaDescription:
     "Shimla Manali tour from Dubai: 6 days by private car from ₹19,500 (AED 771) per car. Snow months, tourist places, Rohtang permit, routes and FAQs.",
-  h1: "From Dubai Heat to Hill Air",
-  h1Tagline: "Your Shimla Manali Tour",
+  h1: "Shimla Manali Tour",
+  h1Tagline: "from Dubai: 6-Day Car Plan",
   h1Stacked: true,
   h1Plain: true,
   primaryKeyword: "shimla manali tour package",
   ctaHeading: "Ask for your hill trip price",
-  intro:
-    "When the car thermometer in Dubai shows 45 degrees, **Shimla** and **Manali** may be 20 degrees cooler. Pine forest, apple orchards, a cold river and, in the right month, real snow. This guide shows how to turn a flight to Delhi into a relaxed hill holiday by private car, what it costs, and which roads need patience.",
+  intro: "A **Shimla Manali tour from Dubai** starts with a flight to Delhi and continues into the hills by private car. When it is 45 degrees in Dubai, **Shimla** and **Manali** can be 20 degrees cooler, and in January and February you may see real **snow**. This guide gives you a six-day plan, **Manali** tourist places, permits, car prices and a fair look at every **tour package**.",
   quick: {
     q: "How do I plan a Shimla Manali tour from Dubai?",
     a: "Fly to **Delhi** and take a private car north. A comfortable **Shimla Manali route needs six days**: two nights in Shimla, three in Manali and one travel day back. The car costs about **₹19,500 (AED 771) for a sedan** or **₹27,000 (AED 1,067) for an Innova Crysta**, before tolls and taxes. For snow, travel from **late December to February**.",
   },
-  hero: img("friends-rafting-himalayan-river-india", 960, 640, "Rafting on a mountain river in India", "Three women and a bearded man in red life jackets posing on a raft on a green mountain river"),
+  hero: { src: "/tour-photos/manali-snow-valley-with-visitors-and-mountains.jpg", width: 738, height: 414, caption: "Visitors in the snow near Manali", alt: "Wide snow field full of visitors below forest and white mountain peaks near Manali" },
   sections: [
     S("Shimla or Manali? What each hill town does best",
       table(
@@ -53,7 +52,7 @@ export const shimlaManali: AePage = {
         ]
       )
     ),
-    S("What the car costs from Delhi",
+    S("Shimla Manali tour price: car from Delhi",
       table(
         ["Car", "Shimla only, 4 days", "Manali only, 5 days", "Both, 6 days"],
         [
@@ -67,7 +66,7 @@ export const shimlaManali: AePage = {
       "Going up only? One-way sedan fares start from **₹4,500 to Shimla** and **₹6,500 to Manali**, about AED 178 and AED 257. This works if you return by bus or stay for weeks.",
       "For a family of four with winter clothes, we prefer the **Innova Crysta** in the hills. It has more ground clearance, a stronger engine and space for four large bags. A sedan reaches both towns on normal roads, but you will feel every curve."
     ),
-    S("Six days in the hills: day by day",
+    S("Shimla Manali itinerary: six days, day by day",
       ol(
         "**Day 1, Delhi to Shimla:** start at 6 am. Breakfast near Karnal, lunch after Chandigarh, arrival before dark.",
         "**Day 2, Shimla:** Mall Road, the Ridge, Christ Church and a walk to Jakhu. A side trip to Kufri if you want ponies or a first look at snow.",
@@ -215,7 +214,7 @@ export const shimlaManali: AePage = {
       "If you want this, sleep one night in **Naggar** instead of spending all three in Manali. It is quieter, the view is wider, and the famous places are still within an hour.",
       "In October, the town of Kullu celebrates **Dussehra** for a week. Village gods are carried down on wooden seats with drums and horns. Traffic is slow, hotels are full, and the memory stays for years."
     ),
-    S("Shimla only: a four-day trip for a short holiday",
+    S("Shimla tour only: four days for a short holiday",
       "Not everyone has a week. This plan fits between a Thursday flight and a Monday return.",
       ol(
         "**Day 1:** Delhi to Shimla, with breakfast and lunch on the way. Evening walk on the Ridge.",
@@ -227,7 +226,7 @@ export const shimlaManali: AePage = {
       "Families from the UAE often like Mashobra more than the centre. You wake up between cedars, breakfast takes an hour, and the city is 30 to 45 minutes away if somebody wants to shop.",
       "With a seven-hour drive on the last day, book a flight that leaves **after 11 pm**, or sleep in Delhi and fly the next day."
     ),
-    S("Manali only: five days for snow and quiet",
+    S("Manali tour only: five days for snow and quiet",
       "If snow is the only goal, go directly to **Manali** and leave Shimla for another year. The trip has two long road days, so three nights at the top are the minimum.",
       table(
         ["Day", "Plan", "Night"],
@@ -272,6 +271,9 @@ export const shimlaManali: AePage = {
         "**A ziyarat:** some families visit [Ajmer Sharif](/en-ae/ajmer-sharif-from-dubai) first and then drive north. Plan at least ten days for both."
       ),
       "Do not put two long road days next to each other. After Manali, everybody deserves one morning without a suitcase."
+    ),
+    S("Manali tour package from Dubai: price per person or per car?",
+      "Agents quote per person, taxi companies per vehicle. To compare them fairly, multiply the **Manali tour package** by the number of travellers, then add hotels and meals to the car price. For four people sharing one car, the second total is often lower. For a single traveller, it seldom is."
     ),
     S("How to book the car for your hill tour",
       "Send a [WhatsApp message](" + WA + ") with your dates, flight, number of people and hotel towns. Mention children, elderly parents and anybody who gets carsick. We then suggest a car and a realistic daily plan.",

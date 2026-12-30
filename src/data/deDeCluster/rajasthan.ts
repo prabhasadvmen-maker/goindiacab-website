@@ -8,8 +8,9 @@ export const rajasthan: DePage = {
   metaTitle: "Rajasthan-Rundreise mit Fahrer: Route & Kosten",
   metaDescription:
     "Rajasthan-Rundreise mit Fahrer ab Delhi: Routen für 10, 14 und 16 Tage, beste Reisezeit und Kosten ab ₹11/km. Jaipur, Jodhpur, Udaipur individuell erleben.",
-  h1: "Rajasthan-Rundreise mit privatem Fahrer",
-  h1Tagline: "Jaipur, Jodhpur, Jaisalmer & Udaipur",
+  h1: "Rajasthan-Rundreise",
+  h1Tagline: "Route, Fahrer & Kosten",
+  h1Stacked: true,
   primaryKeyword: "rajasthan rundreise",
   ctaHeading: "Ihre Rajasthan-Rundreise anfragen",
   intro:
@@ -345,6 +346,7 @@ export const rajasthan: DePage = {
       "Unser Team schreibt auf Englisch und Hindi. Sie können Ihre Anfrage gern auf Deutsch schicken; wir übersetzen sie und antworten in einfachem Englisch. Reisen Sie aus einem Nachbarland an, gibt es eigene Seiten für [Österreich](/de-at/private-car-with-driver-delhi-india) und die [Schweiz](/de-ch/private-car-with-driver-delhi-india)."),
   ],
   faqs: [
+    Q("Kann ich in Rajasthan einen Mietwagen mit Fahrer buchen?", "Ja. Sie mieten das Auto zusammen mit dem Privatfahrer für die ganze Rajasthan-Reise. Selbst fahren müssen Sie nicht."),
     Q("Wie viele Tage braucht man für eine Rajasthan-Rundreise?", "10 Tage reichen für Jaipur, Pushkar, Jodhpur und Udaipur. Mit Jaisalmer und der Wüste sind 14 Tage sinnvoll, mit Mandawa, Bikaner und Taj Mahal 16 Tage."),
     Q("Was kostet ein Auto mit Fahrer in Rajasthan?", "₹11 pro km in der Limousine, ₹14 im Ertiga und ₹16 im Innova Crysta. Fahrerpauschale, Maut, Parken, Steuern der Bundesstaaten und GST kommen hinzu."),
     Q("Was ist die beste Reisezeit für Rajasthan?", "Oktober bis März. November und Februar sind besonders angenehm. Von April bis Juni sind Temperaturen über 40 °C häufig."),

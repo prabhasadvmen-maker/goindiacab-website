@@ -311,6 +311,14 @@ export const nordindien: DePage = {
         "**Warme Kleidung weglassen.** Im Januar sind auch in Delhi und Agra die Morgen kalt.",
         "**Alles vorab festlegen.** Ein freier Nachmittag pro Ort macht die Reise besser."
       )),
+    S("Gruppenreise, Kleingruppe oder individuell durch Nordindien?",
+      "Bei einer **Gruppenreise** übernimmt der Veranstalter Flüge, Hotels und Reiseleitung. Das ist bequem, wenn Sie nichts selbst planen möchten. Eine **Indien-Rundreise in der Kleingruppe** ist persönlicher, der Tagesablauf bleibt aber festgelegt.",
+      "**Individuell** reisen Sie mit eigenem Auto und Fahrer. Sie buchen Flüge und Hotels selbst und ändern den Plan, wenn Ihnen ein Ort besonders gefällt. Für Freunde oder Familien ab sieben Personen lohnt sich ein Kleinbus: Der Preis gilt pro Fahrzeug, nicht pro Person."
+    ),
+    S("Indien-Rundreise für Einsteiger: so fangen Sie an",
+      "Legen Sie zuerst die Zahl der vollen Tage im Land fest, ohne An- und Abreise. Teilen Sie sie durch zwei: So viele Orte passen ungefähr in eine entspannte **Indien-Rundreise**. Bei zehn Tagen sind das fünf, nicht acht.",
+      "Wählen Sie danach einen Schwerpunkt. Paläste und Wüste führen nach Rajasthan, Tempel und Fluss nach Varanasi, frische Luft in die Berge. Erst am Ende kommen Hotels an die Reihe. Wer mit dem Hotel beginnt, baut die Route oft um einen Pool herum."
+    ),
     S("Nordindien-Rundreise individuell anfragen",
       ol(
         "Wählen Sie eine der vier Routen oder nennen Sie Ihre Wunschorte.",
@@ -323,6 +331,7 @@ export const nordindien: DePage = {
       "Wir sind ein Taxiunternehmen und kein Reiseveranstalter. Sie buchen bei uns Auto und Fahrer, während Flüge, Hotels und Eintritte in Ihrer Hand bleiben. So sehen Sie genau, wofür Sie bezahlen."),
   ],
   faqs: [
+    Q("Gibt es Nordindien-Rundreisen in der Kleingruppe?", "Feste Gruppenreisen mit Mitreisenden bieten wir nicht an. Wenn Ihre Kleingruppe schon feststeht, stellen wir einen Tempo Traveller oder mehrere Autos mit Fahrer."),
     Q("Wie viele Tage braucht man für Nordindien?", "Mindestens sieben Tage für Delhi, Agra und Jaipur. Mit Rajasthan, Rishikesh und Varanasi sind drei Wochen sinnvoll."),
     Q("Was ist die beste Reisezeit für eine Nordindien-Rundreise?", "Oktober bis März. November und Februar bieten meist mildes Wetter und gute Sicht."),
     Q("Was kostet eine Nordindien-Rundreise mit Fahrer?", "Ab ₹11 pro Kilometer mit mindestens 250 Kilometern pro Tag, plus ₹500 Fahrerpauschale pro Tag, Maut, Parken und Steuern."),

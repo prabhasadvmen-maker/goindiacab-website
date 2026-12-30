@@ -12,12 +12,11 @@ export const delhiPlaces: AePage = {
     "15 places to visit in Delhi in two easy days: Red Fort, Qutub Minar, Lotus Temple and more, with the new monument pass, closed days and car from AED 79.",
   h1: "15 Places to Visit in Delhi",
   h1Tagline: "in Two Easy Days by Car",
-  h1Stacked: true,
   h1Plain: true,
+  h1Stacked: true,
   primaryKeyword: "places to visit in delhi",
   ctaHeading: "Book a car for your Delhi days",
-  intro:
-    "Delhi is not one city but several, built next to and on top of each other. If you jump between them, you see mostly traffic. If you group them, two days are enough for the best of it. Here are **15 places to visit in Delhi**, sorted by area, with closed days, the current **monument pass** and a plan for visitors who fly in from the UAE.",
+  intro: "Looking for the best **places to visit in Delhi**? Here are **15 Delhi tourist places**, grouped by area so that you spend two days at the sights and not in traffic. You get closed days, the current **monument pass**, more **things to do in Delhi** after sunset and the price of a car for **Delhi sightseeing**, written for visitors who fly in from the UAE.",
   quick: {
     q: "What are the best places to visit in Delhi in two days?",
     a: "**Day one:** Red Fort, Jama Masjid, Chandni Chowk, India Gate and Humayun's Tomb. **Day two:** Qutub Minar, Lotus Temple, Lodhi Garden and a market. Avoid **Monday** for the Red Fort, Lotus Temple and Akshardham. Until **21 March 2027**, eleven monuments use an **India Biennale pass from ₹100 a day**. A sedan with a driver costs **₹2,000 (AED 79)** for 8 hours.",
@@ -176,7 +175,7 @@ export const delhiPlaces: AePage = {
       "South Indian breakfasts, Tibetan momos, Punjabi chole bhature and Bengali sweets are all here. You can travel through the whole country without leaving town.",
       "Drink sealed water, avoid ice at small stalls and wash your hands before you eat with them. Families with children may like the food courts of Dilli Haat, where everyone can choose something different."
     ),
-    S("When to come, and how to handle air and heat",
+    S("Best time to visit Delhi: air and heat",
       table(
         ["Months", "What to expect", "Tip"],
         [
@@ -213,7 +212,7 @@ export const delhiPlaces: AePage = {
       ),
       "This route goes once through the city from the centre to the south and hardly ever turns back. It leaves out Old Delhi, which deserves time and patience. A sedan for the day costs ₹2,000, about AED 79, with 8 hours and 80 km. If you start or end at a hotel in Gurgaon or Noida, the extra kilometres are charged."
     ),
-    S("Delhi for children and for parents: two different lists",
+    S("Things to do in Delhi with children and with parents",
       h3("With children"),
       "Start with something that moves. The railway museum has old locomotives and a small train. The open lawns near India Gate are good for running. A rickshaw ride beats any lecture on history. The zoo lies next to the old fort, Purana Qila, but check the opening days first.",
       "Two sights are enough before lunch. Then comes the pool or a nap, and a market with ice cream in the evening. Bring wet wipes, hats and more water than you think.",
@@ -221,7 +220,7 @@ export const delhiPlaces: AePage = {
       "Choose places with short walks and seats. **Humayun's Tomb** has a flat garden, although the platform itself has steep steps. The **Lotus Temple** offers benches and silence. **Lodhi Garden** is lovely for a slow hour. In the Red Fort, distances are long, so ask about wheelchairs at the entrance.",
       "Begin at nine, stop at one, and let the car do the waiting. A half-day of joy is worth more than a full day of endurance."
     ),
-    S("How to group the 15 places by area",
+    S("Delhi tourist places by area",
       table(
         ["Group", "Places", "Time needed"],
         [
@@ -236,7 +235,7 @@ export const delhiPlaces: AePage = {
       "Take **two groups per day**. That is the whole secret of a good Delhi plan. The people who come home exhausted are those who had breakfast in the north, lunch in the south and the sunset in the east.",
       "Distances look harmless: 15 km from the Red Fort to the Qutub Minar. At 5 pm, this can take an hour and a half. Before 9 am, it takes 40 minutes. Your driver will suggest the order that matches the time of day, so trust him if he turns your list around."
     ),
-    S("Evenings in Delhi: what to do after sunset",
+    S("Things to do in Delhi in the evening",
       "When the monuments close, the city wakes up again. These ideas need no big plan.",
       ol(
         "**India Gate by night:** families, balloons, warm snacks and a lit arch.",
@@ -270,12 +269,17 @@ export const delhiPlaces: AePage = {
       h3("National holidays"),
       "Around **26 January** and **15 August**, roads in the centre are closed for rehearsals and parades, and security is tight. The Red Fort is closed to visitors for some days in August. If your trip falls on these dates, use them for the south of the city or for a day in Agra, unless it is a Friday."
     ),
+    S("Things to do in Delhi if you have been there before",
+      "Second visits are often the nicest. Walk in Lodhi Garden with the morning runners, look at the street art in Lodhi Colony, or spend an hour at the National Rail Museum with children. Food lovers can compare breakfast in Old Delhi with a slow lunch in Hauz Khas."
+    ),
     S("Book the car for one or two days",
       "Tell us on [WhatsApp](" + WA + ") where you stay, how many people you are and which places from the list you like. We put them in a sensible order and say honestly if it is too much for one day.",
       "You get a written price. A **15% advance** confirms the car. All other rates for travellers from the Emirates are on the page for [car rental in Delhi](" + HUB + ")."
     ),
   ],
   faqs: [
+    Q("How many Delhi tourist places can I see in one day?", "Four or five, if they are in the same part of the city. Six or more means mostly sitting in the car."),
+    Q("What is the best Delhi tour for one day?", "Red Fort or Jama Masjid in the morning, Humayun's Tomb at noon, Qutub Minar later and India Gate at sunset."),
     Q("What are the top places to visit in Delhi?", "The Red Fort, Jama Masjid, Humayun's Tomb, Qutub Minar, India Gate, the Lotus Temple and Chandni Chowk."),
     Q("Is one day enough for Delhi?", "One day covers four or five main sights. Two days are better and much less tiring."),
     Q("Which places in Delhi are closed on Monday?", "The Red Fort, the Lotus Temple and Akshardham. Sarojini Nagar market is also closed on that day."),

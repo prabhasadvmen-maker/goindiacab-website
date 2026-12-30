@@ -12,8 +12,8 @@ export const enLK: InternationalPage = {
   lang: "en",
   inlineLinks: true,
   related: ["en-NP", "en-MV", "th-TH", "vi-VN"],
-  h1: "Dambadiva by Road",
-  h1Tagline: "with Your Own Driver",
+  h1: "Car with Driver in India",
+  h1Tagline: "from Sri Lanka",
   h1Stacked: true,
   metaTitle: "Car with Driver in India from Sri Lanka | Dambadiva & Delhi",
   metaDescription:
@@ -68,7 +68,7 @@ export const enLK: InternationalPage = {
     },
     {
       kind: "airport",
-      heading: "Colombo to Delhi: flight, airport and first evening",
+      heading: "Colombo to Delhi flight, airport and first evening",
       blocks: [
         p("A non-stop **Colombo to Delhi flight** takes about three and a half hours. SriLankan Airlines and Air India have both flown the route without a stop; check the current timetable, because days and times change by season. Send us your flight number and the driver follows the arrival time, even if you land after midnight."),
         ol(
@@ -132,7 +132,7 @@ export const enLK: InternationalPage = {
     },
     {
       kind: "other",
-      heading: "Bodh Gaya: small rules that matter at the gate",
+      heading: "Bodh Gaya temple: rules that matter at the gate",
       blocks: [
         p("**Bodh Gaya** is the heart of any Dambadiva Vandana. The Mahabodhi Temple rises about 50 metres, and behind it the Bodhi Tree spreads over the Vajrasana. Sri Lankans have a special tie to this place: the Jaya Sri Maha Bodhi in Anuradhapura grew from a branch of the original tree. Arrive early, when the chanting is soft and the paths are cool."),
         ol(
@@ -148,7 +148,7 @@ export const enLK: InternationalPage = {
     },
     {
       kind: "other",
-      heading: "A ten-day Dambadiva plan from Delhi",
+      heading: "10-day Dambadiva tour from Delhi",
       blocks: [
         table(
           ["Day", "Route", "Distance"],
@@ -171,7 +171,7 @@ export const enLK: InternationalPage = {
     },
     {
       kind: "other",
-      heading: "What the Dambadiva trip costs by vehicle",
+      heading: "Dambadiva tour price by vehicle",
       blocks: [
         table(
           ["Vehicle", "10 days, 2,700 km", "In LKR", "Per person when full"],
@@ -260,7 +260,7 @@ export const enLK: InternationalPage = {
     },
     {
       kind: "other",
-      heading: "Shimla, Manali and Kashmir: seeing snow for the first time",
+      heading: "Shimla Manali tour or Kashmir: seeing snow for the first time",
       blocks: [
         p("For a family from a warm island, the first handful of snow is hard to beat. A **Shimla Manali tour** by car takes about seven days from Delhi. Shimla is about 350 km away, Manali about 540 km, and the mountain road between them takes most of a day. January and February give the best chance of snow in town. May and June are pleasant but crowded."),
         p("Break the drive at Chandigarh, and do not plan night journeys on hill roads. After heavy snow, the last few kilometres may need a local 4x4, which is paid separately. Thick jackets and boots can be rented near the snow points, so you need not buy them in Colombo. The [Shimla and Manali guide](/en-lk/shimla-manali-tour-from-sri-lanka) has a day-by-day plan and a packing list. For fares, see [Delhi to Manali](/delhi-to-manali-cab) and [Delhi to Shimla](/delhi-to-shimla-cab)."),
@@ -286,7 +286,7 @@ export const enLK: InternationalPage = {
     },
     {
       kind: "other",
-      heading: "Delhi local packages",
+      heading: "Delhi car packages for local sightseeing",
       blocks: [
         localRates(EN_RATES),
         p("The clock usually starts and ends at your pickup point. Parking is added at actual cost."),
@@ -302,7 +302,7 @@ export const enLK: InternationalPage = {
     },
     {
       kind: "other",
-      heading: "Best time to visit, month by month",
+      heading: "Best time to visit North India, month by month",
       blocks: [
         table(
           ["Months", "Weather in the plains", "Good for"],
@@ -335,7 +335,7 @@ export const enLK: InternationalPage = {
     },
     {
       kind: "other",
-      heading: "Prices and payment",
+      heading: "Car and driver prices and payment",
       blocks: [
         p("All fares are in **Indian rupees**. As a quick guide, ₹1,000 is about LKR 3,580, though the rate moves daily and your bank adds its own margin. Outside the city we count at least **250 km for each day** of the trip, plus ₹500 a day for the driver, even on a day when you drive less."),
         p("Pay 15% in advance to confirm, and the balance as written in your confirmation. The quote lists tolls, parking, state entry taxes, night charges and GST separately unless it says they are included. If your card is refused, message us and we will explain the other options."),
@@ -343,7 +343,7 @@ export const enLK: InternationalPage = {
     },
     {
       kind: "other",
-      heading: "How to book",
+      heading: "How to book a car with driver in India",
       blocks: [
         ol(
           "Enter your pickup, destination and date in the search box above, or send the plan on WhatsApp.",

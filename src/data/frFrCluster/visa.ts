@@ -14,8 +14,8 @@ export const visa: FrPage = {
   metaTitle: "Visa Inde pour Français : prix, e-Visa et démarches 2026",
   metaDescription:
     "Visa Inde pour Français : e-Visa 30 jours à 25 $ (10 $ d'avril à juin), site officiel, documents, délais, e-Arrival Card et déclaration de santé.",
-  h1: "Quel visa pour l'Inde ?",
-  h1Tagline: "Le guide des Français",
+  h1: "Visa Inde pour Français",
+  h1Tagline: "Prix, e-Visa et démarches",
   h1Stacked: true,
   primaryKeyword: "visa inde",
   ctaHeading: "Visa obtenu ? Réservez votre voiture à Delhi",
@@ -27,7 +27,7 @@ export const visa: FrPage = {
   },
   hero: img("voyageuses-arrivee-aeroport-delhi", "Arrivée à l'aéroport de Delhi", "Quatre voyageuses souriantes avec leurs bagages et une pancarte GoIndiaCab à la sortie de l'aéroport de Delhi"),
   sections: [
-    S("L'essentiel en un tableau",
+    S("Visa Inde : l'essentiel en un tableau",
       table(
         ["Question", "Réponse pour un passeport français"],
         [

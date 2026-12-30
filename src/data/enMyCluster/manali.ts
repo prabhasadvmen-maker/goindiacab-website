@@ -11,19 +11,18 @@ export const manali: MyPage = {
   metaTitle: "Manali Shimla Tour from Malaysia: Snow, 7-Day Route & Cost",
   metaDescription:
     "Manali and Shimla tour from Malaysia: when to see snow, the December 2026 travel advisory, a 7-day route from Delhi, car cost from ₹22,750 (RM1,016) and FAQs.",
-  h1: "Snow, Pine, Mountain Air",
-  h1Tagline: "Manali and Shimla Guide",
+  h1: "Manali & Shimla Tour",
+  h1Tagline: "from Malaysia: Snow & Cost",
   h1Stacked: true,
   h1Plain: true,
   primaryKeyword: "manali india",
   ctaHeading: "Ask about roads, dates and your car",
-  intro:
-    "For someone from Klang or Kuching, the first snow is a small shock: it is quiet, it creaks under the shoe, and it gets into your socks. **Manali** and **Shimla** in **Himachal Pradesh** are the hill towns closest to Delhi where a Malaysian family can touch it. They are also real mountains with real weather. This guide gives you both sides, the beautiful one and the careful one.",
+  intro: "Planning a **Manali trip from Malaysia**? **Manali, India** and **Shimla** are the hill towns closest to Delhi where a Malaysian family can touch snow, mostly in **January and February**. They are also real mountains with real weather. This guide covers the current travel advisory, **Manali weather** and snow months, a 7-day route, halal food, permits and costs in ringgit.",
   quick: {
     q: "Is Manali a good trip from Malaysia, and when?",
     a: "Yes, with enough days. Fly to **Delhi**, then drive **about 540 km to Manali** or **350 km to Shimla**. Plan **seven days** for both. A private car costs about **₹22,750 (RM1,016) for a sedan** or **₹31,500 (RM1,406) for an Innova Crysta**. Snow is most likely in **January and February**, but the Malaysian High Commission asked travellers on **26 December 2026** to consider postponing mountain trips until winter ends. **April to mid-June and October** are the easier months.",
   },
-  hero: img("rafting-group-himalayan-river", 960, 640, "River rafting in the Indian Himalaya", "Three women and a bearded man in red life jackets posing in a raft on a green river between rocky banks"),
+  hero: { src: "/tour-photos/manali-snow-valley-with-visitors-and-mountains.jpg", width: 738, height: 414, caption: "A snow field near Manali, India", alt: "People walking and playing on a broad snow field under forested slopes and white peaks near Manali" },
   sections: [
     S("Read this first: the Malaysian travel advisory",
       "On **26 December 2026**, the [High Commission of Malaysia in New Delhi](https://www.kln.gov.my/web/ind_new-delhi/post/consular-notice-travel-advisory-for-malaysians-visiting-mountainous-regions-in-india) published a notice for people who travel to the mountains of Jammu, Kashmir, Ladakh, **Himachal Pradesh** and Uttarakhand. Landslides and avalanches had happened, and some Malaysians were stranded in Kashmir and missed their flights.",
@@ -53,7 +52,7 @@ export const manali: MyPage = {
       "Four days? Take **Shimla** only. Five or six days and a strong wish for snow? Take **Manali** only. Seven days or more? Do both and enjoy the road between them.",
       "Kinabalu is higher than both towns, but you climb it for a day and come down. Here people live, go to school and sell noodles between the peaks."
     ),
-    S("When does it snow in Manali and Shimla?",
+    S("Manali snow: when does it snow in Manali and Shimla?",
       table(
         ["Month", "Snow", "Road situation"],
         [
@@ -70,7 +69,7 @@ export const manali: MyPage = {
       "Many people search for **snow in India** and book two nights. One cloudy day later they go home without it. Give the mountains three nights, and use the clearest morning.",
       "Would you like snow with less risk? Come in **late March or April**. Manali itself is green with apple blossom, and higher places can still have old snow, reached by local vehicles."
     ),
-    S("Seven days from Delhi: the relaxed route",
+    S("7-day Manali and Shimla tour from Delhi",
       ol(
         "**Day 1, Delhi to Chandigarh:** about 250 km. Rock Garden, early dinner, sleep.",
         "**Day 2, Chandigarh to Shimla:** about 115 km of curves. Afternoon on the Ridge.",
@@ -83,7 +82,7 @@ export const manali: MyPage = {
       "Most packages from KL squeeze this into five or six days. The difference is one night in Chandigarh and one on the way down. It costs less than a dinner for four, and nobody arrives green in the face.",
       "Add **one free day in Delhi** before the flight home. From December to March that day is not a luxury. It is your insurance."
     ),
-    S("Car cost from Delhi in rupees and ringgit",
+    S("Manali trip cost: car from Delhi in ringgit",
       table(
         ["Car", "Shimla, 4 days", "Manali, 5 days", "Both, 7 days"],
         [
@@ -108,7 +107,7 @@ export const manali: MyPage = {
       ),
       "After fresh snow, ordinary cars may be stopped below Solang or before the Atal Tunnel. Local 4x4 taxis then take over for an extra fee. This is a rule of the authorities, not a trick. Keep some cash for it."
     ) },
-    S("Places to see in and around Manali",
+    S("Places to visit in Manali, India",
       ol(
         "**Solang Valley, 13 km:** snow play in winter, cable car and paragliding in the dry season.",
         "**Hadimba temple:** a wooden temple from the 16th century in a cedar forest.",
@@ -212,7 +211,7 @@ export const manali: MyPage = {
       "In May, June and around New Year, rooms are sold out weeks before. In the first half of November and in March you often get a better room for less.",
       "Is there a birthday or an anniversary on the trip? Tell the kitchen in the morning. A simple cake on a cold evening makes a warm memory."
     ) },
-    S("The Kullu valley: slow down between the two towns",
+    S("Kullu valley: slow down between Shimla and Manali",
       "Between Shimla and Manali, the road follows the river **Beas** through the **Kullu valley**. Most people sleep in the car and miss it. In April the apple trees are white, and in September the branches bend under red fruit.",
       ol(
         "Visit a weavers' society and watch how a border pattern grows thread by thread.",
@@ -237,7 +236,7 @@ export const manali: MyPage = {
       ),
       "A **Manali tour package** can be cheaper per person because the group shares a bus. Ask if the car is private on all days, whether heaters and Solang are included, and what the plan is for a closed road. The last question shows you quickly how serious the seller is."
     ),
-    S("Kashmir, Ladakh or Himachal?",
+    S("Kashmir trip, Ladakh or Manali?",
       "**Kashmir** is a dream for many Malaysians, and agencies in KL sell it with direct words and tulip photos. It is a different trip: most visitors fly from Delhi to Srinagar and use local vehicles there. The High Commission's notice of December 2026 names Kashmir first, because Malaysians were stranded.",
       "**Ladakh** lies above 3,500 metres. You need days to adapt, and the road from Manali is open only in summer.",
       "**Himachal** can be reached by road all the way from Delhi, and if the weather turns, you can drive down to the plain instead of waiting for a plane. For a first mountain trip, that is a strong argument.",
@@ -253,6 +252,30 @@ export const manali: MyPage = {
       ),
       "And check your documents early. Our [India visa guide for Malaysians](/en-my/india-visa-for-malaysians) explains the fee and the end date of the free offer."
     ),
+    S("Manali weather in India: what a Malaysian should expect",
+      "**Manali weather** has four seasons, which is the big difference from home. In winter the ground can freeze at night, and the sun sets early. From April to June, days are mild and evenings still need a jacket. From late June to September the monsoon brings landslides, so avoid those weeks. October and early November are usually clear and dry.",
+      "Look at the forecast for Manali itself, not for Delhi, which lies on the plains. Check it again one week and one day before you drive up."
+    ),
+    S("Shimla Manali tour package from Malaysia: what to check",
+      "A **Shimla Manali tour package** can be good value for a group. Before you pay, ask four things: How many hours are we on the road each day? Is the hotel room heated? What happens if the road closes? Does the price include Solang and permits? Clear written answers matter more than a photo of deep snow."
+    ),
+    S("Manali snow: what a snow day really costs",
+      "The car takes you to **Manali**. On the snow itself, you pay local people directly. We do not list their prices here, because they change with the season and with the crowd. Use this method instead:",
+      ol("Ask your hotel for today's usual price for suit, boots and ride.", "Ask two sellers and compare what is included.", "Agree on the total for the family, the time and the return point.", "Pay at the end, not at the start.", "Keep cash in small notes, because phone signals can fail in the valley."),
+      "Snow scooters and paragliding are popular, but they carry real risk. Look at the equipment, ask about insurance and check whether your travel policy covers them. A sledge and a snowman cost little and make most children happier."
+    ),
+    S("Kashmir trip from Malaysia: is it a good alternative?",
+      "A **Kashmir trip** is on many wish lists, with houseboats on Dal Lake and the slopes of Gulmarg. You fly from Delhi to Srinagar and use local drivers there. The scenery is wonderful, but the travel advice of the Malaysian government can be stricter than for Himachal. Read it before you compare any **Kashmir tour package**.",
+      "Manali and Shimla need more hours on the road, but you can turn around, stop or change the plan at any time. For grandparents, Shimla alone is usually the kindest choice of the three."
+    ),
+    S("Manali trip plan if the road closes",
+      "Winter plans need a second page. Decide these points before you leave Delhi:",
+      ol("**A spare day** before the flight to KL, spent in Chandigarh or Delhi.", "**Hotels with free cancellation** for the last two nights in the hills.", "**A flight ticket that can be changed**, at least against a fee.", "**A second route:** Shimla only, Rishikesh, or the Golden Triangle.", "**One contact person at home** who knows your hotel list."),
+      "When police or local authorities stop traffic, the driver follows their instruction. Extra nights and extra kilometres are charged as written in the quote, so ask about this in advance."
+    ),
+    S("Manali India trip: how to divide seven days",
+      "Give two days to the road up, three to **Manali** and two to the way back. If snow is your main wish, do not add a second big destination. If you travel for apple blossom or fresh air, one night in Shimla on the way makes the journey nicer."
+    ),
     S("How we plan a mountain trip with you",
       "Write to us on [WhatsApp](" + WA + ") with your month, your flight times and the ages in your group. We tell you honestly if the dates are good, and we suggest the plains if they are not.",
       ol(
@@ -265,6 +288,8 @@ export const manali: MyPage = {
     ),
   ],
   faqs: [
+    Q("Is Manali in India good for a first trip from Malaysia?", "Yes, if you have seven days and like mountains. With less time, start with Delhi, Agra and Jaipur instead."),
+    Q("What is the best month for a Manali trip?", "January and February for snow, March to June for mild days, October for clear views. Avoid the monsoon."),
     Q("Is it safe to go to Manali now?", "On 26 December 2026 the Malaysian High Commission reported landslides and avalanches in the mountain states and asked travellers to consider waiting until winter ends. Read the latest notice before you decide."),
     Q("When can I see snow in Manali?", "January and February have the best chance. Late December and March are possible, mostly at Solang and higher."),
     Q("How many days do I need for Manali and Shimla from Malaysia?", "Seven days from Delhi plus flights. Add one spare day in winter."),

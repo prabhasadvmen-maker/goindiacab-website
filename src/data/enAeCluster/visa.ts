@@ -12,14 +12,14 @@ export const visa: AePage = {
   metaTitle: "India Visa for UAE Residents: Fees, e-Visa & Rules 2026",
   metaDescription:
     "India visa for UAE residents: 30-day e-Visa US$25 (about AED 92), visa on arrival for Emiratis ₹2,000. Who needs one, documents, steps and FAQs.",
-  h1: "India Visa for UAE Residents",
-  h1Tagline: "Rules, Fees and Steps",
+  h1: "India Visa from Dubai",
+  h1Tagline: "for UAE Residents & Citizens",
+  h1Plain: true,
   h1Stacked: true,
   guide: true,
   primaryKeyword: "india visa for uae residents",
   ctaHeading: "Visa ready? Book your car in Delhi",
-  intro:
-    "Your Emirates ID does not decide whether you need a visa for India. Your **passport** does. This guide explains the rules for Emiratis, Indians, OCI card holders and other nationalities living in Dubai, Abu Dhabi and the other emirates. We checked it against official sources on **29 December 2026**.",
+  intro: "Applying for an **India visa from Dubai**? Your Emirates ID does not decide the rule, your **passport** does. This guide explains the **Indian visa for UAE residents** and for Emiratis: who needs one, the **India e-Visa**, visa on arrival, fees in dirhams, documents and steps. We checked it against official sources on **29 December 2026**.",
   quick: {
     q: "Do UAE residents need a visa for India?",
     a: "**Indian passport holders do not. Most other UAE residents do.** Many nationalities can apply online for an **e-Tourist Visa: US$25 for 30 days, or US$10 from April to June**, plus a 3% bank charge. **UAE nationals** who already held an Indian visa in the past can also get a **visa on arrival for ₹2,000**. Apply at least **4 days before you land**, only at **indianvisaonline.gov.in**.",
@@ -30,7 +30,7 @@ export const visa: AePage = {
     alt: "Couple holding hands in front of the flower garden and the Taj Mahal in Agra",
   },
   sections: [
-    S("Visa for India: find your passport in this table",
+    S("Indian visa for UAE residents: find your passport",
       table(
         ["Your passport or status", "What you need for a holiday"],
         [
@@ -271,6 +271,7 @@ export const visa: AePage = {
     ),
   ],
   faqs: [
+    Q("Is the India e-Visa the same as a sticker visa?", "No. The e-Visa is approved online and checked at a listed airport. A sticker visa is placed in the passport by the Indian mission or its visa centre."),
     Q("Do UAE residents need a visa for India?", "It depends on the passport. Indian citizens and OCI card holders do not. Most other nationalities living in the UAE need an e-Visa or a regular visa."),
     Q("Can UAE nationals visit India without a visa?", "No. Emiratis need an e-Visa, a regular visa or a visa on arrival. Visa on arrival is only for those who held an Indian visa before."),
     Q("How much is an India tourist visa from Dubai?", "For a UAE passport, US$25 for 30 days, or US$10 from April to June. One year costs US$40 and five years US$200. A 3% bank charge is added."),

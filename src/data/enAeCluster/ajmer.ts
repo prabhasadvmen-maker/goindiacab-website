@@ -11,21 +11,19 @@ export const ajmer: AePage = {
   metaTitle: "Ajmer Sharif from Dubai: Ziyarat by Car via Jaipur or Delhi",
   metaDescription:
     "Ajmer Sharif Dargah from Dubai: fly to Jaipur or Delhi and go by private car. Delhi to Ajmer from ₹9,217 (AED 364), Urs dates, hotels, etiquette, FAQs.",
-  h1: "Ajmer Sharif Dargah Ziyarat",
-  h1Tagline: "How to Travel from the UAE",
+  h1: "Ajmer Sharif Dargah",
+  h1Tagline: "Ziyarat Trip from Dubai",
   h1Stacked: true,
-  h1Plain: true,
   primaryKeyword: "ajmer sharif",
   ctaHeading: "Book your car for Ajmer Sharif",
-  intro:
-    "People come to **Ajmer Sharif** with a prayer, a promise or a thank you. The journey should not get in the way of that. This guide is for families and friends in the UAE who want to visit the dargah of **Khwaja Moinuddin Chishti**, also called Gharib Nawaz, with a private car, fair prices and enough time to be calm.",
+  intro: "This guide to **Ajmer Sharif Dargah** is for families and friends in the UAE. You can travel from **Dubai to Ajmer** in two ways: fly to Jaipur and drive about 135 km, or fly to Delhi and continue by private car. Here are the routes, fares in dirhams, **Ajmer Dargah** timings, Urs dates, etiquette and hotels for a calm **ziyarat**.",
   quick: {
     q: "How do I reach Ajmer Sharif from Dubai?",
     a: "There are two good ways. Fly to **Jaipur** and drive about **135 km, 2.5 to 3 hours**. Or fly to **Delhi** and drive about **471 km, 7 to 9 hours**. A sedan from Delhi to Ajmer costs **₹9,217 (AED 364) one way** or **₹13,488 (AED 533) for a two-day return**, driver allowance and GST included, tolls and parking extra. Stay **at least one night**.",
   },
   hero: img("visitor-palace-courtyard-rajasthan", 1242, 828, "A visitor in a palace courtyard in Rajasthan", "Young woman in a printed long dress and a colourful head wrap in the sunny courtyard of a yellow palace in Rajasthan"),
   sections: [
-    S("Two routes to Ajmer Sharif compared",
+    S("Dubai to Ajmer Sharif: two routes compared",
       table(
         ["", "Via Jaipur", "Via Delhi"],
         [
@@ -54,7 +52,7 @@ export const ajmer: AePage = {
       "Shared between four people, the two-day return is about ₹3,372 each, or AED 133. Six people in an Ertiga pay about ₹2,743 each.",
       "The pickup can be at Delhi Airport, a hotel or a relative's home. More route detail is on our [Delhi to Ajmer cab](/delhi-to-ajmer-cab-service) page. From Jaipur Airport or for a tour of three days and more, ask for a written quote."
     ),
-    S("A three-night plan from Dubai via Delhi",
+    S("Ajmer Sharif tour from Dubai via Delhi: three nights",
       ol(
         "**Night 1:** fly to Delhi and sleep near the airport. Do not start a nine-hour drive at 3 am.",
         "**Day 1:** leave at 7 am. Lunch near Jaipur, arrival in Ajmer around 4 pm. Rest, refresh yourself, and visit the dargah in the evening, when qawwali is often heard in the courtyard.",
@@ -63,12 +61,12 @@ export const ajmer: AePage = {
       ),
       "If you do not want nine hours of road on two days out of three, sleep in **Jaipur** on the way back. It costs one more day but changes the mood of the trip completely. Our [Jaipur trip guide](/en-ae/jaipur-trip-from-dubai) tells you what to see in half a day."
     ),
-    S("The short plan via Jaipur",
+    S("Short Ajmer Sharif tour via Jaipur",
       "Land in Jaipur, meet the car and drive to Ajmer. You can be at the dargah on the afternoon of the first day. Stay two nights in Ajmer, or one night in Ajmer and one in Jaipur.",
       "This plan is good for a **long weekend**. Leave after work on Thursday or Friday and be home on Sunday or Monday. Direct flights do not run at every hour, so look at the flight home first and plan the rest around it.",
       "Give yourself at least five hours between leaving Ajmer and the departure of your flight in Jaipur. The road is usually quick, but trucks and city traffic near the airport are not under anybody's control."
     ),
-    S("At the dargah: what to expect on your first visit",
+    S("Ajmer Sharif Dargah: what to expect on your first visit",
       "The shrine stands in the old city. Cars cannot reach the gate. Your driver stops at a permitted place, and you walk the last part through a lively bazaar or take an **e-rickshaw**. The walk can take ten minutes on a quiet morning and half an hour on a Friday.",
       "You enter through the tall **Nizam Gate**. Further inside you see the **Buland Darwaza** and two enormous cooking pots, called degs, in which food is prepared for the poor. The tomb itself lies under a white dome in an inner courtyard.",
       ol(
@@ -80,7 +78,7 @@ export const ajmer: AePage = {
       ),
       "Everyone is welcome, whatever their faith. There is no entry ticket for the shrine."
     ),
-    S("Opening times, prayers and the busiest hours",
+    S("Ajmer Dargah timings, prayers and busiest hours",
       "Travel guides give similar hours: from about **4 am to 10 pm in summer** and **5 am to 9 pm in winter**. The inner chamber closes for a short time in the afternoon for cleaning, usually around 3 pm. We could not confirm these times on the official website, so please ask your hotel on the day.",
       table(
         ["Time", "How busy it usually is"],
@@ -100,7 +98,7 @@ export const ajmer: AePage = {
       "During the Urs, everything works differently. Roads near the old city are closed, parking moves far outside, and room prices rise steeply. Book the car and hotel several weeks ahead, sleep outside the centre and accept that you will walk.",
       "For a first visit with small children or a parent in a wheelchair, we suggest **another month**. The blessing of the place does not depend on the crowd."
     ),
-    { photo: img("visitor-with-local-women-colourful-scarves", 1266, 844, "A visitor with local women in bright scarves", "Smiling curly-haired visitor in a red shawl between two Indian women with yellow and pink scarves over their hair"), ...S("What to wear and how to behave",
+    { photo: img("visitor-with-local-women-colourful-scarves", 1266, 844, "A visitor with local women in bright scarves", "Smiling curly-haired visitor in a red shawl between two Indian women with yellow and pink scarves over their hair"), ...S("What to wear and how to behave at the dargah",
       "Loose clothes that cover arms and legs are right for men and women. An **abaya or kandura** is completely suitable. In winter, bring a warm layer, because mornings in Ajmer can be cold.",
       "Colour is welcome. Rajasthan is a place of yellow, pink and red scarves, and nobody expects you to come in black. A large cotton scarf is the most useful item: it covers your head at the shrine and your shoulders in the car.",
       "Keep your voice low near the tomb. Put your phone on silent, and do not film people while they pray. Photography is restricted in the inner area, and rules may be stricter on busy days. Follow what the staff tell you.",
@@ -173,7 +171,7 @@ export const ajmer: AePage = {
       "On the highway from Delhi, many large restaurants serve vegetarian food only. They are clean, with family washrooms, and good for a break. If you need a prayer stop, tell the driver before you set off, so he can plan a suitable place.",
       "During **Ramadan**, traffic near the shrine peaks before iftar. Arrive early, bring dates and water, and expect a wonderful atmosphere and little space."
     ),
-    S("Best time of year for the journey",
+    S("Best time to visit Ajmer Sharif",
       table(
         ["Months", "Weather in Ajmer", "Advice"],
         [
@@ -259,6 +257,7 @@ export const ajmer: AePage = {
     ),
   ],
   faqs: [
+    Q("Can I join an Ajmer Sharif tour package from Dubai?", "Travel agents sell them. We provide only the car and driver, which suits families who book flights and hotels themselves."),
     Q("Which airport is closest to Ajmer Sharif?", "Kishangarh Airport is nearest, with a few domestic flights. For travellers from the UAE, Jaipur, about 135 km away, is the practical choice, followed by Delhi."),
     Q("How long is the drive from Delhi to Ajmer?", "Seven to nine hours for about 471 km, including breaks."),
     Q("How much is a taxi from Delhi to Ajmer?", "₹9,217 one way in a sedan, about AED 364. A two-day return costs ₹13,488, about AED 533. Tolls, parking and entry tax are extra."),

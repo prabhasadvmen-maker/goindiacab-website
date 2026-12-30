@@ -10,21 +10,20 @@ export const airport: AePage = {
   metaTitle: "Delhi Airport Taxi for Dubai Flights: Terminal 3 Pickup",
   metaDescription:
     "Dubai to Delhi flight booked? Reserve a Delhi airport taxi with Terminal 3 pickup, flight tracking, night arrivals and fares to Agra, Jaipur and Punjab.",
-  h1: "Flying Dubai to Delhi?",
-  h1Tagline: "Your Airport Taxi Is Ready",
+  h1: "Delhi Airport Taxi",
+  h1Tagline: "for Dubai to Delhi Flights",
   h1Stacked: true,
   h1Plain: true,
   primaryKeyword: "delhi airport taxi",
   ctaHeading: "Reserve your airport pickup",
-  intro:
-    "The flight from **Dubai to Delhi** is short. The hour after landing can feel longer: queues, a SIM card that does not work yet and a wall of drivers with name boards. This guide walks you from the aircraft door to the back seat of your **Delhi airport taxi**, with the times, prices and small details that matter when you come from the UAE.",
+  intro: "Need a **Delhi airport taxi** after a **Dubai to Delhi** flight? Book the car before you fly, and a driver waits at Terminal 3, even at night. This guide explains **Delhi airport pickup** step by step, compares prepaid taxi, metro and private **airport transfer**, and lists fares to the city, Agra, Jaipur, Chandigarh and Punjab.",
   quick: {
     q: "How do I book a taxi from Delhi Airport before leaving Dubai?",
     a: "Send your **flight number, landing date, address, passengers and bags** on WhatsApp. You get a written fare, pay a **15% advance** and receive the driver's name, phone and car number. Most flights from Dubai use **Terminal 3**. Allow **45 to 90 minutes** from landing to the exit. A car for a full day in Delhi costs **₹2,000 (AED 79)** for 8 hours and 80 km.",
   },
   hero: img("travellers-garland-welcome-with-luggage", 1400, 1000, "Arrival with flower garlands and red suitcases", "Four travellers with orange marigold garlands and red suitcases standing at a kerb after arrival"),
   sections: [
-    S("Dubai to Delhi: flight times and the date trap",
+    S("Dubai to Delhi flight: times and the date trap",
       "A non-stop flight takes a little over three hours. India is **one and a half hours ahead** of the UAE. That small number is behind a very common booking mistake.",
       table(
         ["You leave Dubai", "You land in Delhi", "Pickup date to write down"],
@@ -62,7 +61,7 @@ export const airport: AePage = {
       ),
       "With cabin bags only, this can take 40 minutes. With five suitcases on a Friday night, 90 minutes is normal. We plan the pickup around your actual landing time."
     ),
-    { photo: img("family-garlands-beside-car", 900, 1600, "A family with garlands beside their car", "Man, woman and two girls next to a white car in bright sunshine, three of them with yellow marigold garlands"), ...S("How the driver finds you",
+    { photo: img("family-garlands-beside-car", 900, 1600, "A family with garlands beside their car", "Man, woman and two girls next to a white car in bright sunshine, three of them with yellow marigold garlands"), ...S("Delhi airport pickup: how the driver finds you",
       "You receive three pieces of information before the trip: the **driver's name, phone number and car registration number**. Save them as a screenshot, because the airport network can be slow.",
       "If you are travelling with a family, stay together at one place outside the exit and let one adult call. A photo of where you stand, with a pillar or gate number, is faster than ten minutes of explanations. The driver may be moving between the parking area and the pickup lane, because cars are not allowed to stand at the kerb for long.",
       "A common situation: the driver calls, the line is bad, and a stranger offers to \"help\" by talking to him. Say thank you and do it yourself. Send a text message in simple English, such as \"Gate 4, pillar 12, blue shirt\".",
@@ -146,7 +145,7 @@ export const airport: AePage = {
       ),
       "The page about [places to visit in Delhi](/en-ae/places-to-visit-in-delhi) gives you two complete days by area. The same car can take you from the airport to breakfast, to two sights and to the hotel when your room is ready."
     ),
-    S("From Terminal 3 directly to other cities",
+    S("Delhi Airport to Agra, Jaipur and other cities by taxi",
       "You do not need to enter Delhi at all. The airport lies in the south-west of the city, close to the highways towards Jaipur and, with a little patience, towards Agra.",
       ol(
         "**Agra:** 3.5 to 4.5 hours. Ideal after a morning landing. Read the [Taj Mahal tour from Dubai](/en-ae/taj-mahal-tour-from-dubai).",
@@ -170,7 +169,7 @@ export const airport: AePage = {
       "**Language:** drivers speak Hindi, and many understand simple English. Arabic is rare. Short sentences and a map pin solve most problems.",
       "**Tips:** they are welcome and never compulsory. For a friendly driver after a night pickup, ₹100 to ₹200 is a nice gesture."
     ),
-    S("Seven airport tricks and the right answer",
+    S("Seven Delhi airport taxi tricks and the right answer",
       table(
         ["What you hear", "What to do"],
         [
@@ -242,7 +241,7 @@ export const airport: AePage = {
       "We send you a message when they are in the car. Agree with your parents on one simple rule: they go with nobody except the person whose name is on the paper.",
       "For business guests of your company, the same system works. Send the guest's name, flight and hotel, and tell us who pays."
     ),
-    S("One taxi or a car for the whole trip?",
+    S("Airport transfer only, or a car for the whole trip?",
       "Many travellers book the airport transfer first and think about the rest later. Sometimes that is right. Often it costs more.",
       table(
         ["Situation", "Better choice"],
@@ -275,7 +274,7 @@ export const airport: AePage = {
       ),
       "Then look out of the window. At night, Delhi is a carpet of yellow lights that does not seem to end. A minute later the wheels touch the ground, everybody stands up too early, and your trip begins. You already know where to go."
     ),
-    S("What we need from you",
+    S("How to book your Delhi airport taxi from Dubai",
       "Copy this list into [WhatsApp](" + WA + ") and fill it in:",
       ol(
         "Name of the main traveller and a phone number that works in India.",
@@ -289,6 +288,8 @@ export const airport: AePage = {
     ),
   ],
   faqs: [
+    Q("How long is a Delhi airport transfer to the city centre?", "Usually 30 to 60 minutes to New Delhi hotels. In the evening rush, plan more."),
+    Q("Can I book a Delhi airport pickup from Dubai?", "Yes. Send your flight number, passengers, bags and drop address on WhatsApp. You receive the driver's name and car number before arrival."),
     Q("Which terminal do flights from Dubai use in Delhi?", "Most use Terminal 3. Check your ticket, because airlines can change terminals."),
     Q("How long does it take to get out of Delhi Airport?", "Usually 45 to 90 minutes after landing, depending on queues and baggage."),
     Q("How much is a taxi from Delhi Airport to a hotel?", "We quote it to your exact address and time. For a whole day in the city, a sedan costs ₹2,000 for 8 hours and 80 km."),

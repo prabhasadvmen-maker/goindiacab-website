@@ -281,6 +281,15 @@ export const flughafenDelhi: DePage = {
         "Wichtige Medikamente mit Rezept, ebenfalls im Handgepäck.",
         "Leichte Jacke, denn im Terminal und im Auto läuft die Klimaanlage."
       )),
+    S("Flughafen Delhi: vom Flugzeug zum Taxi in sechs Schritten",
+      "Nach einem Nachtflug hilft ein klarer Ablauf. So kommen die meisten Reisenden ohne Umwege zum Auto:",
+      ol("**Einreise:** Pass, ausgedrucktes E-Visum und e-Arrival Card bereithalten.", "**Gepäck:** Das Band steht auf den Bildschirmen. Fehlt ein Koffer, melden Sie ihn noch in der Halle.", "**Zoll:** Wer nichts anzumelden hat, nimmt den grünen Ausgang.", "**Bargeld:** Für den ersten Tag genügt ein kleiner Betrag in Rupien.", "**Nachricht:** Schreiben Sie dem Fahrer über das WLAN, sobald Sie das Gepäck haben.", "**Treffpunkt:** Vergleichen Sie Name und Kennzeichen mit der Bestätigung, erst dann einsteigen."),
+      "Planen Sie von der Landung bis zum Auto etwa eine Stunde ein, bei mehreren großen Flügen auch länger. Der Fahrer sieht die Ankunftszeit und richtet sich danach."
+    ),
+    S("Flughafen Delhi Taxi für Paare, Familien und Vereine",
+      "Zwei Personen mit zwei Koffern fahren gut in einer Limousine. Eine Familie mit Kinderwagen braucht mehr Platz im Kofferraum; hier passt ein Ertiga oder eine Innova Crysta. Bei Vereinen und Reisegruppen zählt das Gepäck oft mehr als die Zahl der Sitze.",
+      "Schicken Sie uns deshalb beides: Personenzahl und Zahl der großen Koffer. Kommen einige Mitreisende mit einem anderen Flug, nennen Sie beide Flugnummern. Dann klären wir vorher, ob ein gemeinsamer Wagen wartet oder ob zwei Fahrten sinnvoller sind."
+    ),
     S("Taxi am Flughafen Delhi buchen",
       "Schicken Sie uns diese Angaben [per WhatsApp](" + WA + ") oder über das Formular:",
       ol(
@@ -295,6 +304,7 @@ export const flughafenDelhi: DePage = {
       "Brauchen Sie den Wagen für mehrere Tage, buchen Sie Abholung und Rundreise zusammen. Fahrzeuge und Leistungen stehen auf der Hauptseite [Privatfahrer in Indien](" + HUB + ")."),
   ],
   faqs: [
+    Q("Kann ich das Taxi am Flughafen Delhi von Deutschland aus buchen?", "Ja. Sie senden Flugnummer, Personenzahl, Gepäck und Hoteladresse per WhatsApp und erhalten den Preis schriftlich."),
     Q("Was kostet ein Taxi vom Flughafen Delhi ins Zentrum?", "Etwa ₹600 bis ₹900 mit einer Limousine. Den genauen Preis für Ihre Adresse nennen wir vor der Reise."),
     Q("Wie lange dauert die Fahrt vom Flughafen Delhi zum Connaught Place?", "Je nach Verkehr 30 bis 60 Minuten für rund 15 Kilometer."),
     Q("An welchem Terminal kommen Flüge aus Deutschland an?", "In der Regel am Terminal 3. Prüfen Sie zur Sicherheit Ihr Ticket."),

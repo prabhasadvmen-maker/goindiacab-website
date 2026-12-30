@@ -17,8 +17,7 @@ export const tajMahal: AePage = {
   h1Stacked: true,
   primaryKeyword: "taj mahal tour",
   ctaHeading: "Book your car for the Taj Mahal",
-  intro:
-    "You can leave Dubai on Friday evening, stand in front of the **Taj Mahal** on Saturday and be back at your desk on Monday. This guide shows how to plan the flight, the drive from Delhi to Agra, the tickets and the budget. The one rule to remember: **the Taj Mahal is closed on Fridays**.",
+  intro: "A **Taj Mahal tour from Dubai** fits into one weekend: fly to Delhi on Friday evening, drive to Agra on Saturday and be back at your desk on Monday. This guide covers the flight, the **Delhi to Agra** road, the **Taj Mahal ticket price**, timings and the total budget in dirhams. One rule first: **the Taj Mahal is closed on Fridays**.",
   quick: {
     q: "How do I visit the Taj Mahal from Dubai?",
     a: "Fly to **Delhi**, a little over three hours, and continue by car to **Agra**, about 230 km or 3.5 to 4.5 hours. A same-day return by private sedan costs **from ₹5,311 (about AED 210) per car**, plus tolls and parking. The **Taj Mahal ticket** is ₹1,100 for foreign visitors, plus ₹200 for the main mausoleum. Plan **two nights in Delhi** for a relaxed weekend.",
@@ -39,7 +38,7 @@ export const tajMahal: AePage = {
       ),
       "The **Delhi to Agra distance** depends on your starting point. From Noida or Greater Noida you reach the Yamuna Expressway quickly. From Gurgaon or the airport, crossing the city can take an hour in the evening. That is why an early start matters more than a fast car."
     ),
-    S("Three ways to plan a Taj Mahal trip from Dubai",
+    S("Taj Mahal trip from Dubai: day trip, weekend or longer?",
       table(
         ["Plan", "Nights in India", "Good for", "Honest view"],
         [
@@ -91,7 +90,7 @@ export const tajMahal: AePage = {
       ),
       "Saturday and Sunday are popular with Indian families. If you can choose freely, a normal working day is usually calmer."
     ),
-    S("Delhi to Agra by car: fares for your group",
+    S("Delhi Agra tour by car: fares for your group",
       table(
         ["Car", "Same-day return", "About in AED", "Per person when full"],
         [
@@ -244,6 +243,9 @@ export const tajMahal: AePage = {
       "Tell the love story in the car, but keep it short: an emperor, a queen, a promise and about twenty years of work. Ask the children to find the one thing that is **not** symmetrical. It is the emperor's own tomb, placed beside hers.",
       "The arrival is explained step by step in the [Delhi airport taxi guide](/en-ae/delhi-airport-taxi-from-dubai), and all routes are compared in [India trip from Dubai](/en-ae/india-trip-from-dubai)."
     ) },
+    S("Delhi Agra tour: one long day or a night in Agra?",
+      "A **Taj Mahal day trip** from Delhi works for healthy adults who land rested. Families who arrive from Dubai at night should sleep first. One night in Agra gives you sunrise at the monument, a relaxed breakfast and a daylight drive back."
+    ),
     S("Checklist before you fly from Dubai",
       ol(
         "Is your visit day **not a Friday**?",
@@ -258,6 +260,7 @@ export const tajMahal: AePage = {
     ),
   ],
   faqs: [
+    Q("Can I do a Taj Mahal day trip from Delhi?", "Yes. The drive is about 230 km each way. Leave early, visit the Taj Mahal and Agra Fort, and return in the evening."),
     Q("Can I visit the Taj Mahal from Dubai in one day?", "It is possible with a night flight to Delhi and an evening flight home, but you spend about eight hours in the car. Two nights in Delhi are much more comfortable."),
     Q("Is there a direct flight from Dubai to Agra?", "Most travellers fly to Delhi and continue by road. Check current schedules, but do not count on a direct flight."),
     Q("How much is a Taj Mahal tour by car from Delhi?", "A same-day return starts at ₹5,311 for a sedan, about AED 210 per car. Tolls, parking, entry tax and tickets are extra."),

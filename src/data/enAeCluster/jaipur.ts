@@ -10,14 +10,12 @@ export const jaipur: AePage = {
   metaTitle: "Dubai to Jaipur Trip: Flights, Places to Visit & Car Cost",
   metaDescription:
     "Planning Dubai to Jaipur? Compare a direct flight with Delhi plus car from ₹3,500 (AED 138), see the best places to visit in Jaipur, tickets and plans.",
-  h1: "A Jaipur Trip from Dubai",
-  h1Tagline: "Forts, Food and Bazaars",
+  h1: "Dubai to Jaipur Trip",
+  h1Tagline: "Flights, Places and Cost",
   h1Stacked: true,
-  h1Plain: true,
   primaryKeyword: "dubai to jaipur",
   ctaHeading: "Plan your car for Jaipur",
-  intro:
-    "Jaipur is the Indian city that rewards curiosity. One street sells gemstones, the next sells kites, and a fort looks down on both. It is also among the most searched trips from the UAE. This guide helps you choose between a **flight straight to Jaipur** and the **road from Delhi**, and then fill two or three good days.",
+  intro: "For a **Dubai to Jaipur** trip you have two choices: a **flight straight to Jaipur**, or a flight to Delhi and about 280 km by road. This guide compares both, lists the best **places to visit in Jaipur** with ticket prices, and gives you a two-day **Jaipur tour**, food and shopping tips and a sample budget in dirhams.",
   quick: {
     q: "What is the best way to travel from Dubai to Jaipur?",
     a: "Take a **direct flight to Jaipur** if the dates and price suit you; flying time is a little over **three hours**. Otherwise fly to **Delhi**, which has far more flights, and drive about **280 km in 5 to 6 hours**. A one-way sedan from Delhi to Jaipur costs **₹3,500 to ₹5,000 (AED 138 to 198) per car**. Plan **two nights** in Jaipur.",
@@ -67,7 +65,7 @@ export const jaipur: AePage = {
       ),
       "Numbers one to three lie on the same road. Four to six are within walking distance of each other. Seven to nine fit wherever you have an hour. With this order, one full day covers the main sights and a second day stays free for shopping."
     ),
-    { photo: img("two-visitors-below-amber-fort-jaipur", 1100, 800, "Two visitors below Amber Fort, Jaipur", "Two women in sunglasses at a stone wall with the long yellow walls of Amber Fort behind them"), ...S("Amber Fort without the crowd",
+    { photo: img("two-visitors-below-amber-fort-jaipur", 1100, 800, "Two visitors below Amber Fort, Jaipur", "Two women in sunglasses at a stone wall with the long yellow walls of Amber Fort behind them"), ...S("Amber Fort, Jaipur: visit without the crowd",
       "Come when the gate opens. By 10.30 am the ramps fill up and the marble begins to shine too brightly for photos. From the road the fort looks like one long wall. Inside it opens into four courtyards, each more private than the last.",
       "The room everyone waits for is the **Sheesh Mahal**, covered with thousands of small mirrors. One candle once lit the whole ceiling. Look also at the simple rooms of the royal women, which show how closed that life was.",
       "Your car can stop near the base. From there you walk up in about 15 minutes or take a local jeep. We suggest **not riding elephants** up the hill. Walking is quick, and it is kinder to the animals.",
@@ -89,7 +87,7 @@ export const jaipur: AePage = {
       "The **City Palace** is run by the royal trust and sells its own tickets. Its website gives opening hours of 9.30 am to 6.30 pm, seven days a week, with one closed day a year after Holi.",
       "A foreign couple that visits all five monuments pays ₹6,800, more than many people expect. Our advice: pay for Amber Fort, admire the Hawa Mahal from the street, and choose one more. You lose nothing by drinking a tea across the road from the famous windows."
     ),
-    S("Two days in Jaipur: a plan that breathes",
+    S("Two-day Jaipur tour: a plan that breathes",
       h3("Day one: the hill and the old city"),
       ol(
         "8.00 am: Amber Fort.",
@@ -134,12 +132,12 @@ export const jaipur: AePage = {
       "Fixed-price shops cost more but save energy. In the bazaars, start lower, smile and be ready to leave. Your driver does not take you to showrooms unless you ask for one.",
       "When you fly home, remember that customs rules apply on both sides. Keep all receipts in your hand luggage."
     ),
-    S("What to eat in the Pink City",
+    S("What to eat in Jaipur, the Pink City",
       "**Dal baati churma** is the local classic: baked wheat balls, lentils and a sweet crumble. **Laal maas** is a red mutton curry and really hot. **Ghewar** is a honeycomb-shaped sweet that travels well in a box.",
       "Try a kachori with onion filling for breakfast and a lassi in a clay cup. If your stomach is careful, choose places with a queue and food that is cooked in front of you.",
       "**Halal food:** ask around the old city, where Muslim-owned restaurants serve kebabs and biryani. Many famous Rajasthani restaurants are completely vegetarian, which solves the question as well."
     ),
-    S("When to go, and what the weather feels like",
+    S("Best time to visit Jaipur and the weather",
       table(
         ["Season", "Day", "Night", "Tip"],
         [
@@ -278,6 +276,10 @@ export const jaipur: AePage = {
       ),
       "Rain also brings a gift. The hills around Amber turn green, the lake fills up and hotel prices fall. If you travel in the monsoon, carry sandals and keep your plan loose."
     ),
+    S("Jaipur tour package or car with driver?",
+      "A **Jaipur tour package** usually includes a hotel, breakfast, a guide and one full day of sightseeing. It is practical for a first visit of two nights. Check whether monument tickets are part of the price, because they add up quickly for foreign passports.",
+      "A car with driver suits families who already know which hotel they want, or who wish to add Ajmer, Pushkar or the Taj Mahal. You pay for the car, not for each seat. We provide the car only, so hotel and guide stay in your hands."
+    ),
     S("How to book your car for Jaipur",
       "Decide first whether you start in Delhi or Jaipur, because that changes the quote more than anything else. Then send us the following on [WhatsApp](" + WA + "):",
       ol(
@@ -291,6 +293,7 @@ export const jaipur: AePage = {
     ),
   ],
   faqs: [
+    Q("Is there a direct flight from Dubai to Jaipur?", "Direct flights exist, but schedules change by season. Check the airline's website, then compare with a Delhi flight plus car."),
     Q("How long is the flight from Dubai to Jaipur?", "A little over three hours if it is non-stop. Flights with a change in Delhi or Mumbai take much longer."),
     Q("Is it cheaper to fly to Delhi and drive to Jaipur?", "Often for groups, because one car serves everyone. For a single traveller, a direct flight may be better value. Compare both for your dates."),
     Q("How much is a taxi from Delhi to Jaipur?", "A one-way sedan costs ₹3,500 to ₹5,000, about AED 138 to 198, plus road charges as stated in your quote."),

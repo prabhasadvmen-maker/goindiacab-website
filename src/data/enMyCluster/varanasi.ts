@@ -10,21 +10,19 @@ export const varanasi: MyPage = {
   metaTitle: "Varanasi Ayodhya Tour from Malaysia: Kashi Yatra by Car",
   metaDescription:
     "Varanasi and Ayodhya tour from Malaysia: Kashi Vishwanath, Ram Mandir, Haridwar and Rishikesh. Days, routes, rites, darshan tips, car fares in RM and FAQs.",
-  h1: "Kashi, Ayodhya, the Ganga",
-  h1Tagline: "A Malaysian Family Yatra",
+  h1: "Varanasi & Ayodhya Tour",
+  h1Tagline: "Kashi Yatra from Malaysia",
   h1Stacked: true,
-  h1Plain: true,
   primaryKeyword: "varanasi",
   ctaHeading: "Plan your family yatra with us",
-  intro:
-    "Some trips are holidays. This one is often a promise: to parents, to a departed grandfather, or to yourself. Many Malaysian Hindu families speak of **Kasi** for years before they go. This guide helps you turn the wish into a calm plan, with **Varanasi**, **Ayodhya** and the river towns of **Haridwar and Rishikesh**, enough rest for the elders, and a car that waits while you pray.",
+  intro: "A **Varanasi tour from Malaysia** is often a promise to parents or to yourself. This **Kashi yatra** guide covers **Varanasi, India**, the **Kashi Vishwanath Temple**, the **Ayodhya temple** (Ram Mandir) and the river towns of Haridwar and Rishikesh. You will find an eight-day plan, travel times, darshan advice, rest for elders and car fares in ringgit.",
   quick: {
     q: "How do I travel from Malaysia to Varanasi and Ayodhya?",
     a: "Fly from **Kuala Lumpur to Delhi**, then continue by domestic flight, train or car. **Varanasi is about 809 km** from Delhi and **Ayodhya about 680 km**. The two are **about 220 km** apart, or 4 to 5 hours. A six-day loop from Delhi by private car costs roughly **₹22,800 (RM1,018) for a sedan** or **₹31,800 (RM1,420) for an Innova Crysta**. Plan **seven to nine days** with flights, and travel between **October and March**.",
   },
   hero: img("travellers-boat-ganges-varanasi", 1400, 935, "A shared boat on the Ganga in Varanasi", "Large group of young travellers sitting in a wooden boat on the Ganga with the ghats of Varanasi behind them"),
   sections: [
-    S("Which holy places fit into one trip?",
+    S("Kashi yatra: which holy places fit into one trip?",
       "Do not try to see everything. A yatra with ten temples in five days leaves you with tired knees and mixed-up photos. Begin with the place that matters most to your family.",
       table(
         ["Place", "Why families go", "Days", "From Delhi"],
@@ -40,7 +38,7 @@ export const varanasi: MyPage = {
       ),
       "Two groups come out of this table. **East:** Ayodhya, Varanasi and Prayagraj. **North:** Haridwar and Rishikesh. With one week, choose one group. With ten days or more, do both."
     ),
-    S("Flight, train or car from Delhi?",
+    S("Delhi to Varanasi: flight, train or car?",
       table(
         ["Option", "Time to Varanasi", "Good for"],
         [
@@ -67,7 +65,7 @@ export const varanasi: MyPage = {
       "One-way drops are possible too: **Delhi to Varanasi ₹15,605** in a sedan, about RM697, and **Delhi to Ayodhya ₹13,167**, about RM588. This helps if you fly home from another city.",
       "Read more on the pages for [Delhi to Varanasi](/delhi-to-varanasi-cab-service) and [Delhi to Ayodhya](/delhi-to-ayodhya-cab-service)."
     ),
-    S("An eight-day yatra from Malaysia",
+    S("8-day Varanasi and Ayodhya tour from Malaysia",
       ol(
         "**Day 1:** fly from KL to Delhi and sleep near the airport.",
         "**Day 2:** Delhi to Lucknow by expressway, about 8 hours with breaks. Early night.",
@@ -81,7 +79,7 @@ export const varanasi: MyPage = {
       "If the group includes elders, replace days 7 and 8 with a flight from Varanasi to Delhi. The car then ends in Varanasi, and we quote it as a one-way tour.",
       "You can also stop in Agra on day 7 and see the Taj Mahal in the morning of day 8, as long as it is not a Friday. Our [Taj Mahal guide](/en-my/taj-mahal-tour-from-malaysia) has the opening hours."
     ),
-    S("Varanasi: the river at dawn and at dusk",
+    S("Varanasi, India: the river at dawn and at dusk",
       "**Varanasi**, also called Banaras or Kashi, has more than eighty **ghats**, the wide stone steps that lead to the Ganga. Life happens here in public. People bathe, pray, wash clothes, practise yoga and drink tea, all within a hundred metres.",
       "Take a **boat before sunrise**. Bells sound from the temples, and the houses turn from grey to gold. Agree on the price and the length of the tour before you step in, and ask for life jackets for everybody.",
       "In the evening, the **Ganga Aarti** begins at Dashashwamedh Ghat after sunset. Young priests in silk swing heavy brass lamps to the sound of conch shells. Be there an hour early for a seat on the steps, or watch from a boat.",
@@ -101,7 +99,7 @@ export const varanasi: MyPage = {
       "Malaysians are often surprised by how directly people ask. It is not meant as an insult. A calm voice works better than an angry one.",
       "If a priest is important for your visit, find one through a temple office, a mutt or a family in Varanasi whom you trust. A person who speaks Tamil or Telugu can usually be arranged, because many pilgrims come from South India."
     ) },
-    S("Kashi Vishwanath darshan: what to prepare",
+    S("Kashi Vishwanath Temple darshan: what to prepare",
       "**Kashi Vishwanath** is one of the twelve Jyotirlinga shrines of Lord Shiva. Since 2021 a broad corridor has linked the temple with the river, and walking is easier than before. Lines can still take from thirty minutes to several hours.",
       table(
         ["Bring", "Leave at the hotel or locker"],
@@ -128,7 +126,7 @@ export const varanasi: MyPage = {
       "**Ashes on a plane:** airlines have their own rules. Usually they ask for the death certificate, the cremation certificate and a sealed container. Ask your airline and the High Commission of India in writing.",
       "Your driver knows this kind of day. The car waits at the nearest allowed point, and nobody looks at the watch."
     ),
-    S("Ayodhya and the Ram Mandir",
+    S("Ayodhya temple: visiting the Ram Mandir",
       "For everyone who grew up with the Ramayana, **Ayodhya** feels familiar. The new **Ram Mandir** of pink sandstone was opened in January 2024 and has changed the small town completely: new roads, an airport and wide paths for pilgrims.",
       "General darshan is free. Reports on the winter schedule from November 2026 speak of long opening hours from early morning until about 10 pm, with a break for the deity in between. The times have been changed several times, so check the website of the **Shri Ram Janmabhoomi Teerth Kshetra** trust.",
       ol(
@@ -185,7 +183,7 @@ export const varanasi: MyPage = {
       ),
       "Winter mornings in Varanasi can fall to 8 degrees, and fog delays trains and planes. Summer brings 42 degrees and more. Elders feel best in **November, February and early March**."
     ),
-    S("When to go: festivals and quiet weeks",
+    S("Best time for Varanasi: festivals and quiet weeks",
       table(
         ["Time", "What happens", "For whom"],
         [
@@ -230,7 +228,29 @@ export const varanasi: MyPage = {
       "Do the yatra first. The mind is quieter, and nobody arrives at the temple with ten shopping bags.",
       "Before you book flights, look at the [India visa rules for Malaysians](/en-my/india-visa-for-malaysians). A visit to temples is normally covered by the e-Tourist visa."
     ),
-    S("What to send us for a good plan",
+    S("Varanasi tour package from Malaysia or your own plan?",
+      "A **Varanasi tour package from Malaysia** usually includes flights, vegetarian meals, a group leader and often a priest for the rites. Many families choose it for their first **Kasi yatra**, and with older parents it makes sense.",
+      "Your own plan is better if you want to stay longer at one ghat, avoid a crowded bus or combine the temples with family matters. Fly to Varanasi, use a local car there, and take our car for the Delhi, Haridwar and Rishikesh part. We provide vehicles and drivers; flights, rooms and rites are booked by you."
+    ),
+    S("Varanasi, India: two days without hurry",
+      "**Varanasi, India** is best seen slowly. This plan leaves time to sit down.",
+      ol("**Day 1, afternoon:** arrive, rest, then walk to the river with someone from the hotel.", "**Day 1, evening:** watch the Ganga Aarti from the steps or from a boat. Come early for a place.", "**Day 2, 5:30:** boat ride at sunrise, then breakfast near the ghats.", "**Day 2, morning:** Kashi Vishwanath Temple. Leave phones and bags in the hotel.", "**Day 2, after lunch:** Sarnath, about 10 km away, where the Buddha gave his first sermon.", "**Day 2, evening:** silk shops, or a quiet hour at Assi Ghat."),
+      "The old lanes are narrow and cars cannot enter them. Choose a hotel that explains how to reach it with luggage, and ask about stairs if you travel with parents."
+    ),
+    S("Ayodhya temple visit: a short checklist",
+      "The **Ayodhya temple** for Sri Ram draws very large crowds, especially on festival days and weekends.",
+      ol("Check darshan hours on the temple trust's official website before you travel.", "Carry your passport, because identity papers may be requested.", "Leave bags, phones and leather items in the hotel or the lockers.", "Wear shoes that are easy to take off.", "Ask about wheelchairs at the entrance area if your parents need one.", "Do not pay strangers who promise a faster queue."),
+      "Hanuman Garhi and the river steps of the Sarayu are close by. With one night in Ayodhya, you can see the river in the evening and the temple early next morning."
+    ),
+    S("Kasi yatra for parents: how to keep it gentle",
+      "A **Kasi yatra** can be tiring for people above seventy, and most of the difficulty can be planned away.",
+      ol("Choose one place per half-day, never two.", "Book rooms on a low floor, or with a lift.", "Keep medicine for the whole trip in the hand luggage.", "Carry a small folding stool for long queues, if the temple allows it.", "Fix lunch at the same hour as at home.", "Give every elder a card with the hotel's name and your phone number."),
+      "Speak about the rites before you leave Malaysia. If the family has a priest at home, ask what is needed and how long it takes. Then a morning on the ghats becomes peaceful and not a negotiation."
+    ),
+    S("Ayodhya and Varanasi by road: what the day looks like",
+      "The two cities are a half-day apart by car. Leave after breakfast, stop once for tea and arrive in time for lunch. In the afternoon visit Hanuman Garhi, rest, and walk to the Sarayu river at sunset. Sleep there and go for darshan the next morning, when everyone is fresh. Doing both cities in a single day looks possible on a map, but elders pay for it with sore knees."
+    ),
+    S("How to book your Varanasi and Ayodhya car",
       ol(
         "Dates and flight numbers, or two possible weeks.",
         "Number of people, with the age of the oldest and the youngest.",
@@ -243,6 +263,7 @@ export const varanasi: MyPage = {
     ),
   ],
   faqs: [
+    Q("Can older parents manage Varanasi, India?", "Yes, with a slow plan, a hotel without many stairs and a boat instead of long walks between the ghats."),
     Q("Is there a direct flight from Kuala Lumpur to Varanasi?", "Do not count on one. Most travellers fly via Delhi or another Indian city. Check current schedules before booking."),
     Q("How many days are needed for Varanasi and Ayodhya?", "At least four days on the ground: two or three in Varanasi and one or two in Ayodhya. With flights from Malaysia, plan seven to nine days."),
     Q("How far is Ayodhya from Varanasi?", "About 220 km, or four to five hours by car."),

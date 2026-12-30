@@ -7,17 +7,15 @@ export const delhi: MyPage = {
   slug: "delhi-trip-from-malaysia",
   navTitle: "Delhi trip from Malaysia",
   navNote: "KL to Delhi flight, airport pickup, weather, places to visit, food and shopping",
-  metaTitle: "Delhi Trip from Malaysia: KL Flight, Weather & Places to Visit",
+  metaTitle: "Delhi Trip from Malaysia: Weather, Places & Halal Food",
   metaDescription:
     "Delhi trip from Malaysia: KL to Delhi flight time, airport pickup, weather by month, places to visit, halal food, shopping and a city car from ₹2,000 (RM89).",
-  h1: "Landing in Delhi from KL",
-  h1Tagline: "Where to Go, Eat and Stay",
+  h1: "Delhi Trip from Malaysia",
+  h1Tagline: "Weather, Places & Car",
   h1Stacked: true,
-  h1Plain: true,
   primaryKeyword: "delhi india",
   ctaHeading: "Book a car for your days in Delhi",
-  intro:
-    "Delhi does not introduce itself politely. It honks, smells of cardamom and diesel, and then opens a garden with a 450-year-old tomb. Give it two days and it becomes the city you talk about at home. This guide takes you from the **KL to Delhi flight** to dinner beside **Jama Masjid**, with weather, prices and the small things that nobody tells you.",
+  intro: "A **Delhi trip from Malaysia** begins with the **KL to Delhi flight** and works well in two or three days. This guide covers airport pickup, **Delhi weather** month by month, the best **places to visit in Delhi**, halal food near Jama Masjid, shopping, hotel areas in **New Delhi** and the price of a car with driver in ringgit.",
   quick: {
     q: "How do I plan a Delhi trip from Malaysia?",
     a: "The direct flight from **Kuala Lumpur to Delhi takes about 5.5 to 6 hours**, and Delhi is **2.5 hours behind** Malaysia. Plan **two full days** for the city. A private car with driver for **8 hours and 80 km costs ₹2,000 (RM89) for a sedan**, ₹2,500 (RM112) for an Ertiga or ₹3,500 (RM156) for an Innova Crysta. The best weather is from **October to November and February to March**.",
@@ -124,7 +122,7 @@ export const delhi: MyPage = {
       "The dargah of **Nizamuddin Auliya** is reached through a narrow, busy lane with flower sellers. On Thursday evenings you can often hear **qawwali** in the courtyard. Sit on the side, listen, and give a little if the music moved you.",
       "Both areas are crowded. Leave jewellery at the hotel, keep the phone in a front pocket and hold children by the hand. If you wish to continue to **Ajmer Sharif**, the route is explained in our [Golden Triangle guide](/en-my/golden-triangle-tour-from-malaysia)."
     ),
-    { photo: img("friends-cycle-rickshaw-old-delhi", 960, 640, "Friends on a cycle rickshaw in the old city", "Women laughing on and around a cycle rickshaw in a busy street with pedestrians and a white van"), ...S("Chandni Chowk: thirty minutes on three wheels",
+    { photo: img("friends-cycle-rickshaw-old-delhi", 960, 640, "Friends on a cycle rickshaw in the old city", "Women laughing on and around a cycle rickshaw in a busy street with pedestrians and a white van"), ...S("Chandni Chowk: thirty minutes by rickshaw",
       "The lanes of **Chandni Chowk** are too narrow for cars, so your driver stops outside, and you change to a cycle rickshaw. Agree on the price for the whole group and the whole tour before you sit down.",
       "What passes by is a film: wires like spider webs, silver shops, boys with trays of tea, a goat on a balcony. **Khari Baoli** is the spice market, where the chilli in the air makes everybody sneeze. **Kinari Bazaar** glitters with ribbons and beads for tailors.",
       "Hold your bag on your lap and keep arms inside. If traffic stops, relax, because that is the moment to look up at the old wooden balconies.",
@@ -238,7 +236,7 @@ export const delhi: MyPage = {
       "What does not work: three tombs in a row, long lines at noon, and markets on a Saturday evening. Plan one big sight in the morning, a long lunch, a rest at the hotel and one small thing later.",
       "Bring wet tissues, a hat and a card with your phone number for each child's pocket. Diapers and baby milk are easy to buy in malls and pharmacies, but bring the brand that your baby knows for the first days."
     ),
-    S("A long stopover: eight hours in Delhi",
+    S("Delhi stopover: what to do in eight hours",
       "Some travellers from Malaysia only change planes here. With eight hours or more between flights and a valid visa, you can see a piece of the city.",
       ol(
         "Allow two hours to leave the airport and be back three hours before departure.",
@@ -248,12 +246,34 @@ export const delhi: MyPage = {
       ),
       "The car waits with your hand luggage, and the driver watches the clock with you. If the first flight lands late, skip the tour and drink a coffee. The city has been there for a thousand years, and it will wait."
     ),
-    S("What Delhi teaches you after two days",
+    S("Delhi travel tips: what two days teach you",
       "On the first morning everything is too much. On the second evening you notice that the chaos has rules. Drivers use the horn like we use a turn signal. A head that moves from side to side means yes, or perhaps, or \"I understand\". A price is a question and not an answer.",
       "Say **\"namaste\"** or \"salaam\", learn \"bas\" for enough, and accept the tea when somebody offers it. People ask where you are from. The answer \"Malaysia\" often brings a smile, and sometimes a story about a cousin in Klang.",
       "Leave one hour empty each day. Sit in Lodhi Garden, watch the families and drink something cold. That hour is when a city stops being a list."
     ),
-    S("Ready for take-off: last checks",
+    S("Things to do in Delhi, and when a Delhi tour package helps",
+      "The best **things to do in Delhi** are not all monuments. Eat breakfast in an old lane, watch the fountain at Humayun's Tomb, share a free meal at Gurdwara Bangla Sahib, bargain at Dilli Haat and see India Gate with the lights on.",
+      "A **Delhi tour package** from Malaysia often combines the city with Agra and Jaipur. Choose one if you want a Malaysian tour leader and set meals. If you travel as a couple or a family, a car for 8 hours and 80 km at **₹2,000, about RM89**, lets you follow your own list."
+    ),
+    S("Delhi, India in two days: a budget in ringgit",
+      "For two travellers, the ground cost of a short stay in **Delhi, India** can be planned quite well. The car price is ours. The other lines are rough planning figures, so check them before you travel.",
+      table(["Item","For two people","Note"], [["Car with driver, 2 city days","₹4,000 (about RM179)","Sedan, 8 hours and 80 km each day"],["Meals","₹3,000 to ₹6,000","Simple restaurants to mid-range"],["Monument tickets","₹3,000 to ₹4,500","Depends on the sights you choose"],["Rickshaw, tips, water","₹1,000 to ₹1,500","Carry small notes"]], "Hotel, flight, parking and extra kilometres are not included."),
+      "The largest difference is always the hotel. A clean room near a metro station can be half the price of a similar room beside Connaught Place."
+    ),
+    S("Delhi weather: what to wear in each season",
+      "People from Malaysia know heat, but not dry heat and not a cold morning at 7 degrees. **Delhi weather** changes more in one year than the weather in KL does in ten.",
+      ol("**December to early February:** a warm jacket, closed shoes, socks and a scarf. Hotel rooms may be cool.", "**Late February to March:** a light sweater in the morning, a T-shirt at noon.", "**April to June:** loose cotton, a hat, sunglasses and plenty of water. Visit early, rest after lunch.", "**July to September:** quick-drying clothes, sandals and a small umbrella.", "**October and November:** normal light clothes, plus a mask for days with poor air."),
+      "In mosques, temples and gurdwaras, cover your shoulders and knees. A tudung or a scarf solves the question of covered hair in a gurdwara, where men need a head cover too."
+    ),
+    S("Delhi trip with a group of friends",
+      "For six people, two sedans sound practical until one of them gets lost in Old Delhi. An Ertiga or an Innova Crysta with little luggage, or a Tempo Traveller, keeps the group together.",
+      "Agree on three fixed points each day: a start time, a lunch place and the last stop. Everything between them can stay open. If half of the group wants the market and the other half wants a museum, the car can drop both and meet everyone at one gate.",
+      "A note about photos: the driver is happy to take a group picture, but he cannot leave the car where parking is forbidden. Ask a guard or another visitor at busy monuments."
+    ),
+    S("Delhi, India for food lovers: one tasty afternoon",
+      "Start with kebab near Jama Masjid, share a plate instead of ordering for everyone, and leave space for the next stop. Continue with hot jalebi in Chandni Chowk, then sit down for masala tea away from the crowd. Eat where many families eat and where food is cooked in front of you. Ask before you order whether a kitchen is halal, because a Muslim name on the sign is not proof."
+    ),
+    S("Delhi trip checklist before you leave KL",
       ol(
         "Visa granted and printed? The [India visa guide for Malaysians](/en-my/india-visa-for-malaysians) has fees and steps.",
         "e-Arrival Card sent within three days before landing?",
@@ -265,6 +285,8 @@ export const delhi: MyPage = {
     ),
   ],
   faqs: [
+    Q("Is a Delhi tour package better than a private car?", "A package suits people who want hotel, meals and guide in one bill. A private car is better if you want to choose the sights and leave when you like."),
+    Q("What can I do in Delhi, India in two days?", "See Old Delhi, Humayun's Tomb and India Gate on day one. Visit Qutub Minar, the Lotus Temple and a market on day two."),
     Q("How long is the flight from Kuala Lumpur to Delhi?", "A direct flight takes about 5.5 to 6 hours. With a stop, plan nine hours or more."),
     Q("What is the time difference between Malaysia and Delhi?", "Delhi is 2 hours 30 minutes behind Malaysia."),
     Q("How many days are enough for Delhi?", "Two full days cover the main sights. Add a third day for Agra."),

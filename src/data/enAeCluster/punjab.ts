@@ -10,14 +10,13 @@ export const punjab: AePage = {
   metaTitle: "Delhi Airport to Punjab Taxi: Fares for UAE Families",
   metaDescription:
     "Delhi Airport taxi to Punjab for UAE families: Chandigarh from ₹3,000 (AED 119), Ludhiana ₹5,928, Amritsar ₹8,896. Night pickup, luggage, village drops.",
-  h1: "Delhi Airport to Punjab Taxi",
-  h1Tagline: "One Car, Right to Your Door",
+  h1: "Delhi to Punjab Taxi",
+  h1Tagline: "from Delhi Airport to Home",
   h1Stacked: true,
   h1Plain: true,
   primaryKeyword: "delhi airport taxi to punjab",
   ctaHeading: "Get your fare to Punjab",
-  intro:
-    "Three suitcases each, presents for every cousin and a child asleep on your shoulder. This is how many families from Dubai, Sharjah and Abu Dhabi arrive in Delhi on the way to **Punjab**. A private car takes you from the terminal to the family gate without another check-in. Here are the fares, the road and the best way to plan a night arrival.",
+  intro: "A **Delhi to Punjab taxi** takes your family from Terminal 3 to the front door without another check-in. We drive from **Delhi Airport to Chandigarh, Ludhiana, Jalandhar, Amritsar** and to villages in between. Here you find fares in rupees and dirhams, driving times, luggage advice and tips for night arrivals from Dubai, Sharjah and Abu Dhabi.",
   quick: {
     q: "How much is a taxi from Delhi Airport to Punjab?",
     a: "Our published one-way sedan fares from Delhi are **₹3,000 to Chandigarh (AED 119)**, **₹5,928 to Ludhiana (AED 234)**, **₹7,081 to Jalandhar (AED 280)** and **₹8,896 to Amritsar (AED 352)**. Tolls, parking and state tax are extra. The drive takes **4 to 9 hours**. For a village address, send a map pin and get a written fare.",
@@ -92,7 +91,7 @@ export const punjab: AePage = {
       "The highway has dhabas with clean washrooms, coffee chains and fuel stations every few kilometres. **Murthal** is famous for stuffed parathas with white butter. For many people from the UAE, that is where the holiday begins.",
       "Farmers' protests or local events sometimes block parts of the road. The driver then uses another route through Haryana, which can add an hour. We tell you when we know about it."
     ),
-    S("Delhi to Amritsar and the Golden Temple",
+    S("Delhi to Amritsar taxi and the Golden Temple",
       "Many families add two nights in **Amritsar** to the home visit. The **Golden Temple**, or Harmandir Sahib, is open to everyone. The best hours are before sunrise and after dark, when the gold is mirrored in the water.",
       ol(
         "Cover your head. Scarves are available at the entrance.",
@@ -110,7 +109,7 @@ export const punjab: AePage = {
       "Ask politely before you enter the kitchen area, cover your head and wash your hands. Volunteers normally show you what to do. A simple task, like turning rotis, is something a ten-year-old will talk about for weeks.",
       "If you land early in the morning, this stop also solves a practical problem. You wait out the rush hour in a peaceful place and leave Delhi when the roads are moving again."
     ) },
-    S("Chandigarh and Mohali: the easy drop",
+    S("Delhi Airport to Chandigarh taxi and Mohali",
       "**Delhi to Chandigarh** is the simplest journey on this page: a good highway, four to five hours and a planned city with numbered sectors. The published sedan fare starts at ₹3,000 one way.",
       "Give us the sector and house number, or the project name in Mohali, Zirakpur or Panchkula. New housing areas grow faster than the maps, so a pin helps.",
       "If you have a free day, see the **Rock Garden** and walk along Sukhna Lake at sunset. For trips on the spot, see our page for a [local taxi in Chandigarh](/local-taxi-service-in-chandigarh). From here, the hills are close: Shimla is about 115 km away. Our [Shimla and Manali guide](/en-ae/shimla-manali-tour-from-dubai) shows how to add them."
@@ -267,12 +266,18 @@ export const punjab: AePage = {
       ),
       "In all three cases, one night in Delhi between the two halves makes the journey easier. Tell us early, so that the same car can be planned where possible."
     ),
-    S("How to book from Dubai, Sharjah or Abu Dhabi",
+    S("Delhi Airport to Ludhiana taxi: fare and time",
+      "A **Delhi Airport to Ludhiana taxi** covers about 297 km in five to six hours. The published sedan fare is **₹5,928, about AED 234**, one way, with driver allowance and GST. Tolls, parking and state tax are extra.",
+      "Ludhiana is a natural halfway point for families from Moga, Khanna and Jagraon. Give us the exact village name and a phone number at home, because maps do not always know the last lane. For more people or more suitcases, ask for an Ertiga or an Innova Crysta."
+    ),
+    S("How to book a Delhi to Punjab taxi from the UAE",
       "One message on [WhatsApp](" + WA + ") is enough: flight number, date, number of adults and children, suitcases and the map pin of the house. Write the date of **landing**, not of departure. After a late flight, these are two different days.",
       "You receive the car type and a complete fare. A **15% advance** confirms the car, and the driver's name, phone and car number follow before the trip. For more about our work, open the [Punjab taxi from Delhi](/taxi/punjab-taxi-service-from-delhi) page or the main page for [car rental in Delhi](" + HUB + ")."
     ),
   ],
   faqs: [
+    Q("Can one car serve Chandigarh taxi and Amritsar taxi drops together?", "Yes, as one planned route with stops. Tell us both addresses, so that the distance and the fare are written correctly."),
+    Q("How much is a taxi from Delhi Airport to Punjab?", "Published sedan fares start at ₹3,000 for Chandigarh, ₹5,928 for Ludhiana and ₹8,896 for Amritsar, before tolls, parking and state tax."),
     Q("How much is a taxi from Delhi Airport to Ludhiana?", "The published sedan fare is ₹5,928 one way, about AED 234, with driver allowance and GST. Tolls, parking and state tax are extra."),
     Q("How long does the drive from Delhi to Amritsar take?", "Seven to nine hours for about 454 km. Fog and city traffic can make it longer."),
     Q("Can you drop us in a village?", "Yes. Send a map pin and a local phone number. We quote the full distance to the house."),

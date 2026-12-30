@@ -10,22 +10,20 @@ export const indiaTrip: AePage = {
   metaTitle: "India Trip from Dubai: Best Places, Routes & Budget in AED",
   metaDescription:
     "Plan an India trip from Dubai: best places to visit in India, routes for 3 to 14 days, best time, budget in AED and private car costs from AED 128 a day.",
-  h1: "How to Plan an India Trip",
-  h1Tagline: "When You Live in Dubai",
+  h1: "India Trip from Dubai",
+  h1Tagline: "Best Places, Routes & Cost",
   h1Stacked: true,
-  h1Plain: true,
   guide: true,
   primaryKeyword: "india trip",
   ctaHeading: "Turn your idea into a route",
-  intro:
-    "India is close enough for a weekend and large enough for a lifetime. That is why an **India trip** from the UAE is hard to plan: everything seems possible. This guide helps you decide. Start with the number of days you have, choose one region, look at the season and the budget, and leave the rest for next time.",
+  intro: "Planning an **India trip from Dubai**? Start with the number of days you have, choose one region, then look at the season and the budget. This guide covers the **best places to visit in India** for a first journey, routes for 3 to 14 days, a budget in dirhams and an honest comparison of **India tour packages** and a trip you build yourself.",
   quick: {
     q: "What is the best way to plan an India trip from Dubai?",
     a: "Choose **one region per trip**. With **3 days**, see Delhi and the Taj Mahal. With **5 days**, take the Golden Triangle of Delhi, Agra and Jaipur. With **7 to 10 days**, add the hills or Rajasthan. The best months are **October, November, February and March**. A private sedan with a driver costs about **₹3,250 (AED 128) per day**, before tolls and taxes.",
   },
   hero: img("student-group-namaste-taj-mahal-agra", 1400, 1000, "A travel group saying namaste at the Taj Mahal", "Large group of young travellers with hands folded in a namaste greeting in the garden of the Taj Mahal"),
   sections: [
-    S("Start with days, not with places",
+    S("How many days do you need for an India trip?",
       "Most people begin with a list of dreams: Taj Mahal, Kashmir, Goa, Kerala, tigers. Then they try to press it into one week. Do it the other way round.",
       table(
         ["Your free days", "A trip that works", "Leave for later"],
@@ -53,7 +51,7 @@ export const indiaTrip: AePage = {
       ),
       "We drive in **North India**, starting from Delhi. For Goa, Kerala or the Andamans, take a flight and a local company. We say this openly, because a good plan for you is better than a bad route for us."
     ),
-    S("Three days: Delhi and the Taj Mahal",
+    S("3-day India trip: Delhi and the Taj Mahal",
       ol(
         "**Night 0:** fly to Delhi after work.",
         "**Day 1:** a relaxed Delhi day with two or three sights.",
@@ -63,12 +61,12 @@ export const indiaTrip: AePage = {
       "Three days in a sedan cost about ₹9,750, or AED 385. If Delhi is only a base and the car is needed for one day, a same-day return to Agra is ₹5,311.",
       "The Taj Mahal is **closed on Fridays**, so put Agra on Saturday or Sunday. All details are in the [Taj Mahal tour from Dubai](/en-ae/taj-mahal-tour-from-dubai), and the capital is covered in [places to visit in Delhi](/en-ae/places-to-visit-in-delhi)."
     ),
-    S("Five days: the Golden Triangle",
+    S("5-day India trip: the Golden Triangle",
       "Delhi, Agra and Jaipur in one loop. It is the most popular first route for good reasons: short drives, many hotels and three very different cities. In one week you see Mughal marble, a royal desert city and a capital that never stops.",
       "Five days in a sedan cost about ₹16,250, or AED 642, for up to four people. An Innova Crysta for a bigger family is about ₹22,500, or AED 889.",
       "Read the [Golden Triangle tour from Dubai](/en-ae/golden-triangle-tour-from-dubai) for the weekday check, the day plans and hotel areas. If Jaipur is your main goal, the [Jaipur trip guide](/en-ae/jaipur-trip-from-dubai) goes deeper."
     ),
-    S("Seven days: hills, lakes or a holy river",
+    S("7-day India trip: hills, lakes or a holy river",
       h3("The hills"),
       "Shimla and Manali in six or seven days are the classic answer to a UAE summer, and to children who have never seen snow. The [Shimla Manali guide](/en-ae/shimla-manali-tour-from-dubai) explains seasons, permits and the long last drive.",
       h3("The river"),
@@ -135,7 +133,7 @@ export const indiaTrip: AePage = {
       "Hotels are the line you control. The same trip works with rooms at ₹2,500 or at ₹25,000. The car, the road and the Taj Mahal stay the same.",
       "Flights change most of all. Leave on a weekday, avoid the first and last weekend of school holidays, and compare Sharjah and Abu Dhabi with Dubai."
     ),
-    S("India tour packages or a trip you build yourself?",
+    S("India tour and holiday packages or your own plan?",
       "**India tour packages** are practical if you have little time to plan. Read the fine print with a calm mind:",
       ol(
         "Which hotels exactly, and in which part of the city?",
@@ -227,7 +225,7 @@ export const indiaTrip: AePage = {
       "Public affection is more private in India than in many countries, although less strict than some people think. Holding hands is fine in cities. For the rest, there is the roof terrace.",
       "A sedan for seven days costs about ₹22,750, or AED 899, before tolls and taxes. You can stop at any tea stall that looks nice, and this is where the good photos happen."
     ),
-    S("Weather and clothes: what to pack for each region",
+    S("What to pack for India: weather and clothes by region",
       ol(
         "**Delhi, Agra and Jaipur, winter:** jacket, closed shoes, layers. Hotel rooms may feel cool at night.",
         "**The same cities, summer:** loose cotton, hat, sunscreen and electrolyte powder.",
@@ -293,6 +291,8 @@ export const indiaTrip: AePage = {
     ),
   ],
   faqs: [
+    Q("Which India holiday package should a family from Dubai choose?", "Look at driving hours per day first, then at the hotel. A package with more than five hours in the car every day is not a holiday for children."),
+    Q("Are India holiday packages from Dubai worth it?", "They suit people who want flights and hotels in one bill. If you like to choose hotels and stops yourself, book them separately and add a car with driver."),
     Q("How many days do I need for an India trip from Dubai?", "Three days for Delhi and Agra, five for the Golden Triangle, seven to ten for a route with hills or Rajasthan."),
     Q("What does an India trip from Dubai cost?", "For two adults, a five-day trip with medium hotels is roughly AED 2,200 without flights and visa. This is our estimate, and season and hotel choice change it."),
     Q("What are the best places to visit in India for a first trip?", "Delhi, Agra and Jaipur. They are close together and show very different sides of the country."),

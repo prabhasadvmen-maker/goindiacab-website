@@ -11,14 +11,13 @@ export const goldenTriangle: AePage = {
   metaTitle: "Golden Triangle India Tour from Dubai: 3 to 5 Day Routes",
   metaDescription:
     "Golden Triangle India tour from Dubai: Delhi, Agra and Jaipur by private car. 4 days from ₹13,000 (AED 514) per car, day plans, tickets and FAQs.",
-  h1: "Golden Triangle India Tour",
-  h1Tagline: "Dubai to Delhi, Agra, Jaipur",
+  h1: "Golden Triangle Tour India",
+  h1Tagline: "from Dubai: 3 to 5 Days",
   h1Stacked: true,
   h1Plain: true,
   primaryKeyword: "golden triangle india",
   ctaHeading: "Get a price for your Golden Triangle car",
-  intro:
-    "Three cities, one loop and no domestic flight. The **Golden Triangle** links **Delhi, Agra and Jaipur** by road, and it fits neatly between two weekends in the UAE. Below you will find routes for three, four and five days, the real cost of the car in dirhams, and the small timing mistakes that catch travellers from the Gulf.",
+  intro: "A **Golden Triangle tour in India** links **Delhi, Agra and Jaipur** by road, without a domestic flight, and it fits between two weekends in the UAE. Below are routes for three, four and five days, the real price of the car in dirhams, tickets, hotels and the small timing mistakes that catch travellers from the Gulf.",
   quick: {
     q: "What is the Golden Triangle in India, and how many days do you need?",
     a: "The Golden Triangle is a road loop of about **750 km** between **Delhi, Agra and Jaipur**. From Dubai, plan **four to five days** including flights. A private sedan with a driver costs about **₹13,000 for four days (AED 514) per car**, before tolls, taxes, hotels and tickets. Avoid Agra on a **Friday**, when the Taj Mahal is closed.",
@@ -38,7 +37,7 @@ export const goldenTriangle: AePage = {
       ),
       "You can also start in Jaipur, because there are flights to Jaipur from the UAE. In that case the car comes to Jaipur, or you fly into Jaipur and home from Delhi. We compare both ideas further down."
     ),
-    S("Three, four or five days: choose honestly",
+    S("Delhi Agra Jaipur tour: three, four or five days?",
       table(
         ["Length", "Nights", "Who it suits", "What you give up"],
         [
@@ -76,7 +75,7 @@ export const goldenTriangle: AePage = {
       "The trick is the **night in Agra**. It gives you two chances to see the Taj Mahal: once from the river in the evening and once from the garden at dawn. If fog hides the building in the morning, you still have the view from the day before.",
       "Do you have half an hour left in Agra? Use it for **Itimad-ud-Daulah**. This small marble tomb is quiet, richly decorated and older than the Taj Mahal. People call it the Baby Taj."
     ) },
-    S("Five days: the version we suggest for a first visit",
+    S("Five-day Golden Triangle tour: best for a first visit",
       "The extra day goes to **Delhi**, not to a fourth city. You land, sleep properly and see the capital before the road begins. That single change makes the whole week calmer, especially with parents or small children.",
       ol(
         "**Day 1:** Old Delhi, Humayun's Tomb and India Gate. Use our list of [places to visit in Delhi](/en-ae/places-to-visit-in-delhi).",
@@ -136,12 +135,12 @@ export const goldenTriangle: AePage = {
       "For sixteen to twenty-six people, ask for a larger vehicle. Our overview of [tempo travellers in Delhi](/tempo-traveller-on-rent-in-delhi) lists the sizes. Send us the number of adults, children and suitcases, not only the number of heads.",
       "Two habits keep a group on time: one person speaks with the driver, and the departure time is written in the group chat the evening before. It sounds simple. It saves about an hour a day."
     ) },
-    S("Hotels: where to sleep on the triangle",
+    S("Golden Triangle hotels: where to sleep",
       "We do not sell hotel rooms, so this advice is neutral. In **Delhi**, Aerocity is convenient after a night flight, while South Delhi is greener and closer to Humayun's Tomb. In **Agra**, stay near the East Gate of the Taj Mahal if you want to be early.",
       "**Jaipur** offers the most character. Old family mansions, called havelis, have been turned into hotels with courtyards and painted ceilings. Some of the most searched palace hotels in the UAE are here as well. Book those early for November to February.",
       "Before you pay, ask three things: can a car reach the door, is breakfast served before 7 am, and is there a room for families of five? Drivers arrange their own accommodation."
     ),
-    S("Food, prayer and comfort on the way",
+    S("Halal food, prayer and comfort on the way",
       "Vegetarian food is everywhere on this route. **Halal** meat is easy to find in Old Delhi, in Agra and in the old city of Jaipur. On the highway, choose vegetarian dishes or ask first. Many highway kitchens are fully vegetarian.",
       "If you want to stop for prayer, tell the driver at the start of the day. Large mosques are in all three cities, and there is time for a stop on every leg. During Ramadan, we suggest an early start, a rest in the afternoon and sightseeing after iftar.",
       "Keep tissues, water and a light jacket in the car. Restaurants and malls have clean washrooms; small petrol stations may not."
@@ -260,6 +259,7 @@ export const goldenTriangle: AePage = {
     ),
   ],
   faqs: [
+    Q("How long does a Delhi Agra Jaipur tour take?", "Four days are comfortable and five are better. Three days work only if you skip most of Delhi."),
     Q("What is the Golden Triangle in India?", "A road loop between Delhi, Agra and Jaipur, about 750 km long. The name comes from the shape on the map."),
     Q("How much does a Golden Triangle tour cost by car?", "A sedan costs about ₹13,000 for four days, or AED 514 per car. An Innova Crysta costs about ₹18,000. Tolls, taxes, hotels and tickets are extra."),
     Q("Is four days enough for Delhi, Agra and Jaipur?", "Yes, if Delhi is mainly your arrival point. For real sightseeing in all three cities, take five days."),

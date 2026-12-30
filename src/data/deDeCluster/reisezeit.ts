@@ -11,6 +11,7 @@ export const reisezeit: DePage = {
     "Beste Reisezeit für Indien: Oktober bis März. Wetter nach Monaten, Klima der Regionen von Rajasthan bis Kerala, Monsun, Feste 2027 und Tipps zur Planung.",
   h1: "Beste Reisezeit für Indien",
   h1Tagline: "Wetter, Klima & Regionen",
+  h1Stacked: true,
   primaryKeyword: "beste reisezeit indien",
   ctaHeading: "Reisezeit gewählt? Fahrer anfragen",
   intro:
@@ -19,11 +20,7 @@ export const reisezeit: DePage = {
     q: "Wann ist die beste Reisezeit für Indien?",
     a: "Für die meisten Reisen ist **Oktober bis März** ideal: Es ist überwiegend trocken und in Delhi, Rajasthan, Goa und Kerala angenehm. **November und Februar** sind für Nordindien besonders ausgewogen. Nach **Ladakh** reisen Sie von Juni bis September. April bis Juni ist in der Ebene sehr heiß, von Juni bis September regnet der Monsun in weiten Teilen des Landes.",
   },
-  hero: {
-    src: "/de/ankunft-flughafen-delhi-gaeste-mit-goindiacab-schild.webp", width: 946, height: 946,
-    caption: "Reisende bei der Ankunft am Flughafen Delhi",
-    alt: "Vier Reisende mit Jacken, Schal und Koffern und einem GoIndiaCab-Schild nach der Ankunft am Flughafen Delhi",
-  },
+  hero: { src: "/tour-photos/taj-mahal-agra-guest-in-yellow-dress.jpg", width: 1400, height: 933, caption: "Sonniger Tag am Taj Mahal, Agra", alt: "Reisende in einem gelben Kleid vor dem weißen Taj Mahal in Agra" },
   sections: [
     S("Beste Reisezeit für Indien nach Region",
       table(

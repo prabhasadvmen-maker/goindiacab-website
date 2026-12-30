@@ -312,6 +312,7 @@ export const visum: DePage = {
       "Legen Sie alle Papiere in eine Mappe im Handgepäck. Im Koffer nützen sie Ihnen an der Passkontrolle nichts."),
   ],
   faqs: [
+    Q("Ist das e-Visa für Indien dasselbe wie das E-Visum?", "Ja. e-Visa ist die englische Bezeichnung auf dem offiziellen Portal indianvisaonline.gov.in, E-Visum die deutsche."),
     Q("Brauche ich als Deutscher ein Visum für Indien?", "Ja. Deutsche Staatsangehörige brauchen für jede Einreise nach Indien ein Visum, das sie vor der Reise beantragen."),
     Q("Was kostet das Visum für Indien?", "Das E-Visum für Touristen kostet 25 US-Dollar für 30 Tage, von April bis Juni nur 10 US-Dollar. Ein Jahr kostet 40 und fünf Jahre kosten 200 US-Dollar, jeweils plus Zahlungsgebühr."),
     Q("Wo beantrage ich das E-Visum für Indien?", "Auf der offiziellen Seite indianvisaonline.gov.in. Andere Seiten sind private Anbieter."),

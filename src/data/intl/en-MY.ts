@@ -10,17 +10,17 @@ export const enMY: InternationalPage = {
   lang: "en",
   inlineLinks: true,
   related: ["en-SG", "id-ID", "th-TH", "en-AU"],
-  h1: "Car & Driver in India",
-  h1Tagline: "for Malaysian Guests",
+  h1: "Private Car with Driver",
+  h1Tagline: "in India from Malaysia",
   h1Stacked: true,
-  metaTitle: "Private Car with Driver in India from Malaysia | Go India Cab",
+  metaTitle: "Private Car with Driver in India from Malaysia: Fares",
   metaDescription:
     "Malaysians visiting India: book a private car with driver from Delhi Airport for the Golden Triangle, Ajmer Sharif and the Himalayas. Sedan from ₹11/km.",
   metaDescriptionShort: "Golden Triangle and Ajmer by private car for Malaysian visitors",
   primaryKeyword: "private car with driver India",
   secondaryKeywords: ["India private driver", "India tour package from Malaysia", "trip to India", "Delhi airport", "Golden Triangle India", "Taj Mahal Agra", "Manali India", "Varanasi India"],
   intro:
-    "Flying in from Kuala Lumpur or Penang? Book a private car and driver from Delhi Airport for Agra, Jaipur, Ajmer and the hills, with the fare agreed before you travel. Check prices in the search box above or message us on [WhatsApp](" + WA + ").",
+    "Need a **private car with driver in India** after your flight from Kuala Lumpur or Penang? Book one from Delhi Airport for Agra, Jaipur, Ajmer and the hills, with the fare agreed before you travel. Check prices in the search box above or message us on [WhatsApp](" + WA + ").",
   ui: { hub: "International Travellers" },
   sections: [
     {
@@ -64,7 +64,7 @@ export const enMY: InternationalPage = {
     },
     {
       kind: "city",
-      heading: "Popular destinations for Malaysian visitors",
+      heading: "Popular destinations for an India trip from Malaysia",
       blocks: [
         h3("Delhi"),
         p("Spend at least one day in Delhi. Jama Masjid, Humayun's Tomb, the Red Fort area and Hazrat Nizamuddin Dargah are the highlights for many Malaysian Muslims; India Gate, Qutub Minar and Lotus Temple suit everyone. A local package of 8 hours and 80 km covers a full sightseeing day. See [cab service in Delhi](/cab-service-in-delhi) for city packages, or plan two days with our [Delhi trip from Malaysia](/en-my/delhi-trip-from-malaysia) guide."),
@@ -84,7 +84,7 @@ export const enMY: InternationalPage = {
     },
     {
       kind: "outstation",
-      heading: "Suggested routes and driving times",
+      heading: "North India routes and driving times",
       blocks: [
         table(
           ["Route", "Approx. distance", "Driving time", "Good to know"],
@@ -139,7 +139,7 @@ export const enMY: InternationalPage = {
     },
     {
       kind: "other",
-      heading: "Choosing the right car",
+      heading: "Which car with driver should you choose?",
       blocks: [
         ul(
           "**Sedan (Dzire, Etios)** – 2 to 3 adults with 2 large suitcases. Lowest cost per km.",
@@ -152,7 +152,7 @@ export const enMY: InternationalPage = {
     },
     {
       kind: "other",
-      heading: "Prices, inclusions and payment",
+      heading: "Car with driver prices, inclusions and payment",
       blocks: [
         p("All fares are in **Indian rupees (₹)**. The ringgit amount depends on your bank's exchange rate on the day you pay. These are our published rates:"),
         localRates(EN_RATES),
@@ -209,7 +209,7 @@ export const enMY: InternationalPage = {
     },
     {
       kind: "other",
-      heading: "What a trip costs in ringgit: two honest examples",
+      heading: "India trip cost from Malaysia: two examples in ringgit",
       blocks: [
         p("These examples are for the ground part only, without flights, visa and shopping. The car figures are our rates. Hotels, food and tickets are estimates for middle-class comfort."),
         table(
@@ -245,7 +245,7 @@ export const enMY: InternationalPage = {
     },
     {
       kind: "other",
-      heading: "Mountain advisory of December 2026: please read before booking hills",
+      heading: "Manali and Shimla: read the December 2026 advisory first",
       blocks: [
         p("On 26 December 2026, the [High Commission of Malaysia in New Delhi](https://www.kln.gov.my/web/ind_new-delhi/home) warned about landslides and avalanches in Jammu, Kashmir, Ladakh, Himachal Pradesh and Uttarakhand. It asks Malaysians to consider waiting until winter has ended, to carry insurance and extra money, and to avoid these areas during the monsoon from late June to September."),
         p("The route Delhi, Agra, Jaipur and Ajmer is not in these mountains. If your dates are in January, we suggest the plains. If your heart is set on snow, talk to us about flexible days before you buy flights. The High Commission's number after office hours is **+91 85955 50594**; the emergency number in India is **112**."),
@@ -296,7 +296,7 @@ export const enMY: InternationalPage = {
     },
     {
       kind: "other",
-      heading: "Your checklist before leaving Malaysia",
+      heading: "India trip checklist before leaving Malaysia",
       blocks: [
         ol(
           "**Passport:** valid for six months from arrival, with two empty pages.",

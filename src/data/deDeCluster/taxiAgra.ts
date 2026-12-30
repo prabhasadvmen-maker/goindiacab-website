@@ -20,11 +20,7 @@ export const taxiAgra: DePage = {
     q: "Was kostet ein Taxi von Delhi nach Agra?",
     a: "Eine Limousine kostet **₹3.774 für die einfache Fahrt** und **₹5.311 für Hin- und Rückfahrt am selben Tag**. Der Tagesausflug kostet mit einem Ertiga ₹6.464 und mit einem Innova Crysta ₹8.385. Maut, Parken und Eintritt kommen dazu. Die Fahrt dauert **drei bis vier Stunden** pro Richtung. **Freitags ist der Taj Mahal geschlossen.**",
   },
-  hero: {
-    src: "/de/abholung-in-delhi-familie-mit-koffer.webp", width: 1420, height: 1390,
-    caption: "Reisende werden in Delhi begrüßt",
-    alt: "Vier Reisende mit Koffer werden in Delhi von einem Mitarbeiter mit einem Geschenkkorb begrüßt",
-  },
+  hero: { src: "/tour-photos/taj-mahal-agra-four-guests-in-the-gardens.jpg", width: 1400, height: 1050, caption: "Vier Gäste in den Gärten des Taj Mahal, Agra", alt: "Ein Mann und drei Frauen stehen auf dem Weg vor grünem Rasen, dahinter das weiße Taj Mahal unter blauem Himmel" },
   sections: [
     S("Taxi Delhi–Agra: Preise nach Fahrzeug",
       table(
@@ -281,6 +277,10 @@ export const taxiAgra: DePage = {
       "Bei nur einem freien Tag zählt Pünktlichkeit. Lassen Sie sich um fünf oder sechs Uhr abholen, kaufen Sie die Tickets vorher online und verzichten Sie im Zweifel auf das Fort. Dann sind Sie oft schon am Nachmittag wieder auf dem Rückweg.",
       h3("Freundeskreise und kleine Gruppen"),
       "Ab sieben Personen fahren Sie im Tempo Traveller gemeinsam statt in zwei Autos. Das ist geselliger, und niemand muss unterwegs auf den anderen Wagen warten. Einen Vergleich der Kosten schicken wir Ihnen gern mit dem Angebot."),
+    S("Taj Mahal Tour: allein, zu zweit oder als Gruppe?",
+      "Der Preis für das Taxi gilt pro Fahrzeug. Zu zweit teilen Sie ihn durch zwei, zu viert durch vier. Für eine **Taj Mahal Tour** mit Freunden ist das eigene Auto deshalb oft günstiger als vier Plätze in einer geführten Busreise.",
+      "Wer allein reist, sollte den Zug oder eine geteilte Tour prüfen. Das Taxi lohnt sich dann vor allem, wenn Sie direkt vom Flughafen kommen, viel Gepäck haben oder von Agra weiter nach Jaipur möchten. Rechnen Sie den **Taj Mahal Eintritt** immer extra, denn er ist im Fahrpreis nicht enthalten."
+    ),
     S("So buchen Sie Ihr Taxi von Delhi nach Agra",
       ol(
         "Senden Sie uns Datum, Uhrzeit und Abholadresse [per WhatsApp](" + WA + ") oder über das Formular.",
@@ -293,6 +293,8 @@ export const taxiAgra: DePage = {
       "Prüfen Sie zuletzt noch einmal den Wochentag. Ist Ihr einziger freier Tag ein Freitag, tauschen Sie das Programm: freitags Delhi, samstags Agra."),
   ],
   faqs: [
+    Q("Was kostet der Taj-Mahal-Eintritt für Deutsche?", "₹1.100 für ausländische Besucher, dazu ₹200 für das Hauptmausoleum. Freitags ist geschlossen."),
+    Q("Ist die Taj-Mahal-Tour an einem Tag machbar?", "Ja. Rechnen Sie mit rund vier Stunden Fahrt pro Richtung und starten Sie früh am Morgen."),
     Q("Wie weit ist es von Delhi nach Agra?", "Rund 230 Kilometer, je nach Startpunkt in Delhi."),
     Q("Wie lange dauert die Fahrt von Delhi nach Agra?", "Meist drei bis vier Stunden pro Richtung. Bei Nebel oder dichtem Verkehr dauert es länger."),
     Q("Was kostet das Taxi von Delhi nach Agra?", "₹3.774 für die einfache Fahrt mit der Limousine und ₹5.311 für Hin- und Rückfahrt am selben Tag, zuzüglich Maut und Parken."),

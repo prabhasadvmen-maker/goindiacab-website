@@ -10,8 +10,8 @@ export const nord: FrPage = {
   metaTitle: "Circuit Inde du Nord : 10 à 15 jours, Varanasi, Rishikesh",
   metaDescription:
     "Circuit Inde du Nord avec chauffeur : Delhi, Agra, Khajuraho, Varanasi et Rishikesh en 10 ou 15 jours. Étapes, durées de route, budget et conseils.",
-  h1: "Voyage en Inde du Nord",
-  h1Tagline: "De Bénarès à Rishikesh",
+  h1: "Circuit Inde du Nord",
+  h1Tagline: "10 ou 15 jours en voiture",
   h1Stacked: true,
   primaryKeyword: "circuit inde du nord",
   ctaHeading: "Construisons votre circuit en Inde du Nord",
@@ -107,7 +107,7 @@ export const nord: FrPage = {
       "À ajouter : péages, stationnement, taxes de chaque État traversé et GST. Si la voiture finit loin de Delhi, par exemple à Khajuraho, le retour du véhicule figure sur le devis.",
       "Un **voyage sur mesure en Inde** n'a donc rien d'un luxe. À quatre dans une Innova Crysta, neuf jours de route coûtent environ **101 € par personne**. L'hôtel et les vols pèsent plus lourd que la voiture. Le calcul complet se trouve dans [quand partir en Inde, saisons et budget](" + L.quand + ")."
     ),
-    { photo: img("couple-gurdwara-bangla-sahib-delhi", "Devant le temple sikh Bangla Sahib à Delhi", "Un couple de voyageurs sur l'esplanade de marbre du gurdwara Bangla Sahib, avec ses dômes dorés"), ...S("Delhi : deux jours pour prendre le rythme",
+    { photo: img("couple-gurdwara-bangla-sahib-delhi", "Devant le temple sikh Bangla Sahib à Delhi", "Un couple de voyageurs sur l'esplanade de marbre du gurdwara Bangla Sahib, avec ses dômes dorés"), ...S("Que voir à Delhi en deux jours ?",
       "Delhi est grande, bruyante et passionnante. Beaucoup de voyageurs veulent la quitter tout de suite, et beaucoup le regrettent. Deux jours permettent d'apprivoiser le bruit, la nourriture et le décalage horaire.",
       "**Premier jour, la vieille ville :** la mosquée Jama Masjid, un tour en cyclo-pousse à Chandni Chowk, le marché aux épices. Commencez tôt. Vers midi, la foule devient compacte.",
       "**Deuxième jour, la ville impériale :** le tombeau d'Humayun, qui annonce le Taj Mahal, les jardins de Lodi, la Porte de l'Inde et le minaret du Qutub Minar.",
@@ -153,7 +153,7 @@ export const nord: FrPage = {
       "**Attention en 2027 :** une grande **Ardh Kumbh Mela** est prévue à Haridwar pendant les premiers mois de l'année. Les jours de bain, des foules considérables arrivent, des routes sont fermées et les hôtels affichent complet. Demandez-nous la situation avant de fixer cette étape.",
       "France Diplomatie recommande la prudence dans les grands rassemblements religieux. Si vous tenez à voir la fête, logez sur place, évitez les dates principales et convenez d'un point de rendez-vous."
     ),
-    S("Voyage spirituel : regarder sans déranger",
+    S("Voyage spirituel en Inde : les bons gestes",
       "Beaucoup de Français choisissent le Nord pour un **voyage spirituel en Inde**. Il n'est pas nécessaire de croire à quelque chose de précis. Quelques gestes simples suffisent :",
       ol(
         "Retirez vos chaussures avant d'entrer dans un temple, un gurdwara ou une maison.",
@@ -299,6 +299,10 @@ export const nord: FrPage = {
       ),
       "Laissez un double du programme à un proche et inscrivez-vous sur **Fil d'Ariane**, le service gratuit du ministère."
     ),
+    S("Voyage en Inde en groupe ou voyage privé ?",
+      "Un **voyage en groupe en Inde** avec départ garanti réunit des inconnus autour d'un programme fixe. Le prix par personne est clair, un accompagnateur gère les hôtels, et l'on n'est jamais seul. En échange, l'heure du réveil et la durée des visites sont les mêmes pour tous.",
+      "Un **voyage en Inde** privé convient aux couples, aux familles et aux amis déjà réunis. À partir de sept personnes, un Tempo Traveller garde tout le monde dans le même véhicule. Nous fournissons ce véhicule et le chauffeur ; nous n'organisons pas de départs groupés et ne vendons ni vols ni hôtels."
+    ),
     S("Demander un devis pour votre itinéraire",
       "Écrivez-nous sur [WhatsApp](" + WA + ") : dates, nombre de personnes, nombre de valises et villes. Si vous hésitez entre deux versions, envoyez les deux. Nous vous dirons franchement laquelle est trop chargée.",
       "Vous recevez un prix écrit en roupies. **15 % d'acompte** suffisent pour confirmer. Les modes de paiement, les véhicules et l'accueil à l'aéroport sont présentés sur la page [voiture avec chauffeur en Inde](" + HUB + ").",
@@ -306,6 +310,7 @@ export const nord: FrPage = {
     ),
   ],
   faqs: [
+    Q("Proposez-vous un voyage organisé en Inde en groupe ?", "Non, pas de départs groupés. Si votre groupe existe déjà, nous fournissons un Tempo Traveller ou plusieurs voitures avec chauffeur."),
     Q("Combien de jours pour visiter l'Inde du Nord ?", "Dix jours pour Delhi, Agra, Jaipur et Varanasi. Quinze jours pour ajouter Khajuraho et Rishikesh."),
     Q("Quel budget pour un circuit en Inde du Nord ?", "La voiture avec chauffeur coûte environ 33 € par jour en berline et 45 € en Innova Crysta. Hôtels, repas, billets et vols s'ajoutent."),
     Q("Faut-il aller à Varanasi en voiture depuis Delhi ?", "Plutôt non. Avec 820 km, l'avion ou un train de nuit est plus confortable. Prenez ensuite une voiture sur place."),

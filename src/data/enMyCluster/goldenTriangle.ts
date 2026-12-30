@@ -10,21 +10,20 @@ export const goldenTriangle: MyPage = {
   metaTitle: "Golden Triangle India Tour from Malaysia: 5-Day Car Plan",
   metaDescription:
     "Golden Triangle India tour from Malaysia: Delhi, Agra, Jaipur and Ajmer by private car. 5 days from ₹16,250 (RM725) per car, with halal food tips and FAQs.",
-  h1: "Golden Triangle Road Trip",
-  h1Tagline: "Planned for Malaysians",
+  h1: "Golden Triangle India",
+  h1Tagline: "Tour from Malaysia by Car",
   h1Stacked: true,
   h1Plain: true,
   primaryKeyword: "golden triangle india tour",
   ctaHeading: "Plan your Golden Triangle from Malaysia",
-  intro:
-    "Three cities, three moods. **Delhi** is loud and layered, **Agra** is a love story in marble, and **Jaipur** is a pink city under a honey-coloured fort. Together they form the **Golden Triangle**, the easiest first trip to India from Malaysia. You can add **Ajmer Sharif** with one more day. This page helps you choose the right number of days and a fair price for the car.",
+  intro: "The **Golden Triangle in India** joins **Delhi, Agra and Jaipur**, and it is the easiest first tour from Malaysia. Five days are ideal; a sixth lets you add **Ajmer Sharif**. This page helps you choose the number of days, shows the **Golden Triangle tour** price in ringgit, and covers halal food, prayer stops, hotels and the best season.",
   quick: {
     q: "How many days do I need for the Golden Triangle from Malaysia?",
     a: "**Five days on the ground** are ideal, or six to seven days with flights from Kuala Lumpur. The loop Delhi, Agra, Jaipur and back is about **750 km**. A private car with driver for five days costs about **₹16,250 (RM725) for a sedan**, ₹20,000 (RM893) for an Ertiga or ₹22,500 (RM1,004) for an Innova Crysta, per car and before tolls and taxes. Add one or two days for **Ajmer**.",
   },
   hero: img("two-friends-amber-fort-maota-lake-jaipur", 1400, 788, "Two friends at Maota Lake below Amber Fort, Jaipur", "Two smiling women in sunglasses at a pink stone railing with the lake and Amber Fort on the hill behind them"),
   sections: [
-    S("The route at a glance",
+    S("Delhi, Agra, Jaipur: the Golden Triangle route",
       table(
         ["Leg", "Distance", "Drive", "Worth a stop"],
         [
@@ -67,7 +66,7 @@ export const goldenTriangle: MyPage = {
       "Why a daily minimum of 250 km? The car stays with you even on the day you only visit Jaipur. With the minimum you know the base price before you leave home. The driver pays for his own food and room.",
       "Compare every offer with the same question: does it include tolls, parking, Rajasthan entry tax and driver allowance? A cheap number without these is not a price yet."
     ),
-    S("Five days, planned for a flight from KL",
+    S("5-day Golden Triangle itinerary from KL",
       ol(
         "**Arrival evening:** land in Delhi, meet your driver, sleep near the airport or in the south of the city.",
         "**Day 1, Delhi:** Humayun's Tomb, India Gate, lunch near Jama Masjid, a rickshaw through the old lanes.",
@@ -91,14 +90,14 @@ export const goldenTriangle: MyPage = {
       "Take two hours. Look up often, because the ceilings are painted, and find a window over the valley where the wind comes through. The guards of the fort once enjoyed the same breeze.",
       "On the way back, stop for five minutes at **Jal Mahal**, the palace that seems to float in a lake. You cannot enter it, but it is a lovely photo before lunch."
     ) },
-    { photo: img("five-friends-hawa-mahal-jaipur", 528, 580, "Five friends in front of Hawa Mahal, Jaipur", "Five young women standing side by side before the pink honeycomb facade of Hawa Mahal in Jaipur"), ...S("Jaipur city: pink walls and good shopping",
+    { photo: img("five-friends-hawa-mahal-jaipur", 528, 580, "Five friends in front of Hawa Mahal, Jaipur", "Five young women standing side by side before the pink honeycomb facade of Hawa Mahal in Jaipur"), ...S("Places to visit in Jaipur: pink walls and shopping",
       "**Hawa Mahal**, the palace of winds, has 953 small windows. The women of the court could watch the street from there without being seen. The best photo is from the pavement across the road, before 9 am, when the sun hits the front.",
       "The **City Palace** is five minutes away. Part of it is still the home of the royal family. Next door, **Jantar Mantar** looks like a playground of stone. It is an observatory from the 18th century, and its giant sundial is still accurate.",
       "Then come the bazaars. **Johari Bazaar** is for jewellery, **Bapu Bazaar** for textiles, leather shoes and block-printed cotton. Malaysian guests often carry home bed covers and dress fabric, so leave space in the suitcase. Start with half of the first price, smile, and walk away once.",
       "A tip about gemstones: buy because you like the piece, never because somebody tells you that you can sell it at home with profit. That is an old trick.",
       "The driver cannot park in the old city lanes. Agree on a pickup point, for example near the Albert Hall Museum, and go on foot or by rickshaw."
     ) },
-    { photo: img("couple-peacock-gate-jaipur-city-palace", 1290, 860, "The Peacock Gate in Jaipur's City Palace", "Couple standing in a doorway decorated with painted peacocks and flowers at the City Palace in Jaipur"), ...S("Four doors, four seasons",
+    { photo: img("couple-peacock-gate-jaipur-city-palace", 1290, 860, "The Peacock Gate in Jaipur's City Palace", "Couple standing in a doorway decorated with painted peacocks and flowers at the City Palace in Jaipur"), ...S("City Palace, Jaipur: four doors, four seasons",
       "In an inner court of the City Palace, called Pritam Niwas Chowk, four small gates stand for the seasons. The famous one shows **peacocks** for the monsoon. The others carry a lotus for summer, waves of green for spring and roses for winter.",
       "Many visitors take one picture of the peacocks and leave. Compare all four. The painters used the same frame and told four different stories, and children love to guess which season belongs to which door.",
       "The courtyard fills up between 11 am and 2 pm. Come right after opening or in the last hour. Guards with red turbans will pose with you and expect a small tip. Ten or twenty rupees each are fine.",
@@ -125,7 +124,7 @@ export const goldenTriangle: MyPage = {
       ),
       "See also our page for the [Delhi to Ajmer cab](/delhi-to-ajmer-cab-service)."
     ),
-    S("Halal food and prayer on the loop",
+    S("Halal food and prayer on the Golden Triangle",
       "Nobody has to live on instant noodles here, although many Malaysians still pack a few cups of Maggi. North Indian cooking and Malaysian taste understand each other quickly.",
       table(
         ["Place", "Where to look", "What to try"],
@@ -151,7 +150,7 @@ export const goldenTriangle: MyPage = {
       ),
       "Drink bottled or filtered water and avoid ice from street stalls. Eat fruit that you peel yourself. If someone gets a stomach upset, oral rehydration salts from any pharmacy help quickly. See a doctor if there is fever."
     ),
-    S("When to go: seasons and Malaysian holidays",
+    S("Best time to go: seasons and Malaysian holidays",
       table(
         ["Period", "On the loop", "Advice"],
         [
@@ -180,7 +179,7 @@ export const goldenTriangle: MyPage = {
       ),
       "Before you pay an agency, check its MOTAC licence number and ask who runs the tour in India. Before you pay us, check our phone number, reviews and the written quote. Good companies are happy about such questions."
     ),
-    S("Hotels: where to sleep in each city",
+    S("Golden Triangle hotels: where to sleep in each city",
       ol(
         "**Delhi, two or three star:** Karol Bagh or Paharganj are cheap and noisy. South Delhi is calmer. Aerocity is best for late flights.",
         "**Agra:** near the East Gate if you want the sunrise, or on Fatehabad Road for larger family hotels.",
@@ -243,6 +242,33 @@ export const goldenTriangle: MyPage = {
         ]
       ),
       "Malaysian ears catch some words at once: roti, dunia, waktu and kursi have relatives in Hindi or Urdu. Use them. A shopkeeper who laughs with you gives a better price."
+    ),
+    S("Muslim tour package to India or a private car?",
+      "A **Muslim tour package to India** from a Malaysian agency normally arranges halal meals, prayer stops and a group leader. For a first journey with older parents that can be worth the price.",
+      "With a private car you keep the same freedom without a group. Tell the driver your prayer times in the morning, and he can plan a mosque or a quiet stop on the way. We provide car and driver only. For a **Delhi Agra Jaipur** trip with hotels and flights in one bill, an agency is the right address."
+    ),
+    S("Golden Triangle tour in India: what each city gives you",
+      "People often ask which city they could leave out. It helps to know what is special about each one.",
+      table(["City","Known for","Time you need","Best hour"], [["Delhi","Old bazaars, Mughal tombs, wide avenues","1.5 to 2 days","Early morning in the old city"],["Agra","Taj Mahal and Agra Fort","Half a day to 1 day","Sunrise, not on Friday"],["Jaipur","Hill forts, palaces, block-printed cotton","1.5 to 2 days","Amber Fort at opening time"]], "Times are for visiting, without the drives between the cities."),
+      "If you truly have only three days, shorten Delhi and not Jaipur. You will pass through Delhi again on the way home."
+    ),
+    S("Delhi Agra Jaipur itinerary for four days",
+      "A shorter version of the loop for people with few leave days:",
+      ol("**Day 1:** arrive in Delhi, see Humayun's Tomb and India Gate, sleep early.", "**Day 2:** drive to Agra in the morning. Agra Fort after lunch, the Taj Mahal in the late afternoon. Avoid a Friday.", "**Day 3:** Fatehpur Sikri on the way to Jaipur. Evening walk past Hawa Mahal.", "**Day 4:** Amber Fort at opening time, lunch, then about five to six hours back to Delhi for a night flight."),
+      "At the 250 km minimum, a sedan for four days costs **₹13,000, about RM580**, and an Innova Crysta **₹18,000, about RM804**, including the driver's allowance. Tolls, parking and state taxes are added at cost."
+    ),
+    S("Golden Triangle India: small decisions that save hours",
+      "The distances on this route are modest. Time is lost at gates, at breakfast and in shops.",
+      ol("**Start before 7:30.** Leaving a city early saves more time than any fast road.", "**Ask for a packed breakfast.** Hotels often prepare one if you ask the evening before.", "**Buy tickets online.** Use the official monument websites, and keep the passport details ready.", "**Say no to shop visits.** If you do not want a carpet factory, tell the driver on the first day.", "**Keep one bag for the night.** The large suitcases can then stay locked in the car.", "**Plan one free evening.** Jaipur is the best place for it."),
+      "One more thing: a map may show five hours, but count six with tea and toilets. When you arrive early, it feels like a gift."
+    ),
+    S("Golden Triangle with parents: a softer pace",
+      "Older travellers enjoy this route when the days are short. Sleep two nights in each city, so that suitcases stay closed every second morning. Ask for rooms near the lift. At Amber Fort, find out which entrance needs the fewest steps before you walk up.",
+      "Plan the monuments before eleven and the car journey after lunch, when parents can nap in their seats. Keep one full afternoon free in Jaipur. Six or seven days instead of five make the biggest difference, and the extra cost for the car is easy to calculate: **₹3,250 a day for a sedan, about RM145**, before tolls and parking."
+    ),
+    S("What to buy on a Golden Triangle trip",
+      "Each city has something worth carrying home. In **Delhi**, look for spices, tea and books. **Agra** is known for marble inlay and leather goods. **Jaipur** has block-printed cotton, blue pottery and light quilts.",
+      "Compare two shops before you pay, ask for a written receipt for expensive items, and carry fragile pieces in your hand luggage. If a seller promises to post a parcel to Malaysia, take a photo of the item, the bill and the address."
     ),
     S("Before you leave Malaysia",
       ol(

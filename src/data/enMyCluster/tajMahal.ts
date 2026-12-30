@@ -10,21 +10,20 @@ export const tajMahal: MyPage = {
   metaTitle: "Taj Mahal Tour from Malaysia: Tickets, Timings & Car Cost",
   metaDescription:
     "Taj Mahal tour from Malaysia: fly KL to Delhi, then 230 km to Agra by private car from ₹5,311 (RM237) return. Ticket prices, timings, history and FAQs.",
-  h1: "Taj Mahal from Malaysia",
-  h1Tagline: "Tickets, Times and Car",
+  h1: "Taj Mahal India Tour",
+  h1Tagline: "from Malaysia by Car",
   h1Stacked: true,
   h1Plain: true,
   primaryKeyword: "taj mahal",
   ctaHeading: "Get your Agra day trip price",
-  intro:
-    "Every Malaysian school child has seen this building in a book. Standing in front of it is different: the marble changes colour while you are still looking for the best place to stand. Here is how to get from **KL to the Taj Mahal** without a rushed bus tour, what it costs in ringgit, and which day of the week will ruin the plan.",
+  intro: "The **Taj Mahal in Agra, India** is about 230 km from Delhi, so a trip from Malaysia means a flight from KL to Delhi and four hours by road. This guide gives you the **Taj Mahal ticket price** in ringgit, opening hours, the closed day, a one-day plan, the history of the building and the cost of a private car.",
   quick: {
     q: "How do I visit the Taj Mahal from Malaysia?",
     a: "Fly from **Kuala Lumpur to Delhi**, about five and a half to six hours. The Taj Mahal is in **Agra, about 230 km from Delhi**, or 3.5 to 4.5 hours by car. A same-day return by private car costs **₹5,311 (about RM237) for a sedan** and ₹8,385 (RM374) for an Innova Crysta, plus tolls and parking. Foreign visitors pay **₹1,100 entry**, and ₹200 more for the mausoleum. It is **closed every Friday**.",
   },
   hero: img("tour-group-front-of-taj-mahal-agra", 1200, 900, "A tour group in front of the Taj Mahal, Agra", "Large group of travellers of different ages standing and kneeling on the stone path in front of the Taj Mahal"),
   sections: [
-    S("Where is the Taj Mahal, and how far is it from Delhi?",
+    S("Taj Mahal location: where in India is it?",
       "The **Taj Mahal location** is Agra, in the state of Uttar Pradesh, on the bank of the Yamuna river. There is no direct flight from Malaysia to Agra, so Delhi is your entry point.",
       table(
         ["Part of the journey", "Distance", "Time"],
@@ -38,7 +37,7 @@ export const tajMahal: MyPage = {
       ),
       "Most of the road is the **Yamuna Expressway**, wide and straight like a quiet part of the PLUS highway. The slow part is leaving Delhi. A start at 6 am saves more time than any fast car."
     ),
-    S("Taj Mahal ticket price in rupees and ringgit",
+    S("Taj Mahal ticket price for Malaysians",
       table(
         ["Ticket", "Price", "In ringgit"],
         [
@@ -77,7 +76,7 @@ export const tajMahal: MyPage = {
       "Do you want to sleep in Agra? Then we count two days with 250 km each. That is about **₹6,500 (RM290) in a sedan, ₹8,000 (RM357) in an Ertiga and ₹9,000 (RM402) in an Innova Crysta**, including the driver allowance. A one-way drop in a sedan is ₹3,774, or RM168.",
       "Other details are on our pages for the [Delhi to Agra cab](/delhi-to-agra-cab-service) and the [same-day return taxi](/delhi-to-agra-same-day-return-taxi)."
     ),
-    S("A one-day plan from Delhi",
+    S("One-day Taj Mahal tour from Delhi",
       ol(
         "**6.00 am:** pickup at the hotel. Bring breakfast or eat on the expressway.",
         "**10.00 am:** Agra. Park at Shilpgram and take the battery bus to the East Gate.",
@@ -90,7 +89,7 @@ export const tajMahal: MyPage = {
       "This is a full day with about eight hours on the road. It works for fit adults and for children who sleep in cars. With older parents, stay one night in Agra instead.",
       "Going straight from the plane? The [Delhi Airport to Agra taxi](/delhi-airport-to-agra-taxi) avoids the city centre. After a midnight landing, rest first. You and the driver both need it."
     ),
-    { photo: img("tour-group-great-gate-taj-mahal-agra", 1200, 900, "In front of the great gate of the Taj Mahal", "Tour group with a guide kneeling in front, standing before the red sandstone gate with white inlay at the Taj Mahal in Agra"), ...S("The great gate: your first look",
+    { photo: img("tour-group-great-gate-taj-mahal-agra", 1200, 900, "In front of the great gate of the Taj Mahal", "Tour group with a guide kneeling in front, standing before the red sandstone gate with white inlay at the Taj Mahal in Agra"), ...S("The Great Gate of the Taj Mahal: your first look",
       "You do not see the Taj Mahal from the street. First comes a courtyard, and then a red sandstone gate as high as a ten-storey building. Koran verses in black stone run around the arch. The letters grow larger towards the top, so that they look equal from below.",
       "Walk into the dark passage and stop. The white dome appears in the arch, small at first. Take three steps forward, and it seems to move away from you. Take three steps back, and it grows. Architects planned this effect almost four hundred years ago.",
       "Everyone wants a photo here, so be quick and polite. Stand at the side, let a group pass, and wait ten seconds for a gap. Behind the gate, turn around once. The back is just as beautiful, and nobody looks at it.",
@@ -109,7 +108,7 @@ export const tajMahal: MyPage = {
       ),
       "Tell your children this **sejarah Taj Mahal** in the car. Then ask them to find the only thing that breaks the symmetry. It is the emperor's own tomb, placed next to hers."
     ),
-    { photo: img("visitor-touching-marble-flowers-taj-mahal", 1400, 788, "Carved marble flowers on the wall of the Taj Mahal", "Visitor leaning over a railing beside a white marble wall with large carved flowers at the Taj Mahal"), ...S("Look closer: flowers made of stone",
+    { photo: img("visitor-touching-marble-flowers-taj-mahal", 1400, 788, "Carved marble flowers on the wall of the Taj Mahal", "Visitor leaning over a railing beside a white marble wall with large carved flowers at the Taj Mahal"), ...S("Taj Mahal marble: flowers made of stone",
       "From far away the building is white. From one metre it is a garden. Lilies, tulips and poppies are carved into the lower walls so finely that the leaves seem to bend.",
       "Higher up you find **pietra dura**: thin pieces of coloured stone set into the marble. A single small flower can hold dozens of parts. In the afternoon, some of the red stones glow when a guide holds a light against them.",
       "Please look with your eyes. Millions of hands wear the surface down, and skin oil leaves marks. Stay behind the railings where they exist.",
@@ -139,13 +138,13 @@ export const tajMahal: MyPage = {
       ),
       "For prayer, the driver can stop at a mosque in the city. The mosque inside the Taj Mahal complex is part of the monument, so follow the staff's directions there. Agra time is two and a half hours behind Malaysia, which feels strange for your first Subuh. A prayer app set to Agra helps."
     ),
-    { photo: img("couple-ramp-agra-fort", 1400, 1050, "On the ramp of Agra Fort", "Young couple in light clothes leaning on the wall of the red sandstone ramp at Agra Fort under a blue sky"), ...S("Agra Fort: the second half of the story",
+    { photo: img("couple-ramp-agra-fort", 1400, 1050, "On the ramp of Agra Fort", "Young couple in light clothes leaning on the wall of the red sandstone ramp at Agra Fort under a blue sky"), ...S("Agra Fort: the second half of the Taj Mahal story",
       "Many day trippers leave after the Taj Mahal and miss the place where the story ends. In **Agra Fort**, Shah Jahan was held by his own son for the last eight years of his life. From a marble balcony he could see the tomb of his wife across the river bend.",
       "The fort is a red city with palaces, courts and gardens. Enter through the Amar Singh Gate, walk up the long ramp and take about 90 minutes. The ramp was built at an angle with turns, so that attacking elephants could not run.",
       "Look for the **Khas Mahal**, the octagonal tower **Musamman Burj** and the wide hall where the emperor heard petitions. Monkeys live here too. Hold your snacks and sunglasses.",
       "If you show your Taj Mahal ticket of the same day, the foreign ticket for the fort is ₹50 cheaper. Keep the paper."
     ) },
-    S("Other Agra stops, sorted by time",
+    S("Places to visit in Agra, sorted by time",
       table(
         ["Place", "Foreign ticket", "Time", "Choose it if"],
         [
@@ -163,7 +162,7 @@ export const tajMahal: MyPage = {
       "Foreign adults pay ₹750. Children from 3 to 15 pay ₹500. Phones are not allowed, and you must arrive half an hour early for the check at Shilpgram.",
       "You see the tomb from a distance and mostly in silver-grey. It is a quiet extra for people who already have a daytime ticket, and not a replacement. Book the night first and plan flight and hotel around it."
     ),
-    S("Best month for a trip from Malaysia",
+    S("Best month to visit the Taj Mahal",
       table(
         ["Months", "Weather in Agra", "Our view"],
         [
@@ -213,7 +212,7 @@ export const tajMahal: MyPage = {
       ),
       "Tell us the full route before we quote. Two one-way bookings with different companies often cost more than one car that stays with you, and your suitcases never change hands."
     ),
-    S("How to get good photos without a tripod",
+    S("Taj Mahal photos without a tripod",
       "You do not need a big camera. You need a plan and ten quiet minutes.",
       ol(
         "**Clean the lens.** Sunscreen on a phone makes the marble look foggy.",
@@ -225,7 +224,7 @@ export const tajMahal: MyPage = {
       ),
       "Ask another family to take your group photo and offer the same. That is faster and friendlier than a selfie stick, which may be refused at security. Then put the phone away for a while. The best memory of the day is usually one that nobody recorded."
     ),
-    S("Tricks that visitors fall for",
+    S("Taj Mahal scams that visitors fall for",
       ol(
         "**\"The gate is closed today.\"** Someone in the street wants to take you to a shop. Check the weekday and walk on.",
         "**\"I am an official photographer.\"** Real ones have a badge. Agree on the number of prints and the price first.",
@@ -234,6 +233,30 @@ export const tajMahal: MyPage = {
       ),
       "If you like a souvenir, buy it after the visit and not before. You walk without a bag, you know what similar pieces cost, and you are no longer in a hurry. Ask for a paper bill with the name of the shop. For marble, a small box with real inlay work feels cool, heavy and smooth, while soapstone scratches with a coin. Leave the coin test to the seller and watch the face: a proud craftsman does it gladly.",
       "None of this is dangerous. A friendly \"no, thank you\" and a steady walk solve it. Your driver waits at the car park and can tell you what a rickshaw or a bottle of water should cost."
+    ),
+    S("Taj Mahal, India: ten quick facts",
+      "For readers who only want the basics about the **Taj Mahal in India**:",
+      ol("It stands in **Agra**, in the state of Uttar Pradesh, on the bank of the Yamuna.", "It is a tomb, not a palace.", "Emperor Shah Jahan built it for his wife Mumtaz Mahal, who died in 1631.", "The white stone is marble from Makrana in Rajasthan.", "The four towers lean slightly outward.", "UNESCO listed it as a World Heritage Site in 1983.", "It is closed to visitors on Fridays, except for people attending the midday prayer at the mosque.", "The mausoleum has a separate ticket on top of the entry ticket.", "Photos are not allowed inside the main tomb chamber.", "The nearest big international airport for flights from Malaysia is Delhi."),
+      "Teachers and parents can use this list as a small quiz in the car. The drive from Delhi is long enough."
+    ),
+    S("Taj Mahal Agra: sunrise, afternoon or sunset?",
+      "Every visit to the **Taj Mahal, Agra** feels different depending on the hour.",
+      table(["Time","Light","Crowd","Good for"], [["Sunrise","Soft, sometimes foggy in winter","Lowest","Photos, quiet visitors"],["Late morning","Bright and white","High","Day trips from Delhi"],["Afternoon","Warm, hot in summer","High","People who combine it with Agra Fort"],["Before closing","Golden","Medium to high","A second look after resting"]], "General pattern. Weekends and public holidays are busier at every hour."),
+      "For a sunrise visit, sleep in Agra. Leaving Delhi at two in the morning saves a hotel night, but nobody enjoys the rest of that day."
+    ),
+    S("Taj Mahal tour package from Malaysia or private car?",
+      "A **Taj Mahal tour** sold in Malaysia normally includes flights, Delhi and Jaipur as well. That is sensible if you want one bill and a leader who speaks Malay. It is less useful if you are already in Delhi for work or family.",
+      "In that case a car for the day is enough. You choose the starting time, see two or three places and go back to your own hotel. Buy the entry tickets yourself on the official website, so you know exactly what you paid.",
+      "Check one thing in every offer: does the program put Agra on a **Friday**? It still happens, and then you see the monument only from across the river."
+    ),
+    S("What to do in Agra after the Taj Mahal",
+      "Most groups leave Agra too soon. If you have two more hours, choose one of these:",
+      ol("**Itimad-ud-Daulah**, a small marble tomb with fine stone inlay and few visitors.", "**Mehtab Bagh**, a garden on the opposite bank for the view back to the Taj Mahal.", "**Marble workshops**, where craftsmen show how the inlay is made. Look, learn and buy only if you want to.", "**Petha**, the local sweet made from ash gourd. Families from Malaysia often compare it with halwa.")
+    ),
+    S("Agra with small children: a workable plan",
+      "Children enjoy the **Taj Mahal** more when they know the story before they arrive. Tell them about the emperor, the queen and the thousands of craftsmen. Then give them a task: find a flower made from red stone, count the towers, look for the river.",
+      "Bring a hat, water and a small snack for the car, since food is not allowed inside. Toilets are near the entrance area, so use them before security. When the little ones are tired, leave. An hour of joy is better than three hours of tears.",
+      "For the drive, choose a car with one seat more than you need. A child who can stretch out usually sleeps all the way back to Delhi."
     ),
     S("Before and after Agra",
       "A flight of almost six hours deserves more than one monument. Think about the days around it.",
@@ -248,6 +271,7 @@ export const tajMahal: MyPage = {
     ),
   ],
   faqs: [
+    Q("Is the Taj Mahal, India worth a trip from Malaysia?", "Yes, but combine it. With Delhi and Jaipur it becomes a full five-day journey instead of a long flight for one building."),
     Q("Where is the Taj Mahal located?", "In Agra, Uttar Pradesh, India, about 230 km from Delhi on the bank of the Yamuna river."),
     Q("Can I fly from Kuala Lumpur directly to Agra?", "No regular direct flight exists. Fly to Delhi and continue by car or train."),
     Q("How much is the Taj Mahal ticket for Malaysians?", "₹1,100 per adult, about RM49, plus ₹200 for the main mausoleum. Children under 15 enter free."),

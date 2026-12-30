@@ -64,14 +64,14 @@ export const quand: FrPage = {
       "Un même mois peut donc être parfait à un endroit et pénible à un autre. En juillet, Agra est moite pendant que le Ladakh est sec et ensoleillé.",
       "Notre entreprise est basée à **Delhi** et travaille dans le nord du pays. Nous parlons du Sud et du Ladakh pour vous aider à comparer, mais nous n'y organisons pas de circuits."
     ),
-    { photo: img("couple-bazar-indien", "Promenade dans un bazar indien", "Un homme en tee-shirt rouge et une femme en bleu sourient entre les étals de colliers et de bracelets d'un bazar"), ...S("Octobre et novembre : après la pluie, la fête",
+    { photo: img("couple-bazar-indien", "Promenade dans un bazar indien", "Un homme en tee-shirt rouge et une femme en bleu sourient entre les étals de colliers et de bracelets d'un bazar"), ...S("Partir en Inde en octobre ou novembre",
       "La mousson vient de finir. L'air est lavé, les champs sont verts et les lacs du Rajasthan sont pleins. En octobre, le milieu de journée reste chaud ; en novembre, on marche des heures sans y penser.",
       "C'est aussi la saison des grandes fêtes. Pour **Diwali**, les maisons brillent de petites lampes, les bazars débordent et tout le monde offre des sucreries. En 2027, la fête tombe le **29 octobre**, en plein dans les vacances de la Toussaint pour beaucoup de familles françaises.",
       "Le revers : les hôtels sont pleins et les routes chargées. Réservez deux à trois mois avant. Le soir de Diwali, beaucoup de commerces ferment tôt.",
       "En novembre, la **pollution** augmente à Delhi. Si vous avez de l'asthme ou de jeunes enfants, passez une seule nuit dans la capitale et partez vite vers les petites villes.",
       "La foire aux chameaux de **Pushkar** se tient le même mois. Le programme du désert est dans notre [circuit au Rajasthan](" + L.raj + ")."
     ) },
-    S("Décembre et janvier : soleil doux et matins de brouillard",
+    S("Partir en Inde en décembre ou janvier",
       "Pour beaucoup de Français, c'est le moment de fuir la grisaille. À Udaipur ou à Jodhpur, on déjeune dehors en chemise. Le soir, il faut une **vraie veste**, un bonnet et des chaussettes chaudes, surtout dans le désert.",
       "Le problème de cette saison s'appelle le **brouillard**. De la fin décembre à la fin janvier, il recouvre souvent Delhi, Agra et Varanasi jusqu'au milieu de la matinée. Des trains ont plusieurs heures de retard, et le Taj Mahal disparaît complètement.",
       ol(
@@ -82,14 +82,14 @@ export const quand: FrPage = {
       ),
       "Entre Noël et le 2 janvier, les prix de Jaipur, d'Udaipur et de Goa atteignent leur sommet. Partez une semaine plus tard, et la même chambre coûte souvent nettement moins."
     ),
-    { photo: img("voyageurs-fete-holi-inde", "Holi, la fête des couleurs", "Deux voyageurs couverts de poudre rose et rouge lèvent des ballons colorés pendant la fête de Holi"), ...S("Février et mars : notre période préférée",
+    { photo: img("voyageurs-fete-holi-inde", "Holi, la fête des couleurs", "Deux voyageurs couverts de poudre rose et rouge lèvent des ballons colorés pendant la fête de Holi"), ...S("Partir en Inde en février ou mars",
       "Les matins sont frais, les après-midi chauds, les jardins en fleurs. Les oiseaux migrateurs sont encore là et la foule des fêtes est repartie. Que vous alliez à Agra, à Varanasi ou à Rishikesh, tout est agréable.",
       "Le printemps apporte **Holi**, la fête des couleurs. En 2027, elle a lieu le **22 mars**. Le matin, les rues se remplissent de poudre rose, verte et jaune, de musique et de seaux d'eau. Vers midi, tout s'arrête, et la ville va se laver.",
       "Portez de vieux vêtements blancs, de l'huile dans les cheveux et des lunettes. Fêtez Holi dans la cour de votre hôtel ou chez une famille plutôt que dans la foule. Certains groupes d'hommes ont bu, et les femmes y sont parfois importunées.",
       "Ce matin-là, nous ne prévoyons pas de route. Les magasins sont fermés et les voitures aussi sont repeintes.",
       "Après le 20 mars, la chaleur monte vite. Commencez votre circuit par le désert et finissez par la montagne."
     ) },
-    S("Avril, mai et juin : la chaleur, et ses avantages",
+    S("Partir en Inde en avril, mai ou juin : la chaleur",
       "Soyons francs : visiter un fort à 14 h avec 43 °C n'est pas un plaisir. La pierre brûle, l'eau se boit par litres et les enfants craquent. Si vous n'aimez pas la chaleur, ne partez pas dans la plaine en mai.",
       "Il existe pourtant trois bonnes raisons de venir. Les hôtels baissent leurs prix. Les tigres de Ranthambore se rapprochent des points d'eau. Et l'e-Visa de 30 jours ne coûte que **10 $** pour une arrivée entre avril et juin.",
       h3("Le programme qui fonctionne quand même"),
@@ -112,7 +112,7 @@ export const quand: FrPage = {
       "Il ne pleut pas du matin au soir. Souvent, le ciel devient noir, l'eau tombe pendant une heure, puis le soleil revient. C'est l'**humidité** qui fatigue le plus.",
       "France Diplomatie a publié en novembre 2026 un message de vigilance sur le phénomène **El Niño**, qui peut perturber le climat. Suivez les prévisions du service météo indien la semaine avant le départ."
     ),
-    S("Désert, fleuve et montagne : trois climats du Nord",
+    S("Climat de l'Inde du Nord : désert, plaine et montagne",
       h3("Le Rajasthan"),
       "L'air y est sec. Le jour, le soleil tape même en décembre ; la nuit, la température chute. Dans un camp du désert, on dîne en doudoune et on déjeune en tee-shirt. En mai, Jaisalmer et Bikaner comptent parmi les villes les plus chaudes du pays.",
       h3("La plaine du Gange"),
@@ -326,6 +326,7 @@ export const quand: FrPage = {
     ),
   ],
   faqs: [
+    Q("Quelle est la météo en Inde selon les mois ?", "Dans le Nord : doux et sec d'octobre à mars, très chaud d'avril à juin, pluvieux de juillet à septembre. Vérifiez les prévisions une semaine avant le départ."),
     Q("Quel est le meilleur mois pour partir en Inde ?", "Février ou début mars pour le Nord. Novembre est aussi excellent, malgré un air plus pollué à Delhi."),
     Q("Quand a lieu la mousson en Inde ?", "De juin à septembre. Elle atteint Delhi vers le 27 juin en année normale et se retire fin septembre."),
     Q("Peut-on partir en Inde en août ?", "Oui, à Agra, Jaipur ou Udaipur, avec un programme léger. Évitez les routes de montagne."),

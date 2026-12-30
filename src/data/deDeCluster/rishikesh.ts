@@ -10,7 +10,7 @@ export const rishikesh: DePage = {
   metaDescription:
     "Rishikesh-Reise ab Delhi planen: 250 km Anfahrt mit Fahrer, Preise, Yoga und Ashrams, Ganga Aarti, Rafting, Reisepläne für 2 bis 5 Tage und FAQ.",
   h1: "Rishikesh-Reise ab Delhi",
-  h1Tagline: "Anfahrt, Yoga & Kosten",
+  h1Tagline: "Yoga, Ashram & Anfahrt",
   h1Stacked: true,
   primaryKeyword: "rishikesh",
   ctaHeading: "Fahrt nach Rishikesh anfragen",
@@ -308,6 +308,13 @@ export const rishikesh: DePage = {
         "**Kurse blind bezahlen.** Lesen Sie Bewertungen und fragen Sie nach einer Probestunde.",
         "**Den Pass vergessen.** Hotels, Ashrams und manche Sehenswürdigkeiten verlangen ihn."
       )),
+    S("Yoga-Reise nach Indien: Retreat, Ashram oder freie Kurse?",
+      "Eine **Yoga-Reise** nach Rishikesh kann sehr verschieden aussehen. Ein **Yoga-Retreat** verbindet Zimmer, Mahlzeiten und mehrere Stunden Unterricht am Tag. Ein Ashram ist schlichter und folgt festen Gebets- und Ruhezeiten. Wer flexibel bleiben will, wohnt im Hotel und bezahlt einzelne Stunden.",
+      "Für die erste **Yoga-Reise nach Indien** empfehlen wir, nicht gleich mehrere Wochen im Voraus zu bezahlen. Buchen Sie wenige Tage, lernen Sie die Schule kennen und verlängern Sie dann. Retreat und Unterkunft buchen Sie direkt beim Anbieter."
+    ),
+    S("Rishikesh ohne Yoga: lohnt sich die Reise?",
+      "Ja, auch ohne Matte. Sie können am Ufer spazieren, kleine Wasserfälle besuchen, im Café über dem Fluss lesen oder abends der Zeremonie mit den Lichtern zusehen. Wer Ruhe sucht, wählt eine Unterkunft außerhalb des Zentrums und fragt nach einem Zimmer zur Flussseite."
+    ),
     S("Fahrt nach Rishikesh buchen",
       ol(
         "Nennen Sie uns Datum, Abholort und Personenzahl [per WhatsApp](" + WA + ") oder im Formular.",
@@ -320,6 +327,8 @@ export const rishikesh: DePage = {
       "Für die Zeit der Ardh Kumbh Mela und für Wochenenden von März bis Juni buchen Sie möglichst einige Wochen vorher. Wir stellen Auto und Fahrer; Yogakurse, Hotels und Rafting buchen Sie direkt. Alle Leistungen stehen auf der Hauptseite [Privatfahrer in Indien](" + HUB + ")."),
   ],
   faqs: [
+    Q("Kann ich Yoga-Kurs und Rundreise verbinden?", "Ja. Viele beginnen mit Delhi und dem Taj Mahal und beenden die Reise mit einigen ruhigen Tagen in Rishikesh."),
+    Q("Ist ein Yoga-Retreat in Rishikesh für Anfänger geeignet?", "Ja, viele Schulen nehmen Anfänger auf. Fragen Sie vor der Buchung nach Kursniveau, Sprache und einer Probestunde. Wir organisieren nur die Fahrt."),
     Q("Wie weit ist Rishikesh von Delhi entfernt?", "Rund 250 Kilometer auf der Straße."),
     Q("Wie lange dauert die Fahrt von Delhi nach Rishikesh?", "Meistens fünf bis sechs Stunden, an Wochenenden und Feiertagen länger."),
     Q("Was kostet ein Taxi von Delhi nach Rishikesh?", "Mit einer Limousine ₹5.000 bis ₹6.500 für die einfache Fahrt und ₹9.000 bis ₹11.500 hin und zurück, plus mögliche Zusatzkosten."),

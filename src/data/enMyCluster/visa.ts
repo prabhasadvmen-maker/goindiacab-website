@@ -12,14 +12,12 @@ export const visa: MyPage = {
   metaDescription:
     "India visa for Malaysian citizens: the 30-day e-Tourist visa is free until 31 December 2026. Fees, documents, photo rules, e-Arrival Card, steps and FAQs.",
   h1: "India Visa for Malaysians",
-  h1Tagline: "Fees, Rules and Steps",
+  h1Tagline: "e-Visa Fee & Arrival Card",
   h1Stacked: true,
-  h1Plain: true,
   guide: true,
   primaryKeyword: "india visa for malaysian",
   ctaHeading: "Visa ready? Plan your car in India",
-  intro:
-    "Malaysians need a visa for India, and for most holidays it takes a phone, a passport scan and half an hour. The part that confuses people is the **fee**: the free visa for Malaysians has an end date. This guide explains the **India e-Visa for Malaysians** in plain words, with the official sources, so you do not pay a stranger for something you can do at your kitchen table.",
+  intro: "An **India visa for Malaysians** is required, and for most holidays the **India e-Visa** takes a phone, a passport scan and half an hour. The confusing part is the **fee**: the free visa for Malaysians has an end date. This guide explains costs, documents, photo rules, the application steps and the **India arrival card**, with links to the official sites.",
   quick: {
     q: "Is the India visa free for Malaysians?",
     a: "The **30-day e-Tourist visa with double entry is free for Malaysian citizens until 31 December 2026**, according to the High Commission of India in Kuala Lumpur. When we checked on 29 December 2026, no extension for 2027 had been published. A **1-year e-Tourist visa costs US$40** and a **5-year visa US$200**, plus a 3% bank charge. Apply only at **indianvisaonline.gov.in**, at least **four days before you land**.",
@@ -41,7 +39,7 @@ export const visa: MyPage = {
       "For a trip to see the Taj Mahal, visit temples or enjoy the hills, the first row is what most Malaysians choose. If you go to India for family events every few months, compare it with the one-year visa.",
       "Go India Cab is a taxi company in Delhi. We do not sell or process visas, and nobody pays us for the links on this page."
     ),
-    S("The free visa ends on 31 December 2026: what we know",
+    S("India visa fee: the free visa ends on 31 December 2026",
       "India started the free 30-day e-Tourist visa for Malaysians on 1 July 2024 and later extended it. The [notice of the High Commission of India](https://www.hcikl.gov.in/home/Visa-Consular/VISA-Information-Visa-Services/Gratis-e-Tourist-visa--30day-) names **31 December 2026** as the last day.",
       h3("What is confirmed"),
       ol(
@@ -109,7 +107,7 @@ export const visa: MyPage = {
       h3("Old connections"),
       "The form asks about parents, earlier visits and nationality at birth. Answer completely. People with family roots in Pakistan are usually directed to the regular visa and need more time."
     ) },
-    S("India e-Arrival Card: the second form",
+    S("India arrival card (e-Arrival Card): the second form",
       "The visa is not the only online step. India has replaced the old paper slip with an **e-Arrival Card**. Foreign visitors can send it within **72 hours before landing**. It is free and it is not a visa.",
       ol(
         "Open the official link from the Indian visa portal or the Bureau of Immigration.",
@@ -241,6 +239,29 @@ export const visa: MyPage = {
       "Her main purpose is business, so she applies for an e-Business visa. Sightseeing on the free weekend is no problem. The other way round, meetings on a tourist visa, could lead to awkward questions at the counter.",
       "Do you see yourself in one of these stories? If not, describe your case in two sentences and send it to the High Commission of India. Officers answer clear questions faster than long letters."
     ),
+    S("India e-Visa for Malaysia: check these before you press submit",
+      "The **India e-Visa for Malaysia** is usually delayed by small things. Compare the form with the passport, letter by letter:",
+      ol("Passport number: is it the letter O or the number 0?", "Date of birth: day, month and year in the right order.", "Name: identical to the machine-readable lines at the bottom of the photo page.", "Nationality and country of birth: not always the same.", "Arrival airport: Delhi, if you start with us.", "Email address: send yourself a test message.", "Photo: plain background, no shadow, face in the middle.", "Passport validity: at least six months from arrival."),
+      "Ask a second person to read it aloud. After payment or final submission, many fields cannot be changed, and a new application may be the only way out."
+    ),
+    S("India arrival card: what you fill in and when",
+      "The **India arrival card** is now an online form, called the e-Arrival Card. It asks for passport details, flight number, address in India and the reason for the trip. It costs nothing on the official government website.",
+      "Fill it in shortly before departure, once your flight and the first hotel are certain. The official page shows how many days in advance the form opens. Save the confirmation as a picture on your phone, because airport Wi-Fi can be slow.",
+      "A family should check whether every traveller needs a separate entry in the form. If a website asks for a credit card for this step, close it: you are not on the government page."
+    ),
+    S("India visa fee: how Malaysians can plan the cost for 2027",
+      "Until the end of 2026, the 30-day tourist visa costs nothing. For later trips, plan like this:",
+      ol("**Check the official fee list** on the day you decide to travel, not months before.", "**Calculate per person.** Children and babies pay by the same list unless it says otherwise.", "**Add the bank charge** that applies to card payments.", "**Compare 30 days with one year** if a second trip is likely. The one-year e-Tourist visa is listed at US$40.", "**Do not hurry only to save the fee.** A visa has a start date and conditions. A free visa for the wrong dates is no saving."),
+      "Agencies may offer to complete the form for you. Their service fee is separate from the government fee, so ask for both numbers in writing."
+    ),
+    S("India visa for a group from Malaysia",
+      "Ten friends or a temple group still need ten visas. There is no single tourist e-Visa for a party.",
+      ol("Collect passport scans and photos in one folder per person.", "Let one careful person check every form before it is submitted.", "Note each application ID in a shared list.", "Check the status on the official website, not only by email.", "Print all approvals and keep a second set with the group leader."),
+      "Tell us the number of travellers and suitcases once the visas are granted. A Tempo Traveller is often simpler than three cars, and everybody hears the same meeting time."
+    ),
+    S("India eVisa Malaysia: what happens after approval",
+      "Once the status shows Granted, open the document and compare it with your passport one last time. Save it offline, print it, and then book the parts of the trip that cannot be cancelled. Send your flight number to your driver after that, not before."
+    ),
     S("After the visa: where most Malaysians go first",
       "A 30-day visa is generous, but most families have five to nine days. These are the trips we drive most often, each with its own guide:",
       ol(
@@ -254,6 +275,8 @@ export const visa: MyPage = {
     ),
   ],
   faqs: [
+    Q("Can I use the India e-Visa from Malaysia at every airport?", "No. It is valid for entry at listed airports and seaports. Delhi is on the list; check the official page for others."),
+    Q("Is the India e-Visa for Malaysia free?", "The 30-day e-Tourist visa is free until 31 December 2026. Check the official fee list before you apply for a later date."),
     Q("Do Malaysians need a visa to visit India?", "Yes. Malaysian citizens need a visa before they fly. For a normal holiday, the online e-Tourist visa is enough."),
     Q("Is the India visa free for Malaysian citizens in 2027?", "The free 30-day e-Tourist visa is announced until 31 December 2026. We found no official notice for 2027 on 29 December 2026. Check the fee shown in the official form."),
     Q("How much is the India visa fee for Malaysians?", "US$40 for one year and US$200 for five years, plus a 3% bank charge. The 30-day tourist visa is free until 31 December 2026."),

@@ -10,8 +10,8 @@ export const triangle: FrPage = {
   metaTitle: "Triangle d'or Inde : Delhi, Agra, Jaipur en 3 à 6 jours",
   metaDescription:
     "Triangle d'or en Inde avec chauffeur : Delhi, Taj Mahal, Jaipur. Programme de 3 à 6 jours, billets, trajet Delhi–Agra et prix dès ₹9 750 la voiture.",
-  h1: "Delhi, Agra et Jaipur",
-  h1Tagline: "Le Triangle d'or en 5 jours",
+  h1: "Triangle d'or en Inde",
+  h1Tagline: "Delhi, Agra et Jaipur",
   h1Stacked: true,
   primaryKeyword: "triangle d'or inde",
   ctaHeading: "Réservez votre voiture pour le Triangle d'or",
@@ -289,6 +289,7 @@ export const triangle: FrPage = {
     ),
   ],
   faqs: [
+    Q("Quel est le prix du billet du Taj Mahal ?", "Pour un visiteur étranger : ₹1 100, plus ₹200 pour le mausolée principal. Le monument est fermé le vendredi."),
     Q("Qu'est-ce que le Triangle d'or en Inde ?", "Une boucle d'environ 750 km entre Delhi, Agra et Jaipur, avec le Taj Mahal et les palais du Rajasthan."),
     Q("Combien de jours faut-il ?", "Cinq jours pour un bon rythme. Trois jours suffisent pour l'essentiel, six pour ajouter du temps libre."),
     Q("Quel est le prix du Triangle d'or avec chauffeur ?", "Pour cinq jours : ₹16 250 en berline, soit environ 163 €, et ₹22 500 en Innova Crysta. Péages et taxes en plus."),

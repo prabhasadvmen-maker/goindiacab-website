@@ -10,8 +10,8 @@ export const rajasthan: FrPage = {
   metaTitle: "Circuit Rajasthan avec chauffeur : 10 ou 15 jours, prix",
   metaDescription:
     "Circuit Rajasthan avec chauffeur au départ de Delhi : itinéraires de 7, 10 et 15 jours, étapes, durées de route et prix dès ₹3 250 par jour (environ 33 €).",
-  h1: "Rajasthan avec chauffeur",
-  h1Tagline: "Circuit de 10 à 15 jours",
+  h1: "Circuit Rajasthan",
+  h1Tagline: "avec chauffeur privé",
   h1Stacked: true,
   primaryKeyword: "circuit rajasthan",
   ctaHeading: "Recevez votre devis pour le Rajasthan",
@@ -257,6 +257,8 @@ export const rajasthan: FrPage = {
     ),
   ],
   faqs: [
+    Q("Un voyage au Rajasthan en groupe est-il possible ?", "Oui, si vous formez déjà un groupe : un Tempo Traveller de 9 à 26 places remplace plusieurs voitures. Nous ne regroupons pas des voyageurs qui ne se connaissent pas."),
+    Q("Un circuit au Rajasthan de 10 jours suffit-il ?", "Oui pour Jaipur, Jodhpur et Udaipur avec Agra. Pour ajouter Jaisalmer et le désert, comptez plutôt 15 jours."),
     Q("Combien de jours faut-il pour visiter le Rajasthan ?", "Dix jours pour Jaipur, Pushkar, Jodhpur et Udaipur. Quinze jours pour ajouter Jaisalmer, le Shekhawati et Agra sans courir."),
     Q("Quel est le prix d'un chauffeur au Rajasthan ?", "Environ ₹3 250 par jour en berline, soit 33 €, avec 250 km et l'indemnité du chauffeur. Péages, taxes et GST sont en plus."),
     Q("Peut-on faire le circuit au départ de Jaipur ?", "Oui, sur demande. La voiture vient de Delhi, et ce trajet apparaît dans le devis."),

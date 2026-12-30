@@ -24,8 +24,8 @@ export const jaJP: InternationalPage = {
   lang: "ja",
   inlineLinks: true,
   related: ["ko-KR", "en-SG", "th-TH", "vi-VN"],
-  h1: "インドを専用車で走る",
-  h1Tagline: "運転手付きの旅と出張",
+  h1: "インド運転手付き専用車",
+  h1Tagline: "出張・観光・仏跡巡礼に",
   h1Stacked: true,
   metaTitle: "インドの運転手付きハイヤー｜デリー発 出張・仏跡巡礼・タージ・マハル",
   metaDescription:
@@ -34,7 +34,7 @@ export const jaJP: InternationalPage = {
   primaryKeyword: "インド 運転手付き 車",
   secondaryKeywords: ["デリー 空港送迎", "インド出張 車 手配", "ニムラナ 移動", "タージマハル 日帰り デリー"],
   intro:
-    "成田・羽田からデリーへ。日本から訪れる旅行者と出張者のために、空港送迎、出張先への移動、タージ・マハル観光に運転手付き専用車をご予約いただけます。料金は出発前に書面で確定します。上の検索欄で料金を確認するか、[WhatsAppでお問い合わせ](" + WA + ")ください。",
+    "**インドの運転手付き専用車（ハイヤー）**は、セダンで1kmあたり₹11から。日本から訪れる旅行者と出張者のために、空港送迎、出張先への移動、タージ・マハル観光に運転手付き専用車をご予約いただけます。料金は出発前に書面で確定します。上の検索欄で料金を確認するか、[WhatsAppでお問い合わせ](" + WA + ")ください。",
   ui: {
     hub: "海外からのお客様",
     relatedServices: "関連サービス",
@@ -74,7 +74,7 @@ export const jaJP: InternationalPage = {
     },
     {
       kind: "why",
-      heading: "ご利用のメリット",
+      heading: "運転手付き専用車のメリット",
       blocks: [
         ul(
           "**専用車** – 乗り合いではなく、お客様だけの車です。",
@@ -88,7 +88,7 @@ export const jaJP: InternationalPage = {
     },
     {
       kind: "airport",
-      heading: "デリー到着時の流れ",
+      heading: "デリー空港到着時の流れ",
       blocks: [
         p("日本からの直行便は **インディラ・ガンディー国際空港 第3ターミナル** に到着します。インドは日本より **3時間30分遅れ** です（サマータイムはありません）。夜の到着便が多いため、ホテルまでの移動は事前予約が安心です。"),
         ol(
@@ -121,7 +121,7 @@ export const jaJP: InternationalPage = {
     },
     {
       kind: "other",
-      heading: "仏跡巡礼",
+      heading: "インド仏跡巡礼を車で",
       blocks: [
         p("インドは仏教発祥の地です。主な仏跡はデリーから遠く、ビハール州とウッタル・プラデーシュ州東部にあります。多くの方はデリーから **ヴァラナシ** や **ガヤ** まで飛行機で移動し、現地で車を利用します。"),
         table(
@@ -140,7 +140,7 @@ export const jaJP: InternationalPage = {
     },
     {
       kind: "city",
-      heading: "週末に行ける観光地",
+      heading: "インド観光：週末に行ける名所",
       blocks: [
         h3("アグラ（タージ・マハル）"),
         p("デリーから約230km、ヤムナー高速道路で片道3時間半〜4時間半。**タージ・マハルは金曜日休業です。** 外国人の入場料は₹1,100、霊廟内部は別途₹200です。日帰りの流れは [アグラ日帰りガイド](/delhi-to-agra-one-day-trip-guide)、時間帯は [タージ・マハル訪問のベストタイム](/best-time-to-visit-taj-mahal-from-delhi) をご覧ください。"),
@@ -154,7 +154,7 @@ export const jaJP: InternationalPage = {
     },
     {
       kind: "outstation",
-      heading: "市外料金",
+      heading: "車チャーターの市外料金",
       blocks: [
         outstationRates(JA_RATES),
         p("**含まれるもの：** 車両、燃料、運転手、合意した距離。**別途：** 複数日のドライバー手当、高速料金、駐車料金、州の入域税、深夜料金、GST（見積書に記載がある場合を除く）。例：[デリー〜アグラの高速料金](/delhi-to-agra-toll-charges)。"),
@@ -261,7 +261,7 @@ export const jaJP: InternationalPage = {
     },
     {
       kind: "other",
-      heading: "お支払いと注意事項",
+      heading: "インドタクシーの支払いと注意事項",
       blocks: [
         p("料金は **インドルピー** 建てです。カード払いの場合、円への換算はカード会社が行います。料金の15%の前払いで予約が確定し、残金は確認書の記載どおりにお支払いいただきます。利用可能な支払い方法は予約ページに表示されます。カードが通らない場合は [WhatsApp](" + WA + ") でご連絡ください。"),
         ul(
@@ -289,7 +289,7 @@ export const jaJP: InternationalPage = {
     },
     {
       kind: "other",
-      heading: "ご予約の流れ",
+      heading: "専用車のご予約の流れ",
       blocks: [
         ol(
           "上の検索欄に出発地・目的地・日付を入力、または日程をWhatsAppで送信します。",

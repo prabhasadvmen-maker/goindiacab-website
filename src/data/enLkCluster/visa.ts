@@ -10,22 +10,20 @@ export const visa: LkPage = {
   metaTitle: "India Visa for Sri Lankans: e-Visa Fee, Pilgrim Visa, Steps",
   metaDescription:
     "India visa for Sri Lankan passport holders: e-Tourist Visa from US$10, the free pilgrim visa for groups of 10, documents, land-border rule and how to apply.",
-  h1: "Your Indian Visa,",
-  h1Tagline: "Sorted from Colombo",
+  h1: "India Visa for Sri Lankans",
+  h1Tagline: "Fee, e-Visa & Pilgrim Visa",
   h1Stacked: true,
-  h1Plain: true,
   guide: true,
   primaryKeyword: "india visa for sri lankans",
   ctaHeading: "Visa in hand? Plan the road part",
-  intro:
-    "India is our closest neighbour, yet a Sri Lankan passport still needs a visa to get in. The good news is that the online version costs less than a dinner for four in Colombo, and some pilgrims pay no visa fee at all. This page explains the **India visa for Sri Lankans** in everyday language: which type, how much, how to fill in the form, and one border rule that spoils pilgrimages every season.",
+  intro: "Yes, Sri Lankan passport holders need a visa for India. For a holiday, a pilgrimage or a family visit, most people apply online for the **India e-Visa**. This guide explains the **Indian visa for Sri Lankans** step by step: types, the visa fee, documents, the application form, the free visa for pilgrim groups and the rule at land borders.",
   quick: {
     q: "Do Sri Lankans need a visa for India, and how much is it?",
     a: "Yes. The **30-day e-Tourist Visa costs US$10 for arrivals from April to June and US$25 from July to March**. The **one-year and five-year e-Tourist Visas are listed at US$25 each**. Bank charges are added. Apply at **indianvisaonline.gov.in** between **4 and 120 days** before you arrive. **Pilgrim groups of ten or more** can receive a visa without a fee if the Ministry of Buddhasasana, Religious and Cultural Affairs recommends them.",
   },
   hero: img("jp/four-guests-airport-sign", 946, 946, "Four guests after landing at Delhi Airport", "Four cheerful women with bags waving and holding a GoIndiaCab sign shaped like a car outside the airport terminal"),
   sections: [
-    S("The visa types at a glance",
+    S("India visa types for Sri Lankans at a glance",
       table(
         ["Visa", "Made for", "Government fee", "Apply"],
         [
@@ -56,7 +54,7 @@ export const visa: LkPage = {
         "Parents who see a specialist in Delhi and then the Taj Mahal: e-Medical, because treatment is the main purpose."
       )
     ),
-    S("The free visa for pilgrims: who qualifies and how it works",
+    S("Free India pilgrim visa: who qualifies and how it works",
       "There was confusion in the middle of 2026, when a new company took over the visa centres and the free pilgrim visa stopped for a while. On **24 July 2026** the [High Commission of India in Colombo](https://www.hcicolombo.gov.in/section/press-releases/clarification-of-press-queries-regarding-indian-visa-for-sri-lankan-pilgrims-to-india/) confirmed that it was being brought back.",
       "The main conditions in that press note are:",
       ol(
@@ -96,7 +94,7 @@ export const visa: LkPage = {
       "You choose an arrival airport in the form. If a cheaper ticket later takes you to another airport on the list, that is not a disaster: the official FAQ covers changes of port. Read the answer there before you rebook, and carry a printout.",
       "With a connection in Chennai or Mumbai, you go through immigration at the **first** Indian airport. Collect your bags there, clear customs and check in again. Two hours is not enough; four is comfortable."
     ),
-    S("Documents to collect before you open the form",
+    S("Indian visa documents to collect before you apply",
       table(
         ["Item", "What to check"],
         [
@@ -140,7 +138,7 @@ export const visa: LkPage = {
       ),
       "If a name is too long for the box, fill it as far as it goes and keep the same spelling on the flight ticket. Ask the official help desk by email if you are unsure, and print the reply."
     ),
-    { photo: img("my/couple-red-roses-delhi-arrivals-hall", 1086, 1448, "Welcomed in the arrivals hall in Delhi", "Woman with a bouquet of red roses and a man in a blue shirt standing with two greeters in the busy arrivals hall"), ...S("At immigration in Delhi: the first forty minutes",
+    { photo: img("my/couple-red-roses-delhi-arrivals-hall", 1086, 1448, "Welcomed in the arrivals hall in Delhi", "Woman with a bouquet of red roses and a man in a blue shirt standing with two greeters in the busy arrivals hall"), ...S("Delhi Airport immigration: the first forty minutes",
       "Carry three papers in one plastic sleeve: the printed ETA, the hotel booking and the return ticket. Phones run out of battery exactly when an officer asks a question.",
       ol(
         "Look for the counters marked **e-Visa** or foreign passports.",
@@ -173,7 +171,7 @@ export const visa: LkPage = {
       ),
       "Before you travel from Trincomalee or Badulla to a centre, call or check its website for opening hours, appointment rules and the full cost. The new provider started only on 7 July 2026, so old blog posts may show an old address."
     ),
-    S("What the visa costs a family in rupees",
+    S("India visa fee for Sri Lankans: what a family pays",
       table(
         ["Example", "Official fee", "About, in LKR"],
         [
@@ -186,7 +184,7 @@ export const visa: LkPage = {
       ),
       "Fees are not returned if a visa is refused or if you cancel the trip. Children pay the same as adults on the list we read. If a website shows you US$60, US$90 or more for a tourist visa, you are looking at an agency with a service charge, or at something worse."
     ),
-    S("Fake visa sites and helpful strangers",
+    S("Fake India visa websites and how to avoid them",
       "Search for **evisa India** and count the flags. Dozens of private pages copy the colours of the government site. Some do submit your form and only charge too much. Others collect passport scans.",
       ol(
         "The real address ends in **.gov.in**, with nothing after it except a slash.",
@@ -196,7 +194,7 @@ export const visa: LkPage = {
       ),
       "An honest travel agent in your town is fine if you prefer help. Ask for the government fee and the service fee as two separate numbers, and insist on receiving your application ID. If you entered card details on a doubtful site, ask your bank to block the card at once."
     ),
-    S("Pending, refused or wrong: what to do next",
+    S("Visa pending or refused: what to do next",
       h3("Still pending after four days"),
       "Open the status page and look for a message about a new photo or scan. Check the spam folder too. Upload the file on the same day and wait.",
       h3("Refused"),
@@ -229,7 +227,7 @@ export const visa: LkPage = {
       ),
       "On the way home, the limits are set by Sri Lanka Customs. If you plan a serious shopping trip, look up the current passenger allowance before you fill two suitcases with saris. The airline's weight limit usually stops you first.",
       "Pack one change of clothes and all medicine in the cabin bag. Suitcases that miss a connection normally arrive a day later, and by then you may already be in Agra.") },
-    S("Travel insurance: the paper nobody asks for",
+    S("Travel insurance for India: the paper nobody asks for",
       "India does not ask tourists for insurance at the airport, and so most people skip it. Think of your parents on a wet marble floor before you decide. A private hospital in Delhi wants a deposit first and questions later.",
       ol(
         "Declare diabetes, blood pressure and heart problems honestly, or the policy may be worthless.",
@@ -268,6 +266,16 @@ export const visa: LkPage = {
       "**Lost passport?** Report it to the nearest police station and get a copy of the report. Then contact the High Commission for a travel document, and ask the local registration office, the FRRO, about your exit permit. A photo of the passport and visa in your email makes each of these steps shorter.",
       "**Ill and unable to fly before the visa ends?** Contact the FRRO before the last day, not after it. Overstaying brings fines and can close the door to future visas."
     ),
+    S("India visa from Sri Lanka: three families, three choices",
+      "The same rules lead to different answers. These examples are invented, but the questions behind them reach us often.",
+      ol("**A couple from Kandy, five days in Delhi and Agra in February.** Both apply for an e-Tourist visa. The 30-day visa and the one-year visa have the same listed fee in that month, so the longer one is the better buy.", "**Fourteen devotees from a temple in Kurunegala.** They want Bodh Gaya, Kushinagar and Lumbini. The group is large enough to ask for the free pilgrim visa, and the Nepal border makes the regular visa safer than an e-Visa.", "**A mother who travels to a Delhi hospital with her son.** She needs a medical visa and he needs the attendant visa. A tourist visa is the wrong paper, even if they also plan to see the Lotus Temple."),
+      "If your own case sits between two types, write down your main purpose in one sentence. Then compare it with the visa descriptions on the official website."
+    ),
+    S("India visa Sri Lanka: what to say in the interview questions",
+      "Most people never face an interview, but an officer at the airport may ask two or three simple questions. Answer briefly and truthfully: why you came, where you sleep tonight and when you fly home.",
+      "Keep these four things within reach, not in the checked suitcase: passport, printed visa approval, the first hotel's address and the return ticket. If older relatives do not speak English or Hindi, stand in the queue together and tell the officer that you are one family.",
+      "If something in the visa does not match your passport, say so at the airline counter in Colombo. It is much easier to solve a spelling problem before the flight than after it."
+    ),
     S("After the visa: where will you go?",
       "With the paperwork done, the pleasant part begins. These guides are written for travellers from Sri Lanka:",
       ol(
@@ -281,6 +289,8 @@ export const visa: LkPage = {
     ),
   ],
   faqs: [
+    Q("When should I apply for my India visa from Sri Lanka?", "For an e-Visa, two to three weeks before the flight is comfortable. For the free pilgrim visa, start eight to ten weeks before."),
+    Q("How do I apply for an India visa in Sri Lanka?", "Use the official site indianvisaonline.gov.in for the e-Visa. For other visa types, go through the visa application centre."),
     Q("Can Sri Lankans get a visa on arrival in India?", "Do not plan on it. Apply for the e-Visa before you fly, at least four days before arrival."),
     Q("How long does the India e-Visa take?", "Many applications are answered within a few days, but there is no guarantee. Apply about three weeks before travel."),
     Q("How much is the India visa fee for Sri Lanka?", "US$10 for a 30-day e-Tourist Visa in April to June and US$25 in other months. One-year and five-year visas are listed at US$25, plus bank charges."),

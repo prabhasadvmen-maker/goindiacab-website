@@ -10,21 +10,19 @@ export const delhi: LkPage = {
   metaTitle: "Delhi Trip from Sri Lanka: 3-Day Plan, Shopping & Car Cost",
   metaDescription:
     "Colombo to Delhi made easy: a 3-day Delhi trip plan, Chandni Chowk and Sarojini Nagar shopping days, food, hotel areas and a car from ₹2,000 (LKR 7,150).",
-  h1: "Three Days in Delhi:",
-  h1Tagline: "Forts, Food and Saris",
+  h1: "Delhi Trip from Sri Lanka",
+  h1Tagline: "3-Day Tour & Shopping",
   h1Stacked: true,
-  h1Plain: true,
   primaryKeyword: "delhi trip",
   ctaHeading: "Book a car for your Delhi days",
-  intro:
-    "Delhi is louder than Pettah, wider than Galle Road and as cold on a January night as Nuwara Eliya at its frostiest. It is also three and a half hours from Katunayake. This guide plans a **Delhi trip** for Sri Lankans who want to see the great monuments, eat well, and fill at least one extra suitcase on the way home.",
+  intro: "A **Delhi trip from Sri Lanka** starts with a flight of about three and a half hours from Colombo. Three days are enough for the famous **places to visit in Delhi**, a proper round of **Delhi shopping** and good food. This guide gives you the day plans, **Chandni Chowk** and **Sarojini Nagar** tips, hotel areas, weather and the price of a car with driver.",
   quick: {
     q: "How many days do I need for a Delhi trip from Colombo?",
     a: "**Three days** are ideal: one for **Old Delhi**, one for **New Delhi** and one for **shopping**. The non-stop **Colombo to Delhi flight takes about three and a half hours**, and there is no time difference. A private sedan with driver costs **₹2,000 (LKR 7,150) for 8 hours and 80 km**, a six-seat Ertiga ₹2,500 (LKR 8,940). Many monuments close on **Mondays**, and so do several markets.",
   },
   hero: img("uae/couple-red-fort-delhi", 1400, 788, "In front of the Red Fort in Old Delhi", "Couple in light blue shirts and hats standing before the long red sandstone wall of the Red Fort under a blue sky"),
   sections: [
-    S("Colombo to Delhi: flights, bags and the first hour",
+    S("Colombo to Delhi flight: time, bags and the first hour",
       "**SriLankan Airlines** and **Air India** have flown the route without a stop, and other airlines connect through Chennai, Bengaluru or Mumbai. The connecting ticket may be cheaper, but remember that you pass immigration at the first Indian airport, collect your bags and check in again.",
       table(
         ["", "Non-stop", "With one stop"],
@@ -38,7 +36,7 @@ export const delhi: LkPage = {
       "Compare the **baggage allowance** as carefully as the fare. For a shopping trip, ten extra kilos are worth more than a small discount. Fill in your free e-Arrival Card in the three days before you land, and have the visa printed. Our [India visa guide for Sri Lankans](" + L.visa + ") covers both.",
       "At the airport, change about ₹2,000 for tea, tips and toilets, and exchange the rest in the city."
     ),
-    { photo: img("jp/delhi-airport-traveller-name-sign", 960, 1280, "A guest meets our greeter at Delhi Airport", "Man with a grey suitcase holding a white welcome board next to a greeter with flowers in the arrivals hall"), ...S("From the airport to your hotel without the usual drama",
+    { photo: img("jp/delhi-airport-traveller-name-sign", 960, 1280, "A guest meets our greeter at Delhi Airport", "Man with a grey suitcase holding a white welcome board next to a greeter with flowers in the arrivals hall"), ...S("Delhi Airport to your hotel: pickup and transfer",
       "The arrivals gate in Delhi is a small theatre. A man says your hotel has burned down. Another says the road is closed because of a festival. A third has a \"government office\" where you must register. None of it is true.",
       ol(
         "Book the pickup before you fly, and save the driver's number.",
@@ -49,14 +47,14 @@ export const delhi: LkPage = {
       ),
       "The ride to Connaught Place takes about 45 minutes on a normal evening and up to 90 minutes at rush hour. For a landing after 11 pm, consider Aerocity, a group of hotels beside the airport.",
       "A driver who already knows your name is the most valuable souvenir you can buy on day one. Our cars are reserved for you alone, so nobody else shares the ride.") },
-    S("Day 1: Old Delhi in the morning, white marble in the afternoon",
+    S("Day 1: Old Delhi, Humayun's Tomb and India Gate",
       "Begin at **8:30** at **Jama Masjid**, before the heat and the tour groups. The courtyard is enormous, the steps are steep, and shoes stay at the gate. Visitors cannot enter at prayer time.",
       "The **Red Fort** is five minutes away. Behind the long wall are audience halls, gardens and small museums. It is normally closed on Mondays. Give it ninety minutes.",
       "Then take a cycle rickshaw through **Chandni Chowk**. Agree on the price for the whole group and the whole hour. You will pass Dariba Kalan with its silver, Kinari Bazaar with its borders and tassels, and Khari Baoli, where sacks of chilli make every visitor sneeze.",
       "After lunch, drive to **Humayun's Tomb**. It is the building that showed the way to the Taj Mahal, and its gardens are a gift after the bazaar. Finish at **India Gate** when the lights come on, with children, balloons and ice cream sellers all around.",
       "This is a full day. If your parents are with you, leave out the rickshaw or the fort, never the rest after lunch."
     ),
-    { photo: img("my/friends-fountain-humayuns-tomb-delhi", 1400, 788, "Friends at the fountain of Humayun's Tomb", "Six friends in summer clothes standing by a round pond in front of the domed red and white tomb of Humayun"), ...S("Day 2: towers, temples and a lotus",
+    { photo: img("my/friends-fountain-humayuns-tomb-delhi", 1400, 788, "Friends at the fountain of Humayun's Tomb", "Six friends in summer clothes standing by a round pond in front of the domed red and white tomb of Humayun"), ...S("Day 2: Qutub Minar, Lotus Temple and Akshardham",
       "Start in the south at the **Qutub Minar**, a tower more than 70 metres high with carved bands of script. In the same park stands an iron pillar that has hardly rusted in some sixteen hundred years. Engineers can stay here for an hour.",
       "Next comes the **Lotus Temple**, the Bahai House of Worship. People of every religion sit there in silence. It is a rare thing in this city: thousands of visitors, and you can hear a sandal fall. It is usually closed on Mondays.",
       "In the afternoon choose one of two very different places:",
@@ -66,7 +64,7 @@ export const delhi: LkPage = {
       ),
       "For an hour of peace, go to the **Ladakh Buddh Vihar** by the river near Kashmere Gate. It is a small monastery with prayer flags, a golden image and a row of simple food stalls outside that serve steamed momos.",
       "If this day makes you want more, the great pilgrimage begins from here. See our [Dambadiva tour guide](" + L.dambadiva + ").") },
-    S("Day 3: Delhi shopping that does not end in tears",
+    S("Day 3: Delhi shopping, market by market",
       "Give shopping its own day. If you squeeze it between monuments, you will pay too much and forget your aunt's present.",
       table(
         ["Market", "Known for", "Usual closing day"],
@@ -84,7 +82,7 @@ export const delhi: LkPage = {
       "**Tuesday, Wednesday and Thursday** are the best days. On Saturday afternoon, Sarojini Nagar is so full that you move with the crowd and not with your feet.",
       "Most small shops open around 11 am. Use the early hours for a monument or a long breakfast."
     ),
-    S("Sarojini Nagar: how locals shop there",
+    S("Sarojini Nagar Market: how locals shop there",
       "Fashion students and office workers love **Sarojini Nagar** because a top can cost less than a coffee. Many pieces are export leftovers with a cut label or a tiny fault. Nobody hides it, and nobody takes it back.",
       ol(
         "Wear a T-shirt under your clothes. There are no fitting rooms in the lanes.",
@@ -96,7 +94,7 @@ export const delhi: LkPage = {
       ),
       "Two hours are enough for most people. When your arms are full, your driver can come to a side road and lock everything in the boot. Then you continue with empty hands, which is dangerous for your budget but very pleasant."
     ),
-    { photo: img("uae/friends-cycle-rickshaw-old-delhi-street", 960, 640, "A cycle rickshaw ride in Old Delhi", "Four women squeezed onto a cycle rickshaw, two in front and two behind, laughing in a busy Old Delhi street"), ...S("Chandni Chowk for saris and silver",
+    { photo: img("uae/friends-cycle-rickshaw-old-delhi-street", 960, 640, "A cycle rickshaw ride in Old Delhi", "Four women squeezed onto a cycle rickshaw, two in front and two behind, laughing in a busy Old Delhi street"), ...S("Chandni Chowk shopping: saris and silver",
       "Sri Lankan families often travel to Delhi with one page of a notebook: three saris for the aunts, one for a daughter's graduation, material for blouses. **Chandni Chowk** is made for such a list.",
       "Sit down in a proper shop with a white cloth on the floor. The salesman throws open twenty saris in five minutes. You are not obliged to buy because he has unfolded them. Say your budget first, in rupees, and point at the kind you like.",
       h3("How to judge what you see"),
@@ -108,7 +106,7 @@ export const delhi: LkPage = {
         "**Spices:** smell before you buy, and choose whole spices over powder."
       ),
       "Our own Kandyan sari needs a certain fall, so bring a photo of the drape you want. Heavy silk stands away from the body; georgette and soft crepe behave better.") },
-    S("What to eat: from parathas to a taste of home",
+    S("What to eat in Delhi: from parathas to a taste of home",
       "Delhi food is generous with butter, onions and cream. Start gently on the first day and grow braver.",
       table(
         ["Dish", "What it is", "Heat for a Sri Lankan"],
@@ -186,7 +184,7 @@ export const delhi: LkPage = {
       "Online booking pages sometimes offer a SAARC category as well. Choose it only if everyone in the group holds such a passport, and carry the passports to the gate. The rate board at the counter is the final word, because prices are revised from time to time.",
       "Temples, mosques and the Lotus Temple have no entrance fee. Shoe keepers are happy with ten rupees. The biggest saving is waiting in Agra: with a Sri Lankan passport, the Taj Mahal costs less than half the full price. The exact figures are in our [Taj Mahal guide](" + L.taj + ")."
     ),
-    S("Weather: what Colombo wardrobes do not include",
+    S("Delhi weather and what to pack from Colombo",
       table(
         ["Month", "Feels like", "Pack"],
         [
@@ -219,7 +217,7 @@ export const delhi: LkPage = {
       ),
       "Wheelchairs are available at several large monuments; ask at the ticket counter. Public toilets vary. The ones in malls, museums and hotels are the safest choice, and small coins and tissues help everywhere else.",
       "Write your phone number on the inside of each child's wrist with a pen. In a Delhi crowd, that is the best insurance money cannot buy.") },
-    S("Staying safe and keeping your temper",
+    S("Is Delhi safe? Simple rules for visitors",
       "Millions of people visit Delhi and go home with nothing worse than sore feet. A few habits keep you among them.",
       ol(
         "Buy tours and tickets only at official counters or websites. \"Tourist offices\" around Connaught Place are often private shops.",
@@ -231,7 +229,7 @@ export const delhi: LkPage = {
       ),
       "Drivers and guides sometimes suggest an \"emporium\". With us, you may say \"no shopping stops\" on the first morning, and that is the end of the subject."
     ),
-    S("What three days cost for two people",
+    S("Delhi trip cost: three days for two people",
       table(
         ["Item", "Rupees", "LKR"],
         [
@@ -246,7 +244,7 @@ export const delhi: LkPage = {
       ),
       "A cheaper version with metro rides and a simple hotel can cost half. For the bigger picture, including longer routes, see [India tour packages and costs from Sri Lanka](" + L.cost + ")."
     ),
-    S("Short trips from Delhi when the city has tired you",
+    S("Short trips from Delhi by car",
       ol(
         "**Agra, 230 km:** the Taj Mahal in a day or, better, with one night.",
         "**Mathura and Vrindavan, about 180 km:** temples of Krishna's childhood, on the way to Agra.",
@@ -267,12 +265,25 @@ export const delhi: LkPage = {
       ),
       "Plan one evening thing and not three. After ten hours of sightseeing, the best view in Delhi is often a clean pillow. If you need the car late, tell us beforehand, because night charges may apply."
     ),
+    S("Delhi tour package or your own car?",
+      "A **Delhi tour package** usually puts you on a coach that stops at six or seven sights in one day. It is cheap, and it is fine if you travel alone and only want photographs. The weak point is shopping: a coach will not wait while you choose a sari.",
+      "With a private car the **Delhi tour** follows your list. A sedan with driver for 8 hours and 80 km costs **₹2,000, about LKR 7,150**, for the whole car. Two couples can share an Ertiga or an Innova. Put the forts and tombs in the cool morning, the markets in the afternoon, and leave the bags in the boot.",
+      "If you have only one free day between two flights, tell us both flight numbers. We will say honestly how many places fit."
+    ),
+    S("Places to visit in Delhi near Buddhist sites and museums",
+      "Many guests from Sri Lanka ask for a quieter side of the city. Three stops go well together on one morning:",
+      ol("**The National Museum**, where relics from Piprahwa are kept. Opening days and gallery closures change, so check its website the day before.", "**The Ashokan pillar at Feroz Shah Kotla**, a stone column brought to Delhi in the 14th century. Its inscription is more than 2,200 years old.", "**Buddha Jayanti Park** on the green Ridge, a good place for a slow walk under trees."),
+      "After lunch, continue with Humayun's Tomb or go shopping at **Sarojini Nagar Market**. A plan with one calm half-day and one busy half-day suits families with grandparents better than six monuments in a row.",
+      "If you want to meet a monk or bring dana to a vihara in Delhi, telephone first and ask which hour is convenient. The driver can wait outside."
+    ),
     S("Reserve your car for Delhi",
       "Tell us on [WhatsApp](" + WA + ") when you land, how many people and bags you have, and the places you want to see. If you only know that you \"want saris and the Red Fort\", that is a fine beginning.",
       "We answer with a suitable car and a written price. A 15% advance confirms it. Longer routes, group vehicles and payment questions are explained on our main page for [Sri Lankan travellers](" + HUB + ")."
     ),
   ],
   faqs: [
+    Q("Is a Delhi tour possible with only one free day?", "Yes. Choose Humayun's Tomb, India Gate and one market, and keep the car for 8 hours so that you do not lose time finding taxis."),
+    Q("What are the best places to visit in Delhi?", "Red Fort, Jama Masjid, Chandni Chowk, Humayun's Tomb, India Gate, Qutub Minar, Lotus Temple and Akshardham."),
     Q("How long is the flight from Colombo to Delhi?", "About three and a half hours without a stop. Flights with a connection usually need seven hours or more."),
     Q("Is there a time difference between Colombo and Delhi?", "No, both cities use UTC+5:30."),
     Q("Which day is Sarojini Nagar market closed?", "Monday. Weekday mornings after 11 am are the calmest time to shop."),

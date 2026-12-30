@@ -191,6 +191,15 @@ function Blocks({ blocks, kind }: { blocks: PageBlock[]; kind: SectionKind }) {
 
 // Hand-picked photos for single pages: a hero photo beside the title and the airport section photo.
 const PAGE_PHOTOS: Record<string, { hero?: GuestPhoto; airport?: GuestPhoto; section?: { heading: string; photo: GuestPhoto } }> = {
+  "de-DE": {
+    hero: { src: "/de/gaeste-goindiacab-schild-parkhaus.webp", width: 962, height: 962, caption: "Gäste neben ihrem Auto in Delhi", alt: "Junge Frau mit GoIndiaCab-Schild und älterer Mann mit blauem Schal neben einem weißen Auto im Parkhaus" },
+  },
+  "fr-FR": {
+    hero: { src: "/fr/voyageurs-chauffeur-innova-crysta-inde.webp", width: 1340, height: 1340, caption: "Deux voyageurs et leur chauffeur en Inde", alt: "Une femme en robe rayée et un homme en marinière avec leur chauffeur devant une Innova Crysta blanche" },
+  },
+  "it-IT": {
+    hero: { src: "/my/tour-group-great-gate-taj-mahal-agra.webp", width: 1200, height: 900, caption: "Un gruppo alla Grande Porta del Taj Mahal", alt: "Gruppo di viaggiatori in posa davanti alla Grande Porta di arenaria rossa del Taj Mahal ad Agra" },
+  },
   "es-ES": {
     hero: { src: "/fr/couple-maison-bleue-jodhpur.webp", width: 1290, height: 860, caption: "Una casa azul de Rajastán", alt: "Pareja de viajeros en los escalones de una casa pintada de azul, ella con un vestido azul largo" },
   },
@@ -376,6 +385,29 @@ const PAGE_PHOTOS: Record<string, { hero?: GuestPhoto; airport?: GuestPhoto; sec
 
 // Hand-picked photos for named sections of a page, matched by the start of the heading.
 const SECTION_PHOTOS: Record<string, Record<string, GuestPhoto>> = {
+  "de-DE": {
+    "Flughafen Delhi": { src: "/de/ankunft-flughafen-delhi-gaeste-mit-goindiacab-schild.webp", width: 946, height: 946, caption: "Ankunft am Flughafen Delhi", alt: "Vier lächelnde Frauen mit Gepäck und einem GoIndiaCab-Schild vor dem Flughafen Delhi" },
+    "Nordindien: Sehensw": { src: "/de/reisegruppe-hawa-mahal-jaipur.webp", width: 528, height: 580, caption: "Vor dem Hawa Mahal in Jaipur", alt: "Fünf Frauen vor der rosafarbenen Fassade des Hawa Mahal in Jaipur" },
+    "Goldenes Dreieck": { src: "/de/reisende-panch-mahal-fatehpur-sikri-selfie.webp", width: 1280, height: 960, caption: "Selfie vor dem Panch Mahal, Fatehpur Sikri", alt: "Zwei junge Reisende und ihr Guide bei einem Selfie vor dem Panch Mahal in Fatehpur Sikri" },
+    "Indien-Gruppenreise": { src: "/de/reisegruppe-vor-dem-agra-fort.webp", width: 1032, height: 688, caption: "Eine Gruppe vor dem Agra Fort", alt: "Reisegruppe in Sommerkleidung vor den roten Mauern des Agra Fort" },
+    "Indien-Reise mit Kindern": { src: "/de/familie-amber-fort-jaipur-maota-see.webp", width: 576, height: 1280, caption: "Amber Fort am Maota-See, Jaipur", alt: "Vier Reisende am Geländer vor dem Maota-See mit dem Amber Fort im Hintergrund" },
+  },
+  "fr-FR": {
+    "Aéroport de Delhi": { src: "/fr/voyageurs-guirlandes-valises-inde.webp", width: 1400, height: 1000, caption: "Accueil avec des guirlandes à l'aéroport", alt: "Quatre voyageurs avec des guirlandes orange et des valises rouges à la sortie d'un aéroport indien" },
+    "Que voir en Inde du Nord": { src: "/fr/amies-hawa-mahal-jaipur.webp", width: 528, height: 580, caption: "Devant le Hawa Mahal, Jaipur", alt: "Cinq jeunes femmes devant la façade rose du Hawa Mahal à Jaipur" },
+    "Taj Mahal : prix": { src: "/fr/voyageuse-robe-rouge-taj-mahal.webp", width: 1400, height: 933, caption: "Face au Taj Mahal, Agra", alt: "Voyageuse en robe rouge assise de dos face au Taj Mahal" },
+    "Voyage organisé en Inde": { src: "/fr/voyageurs-turbans-guirlandes-rajasthan.webp", width: 1200, height: 900, caption: "Un groupe en turbans et guirlandes", alt: "Sept voyageurs portant des turbans roses et jaunes et des guirlandes orange" },
+    "Varanasi et Rishikesh": { src: "/fr/groupe-barque-gange-varanasi.webp", width: 1400, height: 935, caption: "En barque sur le Gange, Varanasi", alt: "Groupe de jeunes voyageurs dans une barque en bois devant les ghats de Varanasi" },
+  },
+  "it-IT": {
+    "Un viaggio per ogni": { src: "/uae/tour-group-hawa-mahal-jaipur.webp", width: 720, height: 480, caption: "Un gruppo davanti all'Hawa Mahal, Jaipur", alt: "Gruppo di circa quindici viaggiatori davanti alla facciata rosa dell'Hawa Mahal a Jaipur" },
+    "Rajasthan: cosa vedere": { src: "/uae/visitor-with-decorated-camel-rajasthan.webp", width: 1100, height: 800, caption: "Incontro con un cammello in Rajasthan", alt: "Viaggiatore in camicia bianca sorride accanto a un cammello con finimenti colorati" },
+    "Taj Mahal": { src: "/fr/voyageuse-robe-rouge-taj-mahal.webp", width: 1400, height: 933, caption: "Davanti al Taj Mahal, Agra", alt: "Viaggiatrice con i capelli rossi e un vestito rosso, seduta di spalle davanti al Taj Mahal" },
+    "Delhi: cosa vedere": { src: "/uae/friends-cycle-rickshaw-old-delhi-street.webp", width: 960, height: 640, caption: "In risciò nella vecchia Delhi", alt: "Amiche sorridenti su un risciò a pedali in una strada affollata della vecchia Delhi" },
+    "Aeroporto di Delhi": { src: "/fr/voyageurs-guirlandes-valises-inde.webp", width: 1400, height: 1000, caption: "Benvenuto con ghirlande e valigie", alt: "Quattro viaggiatori con ghirlande di calendula arancioni e valigie rosse" },
+    "Varanasi e Rishikesh": { src: "/my/travellers-boat-ganges-varanasi.webp", width: 1400, height: 935, caption: "In barca sul Gange, Varanasi", alt: "Gruppo di viaggiatori su una barca di legno con i ghat di Varanasi alle spalle" },
+    "In coppia, in famiglia": { src: "/uae/couple-shopping-indian-bazaar.webp", width: 900, height: 600, caption: "Una coppia in un bazar indiano", alt: "Coppia di viaggiatori tra bancarelle di collane e bracciali in un bazar indiano" },
+  },
   "es-ES": {
     "Llegada a Delhi": { src: "/fr/voyageuses-arrivee-aeroport-delhi.webp", width: 946, height: 946, caption: "Recién llegadas al aeropuerto de Delhi", alt: "Cuatro viajeras sonrientes con maletas y un cartel de GoIndiaCab con forma de coche a la salida del aeropuerto" },
     "Qué ver en Rajastán": { src: "/jp/travellers-amber-fort-lake.webp", width: 1400, height: 788, caption: "Frente al Fuerte Amber, en Jaipur", alt: "Dos viajeras junto a una barandilla de piedra rosa, con el lago Maota y el Fuerte Amber detrás" },
@@ -394,7 +426,7 @@ const SECTION_PHOTOS: Record<string, Record<string, GuestPhoto>> = {
   },
   "ja-JP": {
     "インドでの移動は": { src: "/jp/guests-guide-car-park.webp", width: 768, height: 1024, caption: "ガイドと待ち合わせた旅行者", alt: "木の茂る駐車場で、ガイドをはさんで立つ女性と男性の旅行者、後ろに白い車" },
-    "デリー到着時の流れ": { src: "/jp/night-arrival-garlands.webp", width: 1400, height: 1000, caption: "夜の到着を花輪でお出迎え", alt: "明かりのともる夜の駐車場で、オレンジ色の花輪をかけて立つ4人の旅行者" },
+    "デリー空港到着時の流れ": { src: "/jp/night-arrival-garlands.webp", width: 1400, height: 1000, caption: "夜の到着を花輪でお出迎え", alt: "明かりのともる夜の駐車場で、オレンジ色の花輪をかけて立つ4人の旅行者" },
     "運転手さんと過ごす": { src: "/jp/family-garlands-car.webp", width: 788, height: 1400, caption: "車のそばで出発前の一枚", alt: "晴れた空の下、黄色い花輪をかけて白い車の横に立つ4人の旅行者" },
     "食事と体調管理": { src: "/jp/visitors-gurudwara-kitchen.webp", width: 1400, height: 933, caption: "シク教寺院の台所を見学", alt: "頭を布で覆った男女が、大きな鉄板と働く人たちの並ぶ寺院の台所に立つ様子" },
   },
@@ -419,7 +451,7 @@ const SECTION_PHOTOS: Record<string, Record<string, GuestPhoto>> = {
 };
 
 // Pages that show only their hand-picked photos; no automatic ones are added.
-const OWN_PHOTOS_ONLY = new Set(["ar-AE", "en-MY", "ja-JP", "en-LK", "es-ES"]);
+const OWN_PHOTOS_ONLY = new Set(["de-DE", "fr-FR", "ar-AE", "en-MY", "ja-JP", "en-LK", "es-ES", "it-IT"]);
 
 const photosFor = (page: { locale: string; lang?: string; h1: string }) => {
   if (OWN_PHOTOS_ONLY.has(page.locale)) return [PAGE_PHOTOS[page.locale]?.hero, ...Object.values(SECTION_PHOTOS[page.locale] ?? {})].filter((x): x is GuestPhoto => Boolean(x));

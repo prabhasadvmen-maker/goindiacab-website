@@ -10,15 +10,14 @@ export const tourCost: LkPage = {
   metaTitle: "India Tour Packages from Sri Lanka: Real Cost in LKR",
   metaDescription:
     "India tour packages from Sri Lanka explained: what is included, a real budget in LKR for couples, families and groups, five North India routes and red flags.",
-  h1: "Package or Own Plan?",
-  h1Tagline: "India Costs in LKR",
+  h1: "India Tour Packages",
+  h1Tagline: "from Sri Lanka: LKR Cost",
   h1Stacked: true,
   h1Plain: true,
   guide: true,
   primaryKeyword: "india tour packages from sri lanka",
   ctaHeading: "Get the transport price for your plan",
-  intro:
-    "Open any Sunday paper in Colombo and you will find **India tour packages** with a big number and a small star beside it. The number is the price. The star is everything they forgot to mention. This page does the opposite: it puts flights, visa, hotel, car, food and tickets on the table, one by one, in Sri Lankan rupees, so that you can judge an offer or build your own trip.",
+  intro: "What do **India tour packages from Sri Lanka** really cost, and what do they leave out? This page puts flights, visa, hotels, car, food and tickets on the table in Sri Lankan rupees. You will find sample budgets for a couple, a family of four and a **group tour** of twelve, five **North India tour** routes and the questions to ask before you pay a deposit.",
   quick: {
     q: "How much does a trip to India cost from Sri Lanka?",
     a: "For **North India**, a couple who share a mid-range hotel and a private sedan for **five days** should plan about **₹55,000 to 60,000 (LKR 197,000 to 215,000) for both together, without flights**. A family of four needs roughly **₹85,000 (LKR 304,000)**. The largest saving is a full vehicle: in a 12-seat Tempo Traveller, five days of transport cost only about **LKR 8,940 per person**. The e-Tourist Visa adds **US$10 or US$25** each.",
@@ -61,7 +60,7 @@ export const tourCost: LkPage = {
       "There is a middle way, and many of our guests take it. They buy the flight, choose hotels online and book a **car with a driver** for the days on the road. The driver knows the route, the toilets and the traffic, and nobody waits for thirty strangers to finish shopping.",
       "Go India Cab sells this last part only. We do not sell flights or hotels, so we have no reason to praise one kind of trip above another."
     ),
-    S("The five blocks of every budget",
+    S("India tour cost: the five parts of every budget",
       "Whatever route you choose, the money goes into five boxes.",
       ol(
         "**Getting there:** flight and baggage.",
@@ -73,7 +72,7 @@ export const tourCost: LkPage = {
       "Two of them, sleeping and moving, are shared. That is why one person alone pays so much and a family so little per head. Before you ask \"how much is India?\", ask \"how many are we?\"",
       "The exchange rate used here is **₹1 = about LKR 3.58**. If it moves by five percent, your total moves with it. Keep ten percent aside. If you do not need it, it becomes a sari."
     ),
-    S("Flights: how to pay less from Colombo",
+    S("Flights from Colombo to India: how to pay less",
       "Delhi is the best gateway for the north, and Chennai or Trivandrum for the south. We do not quote air fares here, because any number would be wrong by next week. What stays true is the pattern.",
       ol(
         "The April New Year, August holidays and the last two weeks of December are the most expensive times.",
@@ -85,7 +84,7 @@ export const tourCost: LkPage = {
       "The last idea is useful for pilgrims. You end the trip close to the sacred places and pass immigration in Delhi or another airport on the way out. Leave at least four hours for such a connection.",
       "Book after your passport check, and choose a fare that can be changed until the visa is approved. Our [India visa guide](" + L.visa + ") has a full timetable."
     ),
-    S("Hotels: what the stars mean in India",
+    S("Hotels in India: what the stars mean",
       "Star ratings in India tell you about equipment, not about cleanliness or friendliness. A tidy two-star hotel can be a better home than a tired four-star.",
       table(
         ["Class", "Per room and night", "In LKR", "Expect"],
@@ -100,7 +99,7 @@ export const tourCost: LkPage = {
       "For three people, ask about an **extra bed**; it is usually a mattress on the floor or a folding bed. For five, two rooms with a connecting door are better than one \"family suite\" that nobody can describe.",
       "One old trick still works: spend less on the nights when you arrive late and leave early, and more on one special night in the middle."
     ),
-    { photo: img("my/two-guests-driver-innova-crysta", 1340, 1340, "Two guests with their driver and an Innova Crysta", "Woman in a striped summer dress and man in a striped T-shirt standing with their driver in white in front of a black Innova Crysta"), ...S("Transport: the part you can calculate exactly",
+    { photo: img("my/two-guests-driver-innova-crysta", 1340, 1340, "Two guests with their driver and an Innova Crysta", "Woman in a striped summer dress and man in a striped T-shirt standing with their driver in white in front of a black Innova Crysta"), ...S("Car and driver in India: a cost you can calculate",
       "A private car in North India has a simple formula. Multiply the **rate per kilometre by 250 km for each day**, or by the real distance if it is longer, and add **₹500 per day** for the driver. Fuel is included.",
       ol(
         "**Sedan for up to 4:** ₹11 per km, so ₹3,250 a day, about LKR 11,620.",
@@ -110,7 +109,7 @@ export const tourCost: LkPage = {
       ),
       "Tolls, parking, state entry tax and GST are added. On the classic circle to Agra and Jaipur they are a modest amount; in the Himalaya and on routes through several states they are higher. We list them in the quote where we can.",
       "The driver takes care of their own food and bed. You do not need to invite them to each meal, although a cup of tea together on a long road is a good Sri Lankan habit, and it is always appreciated.") },
-    S("Budget one: a couple, five days",
+    S("India tour budget for a couple: five days",
       "Delhi, Agra and Jaipur, sedan, mid-range hotels, no luxury and no suffering.",
       table(
         ["Item", "Rupees", "LKR"],
@@ -128,7 +127,7 @@ export const tourCost: LkPage = {
       "That is about LKR 99,700 per person. Two friends who accept simple rooms and vegetarian lunches can cut it to around LKR 75,000 each.",
       "The ticket line is so low because of your passport. At the Taj Mahal you pay ₹540 where other foreign visitors pay ₹1,100. See the table in our [Taj Mahal guide](" + L.taj + ")."
     ),
-    { photo: img("uae/family-garlands-beside-car", 900, 1600, "A family welcomed with marigold garlands", "Man with a beard, a woman and two girls wearing yellow marigold garlands beside a white car with palm trees behind"), ...S("Budget two: a family of four, five days",
+    { photo: img("uae/family-garlands-beside-car", 900, 1600, "A family welcomed with marigold garlands", "Man with a beard, a woman and two girls wearing yellow marigold garlands beside a white car with palm trees behind"), ...S("India tour budget for a family of four: five days",
       "Two adults and two children on the same route need an **Ertiga** with space for bags, and either one large room or two small ones.",
       ol(
         "**Ertiga, 5 days:** ₹20,000, or LKR 71,520.",
@@ -141,7 +140,7 @@ export const tourCost: LkPage = {
       "Together this is **about ₹85,000, or LKR 304,000**, without flights. Each person costs around LKR 76,000.",
       "Children pay less than you fear. Under-15s enter the Taj Mahal free, hotels often let small children share the bed, and portions in restaurants are large. What they do cost is time, so add one pool afternoon. It is the cheapest way to save a holiday.",
       "Ask for a child seat before you confirm the car. Many Indian vehicles do not carry one, and we can only tell you after checking.") },
-    S("Budget three: a group of twelve, ten days",
+    S("India group tour budget: twelve people, ten days",
       "This is the classic temple or club trip, with a Tempo Traveller on a pilgrimage loop of about 2,700 km.",
       table(
         ["Item", "For the group", "Per person in LKR"],
@@ -188,7 +187,7 @@ export const tourCost: LkPage = {
       ),
       "Our vehicles start in Delhi and the north. For Chennai, Madurai or Kochi, a local operator will be cheaper and better informed, so please book there."
     ),
-    S("When prices rise and when they fall",
+    S("Cheap and expensive months for an India tour",
       table(
         ["Season", "Price level", "Comment"],
         [
@@ -221,7 +220,7 @@ export const tourCost: LkPage = {
       ),
       "Send the list by email or message. The way a company answers tells you more than its photographs. Silence at question eight is also an answer."
     ),
-    S("Red flags that cost people money",
+    S("India tour package red flags",
       h3("The price that is too beautiful"),
       "If an offer costs less than the flight and the rooms together, the difference returns later as shopping commission, compulsory tips or \"unexpected\" fees.",
       h3("The payment that leaves no trace"),
@@ -260,7 +259,7 @@ export const tourCost: LkPage = {
       ),
       "Divide the cash between two people. For the car, you pay 15% to reserve and the rest as agreed in the quote. Ask for a receipt each time, whether you pay a driver, a guide or a hotel."
     ),
-    S("Hidden costs that never appear in the advertisement",
+    S("Hidden costs of India tour packages",
       "Not all extra costs are a trick. Some are simply forgotten. Read the list once, and you will not be surprised at a counter.",
       table(
         ["Cost", "Rough size", "How to keep it small"],
@@ -294,7 +293,21 @@ export const tourCost: LkPage = {
       "**Students and clubs** can travel on a small budget with dormitories, trains and a Tempo Traveller for the day trips. Share a [12-seat vehicle from Delhi](/tempo-traveller-on-rent-in-delhi) and the cost per head becomes smaller than a bus ticket on a tourist coach.",
       "**Solo travellers** pay the most per person for a private car. For them, trains and day tours are often wiser, and we will tell you so if you ask."
     ),
-    S("Build your own trip in one evening",
+    S("Which India tour package fits which traveller?",
+      table(["Traveller","Better choice","Why"], [["Couple on a first trip, 5 days","Private car, own hotels","Free pace, easy to plan"],["Family with small children","Private car, short stages","Stops whenever they are needed"],["Parents above 70","Package with a tour leader, or a car with fewer places","Help with forms, meals and walking"],["Temple group of 25","Pilgrimage package","Rooms, meals and rites in one hand"],["Twelve friends","Tempo Traveller and own hotels","Everybody in one vehicle"],["One person alone","Shared group tour","A private car for one is expensive"]], "General advice; your own plans may point another way."),
+      "Do not compare a package price per person with a car price per vehicle. Turn both into one total for your whole party, then add what each offer leaves out."
+    ),
+    S("North India tour package or South India tour package?",
+      "A **North India tour package** usually means Delhi, Agra and Jaipur, sometimes with Varanasi or the hills. A **South India tour package** covers temples in Tamil Nadu or the backwaters of Kerala, and flights from Colombo are shorter.",
+      "Travellers from Sri Lanka will find southern food and climate familiar. The north feels like a different country: cold winters, Mughal forts, marble and mustard fields. If you have seen Chennai or Madurai already, the north gives you more that is new.",
+      "Our cars start from Delhi, so we can quote only for the northern part. For a sedan, the calculation is easy: 250 km a day at ₹11 plus ₹500 for the driver makes **₹3,250 a day, about LKR 11,600**, before tolls, parking and state tax."
+    ),
+    S("Group tour to India from Sri Lanka: who does what?",
+      "A **group tour** runs smoothly when four jobs have four names beside them.",
+      ol("**One person for papers:** passports, visas and arrival cards.", "**One person for money:** a common purse for tickets, tips and tea.", "**One person for rooms:** the hotel list and who shares with whom.", "**One person for the driver:** one phone number, one plan for the next morning."),
+      "The driver should not receive five different wishes from five people. Decide together at dinner, then send him one message."
+    ),
+    S("Plan your own India tour in one evening",
       ol(
         "Write down the one thing that everyone wants to see.",
         "Count the days on the ground, without the flight days.",
@@ -309,6 +322,7 @@ export const tourCost: LkPage = {
     ),
   ],
   faqs: [
+    Q("Do you organise India group tours from Sri Lanka?", "No fixed departures. If you already have a group, we provide a Tempo Traveller or several cars with drivers."),
     Q("What is the cheapest way to visit India from Sri Lanka?", "South India by a low-cost flight with trains and simple rooms. For the north, share a full vehicle and travel outside November to March."),
     Q("How much money do I need for 5 days in India?", "About LKR 100,000 per person for a couple with a private car and mid-range hotels in North India, without flights, visa and shopping."),
     Q("Are India tour packages from Sri Lanka worth it?", "Yes, for solo travellers, first-timers who want a guide and pilgrim groups. Families of four or more often pay a similar amount for a private trip."),
