@@ -105,7 +105,7 @@ export const moreTriangle: Extra = {
     {
       heading: "Jaipur back to Delhi, or straight to the airport",
       blocks: [
-        p("The return leg is long enough to treat with respect. Roads into Delhi through Gurgaon slow down badly in the morning and evening peaks, and rain or roadworks can add more. If you are flying to Singapore the same night, leave Jaipur by late morning at the latest, and earlier for a late afternoon flight."),
+        p("The return leg is long enough to treat with respect. Roads into Delhi through [Gurgaon](/en-sg/delhi-business-travel-airport-transfer) slow down badly in the morning and evening peaks, and rain or roadworks can add more. If you are flying to Singapore the same night, leave Jaipur by late morning at the latest, and earlier for a late afternoon flight."),
         p("Our honest advice is to avoid connecting the drive directly to a tight international departure. A night in Delhi, Gurgaon or Aerocity costs one hotel room and removes the risk of missing the flight. If your departure is late at night, a relaxed drive and a dinner stop near the airport usually works well."),
         h3("Ending in Jaipur instead"),
         p("Jaipur has its own airport with international and domestic connections that change from season to season. Flying out from there, or taking a short domestic flight back to Delhi, can free up half a day. Compare fares and baggage rules before choosing."),

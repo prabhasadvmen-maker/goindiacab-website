@@ -160,7 +160,7 @@ export default function InternationalHubPage() {
           <Breadcrumb items={[{ label: "International Travellers" }]} />
           <div className="grid lg:grid-cols-12 gap-8 items-center">
           <div className="lg:col-span-7">
-          <h1 className="text-3xl md:text-5xl font-bold text-dark leading-tight max-w-4xl">
+          <h1 className="text-2xl md:text-4xl font-semibold text-dark leading-tight max-w-4xl">
             International Cab Service in India –{" "}
             <span className="text-primary">Private Car with Driver for Global Visitors</span>
           </h1>
@@ -191,7 +191,7 @@ export default function InternationalHubPage() {
         {/* SEO content block */}
         <div className="max-w-4xl mb-14 space-y-4 flow-root">
           <GuestPhotoFigure photo={WHY_PHOTO} />
-          <h2 className="text-2xl md:text-3xl font-bold text-dark">
+          <h2 className="text-xl md:text-2xl font-semibold text-dark">
             Why International Travellers Choose GoIndiaCab
           </h2>
           <p className="text-gray-text text-lg leading-relaxed">
@@ -228,7 +228,7 @@ export default function InternationalHubPage() {
           <ArrowRight className="w-6 h-6 text-primary shrink-0" aria-hidden="true" />
         </Link>
 
-        <h2 className="text-2xl md:text-3xl font-bold text-dark mb-6">Choose your country</h2>
+        <h2 className="text-xl md:text-2xl font-semibold text-dark mb-6">Choose your country</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {internationalPages.map((p) => (
             <Link
@@ -254,7 +254,7 @@ export default function InternationalHubPage() {
 
         {/* Internal linking section */}
         <div className="mt-16 pt-10 border-t border-border">
-          <h2 className="text-xl font-bold text-dark mb-4">Explore More Travel Options in India</h2>
+          <h2 className="text-lg font-semibold text-dark mb-4">Explore More Travel Options in India</h2>
           <div className="flex flex-wrap gap-3">
             {[
               { label: "India e-Arrival Card Guide", href: "/blog/india-e-arrival-card" },

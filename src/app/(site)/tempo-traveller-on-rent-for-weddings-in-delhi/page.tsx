@@ -139,7 +139,7 @@ export default function WeddingTempoTravellerPage() {
               { label: "For Weddings" },
             ]}
           />
-          <h1 className="text-4xl md:text-5xl font-bold text-dark mt-4">
+          <h1 className="text-3xl md:text-4xl font-semibold text-dark mt-4">
             Tempo Traveller on Rent for Weddings in{" "}
             <span className="text-primary">Delhi</span> – Travel Together, Celebrate Together
           </h1>
@@ -175,7 +175,7 @@ export default function WeddingTempoTravellerPage() {
 
             {/* Why Tempo Traveller for Weddings */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">
+              <h2 className="text-xl md:text-2xl font-semibold text-dark mb-4">
                 Why Choose a Tempo Traveller for Wedding Transportation?
               </h2>
               <p className="text-gray-text leading-relaxed mb-6">
@@ -199,7 +199,7 @@ export default function WeddingTempoTravellerPage() {
 
             {/* Vehicle Types */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-6">
+              <h2 className="text-xl md:text-2xl font-semibold text-dark mb-6">
                 Types of Tempo Travellers Available for Weddings
               </h2>
               <div className="space-y-5">
@@ -240,7 +240,7 @@ export default function WeddingTempoTravellerPage() {
 
             {/* Bus Rental */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">
+              <h2 className="text-xl md:text-2xl font-semibold text-dark mb-4">
                 Looking for Bigger Options? Choose Our Bus Rental Services!
               </h2>
               <p className="text-gray-text leading-relaxed mb-4">
@@ -262,7 +262,7 @@ export default function WeddingTempoTravellerPage() {
 
             {/* Pricing Table */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">
+              <h2 className="text-xl md:text-2xl font-semibold text-dark mb-4">
                 Pricing – Affordable Wedding Travel Packages
               </h2>
               <p className="text-gray-text leading-relaxed mb-6">
@@ -299,7 +299,7 @@ export default function WeddingTempoTravellerPage() {
 
             {/* Wedding Packages */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">
+              <h2 className="text-xl md:text-2xl font-semibold text-dark mb-4">
                 Wedding Transportation Packages
               </h2>
               <ul className="space-y-3">
@@ -314,7 +314,7 @@ export default function WeddingTempoTravellerPage() {
 
             {/* Why Go India Cab */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-6">
+              <h2 className="text-xl md:text-2xl font-semibold text-dark mb-6">
                 Why Choose Go India Cab for Your Wedding Travel Needs?
               </h2>
               <div className="space-y-5">
@@ -329,7 +329,7 @@ export default function WeddingTempoTravellerPage() {
 
             {/* How to Book */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-6">
+              <h2 className="text-xl md:text-2xl font-semibold text-dark mb-6">
                 How to Book Your Wedding Tempo Traveller or Bus?
               </h2>
               <ol className="space-y-4">
@@ -352,7 +352,7 @@ export default function WeddingTempoTravellerPage() {
 
             {/* Venues */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">
+              <h2 className="text-xl md:text-2xl font-semibold text-dark mb-4">
                 Popular Wedding Venues We Serve in Delhi
               </h2>
               <ul className="space-y-3">
@@ -367,7 +367,7 @@ export default function WeddingTempoTravellerPage() {
 
             {/* CTA */}
             <div className="bg-primary/5 border border-primary/20 rounded-2xl p-6">
-              <h2 className="text-xl font-bold text-dark mb-2">
+              <h2 className="text-lg font-semibold text-dark mb-2">
                 Book Tempo Traveller for Wedding in Delhi Today
               </h2>
               <p className="text-gray-text text-sm mb-4">
@@ -401,7 +401,7 @@ export default function WeddingTempoTravellerPage() {
 
             {/* Internal Links */}
             <section>
-              <h2 className="text-xl font-bold text-dark mb-4">
+              <h2 className="text-lg font-semibold text-dark mb-4">
                 Explore Our Tempo Traveller Fleet
               </h2>
               <ul className="space-y-2 text-sm">

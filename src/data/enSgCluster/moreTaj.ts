@@ -40,7 +40,7 @@ export const moreTaj: Pick<ClusterPage, "sections" | "faqs"> = {
     {
       heading: "A little history to read on the way",
       blocks: [
-        p("Shah Jahan ruled the Mughal empire in the first half of the seventeenth century. His wife Mumtaz Mahal died in childbirth in 1631, and the tomb was built in her memory over roughly two decades by thousands of workers and craftsmen. The white marble came from Makrana in Rajasthan, and the inlay used coloured stones brought from far afield."),
+        p("Shah Jahan ruled the Mughal empire in the first half of the seventeenth century. His wife Mumtaz Mahal died in childbirth in 1631, and the tomb was built in her memory over roughly two decades by thousands of workers and craftsmen. The white marble came from Makrana in [Rajasthan](/en-sg/jaipur-rajasthan-road-trip), and the inlay used coloured stones brought from far afield."),
         p("The design is about balance. The four minarets, the mirrored side buildings and the water channel all guide the eye to the dome. The one obvious break in the symmetry is inside, where the emperor's own cenotaph sits beside his wife's, added after his death."),
         p("Later in life Shah Jahan lost the throne to his son Aurangzeb and spent his remaining years confined in Agra Fort. Visitors who see the fort after the tomb often find that this is the detail they carry home."),
         h3("Stories to treat with care"),

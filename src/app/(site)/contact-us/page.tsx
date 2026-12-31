@@ -30,7 +30,7 @@ export default function ContactPage() {
           <Breadcrumb items={[{ label: "Contact Us" }]} />
           <div className="flex flex-col xl:flex-row xl:items-end xl:justify-between gap-8">
             <div className="max-w-2xl">
-              <h1 className="text-4xl md:text-5xl font-extrabold text-dark leading-tight">Contact <span className="text-primary">Us</span></h1>
+              <h1 className="text-3xl md:text-4xl font-semibold text-dark leading-tight">Contact <span className="text-primary">Us</span></h1>
               <p className="mt-4 text-gray-600 text-base md:text-lg leading-relaxed">
                 Questions about a booking, a corporate account or a custom package? Our team is available around the clock to help.
               </p>
@@ -55,7 +55,7 @@ export default function ContactPage() {
           <div className="max-w-6xl mx-auto">
             <div className="mb-8">
               <p className="text-xs font-bold uppercase tracking-[0.18em] text-primary mb-2">Our Location</p>
-              <h2 className="text-3xl md:text-4xl font-extrabold text-dark">Find Us <span className="text-primary">Here</span></h2>
+              <h2 className="text-2xl md:text-[26px] font-semibold text-dark">Find Us <span className="text-primary">Here</span></h2>
             </div>
             <div className="relative rounded-2xl overflow-hidden border border-gray-200 shadow-xl h-[450px] bg-gray-200">
               <iframe
@@ -96,7 +96,7 @@ export default function ContactPage() {
         <Container>
           <div className="py-10 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
             <div>
-              <h2 className="text-2xl md:text-3xl font-extrabold text-gray-900">Need a cab right now?</h2>
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900">Need a cab right now?</h2>
               <p className="text-gray-600 mt-1">Call or WhatsApp us — we will arrange your ride in minutes.</p>
             </div>
             <div className="flex flex-col sm:flex-row gap-3">

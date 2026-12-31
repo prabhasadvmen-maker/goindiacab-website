@@ -131,7 +131,7 @@ export const taj: NpPage = {
       ol(
         "**Agra to Lucknow:** about 330 km by expressway, 4.5 to 5 hours.",
         "**Agra to Ayodhya:** about 465 km, 7 to 8 hours.",
-        "**Agra to Sunauli:** about 690 km. Break the journey in Lucknow or Ayodhya.",
+        "**Agra to Sunauli:** about 690 km. Break the journey in Lucknow or [Ayodhya](/en-np/ayodhya-varanasi-from-nepal).",
         "**Agra to Banbasa:** about 330 km through Bareilly, 7 hours. The best way for families from the far west."
       ),
       `Our car would still have to return to Delhi, and that distance is part of the price. For a drop at the border we therefore quote the full circle; the method is explained on the [Kathmandu to Delhi road page](${N.road}). A night train from Agra to Lucknow or Gorakhpur is the budget choice.`) },

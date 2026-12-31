@@ -50,7 +50,7 @@ export const pagesE: ClusterPage[] = [
       {
         heading: "The best time of year to go",
         blocks: [
-          p("October to March is the best season for northern India, including Delhi, Agra, Jaipur and Rajasthan. Days are warm, nights are cool and the sky is clear. December and January bring morning fog that can delay flights and early drives, and the nights are cold. February and March are pleasant, with spring flowers and the festival of Holi."),
+          p("October to March is the best season for northern India, including Delhi, Agra, [Jaipur](/en-us/rajasthan-road-trip-with-driver-for-us-travelers) and Rajasthan. Days are warm, nights are cool and the sky is clear. December and January bring morning fog that can delay flights and early drives, and the nights are cold. February and March are pleasant, with spring flowers and the festival of Holi."),
           p("April to June is very hot, often 40°C (104°F) or more, but it is a quieter season with lower prices. The monsoon runs from July to September, with humid days, heavy rain and green landscapes. If you must travel in summer, start early, rest in the afternoon and keep your days short."),
         ],
       },
@@ -175,7 +175,7 @@ export const pagesE: ClusterPage[] = [
       {
         heading: "Why vehicle choice matters more in India",
         blocks: [
-          p("A trip in India often means several hours in the car every day. You spend the morning driving to Agra, the afternoon at monuments and the evening on the road again. Legroom, air conditioning, the height of the seats and the space for bags stop being details. They decide whether the day is pleasant."),
+          p("A trip in India often means several hours in the car every day. You spend the morning driving to [Agra](/en-us/delhi-to-taj-mahal-day-trip-for-us-travelers), the afternoon at monuments and the evening on the road again. Legroom, air conditioning, the height of the seats and the space for bags stop being details. They decide whether the day is pleasant."),
           p("There is also the matter of size. American travelers are used to large sedans and SUVs with deep trunks. Indian cars are built for narrow streets and fuel economy, so a sedan has a compact trunk and a back seat for three adults that is snug on a long drive. Picking the right vehicle takes a minute and can change the whole trip."),
         ],
       },
@@ -215,7 +215,7 @@ export const pagesE: ClusterPage[] = [
         heading: "Which vehicle for which group",
         blocks: [
           h3("Solo traveler or couple"),
-          p("A sedan is usually enough, and it is the cheapest per kilometer at ₹11. For a long trip, such as a Golden Triangle loop, consider an Innova Crysta if you want to stretch out on the back seat. The extra cost is modest across a few days."),
+          p("A sedan is usually enough, and it is the cheapest per kilometer at ₹11. For a long trip, such as a [Golden Triangle](/en-us/golden-triangle-private-driver-for-us-travelers) loop, consider an Innova Crysta if you want to stretch out on the back seat. The extra cost is modest across a few days."),
           h3("Family of four"),
           p("An Ertiga or Innova gives each person space and holds suitcases properly. For long drives, an Innova Crysta is the most comfortable of the group, with higher seats and a smoother ride. See the [Delhi to Agra Innova Crysta taxi](/delhi-to-agra-innova-crysta-taxi) page for an example."),
           h3("Three generations"),

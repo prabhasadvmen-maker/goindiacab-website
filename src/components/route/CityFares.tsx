@@ -129,7 +129,7 @@ export async function CityFares({ city, from: FROM, dests: DESTINATIONS, heading
   return (
     <div className="space-y-12">
       <section id="rate-list" className="scroll-mt-28">
-        <h2 className="text-3xl font-bold text-dark mb-2">{heading ?? `${city} Outstation Cab Rate List`}</h2>
+        <h2 className="text-2xl font-semibold text-dark mb-2">{heading ?? `${city} Outstation Cab Rate List`}</h2>
         <p className="text-sm text-gray-text mb-5">Estimated one-way fares from {city}, including driver allowance and GST, priced live from our booking system.</p>
         <div className="overflow-x-auto rounded-2xl border border-border">
           <table className="w-full text-sm text-left">
@@ -159,7 +159,7 @@ export async function CityFares({ city, from: FROM, dests: DESTINATIONS, heading
       </section>
 
       <section id="vehicle-list" className="scroll-mt-28">
-        <h2 className="text-3xl font-bold text-dark mb-2">{vehicleHeading ?? `Cabs Available for ${city} Bookings`}</h2>
+        <h2 className="text-2xl font-semibold text-dark mb-2">{vehicleHeading ?? `Cabs Available for ${city} Bookings`}</h2>
         <p className="text-sm text-gray-text mb-5">Pick by group size and luggage. The exact model is confirmed when your booking is accepted.</p>
         <div className="overflow-x-auto rounded-2xl border border-border">
           <table className="w-full text-sm text-left">

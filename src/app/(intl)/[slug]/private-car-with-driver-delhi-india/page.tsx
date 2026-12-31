@@ -24,9 +24,13 @@ import { enAeClusterPages, enAeClusterHref } from "@/src/data/enAeCluster";
 import { enMyClusterPages, enMyClusterHref } from "@/src/data/enMyCluster";
 import { jaJpClusterPages, jaJpClusterHref } from "@/src/data/jaJpCluster";
 import { enLkClusterPages, enLkClusterHref } from "@/src/data/enLkCluster";
+import { enIeClusterPages, enIeClusterHref } from "@/src/data/enIeCluster";
+import { svSeClusterPages, svSeClusterHref } from "@/src/data/svSeCluster";
+import { viVnClusterPages, viVnClusterHref } from "@/src/data/viVnCluster";
 import { itItClusterPages, itItClusterHref } from "@/src/data/itItCluster"
 import { chClusterPages, chClusterHref } from "@/src/data/chCluster";
 import { enNpClusterPages, enNpClusterHref } from "@/src/data/enNpCluster";
+import { saClusterPages, saClusterHref } from "@/src/data/arSaCluster";
 import { ruClusterPages, ruClusterHref } from "@/src/data/ruRuCluster";
 import { thClusterPages, thClusterHref } from "@/src/data/thThCluster";
 import { frFrClusterPages, frFrClusterHref } from "@/src/data/frFrCluster";
@@ -38,6 +42,7 @@ import { guestPhotos, type GuestPhoto } from "@/src/data/intlPhotos";
 import { GuestPhotoFigure } from "@/src/components/common/GuestPhotoFigure";
 import { photosForSections } from "@/src/data/placePhotos";
 import { inline } from "@/src/components/agra/AgraClusterPage";
+import { ClusterTripLinks } from "@/src/components/common/ClusterTripLinks";
 import { FxAmount, FxNote, hasRupees } from "@/src/lib/fx";
 import { GoldenTriangleEnquiry } from "@/src/components/goldenTriangle/GoldenTriangleEnquiry";
 import { enquiryText } from "@/src/components/goldenTriangle/enquiryText";
@@ -111,7 +116,7 @@ function Blocks({ blocks, kind }: { blocks: PageBlock[]; kind: SectionKind }) {
   return (
     <>
       {blocks.map((b, i) => {
-        if (b.t === "p") return <p key={i} className="text-gray-text text-lg leading-relaxed mt-4 first:mt-0">{inline(b.text, `p${i}`)}</p>;
+        if (b.t === "p") return <p key={i} className="text-gray-text text-base leading-relaxed mt-4 first:mt-0">{inline(b.text, `p${i}`)}</p>;
         if (b.t === "ol") {
           return (
             <ol key={i} className="space-y-3 mt-5">
@@ -146,7 +151,7 @@ function Blocks({ blocks, kind }: { blocks: PageBlock[]; kind: SectionKind }) {
             </Fragment>
           );
         }
-        if (b.t === "h3") return <h3 key={i} className="text-lg font-bold text-dark mt-7">{b.text}</h3>;
+        if (b.t === "h3") return <h3 key={i} className="text-[17px] font-semibold text-dark mt-7">{b.text}</h3>;
         if (b.t === "cities") {
           return (
             <div key={i} className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-5">
@@ -198,7 +203,10 @@ function Blocks({ blocks, kind }: { blocks: PageBlock[]; kind: SectionKind }) {
 /** "Indien mit Fahrer:" reads well above the coloured line, but not in breadcrumbs, FAQ titles or schema. */
 const plainH1 = (h1: string) => h1.replace(/\s*:$/, "");
 
-const PAGE_PHOTOS: Record<string, { hero?: GuestPhoto; airport?: GuestPhoto; section?: { heading: string; photo: GuestPhoto } }> = {
+const PAGE_PHOTOS: Record<string, { hero?: GuestPhoto & { pos?: string }; airport?: GuestPhoto; section?: { heading: string; photo: GuestPhoto } }> = {
+  "ar-SA": {
+    hero: { src: "/guest-photos/senior-guests-garlands-bouquet-from-driver-innova.jpg", width: 1600, height: 1200, caption: "ضيوف مع السائق أمام سيارة إنوفا كريستا", alt: "سائق بقميص أبيض يقدم باقة ورد لأربعة ضيوف أمام تاكسي إنوفا كريستا أبيض في موقف سيارات" },
+  },
   "ru-RU": {
     hero: { src: "/guest-photos/family-group-with-force-urbania-at-highway-dhaba.jpg", width: 1400, height: 946, caption: "Группа путешественников у микроавтобуса на трассе", alt: "Семь путешественников стоят перед белым микроавтобусом Force Urbania у придорожного кафе в Индии" },
   },
@@ -225,6 +233,15 @@ const PAGE_PHOTOS: Record<string, { hero?: GuestPhoto; airport?: GuestPhoto; sec
   },
   "es-ES": {
     hero: { src: "/fr/couple-maison-bleue-jodhpur.webp", width: 1290, height: 860, caption: "Una casa azul de Rajastán", alt: "Pareja de viajeros en los escalones de una casa pintada de azul, ella con un vestido azul largo" },
+  },
+  "vi-VN": {
+    hero: { src: "/guest-photos/taj-mahal-agra-group-tour.jpg", width: 1200, height: 900, caption: "Đoàn khách trước đền Taj Mahal, Agra", pos: "50% 60%", alt: "Một đoàn khách đông người chụp ảnh chung trên lối đi trước đền Taj Mahal ở Agra" },
+  },
+  "sv-SE": {
+    hero: { src: "/guest-photos/couple-with-driver-go-india-cab-innova-rear.jpg", width: 960, height: 1280, caption: "Resenärer med chaufför och taxi", pos: "50% 45%", alt: "Kvinna och man bredvid en chaufför i ljusblå skjorta bakom en vit Toyota Innova med texten Go India Cab" },
+  },
+  "en-IE": {
+    hero: { src: "/guest-photos/go-india-cab-guests-with-backpacks-and-suitcases.jpg", width: 960, height: 960, caption: "Two guests beside their taxi", pos: "50% 5%", alt: "Woman and man with backpacks and suitcases holding a GoIndiaCab sign beside a white taxi in a car park" },
   },
   "en-LK": {
     hero: { src: "/uae/women-in-saris-taj-mahal-agra.webp", width: 1080, height: 720, caption: "Visitors in saris at the Taj Mahal, Agra", alt: "Group of women in bright pink, blue and red saris standing on the garden path in front of the Taj Mahal" },
@@ -408,6 +425,15 @@ const PAGE_PHOTOS: Record<string, { hero?: GuestPhoto; airport?: GuestPhoto; sec
 
 // Hand-picked photos for named sections of a page, matched by the start of the heading.
 const SECTION_PHOTOS: Record<string, Record<string, GuestPhoto>> = {
+  "ar-SA": {
+    "تأجير سيارة مع سائق": { src: "/guest-photos/guest-receiving-bouquet-from-driver-innova-crysta.jpg", width: 1080, height: 1350, caption: "ضيف مع سائقه أمام السيارة", alt: "سائق بزي أزرق يسلّم باقة زهور لضيف أمام سيارة إنوفا كريستا بلوحة صفراء" },
+    "تاكسي و cab مطار دلهي": { src: "/guest-photos/family-with-rose-bouquet-airport-taxi-pickup.jpg", width: 1064, height: 1330, caption: "عائلة عند الوصول إلى المطار", alt: "ثلاثة مسافرين يحملون باقة ورد في منطقة سيارات الأجرة أمام المطار" },
+    "أماكن سياحية في نيودلهي": { src: "/tour-photos/jama-masjid-delhi-lit-up-at-dusk.jpg", width: 1400, height: 697, caption: "المسجد الجامع في دلهي مساءً", alt: "المسجد الجامع في دلهي بمئذنتيه وقبابه مضاءً بعد الغروب وساحته مليئة بالناس" },
+    "تاج محل الهند": { src: "/tour-photos/taj-mahal-agra-family-on-the-garden-path.jpg", width: 1400, height: 1000, caption: "عائلة في حدائق تاج محل، أغرا", alt: "عائلة من خمسة أفراد بملابس بيضاء تبتسم أمام حدائق تاج محل في أغرا" },
+    "جايبور وأجمير": { src: "/tour-photos/hawa-mahal-jaipur-pink-facade.jpg", width: 1400, height: 1000, caption: "قصر الرياح في جايبور", alt: "واجهة قصر الرياح الوردية بنوافذها الصغيرة الكثيرة في مدينة جايبور" },
+    "شملا ومانالي": { src: "/tour-photos/shimla-hillside-town-under-blue-sky.jpg", width: 447, height: 447, caption: "مدينة شملا على سفح الجبل", alt: "بيوت شملا الملونة على سفح جبل أخضر تحت سماء زرقاء" },
+    "قروبات سياحية": { src: "/guest-photos/families-with-children-garlands-tourist-tempo-traveller.jpg", width: 1200, height: 1065, caption: "عائلات مع أطفالها أمام فان سياحي", alt: "ستة بالغين وثلاثة أطفال بأطواق الزهور أمام فان سياحي أبيض" },
+  },
   "ru-RU": {
     "Такси в аэропорту Дели": { src: "/guest-photos/airport-night-pickup-toyota-guests-with-garlands.jpg", width: 1135, height: 1070, caption: "Ночная встреча в аэропорту", alt: "Двое гостей в гирляндах из бархатцев и водитель у белой Toyota с жёлтым номером ночью в аэропорту" },
     "Дели: что посмотреть": { src: "/tour-photos/humayuns-tomb-delhi-friends-by-the-fountain.jpg", width: 1400, height: 788, caption: "У гробницы Хумаюна, Дели", alt: "Шестеро туристов у фонтана перед гробницей Хумаюна в Дели в солнечный день" },
@@ -485,6 +511,27 @@ const SECTION_PHOTOS: Record<string, Record<string, GuestPhoto>> = {
     "Viajes a India en grupo": { src: "/fr/voyageurs-turbans-guirlandes-rajasthan.webp", width: 1200, height: 900, caption: "Un grupo con turbantes y guirnaldas", alt: "Siete viajeros con turbantes rosas y amarillos y guirnaldas naranjas en una sala decorada" },
     "Comida típica": { src: "/fr/couple-diner-restaurant-hotel-inde.webp", width: 1400, height: 1000, caption: "Cena en un hotel de India", alt: "Pareja riendo en la mesa de un restaurante de hotel con una pequeña tarta entre los dos" },
   },
+  "vi-VN": {
+    "Đón taxi tại sân bay": { src: "/jp/four-guests-airport-sign.webp", width: 946, height: 946, caption: "Khách vừa đến sân bay Delhi", alt: "Bốn nữ du khách cầm bảng GoIndiaCab hình ô tô và hành lý trước nhà ga sân bay" },
+    "Thuê xe cho tour đoàn": { src: "/guest-photos/eight-guests-with-marigold-garlands-beside-group-van.jpg", width: 1200, height: 900, caption: "Đoàn khách bên xe Tempo Traveller", alt: "Tám người đeo vòng hoa cúc vạn thọ đứng cạnh một chiếc xe khách nhỏ màu trắng" },
+    "Tam giác vàng Ấn Độ": { src: "/jp/friends-hawa-mahal-jaipur.webp", width: 528, height: 580, caption: "Cung điện Hawa Mahal, Jaipur", alt: "Năm cô gái đứng trước mặt tiền màu hồng nhiều ô cửa sổ của Hawa Mahal ở Jaipur" },
+    "Taxi Varanasi": { src: "/guest-photos/varanasi-ghats-boats-on-the-ganges.jpg", width: 720, height: 479, caption: "Bến sông Hằng ở Varanasi", alt: "Thuyền và những tòa nhà cổ dọc bờ sông Hằng ở Varanasi trong ánh nắng vàng" },
+    "Taxi tham quan Delhi": { src: "/jp/friends-humayun-tomb.webp", width: 1400, height: 788, caption: "Lăng Humayun, Delhi", alt: "Sáu du khách bên đài phun nước trước lăng Humayun ở Delhi" },
+  },
+  "sv-SE": {
+    "Flyg till Delhi": { src: "/guest-photos/overseas-couple-red-bouquet-international-arrivals.jpg", width: 1086, height: 1448, caption: "Mottagning i ankomsthallen", alt: "Två resenärer med blombukett och väskor på en vagn tillsammans med två indiska värdar i flygplatsens ankomsthall" },
+    "Taj Mahal biljett": { src: "/guest-photos/agra-taj-mahal-guest-by-reflecting-pool.webp", width: 1920, height: 1440, caption: "Vid bassängen framför Taj Mahal", alt: "Kvinna med solglasögon och vit sjal på en marmorbänk framför Taj Mahal i Agra" },
+    "Jaipur: den rosa": { src: "/tour-photos/hawa-mahal-jaipur-pink-facade.jpg", width: 1400, height: 1000, caption: "Hawa Mahal i Jaipur", alt: "Den rosa fasaden på Hawa Mahal i Jaipur med hundratals små fönster" },
+    "Delhi sevärdheter": { src: "/tour-photos/delhi-cycle-rickshaw-two-travellers-under-trees.jpg", width: 1400, height: 1050, caption: "Cykelriksha i Delhi", alt: "Två kvinnor sitter leende i en röd cykelriksha på en trädkantad gata i Delhi" },
+    "Yogaresa till": { src: "/tour-photos/evening-aarti-fire-lamps-at-the-river-rishikesh.jpg", width: 719, height: 479, caption: "Kvällsceremoni vid floden i Rishikesh", alt: "Människor håller upp brinnande lampor vid Ganges strand i skymningen i Rishikesh" },
+    "Varanasi och": { src: "/tour-photos/varanasi-ghats-at-sunset-from-the-ganga.jpg", width: 1310, height: 874, caption: "Floden och trapporna i Varanasi", alt: "Båtar på Ganges och tempel längs stranden i Varanasi i orange kvällsljus" },
+  },
+  "en-IE": {
+    "Dublin to Delhi flights": { src: "/ie/airport-welcome-sign-flowers.webp", width: 1200, height: 1600, caption: "Flowers and a name sign at the airport", alt: "Driver with a bouquet standing beside a guest with a suitcase and a GoIndiaCab sign in the airport hall" },
+    "Delhi to Jaipur taxi": { src: "/guest-photos/amber-fort-jaipur-guests-with-go-india-cab-driver.jpg", width: 720, height: 960, caption: "Below Amber Fort, Jaipur", alt: "Man in a striped shirt beside another man holding a baby, with Amber Fort on the hill behind them in Jaipur" },
+    "Rishikesh, Shimla": { src: "/guest-photos/rishikesh-laxman-jhula-bridge-over-the-ganga.jpg", width: 1250, height: 834, caption: "Footbridge over the Ganges in Rishikesh", alt: "Green Ganges river with a long footbridge, riverside temples and forested hills at Rishikesh" },
+    "Travelling with a driver": { src: "/tour-photos/amber-fort-jaipur-guests-golden-hour.jpg", width: 1100, height: 800, caption: "Two travellers in front of Amber Fort", alt: "Two women in sunglasses smiling in front of the long walls of Amber Fort near Jaipur" },
+  },
   "en-LK": {
     "Colombo to Delhi": { src: "/uae/travellers-garland-welcome-with-luggage.webp", width: 1400, height: 1000, caption: "Garlands after landing in India", alt: "Four travellers with marigold garlands and suitcases standing outside an Indian airport terminal" },
     "Varanasi and Sarnath": { src: "/uae/travellers-group-boat-ride-river-ghats.webp", width: 1400, height: 934, caption: "On the Ganga at Varanasi", alt: "Large group of young travellers smiling in a wooden boat with the ghats of Varanasi behind them" },
@@ -519,7 +566,7 @@ const SECTION_PHOTOS: Record<string, Record<string, GuestPhoto>> = {
 };
 
 // Pages that show only their hand-picked photos; no automatic ones are added.
-const OWN_PHOTOS_ONLY = new Set(["de-DE", "de-CH", "fr-FR", "ar-AE", "en-MY", "ja-JP", "en-LK", "es-ES", "it-IT", "th-TH", "id-ID", "en-NP", "ru-RU"]);
+const OWN_PHOTOS_ONLY = new Set(["de-DE", "de-CH", "fr-FR", "ar-AE", "en-MY", "ja-JP", "en-LK", "es-ES", "it-IT", "th-TH", "id-ID", "en-NP", "ru-RU", "ar-SA", "en-IE", "sv-SE", "vi-VN"]);
 
 const photosFor = (page: { locale: string; lang?: string; h1: string }) => {
   if (OWN_PHOTOS_ONLY.has(page.locale)) return [PAGE_PHOTOS[page.locale]?.hero, ...Object.values(SECTION_PHOTOS[page.locale] ?? {})].filter((x): x is GuestPhoto => Boolean(x));
@@ -544,7 +591,7 @@ function Section({ s, autoLinks, photo }: { s: PageSection; autoLinks: boolean; 
   return (
     <section className="mb-12 flow-root">
       {s.heading && (
-        <h2 className="text-2xl font-extrabold text-gray-900 mb-4">{s.heading}</h2>
+        <h2 className="text-xl font-semibold text-gray-900 mb-4">{s.heading}</h2>
       )}
       {photo && <GuestPhotoFigure photo={photo} />}
       <Blocks blocks={s.blocks} kind={s.kind} />
@@ -576,7 +623,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
   const ui = { ...DEFAULT_UI, ...page.ui };
   const photos = photosFor(page);
   const own = PAGE_PHOTOS[page.locale];
-  const heroPhoto = own?.hero ?? photos[1];
+  const heroPhoto: GuestPhoto & { pos?: string } = own?.hero ?? photos[1];
   const ownOnly = OWN_PHOTOS_ONLY.has(page.locale);
   const placed = ownOnly ? new Map<number, GuestPhoto>() : placePhotos(body, own?.hero ? photos : [photos[0], undefined as unknown as GuestPhoto, photos[2]]);
   // Destination photos go beside the other sections; tables need the full width, so those are skipped.
@@ -673,13 +720,13 @@ export default async function InternationalCountryPage({ params }: { params: Pro
           />
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mt-6">
             <div className="lg:col-span-7 space-y-4">
-              <h1 className={`${["th-TH", "id-ID", "en-NP", "ru-RU"].includes(page.locale) ? "text-2xl" : "text-3xl"} sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-tight${ownOnly ? " text-balance" : ""}`}>
+              <h1 className={`${["th-TH", "id-ID", "en-NP", "ru-RU", "en-IE", "sv-SE", "vi-VN"].includes(page.locale) ? "text-[22px]" : "text-2xl"} sm:text-3xl lg:text-4xl font-semibold text-gray-900 leading-tight${ownOnly ? " text-balance" : ""}`}>
                 {page.h1}
                 {page.h1Tagline && (page.h1Stacked
                   ? <> <span className="block text-primary">{page.h1Tagline}</span></>
                   : <> – <span className="text-primary">{page.h1Tagline}</span></>)}
               </h1>
-              <p className="text-gray-600 text-base sm:text-lg leading-relaxed">
+              <p className="text-gray-600 text-base sm:text-base leading-relaxed">
                 {page.intro ? inline(page.intro, "intro") : "Enter your pickup and drop in the search box above to see fares for a private car with driver in Delhi and across India."}
               </p>
               <div className="flex flex-wrap gap-3 pt-1">
@@ -690,12 +737,12 @@ export default async function InternationalCountryPage({ params }: { params: Pro
                   <MessageCircle className="w-4 h-4" aria-hidden="true" /> WhatsApp
                 </a>
                 <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center gap-2 bg-white border border-primary text-primary hover:bg-primary hover:text-white font-bold px-5 py-3 rounded-xl transition">
-                  <Phone className="w-4 h-4" aria-hidden="true" /> {siteConfig.phone.booking1}
+                  <Phone className="w-4 h-4" aria-hidden="true" /> <bdi dir="ltr">{siteConfig.phone.booking1}</bdi>
                 </a>
               </div>
             </div>
             <div className="lg:col-span-5 relative w-full aspect-[3/2] rounded-2xl overflow-hidden border border-gray-200 bg-gray-100">
-              <Image src={heroPhoto.src} alt={heroPhoto.alt} title={heroPhoto.caption} fill priority unoptimized sizes="(max-width: 1024px) 100vw, 640px" className="object-cover" style={{ objectPosition: heroPhoto.height > heroPhoto.width ? "50% 35%" : "50% 40%" }} />
+              <Image src={heroPhoto.src} alt={heroPhoto.alt} title={heroPhoto.caption} fill priority unoptimized sizes="(max-width: 1024px) 100vw, 640px" className="object-cover" style={{ objectPosition: heroPhoto.pos ?? (heroPhoto.height > heroPhoto.width ? "50% 35%" : "50% 40%") }} />
             </div>
           </div>
           {isEn && (
@@ -703,7 +750,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
               {FACTS.map(([k, v]) => (
                 <div key={k} className="rounded-xl border border-primary-100 bg-primary-50 px-4 py-3">
                   <dt className="text-xs font-semibold text-gray-500 uppercase tracking-wide">{k}</dt>
-                  <dd className="text-sm sm:text-base font-bold text-gray-900 mt-0.5">{v}</dd>
+                  <dd className="text-sm sm:text-base font-semibold text-gray-900 mt-0.5">{v}</dd>
                 </div>
               ))}
             </dl>
@@ -716,7 +763,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
           <article className="lg:col-span-2 text-gray-700 leading-relaxed">
             {page.locale === "en-SG" && (
               <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
-                <h2 className="text-2xl font-extrabold text-gray-900 mb-2">India travel guides for Singapore travellers</h2>
+                <h2 className="text-xl font-semibold text-gray-900 mb-2">India travel guides for Singapore travellers</h2>
                 <p className="text-gray-600 mb-4">Visa, routes, pilgrimages, costs and business travel, each explained in its own guide.</p>
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {enSgClusterPages.map((g) => (
@@ -732,7 +779,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
             )}
             {page.locale === "en-GB" && (
               <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
-                <h2 className="text-2xl font-extrabold text-gray-900 mb-2">Taxi and tour guides for UK travellers</h2>
+                <h2 className="text-xl font-semibold text-gray-900 mb-2">Taxi and tour guides for UK travellers</h2>
                 <p className="text-gray-600 mb-4">Visa, airport, Punjab, Agra, the hills, Delhi by the day and the golden triangle, each explained in its own guide.</p>
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {enGbClusterPages.map((g) => (
@@ -748,7 +795,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
             )}
             {page.locale === "en-AU" && (
               <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
-                <h2 className="text-2xl font-extrabold text-gray-900 mb-2">India travel guides for Australians</h2>
+                <h2 className="text-xl font-semibold text-gray-900 mb-2">India travel guides for Australians</h2>
                 <p className="text-gray-600 mb-4">Visa, the Golden Triangle and the drive to Punjab, each explained in its own guide.</p>
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {enAuClusterPages.map((g) => (
@@ -764,7 +811,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
             )}
             {page.locale === "nl-NL" && (
               <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
-                <h2 className="text-2xl font-extrabold text-gray-900 mb-2">Reisgidsen voor Nederlanders</h2>
+                <h2 className="text-xl font-semibold text-gray-900 mb-2">Reisgidsen voor Nederlanders</h2>
                 <p className="text-gray-600 mb-4">Taxi naar Agra, de Gouden Driehoek, Rajasthan en het visum, elk in een eigen gids.</p>
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {nlNlClusterPages.map((g) => (
@@ -780,7 +827,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
             )}
             {page.locale === "de-DE" && (
               <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
-                <h2 className="text-2xl font-extrabold text-gray-900 mb-2">Reiseratgeber für Reisende aus Deutschland</h2>
+                <h2 className="text-xl font-semibold text-gray-900 mb-2">Reiseratgeber für Reisende aus Deutschland</h2>
                 <p className="text-gray-600 mb-4">Route, Kosten und Reisezeit ausführlich erklärt.</p>
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {deDeClusterPages.map((g) => (
@@ -796,7 +843,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
             )}
             {page.locale === "fr-MU" && (
               <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
-                <h2 className="text-2xl font-extrabold text-gray-900 mb-2">Guides pour les voyageurs mauriciens</h2>
+                <h2 className="text-xl font-semibold text-gray-900 mb-2">Guides pour les voyageurs mauriciens</h2>
                 <p className="text-gray-600 mb-4">Varanasi, Ayodhya, Haridwar, Agra et le visa, chacun dans son propre guide.</p>
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {frMuClusterPages.map((g) => (
@@ -812,7 +859,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
             )}
             {page.locale === "ar-AE" && (
               <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
-                <h2 className="text-2xl font-extrabold text-gray-900 mb-2">India travel guides for UAE residents</h2>
+                <h2 className="text-xl font-semibold text-gray-900 mb-2">India travel guides for UAE residents</h2>
                 <p className="text-gray-600 mb-4">Each guide answers one question about your India trip in detail.</p>
                 <ul className={`grid grid-cols-1 gap-3 ${enAeClusterPages.length > 1 ? "sm:grid-cols-2" : ""}`}>
                   {enAeClusterPages.map((g) => (
@@ -828,7 +875,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
             )}
             {page.locale === "en-MY" && (
               <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
-                <h2 className="text-2xl font-extrabold text-gray-900 mb-2">India travel guides for Malaysians</h2>
+                <h2 className="text-xl font-semibold text-gray-900 mb-2">India travel guides for Malaysians</h2>
                 <p className="text-gray-600 mb-4">Visa, Taj Mahal, Golden Triangle, Delhi, temple yatra and the hills: one detailed guide for each.</p>
                 <ul className={`grid grid-cols-1 gap-3 ${enMyClusterPages.length > 1 ? "sm:grid-cols-2" : ""}`}>
                   {enMyClusterPages.map((g) => (
@@ -844,7 +891,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
             )}
             {page.locale === "en-NP" && (
               <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
-                <h2 className="text-2xl font-extrabold text-gray-900 mb-2">Delhi taxi routes and fares for Nepal travellers</h2>
+                <h2 className="text-xl font-semibold text-gray-900 mb-2">Delhi taxi routes and fares for Nepal travellers</h2>
                 <p className="text-gray-600 mb-4">Border roads, group tours, pilgrimages, hospitals and Agra: one page for each, with 2027 cab fares in NPR.</p>
                 <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                   {enNpClusterPages.map((g) => (
@@ -860,7 +907,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
             )}
             {page.locale === "ru-RU" && (
               <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
-                <h2 className="text-2xl font-extrabold text-gray-900 mb-2">Такси из Дели: подробные страницы для туристов из России</h2>
+                <h2 className="text-xl font-semibold text-gray-900 mb-2">Такси из Дели: подробные страницы для туристов из России</h2>
                 <p className="text-gray-600 mb-4">Цены 2027 года, порядок встречи и советы по каждому маршруту.</p>
                 <ul className={`grid grid-cols-1 gap-3 ${ruClusterPages.length > 1 ? "sm:grid-cols-2" : ""}`}>
                   {ruClusterPages.map((g) => (
@@ -874,9 +921,31 @@ export default async function InternationalCountryPage({ params }: { params: Pro
                 </ul>
               </section>
             )}
+            {page.locale === "ar-SA" && (
+              <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
+                <h2 className="text-xl font-semibold text-gray-900 mb-2">رحلات بالـ cab من دلهي: صفحات مفصلة للمسافرين من السعودية</h2>
+                <p className="text-gray-600 mb-4">أسعار 2027 بالريال ونصائح لكل رحلة في صفحة مستقلة.</p>
+                <ul className={`grid grid-cols-1 gap-3 ${saClusterPages.length > 1 ? "sm:grid-cols-2" : ""}`}>
+                  <li>
+                    <Link href="/en-sa/delhi-airport-to-punjab-lucknow-taxi" className="block h-full rounded-xl border border-gray-200 bg-white p-4 hover:border-primary transition">
+                      <span dir="ltr" className="block font-semibold text-primary text-start">Delhi Airport to Punjab and Lucknow taxi</span>
+                      <span className="block text-sm text-gray-600 mt-1">بالإنجليزية: أسعار الـ cab بالريال للمقيمين الهنود العائدين إلى بلدهم</span>
+                    </Link>
+                  </li>
+                  {saClusterPages.map((g) => (
+                    <li key={g.slug}>
+                      <Link href={saClusterHref(g.slug)} className="block h-full rounded-xl border border-gray-200 bg-white p-4 hover:border-primary transition">
+                        <span className="block font-semibold text-primary">{g.navTitle}</span>
+                        <span className="block text-sm text-gray-600 mt-1">{g.navNote}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
             {page.locale === "en-LK" && (
               <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
-                <h2 className="text-2xl font-extrabold text-gray-900 mb-2">India travel guides for Sri Lankans</h2>
+                <h2 className="text-xl font-semibold text-gray-900 mb-2">India travel guides for Sri Lankans</h2>
                 <p className="text-gray-600 mb-4">Dambadiva, visa, Delhi, the Taj Mahal, the hills and your budget: one detailed guide for each.</p>
                 <ul className={`grid grid-cols-1 gap-3 ${enLkClusterPages.length > 1 ? "sm:grid-cols-2" : ""}`}>
                   {enLkClusterPages.map((g) => (
@@ -890,9 +959,57 @@ export default async function InternationalCountryPage({ params }: { params: Pro
                 </ul>
               </section>
             )}
+            {page.locale === "en-IE" && (
+              <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
+                <h2 className="text-xl font-semibold text-gray-900 mb-2">India travel guides for Irish visitors</h2>
+                <p className="text-gray-600 mb-4">Detailed help with your visa and the drive from Delhi airport.</p>
+                <ul className={`grid grid-cols-1 gap-3 ${enIeClusterPages.length > 1 ? "sm:grid-cols-2" : ""}`}>
+                  {enIeClusterPages.map((g) => (
+                    <li key={g.slug}>
+                      <Link href={enIeClusterHref(g.slug)} className="block h-full rounded-xl border border-gray-200 bg-white p-4 hover:border-primary transition">
+                        <span className="block font-semibold text-primary">{g.navTitle}</span>
+                        <span className="block text-sm text-gray-600 mt-1">{g.navNote}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+            {page.locale === "sv-SE" && (
+              <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
+                <h2 className="text-xl font-semibold text-gray-900 mb-2">Reseguider om Indien för svenskar</h2>
+                <p className="text-gray-600 mb-4">Läs mer inför resan: visum, taxi från Delhi flygplats, Taj Mahal, gyllene triangeln, Rajasthan, Rishikesh och yoga, väder månad för månad och minibuss för grupper.</p>
+                <ul className={`grid grid-cols-1 gap-3 ${svSeClusterPages.length > 1 ? "sm:grid-cols-2" : ""}`}>
+                  {svSeClusterPages.map((g) => (
+                    <li key={g.slug}>
+                      <Link href={svSeClusterHref(g.slug)} className="block h-full rounded-xl border border-gray-200 bg-white p-4 hover:border-primary transition">
+                        <span className="block font-semibold text-primary">{g.navTitle}</span>
+                        <span className="block text-sm text-gray-600 mt-1">{g.navNote}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+            {page.locale === "vi-VN" && (
+              <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
+                <h2 className="text-xl font-semibold text-gray-900 mb-2">Các trang taxi và du lịch Ấn Độ cho người Việt</h2>
+                <p className="text-gray-600 mb-4">Chọn tuyến taxi của bạn: Taj Mahal, Tam giác vàng, sân bay Delhi, Varanasi, hành hương tứ động tâm, Ladakh và Kashmir. Có thêm trang về xe cho tour đoàn, thời tiết từng tháng và visa.</p>
+                <ul className={`grid grid-cols-1 gap-3 ${viVnClusterPages.length > 1 ? "sm:grid-cols-2" : ""}`}>
+                  {viVnClusterPages.map((g) => (
+                    <li key={g.slug}>
+                      <Link href={viVnClusterHref(g.slug)} className="block h-full rounded-xl border border-gray-200 bg-white p-4 hover:border-primary transition">
+                        <span className="block font-semibold text-primary">{g.navTitle}</span>
+                        <span className="block text-sm text-gray-600 mt-1">{g.navNote}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
             {page.locale === "ja-JP" && (
               <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
-                <h2 className="text-2xl font-extrabold text-gray-900 mb-2">日本の方のためのインド旅行ガイド</h2>
+                <h2 className="text-xl font-semibold text-gray-900 mb-2">日本の方のためのインド旅行ガイド</h2>
                 <p className="text-gray-600 mb-4">出張、タージ・マハル、仏跡、ビザ、デリー、ジャイプール、費用と治安。テーマごとに一冊ずつまとめました。</p>
                 <ul className={`grid grid-cols-1 gap-3 ${jaJpClusterPages.length > 1 ? "sm:grid-cols-2" : ""}`}>
                   {jaJpClusterPages.map((g) => (
@@ -908,7 +1025,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
             )}
             {page.locale === "th-TH" && (
               <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
-                <h2 className="text-2xl font-extrabold text-gray-900 mb-2">แท็กซี่จากเดลี ปี 2570: เส้นทาง ราคา และวิธีเตรียมตัว</h2>
+                <h2 className="text-xl font-semibold text-gray-900 mb-2">แท็กซี่จากเดลี ปี 2570: เส้นทาง ราคา และวิธีเตรียมตัว</h2>
                 <p className="text-gray-600 mb-4">อ่านแยกตามเรื่องที่คุณกำลังวางแผน ทุกหน้ามีตารางราคารถเป็นเงินบาท</p>
                 <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                   {thClusterPages.map((g) => (
@@ -924,7 +1041,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
             )}
             {page.locale === "de-CH" && (
               <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
-                <h2 className="text-2xl font-extrabold text-gray-900 mb-2">Indien Ratgeber: Visum, Wetter, Rundreise und Gruppen</h2>
+                <h2 className="text-xl font-semibold text-gray-900 mb-2">Indien Ratgeber: Visum, Wetter, Rundreise und Gruppen</h2>
                 <p className="text-gray-600 mb-4">Vier ausführliche Beiträge für Gäste aus der Schweiz, mit Preisen in Franken.</p>
                 <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                   {chClusterPages.de.map((g) => (
@@ -940,7 +1057,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
             )}
             {page.locale === "fr-CH" && (
               <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
-                <h2 className="text-2xl font-extrabold text-gray-900 mb-2">Guides pour l'Inde : visa et circuit en Inde du Nord</h2>
+                <h2 className="text-xl font-semibold text-gray-900 mb-2">Guides pour l'Inde : visa et circuit en Inde du Nord</h2>
                 <p className="text-gray-600 mb-4">Deux guides détaillés pour les voyageurs de Suisse romande, avec les prix en francs.</p>
                 <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                   {chClusterPages.fr.map((g) => (
@@ -956,7 +1073,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
             )}
             {page.locale === "it-IT" && (
               <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
-                <h2 className="text-2xl font-extrabold text-gray-900 mb-2">Guide per il viaggio in India</h2>
+                <h2 className="text-xl font-semibold text-gray-900 mb-2">Guide per il viaggio in India</h2>
                 <p className="text-gray-600 mb-4">Viaggi di gruppo, Triangolo d'Oro, Rajasthan, India del Nord, Delhi, Varanasi, periodo migliore e visto: ogni guida approfondisce un argomento.</p>
                 <ul className={`grid grid-cols-1 gap-3 ${itItClusterPages.length > 1 ? "sm:grid-cols-2" : ""}`}>
                   {itItClusterPages.map((g) => (
@@ -972,7 +1089,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
             )}
             {page.locale === "fr-FR" && (
               <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
-                <h2 className="text-2xl font-extrabold text-gray-900 mb-2">Nos guides pour votre voyage en Inde</h2>
+                <h2 className="text-xl font-semibold text-gray-900 mb-2">Nos guides pour votre voyage en Inde</h2>
                 <p className="text-gray-600 mb-4">Circuits, saison, budget et visa : chaque guide traite un sujet en détail.</p>
                 <ul className={`grid grid-cols-1 gap-3 ${frFrClusterPages.length > 1 ? "sm:grid-cols-2" : ""}`}>
                   {frFrClusterPages.map((g) => (
@@ -988,7 +1105,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
             )}
             {page.locale === "en-NZ" && (
               <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
-                <h2 className="text-2xl font-extrabold text-gray-900 mb-2">India travel guides for New Zealanders</h2>
+                <h2 className="text-xl font-semibold text-gray-900 mb-2">India travel guides for New Zealanders</h2>
                 <p className="text-gray-600 mb-4">Visa, the Golden Triangle, the drive to Punjab and Rishikesh, each explained in its own guide.</p>
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {enNzClusterPages.map((g) => (
@@ -1004,7 +1121,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
             )}
             {page.locale === "en-CA" && (
               <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
-                <h2 className="text-2xl font-extrabold text-gray-900 mb-2">India travel and taxi guides for Canadians</h2>
+                <h2 className="text-xl font-semibold text-gray-900 mb-2">India travel and taxi guides for Canadians</h2>
                 <p className="text-gray-600 mb-4">NRI taxi to Punjab, airport arrivals, visa, the Golden Temple and the Golden Triangle, each explained in its own guide.</p>
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {enCaClusterPages.map((g) => (
@@ -1020,7 +1137,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
             )}
             {page.locale === "zh-CN" && (
               <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
-                <h2 className="text-2xl font-extrabold text-gray-900 mb-2">中国游客印度出行指南</h2>
+                <h2 className="text-xl font-semibold text-gray-900 mb-2">中国游客印度出行指南</h2>
                 <p className="text-gray-600 mb-4">签证、路线、出差、安全和朝圣，各有一篇详细指南。WhatsApp 在中国大陆无法直接使用，请发邮件到 <a href={MAIL} className="font-semibold text-primary hover:underline">{EMAIL}</a>。</p>
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {zhCnClusterPages.map((g) => (
@@ -1036,12 +1153,14 @@ export default async function InternationalCountryPage({ params }: { params: Pro
             )}
             {body.map((s, i) => <Section key={`${s.kind}-${i}`} s={s} autoLinks={!page.inlineLinks} photo={Object.entries(SECTION_PHOTOS[page.locale] ?? {}).find(([h]) => s.heading.startsWith(h))?.[1] ?? (own?.section && s.heading.startsWith(own.section.heading) ? own.section.photo : undefined) ?? placed.get(i) ?? scenes.get(i)} />)}
 
+            <ClusterTripLinks path={internationalHref(page.locale)} />
+
             {/* Golden Triangle cluster: heading and intro in the page language, links to the English pages */}
             <div className="mb-12"><GoldenTriangleIntlLinks locale={page.locale} lang={page.lang} /></div>
 
             {!page.inlineLinks && page.secondaryKeywords && page.secondaryKeywords.length > 0 && (
               <section className="mb-12 rounded-2xl bg-gray-light border border-border p-6">
-                <h2 className="text-lg font-bold text-dark mb-3">Related Services</h2>
+                <h2 className="text-lg font-semibold text-dark mb-3">Related Services</h2>
                 <div className="flex flex-wrap gap-2">
                   {page.secondaryKeywords.map((kw) => (
                     <span key={kw} className="rounded-full bg-white border border-border px-3.5 py-1.5 text-sm text-dark">{kw}</span>
@@ -1052,7 +1171,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
 
             {!page.inlineLinks && (
               <section className="mb-12 rounded-2xl bg-gray-light border border-border p-6 md:p-8">
-                <h2 className="text-xl md:text-2xl font-bold text-dark mb-4">{ui.moreWays}</h2>
+                <h2 className="text-lg md:text-xl font-semibold text-dark mb-4">{ui.moreWays}</h2>
                 <div className="flex flex-wrap gap-3">
                   {[
                     { label: "Tempo Traveller on Rent", href: "/tempo-traveller-on-rent-in-delhi" },
@@ -1071,7 +1190,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
             )}
 
             <section className="rounded-2xl border border-primary-100 bg-primary-50 p-6 sm:p-8">
-              <h2 className="text-2xl font-extrabold text-gray-900 text-center">{bookSection?.heading || "Book Your Cab in India Today"}</h2>
+              <h2 className="text-xl font-semibold text-gray-900 text-center">{bookSection?.heading || "Book Your Cab in India Today"}</h2>
               <p className="text-gray-600 mt-2 max-w-xl mx-auto text-center">
                 {bookText && bookText.t === "p"
                   ? bookText.text
@@ -1080,7 +1199,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
               <div className="flex flex-col sm:flex-row gap-3 justify-center mt-5">
                 <a href="#top" className="inline-flex items-center justify-center gap-2 bg-primary hover:bg-primary-dark text-white font-bold px-6 py-3 rounded-xl transition">{ui.searchBook}</a>
                 <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center justify-center gap-2 bg-white border border-primary text-primary hover:bg-primary hover:text-white font-bold px-6 py-3 rounded-xl transition">
-                  <Phone className="w-4 h-4" aria-hidden="true" /> {siteConfig.phone.booking1}
+                  <Phone className="w-4 h-4" aria-hidden="true" /> <bdi dir="ltr">{siteConfig.phone.booking1}</bdi>
                 </a>
               </div>
               <p className="text-xs text-gray-500 text-center mt-4">
@@ -1091,7 +1210,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
 
           <aside className="space-y-6 lg:sticky lg:top-24 self-start">
             <div id="book" className="rounded-2xl border border-primary-100 bg-primary-50 p-6 scroll-mt-24">
-              <p className="text-lg font-bold text-gray-900">{formText.title}</p>
+              <p className="text-base font-semibold text-gray-900">{formText.title}</p>
               <p className="text-sm text-gray-600 mt-1 mb-4">{formText.sub}</p>
               <GoldenTriangleEnquiry trip="Custom plan" topic={`${page.short} travellers`} lang={page.lang} />
             </div>
@@ -1124,7 +1243,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
       <section className="bg-gray-light border-t border-border py-10">
         <Container>
           <div className="max-w-5xl mx-auto">
-            <h2 className="text-lg font-bold text-dark flex items-center gap-2 mb-4">
+            <h2 className="text-lg font-semibold text-dark flex items-center gap-2 mb-4">
               <Globe2 className="w-5 h-5 text-primary" /> {ui.otherCountries}
             </h2>
             <div className="flex flex-wrap gap-2">

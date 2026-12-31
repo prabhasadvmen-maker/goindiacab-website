@@ -16,9 +16,9 @@ export function DelhiCabGuide() {
   return (
     <>
             <section id="price-list" className="scroll-mt-24 space-y-8">
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900">Delhi Cab Price List</h2>
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900">Delhi Cab Price List</h2>
               <div>
-                <h3 className="text-xl font-bold text-gray-900 mb-3">Local taxi packages inside Delhi</h3>
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">Local taxi packages inside Delhi</h3>
                 <p className="mb-4 text-sm">
                   Use these for shopping, office visits, hospital trips, weddings or sightseeing within Delhi NCR. The car
                   and driver stay with you for the whole package.
@@ -51,7 +51,7 @@ export function DelhiCabGuide() {
 
               <div className="grid sm:grid-cols-2 gap-4">
                 <div className="rounded-2xl border border-gray-200 p-5">
-                  <h3 className="font-bold text-gray-900 mb-3">Included in the fare</h3>
+                  <h3 className="font-semibold text-gray-900 mb-3">Included in the fare</h3>
                   <ul className="space-y-2 text-sm">
                     {["AC vehicle and fuel", "Professional driver", "Kilometres and hours of the package", "Pickup from your address in Delhi"].map((x, i) => (
                       <li key={x} className="flex gap-2"><span className="w-6 h-6 rounded-full bg-primary text-white text-xs font-bold flex items-center justify-center shrink-0">{i + 1}</span>{x}</li>
@@ -59,7 +59,7 @@ export function DelhiCabGuide() {
                   </ul>
                 </div>
                 <div className="rounded-2xl border border-gray-200 p-5">
-                  <h3 className="font-bold text-gray-900 mb-3">Charged as per actuals or quoted separately</h3>
+                  <h3 className="font-semibold text-gray-900 mb-3">Charged as per actuals or quoted separately</h3>
                   <ul className="space-y-2 text-sm">
                     {["Toll tax and parking", "State entry tax (Himachal, Uttarakhand, J&K, Rajasthan)", "Driver night allowance on multi-day trips", "Night charge for 10 PM – 6 AM driving, if applicable", "GST as applicable"].map((x, i) => (
                       <li key={x} className="flex gap-2"><span className="w-6 h-6 rounded-full bg-primary text-white text-xs font-bold flex items-center justify-center shrink-0">{i + 1}</span>{x}</li>
@@ -72,7 +72,7 @@ export function DelhiCabGuide() {
 
             {/* ── How to choose ── */}
             <section>
-              <h2 className="text-2xl font-extrabold text-gray-900 mb-4">How to choose the best cab in Delhi: a 7-point checklist</h2>
+              <h2 className="text-xl font-semibold text-gray-900 mb-4">How to choose the best cab in Delhi: a 7-point checklist</h2>
               <p className="mb-4">
                 Whichever company you book with, these checks will save you money and stress. We follow every one of
                 them, and you should expect the same from any operator.
@@ -97,7 +97,7 @@ export function DelhiCabGuide() {
 
             {/* ── Local tips ── */}
             <section>
-              <h2 className="text-2xl font-extrabold text-gray-900 mb-4">Local tips for a smoother cab ride in Delhi</h2>
+              <h2 className="text-xl font-semibold text-gray-900 mb-4">Local tips for a smoother cab ride in Delhi</h2>
               <ul className="space-y-3">
                 {[
                   "Terminal 1 handles domestic flights of several low-cost airlines, while Terminal 3 handles most international and many domestic flights. Check your ticket and tell the driver the exact terminal.",

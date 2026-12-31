@@ -39,7 +39,7 @@ const GROUPS = [
 export function TempoNetwork({ current, wide = false }: { current?: string; wide?: boolean }) {
   const body = (
     <section aria-label="All Tempo Traveller pages">
-      <h2 className="text-2xl md:text-3xl font-bold text-dark">Compare all Tempo Travellers</h2>
+      <h2 className="text-xl md:text-2xl font-semibold text-dark">Compare all Tempo Travellers</h2>
       {current !== TEMPO_MAIN.href && (
         <p className="mt-3">
           Start with the overview: <Link href={TEMPO_MAIN.href} className="font-bold text-primary hover:underline">Tempo Traveller on rent in Delhi</Link>, with all sizes and rates on one page.
@@ -58,7 +58,7 @@ export function TempoNetwork({ current, wide = false }: { current?: string; wide
       <div className="grid sm:grid-cols-2 gap-8 mt-8">
         {GROUPS.map((g) => (
           <div key={g.title}>
-            <h3 className="text-lg font-bold text-dark">{g.title}</h3>
+            <h3 className="text-[17px] font-semibold text-dark">{g.title}</h3>
             <ul className="mt-3 space-y-2.5 text-sm">
               {g.links.filter(([, href]) => href !== current).map(([label, href]) => (
                 <li key={href}>

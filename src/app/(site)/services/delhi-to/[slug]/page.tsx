@@ -92,7 +92,7 @@ export default async function DelhiToCityRoutePage({ params }: { params: Promise
         <div className="absolute inset-0 opacity-10 bg-cover bg-center" style={{ backgroundImage: `url('${route.image}')` }}></div>
         <Container className="relative z-10">
           <Breadcrumb items={[...(hub ? [{ label: hub.label, href: hub.href }] : []), { label: route.title }]} />
-          <h1 className="text-4xl md:text-5xl font-bold text-dark mt-4">
+          <h1 className="text-3xl md:text-4xl font-semibold text-dark mt-4">
             {route.title}
           </h1>
           <p className="text-gray-text mt-4 max-w-2xl text-lg">{route.description}</p>
@@ -103,7 +103,7 @@ export default async function DelhiToCityRoutePage({ params }: { params: Promise
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
           <div className="lg:col-span-2 space-y-12">
             <section>
-              <h2 className="text-3xl font-bold text-dark mb-6">Route Overview</h2>
+              <h2 className="text-2xl font-semibold text-dark mb-6">Route Overview</h2>
               <div className="bg-gray-50 p-6 rounded-2xl border border-border grid grid-cols-1 sm:grid-cols-3 gap-6 mb-8">
                 <div className="flex items-center space-x-3">
                   <MapPin className="w-8 h-8 text-primary" />
@@ -128,7 +128,7 @@ export default async function DelhiToCityRoutePage({ params }: { params: Promise
                 </div>
               </div>
               
-              <h3 className="text-2xl font-bold text-dark mb-4">Why Book {route.title} with Us?</h3>
+              <h3 className="text-xl font-semibold text-dark mb-4">Why Book {route.title} with Us?</h3>
               <ul className="space-y-3">
                 <li className="flex items-start"><CheckCircle className="w-6 h-6 text-green-500 mr-3 flex-shrink-0 mt-0.5" /><span className="text-gray-text text-lg">Well-maintained, sanitized fleet of Sedans, SUVs, and Tempo Travellers.</span></li>
                 <li className="flex items-start"><CheckCircle className="w-6 h-6 text-green-500 mr-3 flex-shrink-0 mt-0.5" /><span className="text-gray-text text-lg">Experienced drivers familiar with the {route.from} to {route.to} highway.</span></li>
@@ -146,7 +146,7 @@ export default async function DelhiToCityRoutePage({ params }: { params: Promise
 
             {hub && (
               <section>
-                <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">More Cabs from Delhi to {hub.state}</h2>
+                <h2 className="text-xl md:text-2xl font-semibold text-dark mb-4">More Cabs from Delhi to {hub.state}</h2>
                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {siblings.map((d) => (
                     <li key={d.href}>

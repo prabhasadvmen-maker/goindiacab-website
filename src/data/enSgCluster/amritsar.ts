@@ -250,7 +250,7 @@ export const amritsar: ClusterPage = {
     {
       heading: "Combining Amritsar with other journeys",
       blocks: [
-        p("From Amritsar some travellers continue to the hills of Himachal, such as Dharamshala, or return through Anandpur Sahib and Chandigarh. Others add Haridwar and Rishikesh, or end with the [Golden Triangle](/en-sg/golden-triangle-tour-with-driver-from-singapore). Each addition changes the distance and days, so send the full wish list and we will say what fits."),
+        p("From Amritsar some travellers continue to the hills of Himachal, such as Dharamshala, or return through Anandpur Sahib and Chandigarh. Others add [Haridwar](/en-sg/char-dham-yatra-from-singapore) and Rishikesh, or end with the [Golden Triangle](/en-sg/golden-triangle-tour-with-driver-from-singapore). Each addition changes the distance and days, so send the full wish list and we will say what fits."),
       ],
     },
     {

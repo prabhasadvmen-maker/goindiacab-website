@@ -129,7 +129,7 @@ export default function TempoTravellerPage() {
   const [priceList, ...guide] = tempoSections;
   const renderSection = (sec: (typeof tempoSections)[number], i: number) => (
     <section key={sec.heading} id={anchor(i)} className="flow-root scroll-mt-24">
-      <h2 className="text-2xl font-bold text-dark mb-4">{sec.heading}</h2>
+      <h2 className="text-xl font-semibold text-dark mb-4">{sec.heading}</h2>
       {photos[sec.heading] && (
         <figure className={`mb-4 sm:w-64 sm:mb-2 ${i % 2 ? "sm:float-right sm:ml-6" : "sm:float-left sm:mr-6"}`}>
           <div className="relative aspect-[3/4] overflow-hidden rounded-2xl border border-border">
@@ -152,7 +152,7 @@ export default function TempoTravellerPage() {
           <Breadcrumb items={[{ label: "Tempo Traveller on Rent in Delhi" }]} />
           <div className="mt-4 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-7">
-              <h1 className="text-3xl md:text-4xl font-bold text-dark leading-tight">
+              <h1 className="text-2xl md:text-3xl font-semibold text-dark leading-tight">
                 Tempo Traveller Hire in <span className="text-primary">Delhi</span> for 9 to 26 People
               </h1>
               <p className="text-gray-text mt-4 text-lg leading-relaxed">
@@ -184,7 +184,7 @@ export default function TempoTravellerPage() {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-10 lg:gap-12">
           <article className="lg:col-span-2 min-w-0 space-y-12 text-gray-text leading-relaxed">
             <section className="quick-answer rounded-2xl border border-primary/30 bg-gray-light p-6">
-              <h2 className="text-xl font-bold text-dark">{tempoQuick.q}</h2>
+              <h2 className="text-lg font-semibold text-dark">{tempoQuick.q}</h2>
               <p className="mt-2 text-lg">{inline(tempoQuick.a, "quick")}</p>
               <p className="mt-3 text-sm text-gray-500">Updated December 2026 by the {siteConfig.fullName} team</p>
             </section>
@@ -192,14 +192,14 @@ export default function TempoTravellerPage() {
             {renderSection(priceList, 0)}
 
             <section id="fleet" className="scroll-mt-24">
-              <h2 className="text-2xl font-bold text-dark mb-3">Choose the Right Tempo Traveller for Your Group</h2>
+              <h2 className="text-xl font-semibold text-dark mb-3">Choose the Right Tempo Traveller for Your Group</h2>
               <p className="mb-6">
                 Select a vehicle based on the number of passengers, luggage volume, trip duration and route. The final passenger capacity and luggage space should be confirmed at booking because vehicle layouts can vary.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {fleet.map((v) => (
                   <div key={v.title} className="relative group transition hover:border-primary hover:shadow-md border border-border rounded-2xl p-5 bg-white shadow-sm flex flex-col">
-                    <h3 className="text-lg font-bold text-dark"><Link href={v.link} className="group-hover:text-primary after:absolute after:inset-0 after:z-10">{v.title}</Link></h3>
+                    <h3 className="text-[17px] font-semibold text-dark"><Link href={v.link} className="group-hover:text-primary after:absolute after:inset-0 after:z-10">{v.title}</Link></h3>
                     <span className="mt-2 self-start bg-primary/10 text-primary font-bold text-sm px-3 py-1 rounded-full">{v.fare}</span>
                     <div className="flex items-start gap-2 text-sm mt-3">
                       <Users className="w-4 h-4 mt-0.5 shrink-0 text-accent" />
@@ -217,7 +217,7 @@ export default function TempoTravellerPage() {
             {guide.map((sec, i) => renderSection(sec, i + 1))}
 
             <section>
-              <h2 className="text-2xl font-bold text-dark mb-6">How to Book a Tempo Traveller in Delhi</h2>
+              <h2 className="text-xl font-semibold text-dark mb-6">How to Book a Tempo Traveller in Delhi</h2>
               <div className="space-y-4">
             {[
               "Share your pickup location, destination and travel dates.",
@@ -268,7 +268,7 @@ export default function TempoTravellerPage() {
 
         {/* CTA */}
         <section className="bg-primary-50 border border-primary-100 rounded-2xl p-8 md:p-12 text-center text-gray-900">
-          <h2 className="text-3xl font-bold mb-3">Book a Tempo Traveller on Rent in Delhi</h2>
+          <h2 className="text-2xl font-semibold mb-3">Book a Tempo Traveller on Rent in Delhi</h2>
           <p className="text-gray-600 text-lg mb-6 max-w-2xl mx-auto">
             Need a vehicle for your next group journey? Contact Go India Cab with your travel date, pickup point, destination, passenger count and luggage requirements.
           </p>

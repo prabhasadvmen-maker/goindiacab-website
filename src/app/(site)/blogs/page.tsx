@@ -65,7 +65,7 @@ export default async function BlogsPage() {
               <p className="inline-block rounded-full bg-primary/10 px-3 py-1 text-xs font-bold uppercase tracking-wide text-primary">
                 Road trip notes from Go India Cab
               </p>
-              <h1 className="mt-4 text-4xl md:text-5xl font-bold leading-tight text-dark">
+              <h1 className="mt-4 text-3xl md:text-4xl font-semibold leading-tight text-dark">
                 Travel <span className="text-primary">Blogs & Guides</span>
               </h1>
               <p className="mt-4 max-w-xl text-lg text-gray-text">
@@ -132,7 +132,7 @@ export default async function BlogsPage() {
                     </div>
                   )}
 
-                  <h2 className="font-bold text-dark text-base leading-snug group-hover:text-primary transition-colors line-clamp-2">
+                  <h2 className="font-semibold text-dark text-base leading-snug group-hover:text-primary transition-colors line-clamp-2">
                     {blog.title}
                   </h2>
 

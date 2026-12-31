@@ -32,7 +32,7 @@ function Blocks({ blocks, id }: { blocks: Block[]; id: string }) {
     <>
       {blocks.map((b, i) => {
         if (b.t === "p") return <p key={i} className="text-gray-text text-lg leading-relaxed mt-4 first:mt-0">{inline(b.text, `${id}p${i}`)}</p>
-        if (b.t === "h3") return <h3 key={i} className="text-xl font-bold text-dark mt-7">{b.text}</h3>
+        if (b.t === "h3") return <h3 key={i} className="text-lg font-semibold text-dark mt-7">{b.text}</h3>
         if (b.t === "ol") {
           return (
             <ol key={i} className="space-y-3 mt-5">
@@ -125,7 +125,7 @@ export function BangaloreCabPage() {
           <Breadcrumb items={[{ label: "Popular routes", href: "/popular-routes" }, { label: "Cab service in Bangalore" }]} />
           <div className="grid lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-7">
-              <h1 className="text-3xl md:text-5xl font-bold text-dark leading-tight">
+              <h1 className="text-2xl md:text-4xl font-semibold text-dark leading-tight">
                 {BANGALORE.h1} – <span className="text-primary">{BANGALORE.h1Tagline}</span>
               </h1>
               <p className="text-gray-text text-lg mt-4 leading-relaxed">{BANGALORE.intro}</p>
@@ -148,7 +148,7 @@ export function BangaloreCabPage() {
           </aside>
 
           <nav aria-label="In this guide" className="rounded-2xl border border-border p-6">
-            <h2 className="text-lg font-bold text-dark">In this guide</h2>
+            <h2 className="text-lg font-semibold text-dark">In this guide</h2>
             <ol className="grid sm:grid-cols-2 gap-x-6 gap-y-2 mt-4">
               {bangaloreSections.map((s, i) => (
                 <li key={s.heading} className="flex gap-3">
@@ -161,14 +161,14 @@ export function BangaloreCabPage() {
 
           {bangaloreSections.map((s, i) => (
             <section key={s.heading} id={anchor(i)} className="flow-root scroll-mt-24">
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">{s.heading}</h2>
+              <h2 className="text-xl md:text-2xl font-semibold text-dark mb-4">{s.heading}</h2>
               {BANGALORE_PHOTOS[i] && <GuestPhotoFigure photo={BANGALORE_PHOTOS[i]} />}
               <Blocks blocks={s.blocks} id={`s${i}`} />
             </section>
           ))}
 
           <section className="rounded-2xl bg-gray-light border border-border p-6 md:p-8">
-            <h2 className="text-xl md:text-2xl font-bold text-dark">Other cab services you may need</h2>
+            <h2 className="text-lg md:text-xl font-semibold text-dark">Other cab services you may need</h2>
             <ol className="space-y-3 mt-5">
               {[
                 { label: "Outstation taxi routes", href: "/taxi", note: "one-way and round-trip fares for city pairs" },
@@ -196,7 +196,7 @@ export function BangaloreCabPage() {
       <section className="bg-white border-t border-gray-200 py-12 md:py-16">
         <Container>
           <div className="max-w-3xl mx-auto text-center">
-            <h2 className="text-2xl md:text-3xl font-bold text-gray-900">Book your Bangalore cab with a written fare</h2>
+            <h2 className="text-xl md:text-2xl font-semibold text-gray-900">Book your Bangalore cab with a written fare</h2>
             <p className="text-gray-600 mt-3">Enter your pickup and drop in the search box, or send your plan on WhatsApp. We reply with the vehicle, the fare breakup and your driver's details.</p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center mt-6">
               <a href="#top" className="rounded-xl bg-accent hover:bg-accent-dark text-white font-bold px-6 py-3 transition">Search and book</a>

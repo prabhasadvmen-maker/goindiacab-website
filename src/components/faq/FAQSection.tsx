@@ -42,7 +42,7 @@ export function FAQSection({ faqs, title = "Frequently Asked Questions (FAQ's): 
       />
       <Container>
         <div className="max-w-[1000px] mx-auto px-4 xl:px-8">
-          <h2 className="text-3xl md:text-4xl font-extrabold text-[#2d3748] mb-12 text-center">
+          <h2 className="text-2xl md:text-[26px] font-semibold text-[#2d3748] mb-12 text-center">
             {title}
           </h2>
           <div className="w-24 h-1 bg-primary opacity-50 mx-auto -mt-6 mb-12 rounded-full"></div>
@@ -67,7 +67,7 @@ export function FAQSection({ faqs, title = "Frequently Asked Questions (FAQ's): 
                         <Plus className="w-5 h-5 stroke-[3]" />
                       )}
                     </div>
-                    <span className={clsx("font-bold text-sm md:text-base transition-colors", isOpen ? "text-primary" : "text-[#4a5568] group-hover:text-primary")}>
+                    <span className={clsx("font-semibold text-sm md:text-base transition-colors", isOpen ? "text-primary" : "text-[#4a5568] group-hover:text-primary")}>
                       {faq.question}
                     </span>
                   </button>

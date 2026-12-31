@@ -516,7 +516,7 @@ export function CabSearchWidget({ heading = "India's Top Rated Car Rental Servic
     { icon: ShieldCheck, text: "Clean and Quality cabs • 100% On-time guarantee" },
     ...(config && config.freeCancelMinutes > 0 ? [{ icon: Clock, text: `Free cancellation up to ${formatCancelWindow(config.freeCancelMinutes)} before pickup` }] : []),
     { icon: IndianRupee, text: "Transparent fares • Fuel & driver allowance included" },
-    { icon: Headphones, text: `24x7 support • ${siteConfig.phone.booking1}` },
+    { icon: Headphones, text: `\u206624x7 support • ${siteConfig.phone.booking1}\u2069` },
     ...(config && config.partPaymentPercent > 0 ? [{ icon: Wallet, text: `Book with just ${config.partPaymentPercent}% now, pay the rest to the driver` }] : []),
     { icon: Star, text: `Rated ${google.rating}/5 by ${formatCount(google.count)} travellers on Google` },
   ];
@@ -973,7 +973,7 @@ export function CabSearchWidget({ heading = "India's Top Rated Car Rental Servic
               </div>
               <div className="flex flex-col items-center sm:items-start mt-1 sm:mt-0">
                 <span className="font-extrabold text-gray-900 text-[10px] sm:text-sm leading-tight">24/7 Support</span>
-                <span className="text-[9px] sm:text-[11px] font-bold text-gray-500 leading-tight">{siteConfig.phone.booking1}</span>
+                <span className="text-[9px] sm:text-[11px] font-bold text-gray-500 leading-tight"><bdi dir="ltr">{siteConfig.phone.booking1}</bdi></span>
               </div>
             </div>
 

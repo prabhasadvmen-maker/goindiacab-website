@@ -26,7 +26,7 @@ export const enNZ: InternationalPage = {
       kind: "intro",
       heading: "An outdoors-minded way to see North India",
       blocks: [
-        p("Kiwi travellers often come to India with the same mix that draws them around the world: mountains, rivers, culture and good food, at an unhurried pace. In North India that means the **Taj Mahal** and **Rajasthan**, but also **Rishikesh** on the Ganges, the hill towns of **Mussoorie** and **Nainital**, and the valleys around **Manali** and **Dharamshala**. Indian-New Zealander families also come home to Delhi, Punjab and Gujarat."),
+        p("Kiwi travellers often come to India with the same mix that draws them around the world: mountains, rivers, culture and good food, at an unhurried pace. In North India that means the **Taj Mahal** and **Rajasthan**, but also **Rishikesh** on the Ganges, the hill towns of **Mussoorie** and **Nainital**, and the valleys around **Manali** and **Dharamshala**. Indian-New Zealander families also come home to Delhi, [Punjab](/en-nz/delhi-to-punjab-taxi-from-new-zealand) and Gujarat."),
         p("Distances are big and roads are slow, and driving yourself is not something we recommend, even though traffic keeps left as at home. Mountain roads are narrow, busy and often under repair. A **car with a professional driver** lets you enjoy the views instead of watching for trucks on hairpin bends."),
         p("**Go India Cab** is a Delhi taxi company. We provide the car, the driver and a written fare; you plan the route. We do not sell treks or tours. Our booking team works in English and Hindi; drivers' English varies, so mention it if good English matters to you."),
       ],
@@ -144,7 +144,7 @@ export const enNZ: InternationalPage = {
       heading: "Practical tips",
       blocks: [
         ul(
-          "**Visa:** New Zealanders need a visa; apply only through the official portal, indianvisaonline.gov.in, and check current rules.",
+          "**Visa:** New Zealanders need a [visa](/en-nz/india-visa-for-new-zealanders); apply only through the official portal, indianvisaonline.gov.in, and check current rules.",
           "**Altitude:** Manali is about 2,000 m; higher passes beyond it are much higher. Take it slowly and follow medical advice.",
           "**Motion sickness:** hill roads are winding; bring tablets and ask for breaks.",
           "**Insurance:** check cover for rafting and trekking.",
@@ -182,7 +182,7 @@ export const enNZ: InternationalPage = {
           "**Start early:** like a tramping day at home, early starts beat the traffic out of Delhi and the afternoon heat.",
           "**Pack layers:** mornings in the hills can be near freezing in winter while afternoons are warm.",
           "**Carry a day pack** with water, snacks and a rain jacket; it stays in the car between stops.",
-          "**Respect river safety:** the Ganges at Rishikesh is cold and fast; only raft with licensed operators.",
+          "**Respect river safety:** the Ganges at [Rishikesh](/en-nz/rishikesh-himalaya-trip-from-delhi) is cold and fast; only raft with licensed operators.",
           "**Leave no trace:** carry rubbish back from trails; waste facilities in the hills are limited."
         ),
       ],
@@ -212,7 +212,7 @@ export const enNZ: InternationalPage = {
       kind: "book",
       heading: "Book your car and driver",
       blocks: [
-        p("Tell us your dates and where you want to go, from the Taj Mahal to the high valleys. We reply with a written rupee fare and a realistic driving plan."),
+        p("Tell us your dates and where you want to go, from the [Taj Mahal](/en-nz/golden-triangle-tour-from-new-zealand) to the high valleys. We reply with a written rupee fare and a realistic driving plan."),
       ],
     },
   ],

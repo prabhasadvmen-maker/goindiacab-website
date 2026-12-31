@@ -21,7 +21,7 @@ export default function TaxiOutstationPage() {
       <div className="bg-gray-light py-12 md:py-16 border-b border-border">
         <Container>
           <Breadcrumb items={[{ label: "Taxi Outstation Services" }]} />
-          <h1 className="text-4xl md:text-5xl font-bold text-dark mt-4">Outstation <span className="text-primary">Taxi Services</span></h1>
+          <h1 className="text-3xl md:text-4xl font-semibold text-dark mt-4">Outstation <span className="text-primary">Taxi Services</span></h1>
           <p className="text-gray-text mt-4 max-w-2xl text-lg">Book one-way or round-trip outstation cabs from Delhi to top destinations across North India.</p>
         </Container>
       </div>

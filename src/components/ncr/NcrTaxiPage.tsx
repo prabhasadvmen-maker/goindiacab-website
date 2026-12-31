@@ -83,8 +83,8 @@ export function NcrTaxiPage({ slug }: { slug: string }) {
           <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "Taxi Services", href: "/taxi" }, { label: p.label }]} />
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mt-6">
             <div className="lg:col-span-7 space-y-4">
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-tight">{p.h1}</h1>
-              {p.intro.map((t, i) => <p key={i} className="text-gray-600 text-base sm:text-lg leading-relaxed">{inline(t, `intro${i}`)}</p>)}
+              <h1 className="text-2xl sm:text-3xl lg:text-4xl font-semibold text-gray-900 leading-tight">{p.h1}</h1>
+              {p.intro.map((t, i) => <p key={i} className="text-gray-600 text-base sm:text-base leading-relaxed">{inline(t, `intro${i}`)}</p>)}
               <div className="flex flex-wrap gap-3 pt-1">
                 <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-bold px-6 py-3 rounded-xl transition">
                   <Phone className="w-4 h-4" aria-hidden="true" /> Call {siteConfig.phone.booking1}
@@ -102,7 +102,7 @@ export function NcrTaxiPage({ slug }: { slug: string }) {
             {p.facts.map(([k, v]) => (
               <div key={k} className="rounded-xl border border-primary-100 bg-primary-50 px-4 py-3">
                 <dt className="text-xs font-semibold text-gray-500 uppercase tracking-wide">{k}</dt>
-                <dd className="text-sm sm:text-base font-bold text-gray-900 mt-0.5">{v}</dd>
+                <dd className="text-sm sm:text-base font-semibold text-gray-900 mt-0.5">{v}</dd>
               </div>
             ))}
           </dl>
@@ -114,18 +114,18 @@ export function NcrTaxiPage({ slug }: { slug: string }) {
           <article className="lg:col-span-2 text-gray-700 leading-relaxed">
             {p.sections.map((s, si) => (
               <section key={s.h2} id={s.id} className="mb-12 scroll-mt-24">
-                <h2 className="text-2xl font-extrabold text-gray-900 mb-4">{s.h2}</h2>
+                <h2 className="text-xl font-semibold text-gray-900 mb-4">{s.h2}</h2>
                 {s.blocks.map((b, bi) => <BlockView key={bi} b={b} k={`s${si}b${bi}`} />)}
               </section>
             ))}
 
             <section className="mb-12">
-              <h2 className="text-2xl font-extrabold text-gray-900 mb-4">Book your {p.city} taxi with confidence</h2>
+              <h2 className="text-xl font-semibold text-gray-900 mb-4">Book your {p.city} taxi with confidence</h2>
               <p>{inline(p.conclusion, "concl")}</p>
             </section>
 
             <section className="rounded-2xl border border-primary-100 bg-primary-50 p-6 sm:p-8 text-center">
-              <h2 className="text-2xl font-extrabold text-gray-900">Need a cab in {p.city} now?</h2>
+              <h2 className="text-xl font-semibold text-gray-900">Need a cab in {p.city} now?</h2>
               <p className="text-gray-600 mt-2 max-w-xl mx-auto">
                 Tell us your pickup point, time and number of passengers. You get a written fare with tolls and parking listed before you confirm.
               </p>
@@ -142,7 +142,7 @@ export function NcrTaxiPage({ slug }: { slug: string }) {
 
           <aside className="space-y-6 lg:sticky lg:top-24 self-start">
             <div className="rounded-2xl border border-primary-100 bg-primary-50 p-6">
-              <p className="text-lg font-bold text-gray-900">Book a taxi in {p.city}</p>
+              <p className="text-base font-semibold text-gray-900">Book a taxi in {p.city}</p>
               <p className="text-sm text-gray-600 mt-1">24x7 booking support</p>
               <div className="mt-4 space-y-2">
                 {[siteConfig.phone.booking1, siteConfig.phone.booking2].map((ph) => (
@@ -157,7 +157,7 @@ export function NcrTaxiPage({ slug }: { slug: string }) {
             </div>
 
             <nav aria-label={`Popular trips from ${p.city}`} className="rounded-2xl border border-gray-200 p-6">
-              <p className="text-lg font-bold text-gray-900 mb-3">Popular trips from {p.city}</p>
+              <p className="text-base font-semibold text-gray-900 mb-3">Popular trips from {p.city}</p>
               <ul className="space-y-2 text-sm">
                 {p.trips.map((t) => (
                   <li key={t.href}>
@@ -170,7 +170,7 @@ export function NcrTaxiPage({ slug }: { slug: string }) {
             </nav>
 
             <nav aria-label="Taxi service in nearby NCR cities" className="rounded-2xl border border-gray-200 p-6">
-              <p className="text-lg font-bold text-gray-900 mb-3">Taxi in nearby NCR cities</p>
+              <p className="text-base font-semibold text-gray-900 mb-3">Taxi in nearby NCR cities</p>
               <ul className="space-y-2 text-sm">
                 {siblings.map((l) => (
                   <li key={l.href}>

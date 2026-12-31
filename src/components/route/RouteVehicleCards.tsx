@@ -14,7 +14,7 @@ export function RouteVehicleCards({ doc }: { doc: RouteDocContent }) {
   return (
     <div className="bg-gray-50 border-b border-border py-10">
       <Container>
-        <h2 className="text-xl font-black text-dark mb-6">Vehicle Options for Delhi to {doc.destination} Cab</h2>
+        <h2 className="text-lg font-semibold text-dark mb-6">Vehicle Options for Delhi to {doc.destination} Cab</h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
           {CARDS.map((c) => (
             <div key={c.title} className="bg-white rounded-2xl border border-border p-5 shadow-sm space-y-3 flex flex-col justify-between">
@@ -23,7 +23,7 @@ export function RouteVehicleCards({ doc }: { doc: RouteDocContent }) {
                 <div className="relative h-36 mt-3">
                   <Image src={c.photo} alt={`${c.title} for Delhi to ${doc.destination} trip`} fill sizes="(max-width: 768px) 90vw, 30vw" className={`object-contain ${c.zoom}`} />
                 </div>
-                <h3 className="text-base font-black text-dark mt-2">{c.title}</h3>
+                <h3 className="text-base font-semibold text-dark mt-2">{c.title}</h3>
                 <p className="text-xs text-gray-text font-medium">{c.sub}</p>
                 <p className="text-sm font-black text-primary mt-2">{doc.fareTable.find((r) => c.match.test(r.carType))?.extraKm}</p>
                 <ul className="mt-3 space-y-1.5 text-xs text-dark">

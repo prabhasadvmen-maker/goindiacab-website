@@ -68,7 +68,7 @@ export const goldenTriangle: ClusterPage = {
           "Mileage only, for orientation. Local sightseeing kilometres, minimum daily distance, driver allowance, tolls, parking, state entry tax and GST change the final figure."
         ),
         p("Treat these as a starting point, not a quote. A six-day booking is charged on the distance driven or a daily minimum, whichever the terms of your quote set, so ask which applies. Your written quote itemises each part, and you can compare it with others line by line."),
-        p("Entrance fees are separate. Foreign visitors pay considerably more than Indian citizens at major monuments; the Taj Mahal ticket has been ₹1,100 plus ₹200 to enter the main mausoleum. Check current prices on the official ticketing site."),
+        p("Entrance fees are separate. Foreign visitors pay considerably more than Indian citizens at major monuments; the [Taj Mahal](/en-gb/delhi-to-agra-taxi-for-uk-travellers) ticket has been ₹1,100 plus ₹200 to enter the main mausoleum. Check current prices on the official ticketing site."),
       ],
     },
     {
@@ -161,7 +161,7 @@ export const goldenTriangle: ClusterPage = {
     {
       heading: "Visa, money and health before you go",
       blocks: [
-        p("British passport holders need a visa for India; many apply for an **e-Visa** on the official portal, indianvisaonline.gov.in. Apply only there, beware of look-alike sites and check current fees, validity and ports of entry. OCI cardholders follow different rules. Read the UK government's foreign travel advice for India before booking."),
+        p("British passport holders need a [visa](/en-gb/india-visa-for-uk-citizens) for India; many apply for an **e-Visa** on the official portal, indianvisaonline.gov.in. Apply only there, beware of look-alike sites and check current fees, validity and ports of entry. OCI cardholders follow different rules. Read the UK government's foreign travel advice for India before booking."),
         p("Carry some rupees for tips and small purchases. Buy insurance that covers medical treatment and cancellation. Drink sealed or filtered water."),
       ],
     },

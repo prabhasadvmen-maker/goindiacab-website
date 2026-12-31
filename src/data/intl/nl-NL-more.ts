@@ -8,7 +8,7 @@ export const quickAnswers: InternationalPage["sections"][number] = {
   heading: "Kort antwoord: rondreis India met privéchauffeur",
   blocks: [
     p("**Wat kost een privéchauffeur in India?** Buiten de stad betaal je ₹11 per km in een sedan, ₹14 in een Ertiga en ₹16 in een Innova Crysta. Chauffeursvergoeding, tol, parkeren en belasting staan apart in de offerte."),
-    p("**Is een visum voor India nodig?** Ja. Het officiële e-Toeristenvisum kost voor Nederlanders US$25 voor 30 dagen (US$10 van april t/m juni), US$40 voor een jaar en US$200 voor vijf jaar, plus 3% bankkosten."),
+    p("**Is een visum voor India nodig?** Ja. Het officiële [e-Toeristenvisum](/nl-nl/visum-india) kost voor Nederlanders US$25 voor 30 dagen (US$10 van april t/m juni), US$40 voor een jaar en US$200 voor vijf jaar, plus 3% bankkosten."),
     p("**Hoe boek ik?** Stuur je aankomstdatum, vluchtnummer en route via [WhatsApp](" + WA + "). Je krijgt een schriftelijke prijs en bevestigt met 15% aanbetaling."),
   ],
 }
@@ -75,7 +75,7 @@ export const moreSections: InternationalPage["sections"] = [
         ],
         "Voorbeeldroute; wij passen de volgorde aan je vluchten aan."
       ),
-      p("Twee weken is genoeg voor de Gouden Driehoek plus een stuk Rajasthan, zonder dat elke dag een lange autorit wordt. Houd één dag zonder programma over. Die heb je nodig als je moe bent of ergens langer wilt blijven."),
+      p("Twee weken is genoeg voor de [Gouden Driehoek](/nl-nl/gouden-driehoek-india) plus een stuk Rajasthan, zonder dat elke dag een lange autorit wordt. Houd één dag zonder programma over. Die heb je nodig als je moe bent of ergens langer wilt blijven."),
     ],
   },
   {

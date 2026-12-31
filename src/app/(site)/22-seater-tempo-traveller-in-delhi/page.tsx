@@ -129,7 +129,7 @@ export default function Seater22Page() {
           <Breadcrumb items={[{ label: "Tempo Traveller on Rent in Delhi", href: "/tempo-traveller-on-rent-in-delhi" }, { label: "22 Seater" }]} />
           <div className="mt-6 grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
             <div>
-              <h1 className="text-3xl md:text-4xl xl:text-5xl font-bold text-dark leading-tight">
+              <h1 className="text-2xl md:text-3xl xl:text-4xl font-semibold text-dark leading-tight">
                 22 Seater Tempo Traveller in <span className="text-primary">Delhi</span>: Price and Bus on Rent
               </h1>
               <p className="text-gray-text text-lg mt-4">
@@ -163,12 +163,12 @@ export default function Seater22Page() {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
           <div className="lg:col-span-2 space-y-12 text-gray-text leading-relaxed min-w-0">
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">22 seater price: the short answer</h2>
+              <h2 className="text-xl md:text-2xl font-semibold text-dark mb-4">22 seater price: the short answer</h2>
               <p className="text-lg rounded-r-2xl border-l-4 border-primary bg-gray-light p-5">{inline(twentyTwoQuick, "quick")}</p>
             </section>
 
             <section id="vehicles" className="scroll-mt-24">
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-5">See all Tempo Travellers and their fares</h2>
+              <h2 className="text-xl md:text-2xl font-semibold text-dark mb-5">See all Tempo Travellers and their fares</h2>
               <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {tempoFleet.map((v) => {
                   const own = v.seats === TWENTYTWO.seats;
@@ -178,7 +178,7 @@ export default function Seater22Page() {
                         <Image src={v.seats === 26 ? "/tempo/grey-group-van-rear-side-view-roadside.jpg" : v.photo} alt={v.seats === 26 ? "Grey group van parked at the roadside, for a 26 seater Tempo Traveller booking" : v.alt} title={`${v.seats} Seater Tempo Traveller`} fill sizes="(max-width: 768px) 100vw, 400px" className={`object-cover ${v.top ? "object-[50%_62%]" : ""}`} />
                       </div>
                       <div className="p-4 text-sm min-w-0">
-                        <h3 className="text-base font-bold text-dark leading-snug">
+                        <h3 className="text-base font-semibold text-dark leading-snug">
                           {own ? "22 Seater Tempo Traveller" : <Link href={v.href} className="group-hover:text-primary after:absolute after:inset-0 after:z-10">{v.seats} Seater Tempo Traveller</Link>}
                         </h3>
                         <p className="text-xl font-bold text-primary mt-1">₹{v.perKm} <span className="text-sm font-medium">per km</span></p>
@@ -198,7 +198,7 @@ export default function Seater22Page() {
             </section>
 
             <nav aria-label="Contents of this guide" className="rounded-2xl border border-border p-6">
-              <h2 className="text-lg font-bold text-dark">Contents of this guide</h2>
+              <h2 className="text-lg font-semibold text-dark">Contents of this guide</h2>
               <ol className="grid sm:grid-cols-2 gap-x-6 gap-y-2 mt-4 text-sm">
                 {twentyTwoSections.map((s, i) => (
                   <li key={s.heading} className="flex gap-2"><span className="font-bold text-primary">{i + 1}.</span><ScrollLink to={anchor(i)} className="text-dark hover:text-primary">{s.heading}</ScrollLink></li>
@@ -208,7 +208,7 @@ export default function Seater22Page() {
 
             {twentyTwoSections.map((s, i) => (
               <section key={s.heading} id={anchor(i)} className="flow-root scroll-mt-24">
-                <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">{s.heading}</h2>
+                <h2 className="text-xl md:text-2xl font-semibold text-dark mb-4">{s.heading}</h2>
                 {PHOTOS[s.heading] && <GuestPhotoFigure photo={PHOTOS[s.heading]} />}
                 {s.blocks.map((b, bi) => <BlockView key={bi} b={b} k={`v${i}b${bi}`} />)}
               </section>

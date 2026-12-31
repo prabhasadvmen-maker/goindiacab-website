@@ -25,7 +25,7 @@ export const tajDayTrip: ClusterPage = {
       heading: "Is one day enough for Agra?",
       blocks: [
         p("For the two great sights, yes. The Taj Mahal and Agra Fort sit a short drive apart, and a half day covers both at a calm pace. What one day does not give you is sunset over the river, a second look in different light, or time for Fatehpur Sikri without a rushed afternoon."),
-        p("The honest trade is this: you spend seven to eight hours in the car to spend five or six in Agra. Many business travellers from Singapore accept that happily, because it needs no hotel change, no packing and only one day off the schedule. If long car rides trouble someone in your group, stay one night instead."),
+        p("The honest trade is this: you spend seven to eight hours in the car to spend five or six in Agra. Many [business travellers](/en-sg/delhi-business-travel-airport-transfer) from Singapore accept that happily, because it needs no hotel change, no packing and only one day off the schedule. If long car rides trouble someone in your group, stay one night instead."),
         table(
           ["Your situation", "Better choice"],
           [

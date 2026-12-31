@@ -275,10 +275,10 @@ export default async function BestCabServiceInDelhiPage() {
             <span className="inline-flex items-center gap-2 bg-white border border-primary-100 text-primary text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full">
               <Car className="w-4 h-4" /> Delhi · Local · Airport · Outstation
             </span>
-            <h1 className="text-3xl sm:text-5xl font-extrabold text-gray-900 leading-tight">
+            <h1 className="text-2xl sm:text-4xl font-semibold text-gray-900 leading-tight">
               Best Cab Service in Delhi – <span className="text-primary">Honest Fares, Verified Drivers</span>
             </h1>
-            <p className="text-gray-600 text-base sm:text-lg leading-relaxed">
+            <p className="text-gray-600 text-base sm:text-base leading-relaxed">
               Whether you need a car for a day of meetings in Connaught Place, a 4 AM drop at IGI Terminal 3 or a
               weekend drive to Rishikesh, Go India Cab gives you a clean AC vehicle, a driver who knows the road and a
               written fare before you confirm. Local packages start at ₹1,600 and outstation cabs at ₹11/km.
@@ -312,7 +312,7 @@ export default async function BestCabServiceInDelhiPage() {
           <article className="lg:col-span-2 space-y-14 text-gray-700 leading-relaxed">
             {/* ── Quick answer (AEO) ── */}
             <section id="quick-answer" className="rounded-2xl border-l-4 border-primary bg-primary-50 p-5 sm:p-6">
-              <h2 className="text-lg font-bold text-gray-900 mb-2">Quick answer: what makes a cab service the best in Delhi?</h2>
+              <h2 className="text-lg font-semibold text-gray-900 mb-2">Quick answer: what makes a cab service the best in Delhi?</h2>
               <p>
                 The best cab service in Delhi is the one that shows the full fare before you book, sends a
                 well-maintained AC car on time, and is reachable by phone at any hour. Go India Cab covers all three:
@@ -323,7 +323,7 @@ export default async function BestCabServiceInDelhiPage() {
 
             {/* ── At a glance (GEO) ── */}
             <section>
-              <h2 className="text-2xl font-extrabold text-gray-900 mb-4">Go India Cab in Delhi at a glance</h2>
+              <h2 className="text-xl font-semibold text-gray-900 mb-4">Go India Cab in Delhi at a glance</h2>
               <div className="overflow-x-auto rounded-2xl border border-gray-200">
                 <table className="w-full text-sm">
                   <tbody className="divide-y divide-gray-100">
@@ -348,7 +348,7 @@ export default async function BestCabServiceInDelhiPage() {
 
             {/* ── Why ── */}
             <section>
-              <h2 className="text-2xl font-extrabold text-gray-900 mb-4">Why travellers call Go India Cab the best cab service in Delhi</h2>
+              <h2 className="text-xl font-semibold text-gray-900 mb-4">Why travellers call Go India Cab the best cab service in Delhi</h2>
               <p className="mb-6">
                 Delhi has no shortage of taxis. What is hard to find is a taxi you can plan around: one that turns up
                 when promised, charges what was quoted and does not leave you stranded halfway to the hills. These are
@@ -382,7 +382,7 @@ export default async function BestCabServiceInDelhiPage() {
                   },
                 ].map((p) => (
                   <div key={p.t} className="rounded-2xl border border-gray-200 p-5">
-                    <h3 className="font-bold text-gray-900 flex items-start gap-2 mb-1.5">
+                    <h3 className="font-semibold text-gray-900 flex items-start gap-2 mb-1.5">
                       <CheckCircle2 className="w-5 h-5 text-primary shrink-0 mt-0.5" /> {p.t}
                     </h3>
                     <p className="text-sm text-gray-600">{p.d}</p>
@@ -394,7 +394,7 @@ export default async function BestCabServiceInDelhiPage() {
             {/* ── Price list ── */}
             <section id="price-list" className="scroll-mt-24 space-y-10">
               <div>
-                <h2 className="text-2xl font-extrabold text-gray-900 mb-3">Delhi cab price list</h2>
+                <h2 className="text-xl font-semibold text-gray-900 mb-3">Delhi cab price list</h2>
                 <p id="price-summary">
                   In short: a local cab in Delhi costs ₹1,600 to ₹4,300 for a full day depending on the car, an outstation
                   sedan costs about ₹11 per km, and popular one-way drops such as Delhi to Agra start near ₹2,500. The
@@ -403,7 +403,7 @@ export default async function BestCabServiceInDelhiPage() {
               </div>
 
               <div>
-                <h3 className="text-xl font-bold text-gray-900 mb-3">1. Local taxi packages inside Delhi</h3>
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">1. Local taxi packages inside Delhi</h3>
                 <p className="mb-4 text-sm">
                   Use these for shopping, office visits, hospital trips, weddings or sightseeing within Delhi NCR. The car
                   and driver stay with you for the whole package.
@@ -435,7 +435,7 @@ export default async function BestCabServiceInDelhiPage() {
               </div>
 
               <div>
-                <h3 className="text-xl font-bold text-gray-900 mb-3">2. Outstation cab rates per km from Delhi</h3>
+                <h3 className="text-lg font-semibold text-gray-900 mb-3">2. Outstation cab rates per km from Delhi</h3>
                 <p className="mb-4 text-sm">
                   Round trips are billed on kilometres driven with a minimum daily distance and driver allowance,
                   both stated in your quote; one-way drops are quoted as a fixed fare for the destination.
@@ -468,7 +468,7 @@ export default async function BestCabServiceInDelhiPage() {
 
               {routes.length > 0 && (
                 <div>
-                  <h3 className="text-xl font-bold text-gray-900 mb-3">3. Popular one-way fares from Delhi</h3>
+                  <h3 className="text-lg font-semibold text-gray-900 mb-3">3. Popular one-way fares from Delhi</h3>
                   <p className="mb-4 text-sm">Starting fares for the routes Delhi travellers book most. Tap a route for vehicle-wise prices.</p>
                   <div className="overflow-x-auto rounded-2xl border border-gray-200">
                     <table className="w-full text-sm">
@@ -501,7 +501,7 @@ export default async function BestCabServiceInDelhiPage() {
 
               <div className="grid sm:grid-cols-2 gap-4">
                 <div className="rounded-2xl border border-gray-200 p-5">
-                  <h3 className="font-bold text-gray-900 mb-3">Included in the fare</h3>
+                  <h3 className="font-semibold text-gray-900 mb-3">Included in the fare</h3>
                   <ul className="space-y-2 text-sm">
                     {["AC vehicle and fuel", "Professional driver", "Kilometres and hours of the package", "Pickup from your address in Delhi"].map((x) => (
                       <li key={x} className="flex gap-2"><CheckCircle2 className="w-4 h-4 text-primary mt-0.5 shrink-0" />{x}</li>
@@ -509,7 +509,7 @@ export default async function BestCabServiceInDelhiPage() {
                   </ul>
                 </div>
                 <div className="rounded-2xl border border-gray-200 p-5">
-                  <h3 className="font-bold text-gray-900 mb-3">Charged as per actuals or quoted separately</h3>
+                  <h3 className="font-semibold text-gray-900 mb-3">Charged as per actuals or quoted separately</h3>
                   <ul className="space-y-2 text-sm">
                     {["Toll tax and parking", "State entry tax (Himachal, Uttarakhand, J&K, Rajasthan)", "Driver night allowance on multi-day trips", "Night charge for 10 PM – 6 AM driving, if applicable", "GST as applicable"].map((x) => (
                       <li key={x} className="flex gap-2"><XCircle className="w-4 h-4 text-gray-400 mt-0.5 shrink-0" />{x}</li>
@@ -521,7 +521,7 @@ export default async function BestCabServiceInDelhiPage() {
 
             {/* ── Services ── */}
             <section>
-              <h2 className="text-2xl font-extrabold text-gray-900 mb-4">Cab services we run in Delhi</h2>
+              <h2 className="text-xl font-semibold text-gray-900 mb-4">Cab services we run in Delhi</h2>
               <div className="space-y-5">
                 {[
                   {
@@ -560,7 +560,7 @@ export default async function BestCabServiceInDelhiPage() {
                       <Icon className="w-5 h-5" />
                     </div>
                     <div>
-                      <h3 className="font-bold text-gray-900">{t}</h3>
+                      <h3 className="font-semibold text-gray-900">{t}</h3>
                       <p className="text-sm text-gray-600 mt-1">{d}</p>
                     </div>
                   </div>
@@ -578,7 +578,7 @@ export default async function BestCabServiceInDelhiPage() {
 
             {/* ── How to choose ── */}
             <section>
-              <h2 className="text-2xl font-extrabold text-gray-900 mb-4">How to choose the best cab in Delhi: a 7-point checklist</h2>
+              <h2 className="text-xl font-semibold text-gray-900 mb-4">How to choose the best cab in Delhi: a 7-point checklist</h2>
               <p className="mb-4">
                 Whichever company you book with, these checks will save you money and stress. We follow every one of
                 them, and you should expect the same from any operator.
@@ -603,7 +603,7 @@ export default async function BestCabServiceInDelhiPage() {
 
             {/* ── How to book ── */}
             <section>
-              <h2 className="text-2xl font-extrabold text-gray-900 mb-4">How to book a cab in Delhi in four steps</h2>
+              <h2 className="text-xl font-semibold text-gray-900 mb-4">How to book a cab in Delhi in four steps</h2>
               <div className="grid sm:grid-cols-2 gap-4">
                 {[
                   ["Share your trip", "Enter pickup, destination, date, time and number of passengers in the form at the top of this page."],
@@ -613,7 +613,7 @@ export default async function BestCabServiceInDelhiPage() {
                 ].map(([t, d], i) => (
                   <div key={t} className="rounded-2xl border border-gray-200 p-5">
                     <div className="text-primary text-sm font-bold mb-1">Step {i + 1}</div>
-                    <h3 className="font-bold text-gray-900">{t}</h3>
+                    <h3 className="font-semibold text-gray-900">{t}</h3>
                     <p className="text-sm text-gray-600 mt-1">{d}</p>
                   </div>
                 ))}
@@ -622,7 +622,7 @@ export default async function BestCabServiceInDelhiPage() {
 
             {/* ── Areas ── */}
             <section>
-              <h2 className="text-2xl font-extrabold text-gray-900 mb-3">Delhi areas we pick up from</h2>
+              <h2 className="text-xl font-semibold text-gray-900 mb-3">Delhi areas we pick up from</h2>
               <p className="mb-4">
                 Pickups are available across all 11 districts of Delhi, from Rohini and Pitampura in the north to
                 Vasant Kunj and Chhatarpur in the south, and from Dwarka in the west to Shahdara in the east. These
@@ -643,7 +643,7 @@ export default async function BestCabServiceInDelhiPage() {
 
             {/* ── Local tips ── */}
             <section>
-              <h2 className="text-2xl font-extrabold text-gray-900 mb-4">Local tips for a smoother cab ride in Delhi</h2>
+              <h2 className="text-xl font-semibold text-gray-900 mb-4">Local tips for a smoother cab ride in Delhi</h2>
               <ul className="space-y-3">
                 {[
                   "Terminal 1 handles domestic flights of several low-cost airlines, while Terminal 3 handles most international and many domestic flights. Check your ticket and tell the driver the exact terminal.",
@@ -661,7 +661,7 @@ export default async function BestCabServiceInDelhiPage() {
           {/* ── Sidebar ── */}
           <aside className="space-y-6 lg:sticky lg:top-24 self-start">
             <div className="rounded-2xl border border-primary-100 bg-primary-50 p-6">
-              <h2 className="text-lg font-bold text-gray-900">Book your Delhi cab</h2>
+              <h2 className="text-lg font-semibold text-gray-900">Book your Delhi cab</h2>
               <p className="text-sm text-gray-600 mt-1">Talk to a booking executive for an instant written quote.</p>
               <div className="mt-4 space-y-2">
                 {[siteConfig.phone.booking1, siteConfig.phone.booking2].map((p) => (
@@ -673,7 +673,7 @@ export default async function BestCabServiceInDelhiPage() {
               <p className="text-xs text-gray-500 mt-3">Support: {siteConfig.phone.support} · {siteConfig.email}</p>
             </div>
             <div className="rounded-2xl border border-gray-200 p-6">
-              <h2 className="text-lg font-bold text-gray-900 mb-3">Taxi from Delhi by state</h2>
+              <h2 className="text-lg font-semibold text-gray-900 mb-3">Taxi from Delhi by state</h2>
               <ul className="space-y-2 text-sm">
                 {[
                   ["Rajasthan", "/taxi/rajasthan-taxi-service-from-delhi"],

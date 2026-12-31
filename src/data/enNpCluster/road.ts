@@ -75,7 +75,7 @@ export const road: NpPage = {
       "For a patient going to hospital, flying is usually the right call even if it costs more. Sitting upright for 28 hours can make a back, heart or kidney problem worse. Ask the doctor before you choose the bus.",
       "Also remember the clock: Delhi is 15 minutes behind Kathmandu."),
     S("Car rental in Delhi for the full trip: per km rates for every vehicle",
-      "If you plan to drive to the border slowly, with a night in Lucknow or Ayodhya, you are really hiring a car by the day. These are the standard outstation rates for 2027.",
+      "If you plan to drive to the border slowly, with a night in Lucknow or [Ayodhya](/en-np/ayodhya-varanasi-from-nepal), you are really hiring a car by the day. These are the standard outstation rates for 2027.",
       fleetTable("np", [3, 4], "250 km a day plus ₹500 daily driver allowance. Fuel, car and driver are included. Longer days are charged per extra km. Tolls, parking, state tax and GST are extra."),
       "**Choosing the right size:** a sedan suits a couple with two bags. For five people going home with gifts, take an Innova Crysta, not an Ertiga. The luggage of returning families is almost always more than they told us on the phone."),
     { photo: img("tour-photos/rumi-darwaza-lucknow-gate-with-traffic.jpg", 454, 440, "Rumi Darwaza, Lucknow", "Tall carved Rumi Darwaza gateway in Lucknow with cars and motorbikes passing below"), ...S("Delhi to Sunauli by road: route, stops and night halt",

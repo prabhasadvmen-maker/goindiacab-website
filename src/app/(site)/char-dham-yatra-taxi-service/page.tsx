@@ -57,14 +57,14 @@ const DHAM_MAPS = [
 function DhamMaps() {
   return (
     <section id="dham-maps" className="scroll-mt-28">
-      <h2 className="text-2xl sm:text-3xl font-black text-dark mb-5">4 Dham Maps: Yamunotri, Gangotri, Kedarnath and Badrinath</h2>
+      <h2 className="text-xl sm:text-2xl font-semibold text-dark mb-5">4 Dham Maps: Yamunotri, Gangotri, Kedarnath and Badrinath</h2>
       <p className="mb-5">Each map shows where the temple is. Open the road route to see the last drive from the night halt.</p>
       <div className="grid gap-5 sm:grid-cols-2">
         {DHAM_MAPS.map((d, i) => (
           <div key={d.name} className="rounded-2xl border border-border overflow-hidden bg-gray-50">
             <iframe title={`${d.name} Dham location map`} src={`https://maps.google.com/maps?q=${d.name}+Temple&z=11&output=embed`} className="w-full h-60" loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
             <div className="p-4">
-              <h3 className="font-black text-dark">{i + 1}. {d.name} Dham Map</h3>
+              <h3 className="font-semibold text-dark">{i + 1}. {d.name} Dham Map</h3>
               <p className="text-xs font-bold text-primary mt-1">{d.from} to {d.to}</p>
               <p className="text-sm mt-2">{d.note}</p>
               <div className="flex flex-wrap gap-x-4 gap-y-1 mt-2 text-sm font-bold text-primary">
@@ -99,7 +99,7 @@ const CITIES = [
 function CityPages() {
   return (
     <section id="from-your-city" className="scroll-mt-28">
-      <h2 className="text-2xl sm:text-3xl font-black text-dark mb-5">Char Dham Yatra Taxi from Your City</h2>
+      <h2 className="text-xl sm:text-2xl font-semibold text-dark mb-5">Char Dham Yatra Taxi from Your City</h2>
       <p className="mb-5">The hill route is the same for everyone, but the way you reach it is not. Open your departure city for travel options, a day wise plan, fare estimate and answers for pilgrims starting there.</p>
       <ul className="grid gap-3 sm:grid-cols-2">
         {CITIES.map(([href, city, note]) => (
@@ -117,11 +117,11 @@ function CityPages() {
 function Directory() {
   return (
     <section id="all-pages" className="scroll-mt-28">
-      <h2 className="text-2xl sm:text-3xl font-black text-dark mb-5">Plan Your Yatra: Routes, Dhams, Vehicles and Guides</h2>
+      <h2 className="text-xl sm:text-2xl font-semibold text-dark mb-5">Plan Your Yatra: Routes, Dhams, Vehicles and Guides</h2>
       <div className="grid gap-5 sm:grid-cols-2">
         {CHAR_DHAM_GROUPS.map((g) => (
           <div key={g.group} className="bg-gray-50 p-5 rounded-xl border border-border">
-            <h3 className="font-black text-dark mb-3">{g.title}</h3>
+            <h3 className="font-semibold text-dark mb-3">{g.title}</h3>
             <ul className="space-y-1.5 text-sm">
               {g.slugs.map((slug) => (
                 <li key={slug}><Link href={charDhamHref(slug)} className="text-primary font-semibold hover:underline">{CHAR_DHAM[slug].label}</Link></li>

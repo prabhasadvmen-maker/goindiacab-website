@@ -74,7 +74,7 @@ const VEHICLES = [
 
 const Group = ({ title, links }: { title: string; links: string[][] }) => (
   <div>
-    <h3 className="text-xl font-black text-dark mb-3">{title}</h3>
+    <h3 className="text-lg font-semibold text-dark mb-3">{title}</h3>
     <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
       {links.map(([href, label, note]) => (
         <li key={href} className="bg-gray-50 p-4 rounded-xl border border-border">
@@ -92,7 +92,7 @@ export default function Page() {
       c={config}
       afterMap={
         <section id="choose-trip" className="scroll-mt-28">
-          <h2 className="text-2xl sm:text-3xl font-black text-dark mb-5">Choose Your Route or Vehicle from Haridwar</h2>
+          <h2 className="text-xl sm:text-2xl font-semibold text-dark mb-5">Choose Your Route or Vehicle from Haridwar</h2>
           <p className="mb-5">This page covers the full four Dham circuit. If you plan one or two Dhams, or want details on a particular vehicle, open the matching page below.</p>
           <div className="space-y-6">
             <Group title="Haridwar to Single Dham and Do Dham" links={ROUTES} />

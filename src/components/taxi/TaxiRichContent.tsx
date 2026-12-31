@@ -14,7 +14,7 @@ function Blocks({ blocks, id }: { blocks: Block[]; id: string }) {
     <>
       {blocks.map((b, i) => {
         if (b.t === "p") return <p key={i} className="text-gray-text text-lg leading-relaxed mt-4 first:mt-0">{inline(b.text, `${id}p${i}`)}</p>
-        if (b.t === "h3") return <h3 key={i} className="text-xl font-bold text-dark mt-7">{b.text}</h3>
+        if (b.t === "h3") return <h3 key={i} className="text-lg font-semibold text-dark mt-7">{b.text}</h3>
         if (b.t === "ol") {
           return (
             <ol key={i} className="space-y-3 mt-5">
@@ -166,7 +166,7 @@ export function TaxiRichContent({ rich, url, zones, h1 }: { rich: TaxiRich; url:
       <JsonLd data={article} />
 
       <nav aria-label="In this guide" className="rounded-2xl border border-border p-6">
-        <h2 className="text-lg font-bold text-dark">In this guide</h2>
+        <h2 className="text-lg font-semibold text-dark">In this guide</h2>
         <ol className="grid sm:grid-cols-2 gap-x-6 gap-y-2 mt-4">
           {rich.sections.map((s, i) => (
             <li key={s.heading} className="flex gap-3">
@@ -183,7 +183,7 @@ export function TaxiRichContent({ rich, url, zones, h1 }: { rich: TaxiRich; url:
         const hasTable = lastTable >= 0
         return (
           <section key={s.heading} id={anchor(i)} className="flow-root scroll-mt-24">
-            <h2 className="text-3xl font-bold text-dark mb-4">{s.heading}</h2>
+            <h2 className="text-2xl font-semibold text-dark mb-4">{s.heading}</h2>
             {photo && !hasTable && <GuestPhotoFigure photo={photo} />}
             <Blocks blocks={hasTable && photo ? s.blocks.slice(0, lastTable + 1) : s.blocks} id={`s${i}`} />
             {s.slot === "fares" && <FareTables rich={rich} />}
@@ -200,7 +200,7 @@ export function TaxiRichContent({ rich, url, zones, h1 }: { rich: TaxiRich; url:
       })}
 
       <section className="rounded-2xl bg-gray-light border border-border p-6 md:p-8">
-        <h2 className="text-xl md:text-2xl font-bold text-dark">Book a taxi for your {rich.state} trip</h2>
+        <h2 className="text-lg md:text-xl font-semibold text-dark">Book a taxi for your {rich.state} trip</h2>
         <p className="text-gray-text text-lg leading-relaxed mt-3">Use the booking form on this page, or send your plan on WhatsApp and we will reply with the vehicle, the fare breakup and your driver's details.</p>
         <div className="flex flex-col sm:flex-row gap-3 mt-5">
           <a href={WA} className="rounded-xl border border-primary text-primary font-bold px-6 py-3 text-center hover:bg-primary hover:text-white transition">Message us on WhatsApp</a>

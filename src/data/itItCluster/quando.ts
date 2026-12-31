@@ -244,7 +244,7 @@ export const quando: ItPage = {
     S("Auto con autista in India: listino prezzi 2027",
       "Voli e alberghi oscillano con le stagioni, l'**auto con autista in India** no. Potete quindi fissare questa voce del bilancio prima ancora di scegliere il mese. Le due durate in tabella sono quelle che gli italiani ci chiedono più spesso.",
       fleetTable("it", [10, 14], "Prezzo del veicolo completo in ogni mese dell'anno: 250 km al giorno, carburante e autista. Restano fuori pedaggi, soste, tasse statali e GST."),
-      "Dieci giorni si adattano al Rajasthan classico, quattordici lasciano spazio anche al deserto o al Gange. D'estate conviene un modello più grande di quello strettamente necessario: con il caldo, avere aria e spazio cambia l'umore del gruppo.",
+      "Dieci giorni si adattano al Rajasthan classico, quattordici lasciano spazio anche al deserto o al Gange. D'estate conviene un modello più grande di quello strettamente necessario: con il caldo, avere aria e spazio cambia l'umore del [gruppo](/it-it/viaggi-di-gruppo-india).",
       "Per partenze vicine a **Holi (22 marzo 2027)** o **Diwali (29 ottobre 2027)** chiedete la disponibilità con largo anticipo. I minibus grandi sono pochi e vengono prenotati anche dalle famiglie indiane."
     ),
     S("Kerala e Goa: quando andare nel sud dell'India",

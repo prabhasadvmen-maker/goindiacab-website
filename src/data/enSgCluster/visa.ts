@@ -25,7 +25,7 @@ export const visa: ClusterPage = {
       heading: "Who needs an India visa, and which one",
       blocks: [
         p("If you travel on a Singapore passport, you cannot simply arrive in India and get stamped in. You need permission before you board, and for holidays, family visits and short sightseeing trips the usual route is the electronic visa. You apply from home, pay online and receive an **Electronic Travel Authorisation (ETA)** by email. The actual visa is stamped in your passport by immigration when you land."),
-        p("The e-Visa system has several categories. Most readers of this page need the tourist version. A business visitor attending meetings should apply for the e-Business Visa instead, because the purpose you declare should match what you will actually do. There are separate categories for medical treatment, conferences, students and transit. If your reason for travel is unusual, read the official instructions before choosing."),
+        p("The e-Visa system has several categories. Most readers of this page need the tourist version. A [business visitor](/en-sg/delhi-business-travel-airport-transfer) attending meetings should apply for the e-Business Visa instead, because the purpose you declare should match what you will actually do. There are separate categories for medical treatment, conferences, students and transit. If your reason for travel is unusual, read the official instructions before choosing."),
         p("Two groups should stop and check further. Holders of an **OCI card** do not need a new tourist visa, though they still have an arrival form to complete. Singapore permanent residents who hold another country's passport are assessed by that passport, not by their Singapore residency, so the fee and even the eligibility may differ from what you read here."),
         table(
           ["Your situation", "What usually applies"],
@@ -217,7 +217,7 @@ export const visa: ClusterPage = {
       blocks: [
         p("Many journeys from Singapore to India are not holidays in the usual sense. There is a cousin's wedding, a temple visit a grandparent has waited years for, or paperwork at a family home. These trips carry their own planning questions."),
         p("If you hold an **OCI card**, travel with both the card and the passport it is linked to, and check that your details are current with the authorities after renewing a passport. If you do not have OCI and are visiting relatives, the e-Tourist Visa is the usual route for a social visit; do not use it for work."),
-        p("Wedding weeks in Delhi NCR involve several venues and late finishes. A car kept on standby is easier than calling a cab after each function, and elders appreciate a driver who knows where to wait. For long drives to Punjab, Uttar Pradesh or Rajasthan, the same car and driver can stay with you from start to finish."),
+        p("Wedding weeks in Delhi NCR involve several venues and late finishes. A car kept on standby is easier than calling a cab after each function, and elders appreciate a driver who knows where to wait. For long drives to Punjab, Uttar Pradesh or [Rajasthan](/en-sg/jaipur-rajasthan-road-trip), the same car and driver can stay with you from start to finish."),
       ],
     },
     {

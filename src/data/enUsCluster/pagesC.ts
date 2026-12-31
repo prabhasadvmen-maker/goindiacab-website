@@ -233,7 +233,7 @@ export const pagesC: ClusterPage[] = [
         blocks: [
           p("Many business travelers extend a trip with a weekend in Agra or Jaipur. The same driver can take you, and the booking is simple because the airport, the city and the outstation trip are all in one quote. Agra is about four hours away by expressway; read our [Taj Mahal day trip guide](/en-us/delhi-to-taj-mahal-day-trip-for-us-travelers) for a timetable, and remember that the Taj Mahal is closed on Fridays."),
           p("A two-night Jaipur trip fits between a Friday meeting and a Monday morning. See the [Golden Triangle guide](/en-us/golden-triangle-private-driver-for-us-travelers) for drive times and ideas."),
-          p("The photo of a visitor with a local host at Fatehpur Sikri shows the kind of stop that works well on the road between Agra and Jaipur."),
+          p("The photo of a visitor with a local host at Fatehpur Sikri shows the kind of stop that works well on the road between Agra and [Jaipur](/en-us/rajasthan-road-trip-with-driver-for-us-travelers)."),
         ],
       },
       {

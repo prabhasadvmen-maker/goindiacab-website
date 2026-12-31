@@ -11,6 +11,7 @@ import { CabSearchWidget } from "@/src/components/home/CabSearchWidget"
 import { FAQSection } from "@/src/components/faq/FAQSection"
 import { JsonLd } from "@/src/components/seo/JsonLd"
 import { BlockView, inline } from "@/src/components/agra/AgraClusterPage"
+import { ClusterTripLinks } from "@/src/components/common/ClusterTripLinks"
 import { GoldenTriangleEnquiry } from "@/src/components/goldenTriangle/GoldenTriangleEnquiry"
 import { nlNlClusterPages, getNlNlCluster, nlNlClusterHref, NL_HUB_PATH, NL_PUBLISHED } from "@/src/data/nlNlCluster"
 
@@ -130,11 +131,11 @@ export function NlNlClusterPage({ slug }: { slug: string }) {
           />
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mt-6">
             <div className="lg:col-span-7 space-y-4">
-              <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-gray-900 leading-tight">
+              <h1 className="text-[22px] sm:text-2xl lg:text-3xl font-semibold text-gray-900 leading-tight">
                 {page.h1}
                 {page.h1Tagline && <> – <span className="text-primary">{page.h1Tagline}</span></>}
               </h1>
-              <p className="text-gray-600 text-base sm:text-lg leading-relaxed">{inline(page.intro, "intro")}</p>
+              <p className="text-gray-600 text-base sm:text-base leading-relaxed">{inline(page.intro, "intro")}</p>
               <p className="text-sm text-gray-500">Bijgewerkt in december 2026 door het team van {siteConfig.fullName}</p>
               <div className="flex flex-wrap gap-3 pt-1">
                 <a href="#book" className="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-bold px-5 py-3 rounded-xl transition">
@@ -159,7 +160,7 @@ export function NlNlClusterPage({ slug }: { slug: string }) {
             {FACTS.map(([k, v]) => (
               <div key={k} className="rounded-xl border border-primary-100 bg-primary-50 px-4 py-3">
                 <dt className="text-xs font-semibold text-gray-500 uppercase tracking-wide">{k}</dt>
-                <dd className="text-sm sm:text-base font-bold text-gray-900 mt-0.5">{v}</dd>
+                <dd className="text-sm sm:text-base font-semibold text-gray-900 mt-0.5">{v}</dd>
               </div>
             ))}
           </dl>
@@ -170,22 +171,24 @@ export function NlNlClusterPage({ slug }: { slug: string }) {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-10 lg:gap-12">
           <article className="lg:col-span-2 text-gray-700 leading-relaxed">
             <section className="mb-12 rounded-2xl border border-primary/30 bg-gray-light p-6 quick-answer">
-              <p className="text-sm font-bold uppercase tracking-wide text-primary">Kort antwoord</p>
-              <p className="text-xl font-bold text-gray-900 mt-2">{page.quick.q}</p>
-              <p className="mt-2 text-lg">{inline(page.quick.a, "quick")}</p>
+              <p className="text-sm font-semibold uppercase tracking-wide text-primary">Kort antwoord</p>
+              <p className="text-lg font-semibold text-gray-900 mt-2">{page.quick.q}</p>
+              <p className="mt-2 text-base">{inline(page.quick.a, "quick")}</p>
             </section>
 
             {page.sections.map((s, i) => (
               <section key={s.heading} id={anchor(i)} className="mb-12 flow-root scroll-mt-24">
-                <h2 className="text-2xl font-extrabold text-gray-900 mb-4">{s.heading}</h2>
+                <h2 className="text-xl font-semibold text-gray-900 mb-4">{s.heading}</h2>
                 {i === secondAt && figure(second)}
                 {i === thirdAt && figure(third)}
                 {s.blocks.map((b, bi) => <BlockView key={bi} b={b} k={`s${i}b${bi}`} />)}
               </section>
             ))}
 
+            <ClusterTripLinks path={`/nl-nl/${page.slug}`} />
+
             <section className="rounded-2xl border border-primary-100 bg-primary-50 p-6 sm:p-8">
-              <h2 className="text-2xl font-extrabold text-gray-900 text-center">{page.ctaHeading}</h2>
+              <h2 className="text-xl font-semibold text-gray-900 text-center">{page.ctaHeading}</h2>
               <p className="text-gray-600 mt-2 max-w-xl mx-auto text-center">Stuur je data en plaatsen via WhatsApp of gebruik het formulier op deze pagina. Je krijgt het voertuig, de prijsopbouw en het ophaalplan terug. <Link href="/terms-conditions" className="text-primary font-semibold hover:underline">Algemene voorwaarden</Link>.</p>
               <div className="flex flex-col sm:flex-row gap-3 justify-center mt-5">
                 <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center justify-center gap-2 bg-primary hover:bg-primary-dark text-white font-bold px-6 py-3 rounded-xl transition">
@@ -203,13 +206,13 @@ export function NlNlClusterPage({ slug }: { slug: string }) {
 
           <aside className="space-y-6 lg:sticky lg:top-24 self-start">
             <div id="book" className="rounded-2xl border border-primary-100 bg-primary-50 p-6 scroll-mt-24">
-              <p className="text-lg font-bold text-gray-900">Boek je privéchauffeur in India</p>
+              <p className="text-base font-semibold text-gray-900">Boek je privéchauffeur in India</p>
               <p className="text-sm text-gray-600 mt-1 mb-4">Vertel ons je reis; wij sturen een schriftelijke offerte.</p>
               <GoldenTriangleEnquiry trip="Custom plan" topic="reizigers uit Nederland" lang="nl" />
             </div>
 
             <nav aria-label="Meer gidsen voor Nederlanders" className="rounded-2xl border border-gray-200 p-6">
-              <p className="text-lg font-bold text-gray-900 mb-3">Meer voor je reis</p>
+              <p className="text-base font-semibold text-gray-900 mb-3">Meer voor je reis</p>
               <ul className="space-y-2 text-sm">
                 <li>
                   <Link href={NL_HUB_PATH} className="flex items-start gap-2 font-semibold text-primary hover:underline">
@@ -227,7 +230,7 @@ export function NlNlClusterPage({ slug }: { slug: string }) {
             </nav>
 
             <nav aria-label="Op deze pagina" className="rounded-2xl border border-gray-200 p-6">
-              <p className="text-lg font-bold text-gray-900 mb-3">Op deze pagina</p>
+              <p className="text-base font-semibold text-gray-900 mb-3">Op deze pagina</p>
               <ol className="space-y-2 text-sm">
                 {page.sections.map((s, i) => (
                   <li key={s.heading} className="flex gap-2">

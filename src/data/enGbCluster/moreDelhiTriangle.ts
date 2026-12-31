@@ -153,7 +153,7 @@ export const moreTriangle: More = {
     {
       heading: "Is the triangle enough, or should you go elsewhere?",
       blocks: [
-        p("For a first visit it is a sound choice: short legs, good roads by Indian standards, many hotels and three very different cities. It is also busy. If crowds wear you down, consider swapping a day for Orchha-style quiet further afield, the hills at Shimla, or the river at Rishikesh."),
+        p("For a first visit it is a sound choice: short legs, good roads by Indian standards, many hotels and three very different cities. It is also busy. If crowds wear you down, consider swapping a day for Orchha-style quiet further afield, the hills at [Shimla](/en-gb/delhi-to-himachal-uttarakhand-taxi), or the river at Rishikesh."),
         table(
           ["If you like", "Add", "Extra time"],
           [

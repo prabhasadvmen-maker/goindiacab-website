@@ -101,7 +101,7 @@ function JaipurCabServicePage({ locality }: { locality: (typeof cabServiceLocali
       <div className="bg-gray-50 py-12 md:py-16 border-b border-gray-200">
         <Container>
           <Breadcrumb items={[{ label: "Cab Service in Jaipur" }]} />
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mt-4 leading-tight">
+          <h1 className="text-2xl md:text-3xl lg:text-4xl font-semibold text-gray-900 mt-4 leading-tight">
             Cab Service in Jaipur for Local Travel, Sightseeing &amp; Outstation Trips
           </h1>
           <p className="text-gray-600 mt-4 max-w-3xl text-lg leading-relaxed">
@@ -135,7 +135,7 @@ function JaipurCabServicePage({ locality }: { locality: (typeof cabServiceLocali
 
             {/* Section 1: Overview */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">
                 Book a Taxi in Jaipur for City Travel and Sightseeing
               </h2>
               <p className="text-gray-600 leading-relaxed mb-4">
@@ -148,7 +148,7 @@ function JaipurCabServicePage({ locality }: { locality: (typeof cabServiceLocali
 
             {/* Section 2: Services */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-6">
                 Cab Services Available in Jaipur
               </h2>
               <div className="space-y-5">
@@ -190,7 +190,7 @@ function JaipurCabServicePage({ locality }: { locality: (typeof cabServiceLocali
                   },
                 ].map((s) => (
                   <div key={s.title} className="p-6 rounded-2xl border border-gray-100 bg-gray-50">
-                    <h3 className="text-lg font-bold text-gray-900 mb-2 flex items-center gap-2">
+                    <h3 className="text-[17px] font-semibold text-gray-900 mb-2 flex items-center gap-2">
                       <s.icon className="w-5 h-5 text-primary shrink-0" />
                       {s.title}
                     </h3>
@@ -202,7 +202,7 @@ function JaipurCabServicePage({ locality }: { locality: (typeof cabServiceLocali
 
             {/* Section 3: Sightseeing */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">
                 Jaipur Sightseeing Taxi – Places to Visit
               </h2>
               <p className="text-gray-600 leading-relaxed mb-6">
@@ -233,7 +233,7 @@ function JaipurCabServicePage({ locality }: { locality: (typeof cabServiceLocali
 
             {/* Section 4: Outstation Routes */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">
                 Outstation Taxi from Jaipur to Nearby Destinations
               </h2>
               <p className="text-gray-600 leading-relaxed mb-4">
@@ -258,7 +258,7 @@ function JaipurCabServicePage({ locality }: { locality: (typeof cabServiceLocali
 
             {/* Section 5: Vehicle */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">
                 Choose the Right Cab for Your Journey
               </h2>
               <p className="text-gray-600 leading-relaxed mb-6">
@@ -272,7 +272,7 @@ function JaipurCabServicePage({ locality }: { locality: (typeof cabServiceLocali
                   { name: "Tempo Traveller", desc: "For larger groups, enquire about available seating configurations and luggage space. Confirm vehicle availability and route suitability.", seats: "9 to 26 seater options", link: "/tempo-traveller-on-rent-in-delhi", linkLabel: "Tempo Traveller on Rent" },
                 ].map((v) => (
                   <div key={v.name} className="p-5 rounded-xl border border-gray-200 bg-gray-50 flex flex-col gap-2">
-                    <h3 className="font-bold text-gray-900">{v.name}</h3>
+                    <h3 className="font-semibold text-gray-900">{v.name}</h3>
                     <p className="text-sm text-gray-600 leading-relaxed flex-1">{v.desc}</p>
                     <span className="text-xs font-semibold text-primary bg-primary-50 px-3 py-1 rounded-full w-fit">{v.seats}</span>
                     {"link" in v && v.link && (
@@ -287,7 +287,7 @@ function JaipurCabServicePage({ locality }: { locality: (typeof cabServiceLocali
 
             {/* Section 6: Fare */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">
                 Jaipur Taxi Fare – What Affects the Price?
               </h2>
               <p className="text-gray-600 leading-relaxed mb-4">
@@ -295,11 +295,11 @@ function JaipurCabServicePage({ locality }: { locality: (typeof cabServiceLocali
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div className="p-5 rounded-xl border border-gray-200 bg-white">
-                  <h3 className="font-bold text-gray-900 mb-2">Local Bookings</h3>
+                  <h3 className="font-semibold text-gray-900 mb-2">Local Bookings</h3>
                   <p className="text-sm text-gray-600 leading-relaxed">Confirm the included hours and kilometres and the extra-hour or extra-kilometre rate. Ask whether waiting time between stops is charged separately.</p>
                 </div>
                 <div className="p-5 rounded-xl border border-gray-200 bg-white">
-                  <h3 className="font-bold text-gray-900 mb-2">Outstation Trips</h3>
+                  <h3 className="font-semibold text-gray-900 mb-2">Outstation Trips</h3>
                   <p className="text-sm text-gray-600 leading-relaxed">Confirm the minimum kilometre rule, one-way or round-trip calculation, driver allowance and overnight charges. Do not assume fares are all-inclusive unless confirmed in writing.</p>
                 </div>
               </div>
@@ -307,7 +307,7 @@ function JaipurCabServicePage({ locality }: { locality: (typeof cabServiceLocali
 
             {/* Section 7: Why Book */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">
                 Why Book with Go India Cab?
               </h2>
               <p className="text-gray-600 leading-relaxed mb-4">
@@ -331,7 +331,7 @@ function JaipurCabServicePage({ locality }: { locality: (typeof cabServiceLocali
 
             {/* Section 8: How to Book */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">
                 How to Book a Taxi in Jaipur
               </h2>
               <ol className="space-y-3">
@@ -360,7 +360,7 @@ function JaipurCabServicePage({ locality }: { locality: (typeof cabServiceLocali
 
             {/* Final CTA */}
             <section className="p-6 md:p-8 rounded-2xl bg-primary text-white text-center">
-              <h2 className="text-xl md:text-2xl font-bold mb-3">Book Your Jaipur Cab</h2>
+              <h2 className="text-lg md:text-xl font-semibold mb-3">Book Your Jaipur Cab</h2>
               <p className="text-primary-100 mb-6 leading-relaxed">
                 Need a local taxi, sightseeing ride, airport transfer or outstation cab from Jaipur? Share your travel details with Go India Cab and request an available vehicle and fare quote. Review the booking terms before confirming.
               </p>
@@ -485,7 +485,7 @@ async function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceL
           <Breadcrumb items={[{ label: "Cab Service in Delhi" }]} />
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center mt-2">
             <div className="lg:col-span-7">
-              <h1 className="text-3xl md:text-4xl lg:text-[2.75rem] font-bold text-gray-900 mt-4 leading-tight">
+              <h1 className="text-2xl md:text-3xl lg:text-[2.75rem] font-semibold text-gray-900 mt-4 leading-tight">
                 Cab Service in Delhi for Local, Airport &amp; Outstation Travel
               </h1>
               <p className="text-gray-600 mt-4 text-lg leading-relaxed">
@@ -516,7 +516,7 @@ async function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceL
 
             {/* Section 1: Reliable Taxi */}
             <section className="flow-root">
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">
                 Reliable Taxi Service in Delhi for Every Journey
               </h2>
               <DelhiPhoto n={2} />
@@ -530,13 +530,13 @@ async function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceL
 
             {/* Section 2: Services */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-6">
                 Cab Services Available in Delhi
               </h2>
 
               <div className="space-y-6">
                 <div className="p-6 rounded-2xl border border-gray-100 bg-gray-50">
-                  <h3 className="text-xl font-bold text-gray-900 mb-2 flex items-center gap-2">
+                  <h3 className="text-lg font-semibold text-gray-900 mb-2 flex items-center gap-2">
                     <Clock className="w-5 h-5 text-primary" /> Local Cab Service in Delhi
                   </h3>
                   <p className="text-gray-600 leading-relaxed">
@@ -546,7 +546,7 @@ async function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceL
 
                 <div className="p-6 rounded-2xl border border-gray-100 bg-gray-50 flow-root">
                   <DelhiPhoto n={0} />
-                  <h3 className="text-xl font-bold text-gray-900 mb-2 flex items-center gap-2">
+                  <h3 className="text-lg font-semibold text-gray-900 mb-2 flex items-center gap-2">
                     <Plane className="w-5 h-5 text-primary" /> Delhi Airport Taxi Service
                   </h3>
                   <p className="text-gray-600 leading-relaxed">
@@ -555,7 +555,7 @@ async function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceL
                 </div>
 
                 <div className="p-6 rounded-2xl border border-gray-100 bg-gray-50">
-                  <h3 className="text-xl font-bold text-gray-900 mb-2 flex items-center gap-2">
+                  <h3 className="text-lg font-semibold text-gray-900 mb-2 flex items-center gap-2">
                     <CarFront className="w-5 h-5 text-primary" /> Outstation Cab Service from Delhi
                   </h3>
                   <p className="text-gray-600 leading-relaxed">
@@ -564,7 +564,7 @@ async function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceL
                 </div>
 
                 <div className="p-6 rounded-2xl border border-gray-100 bg-gray-50">
-                  <h3 className="text-xl font-bold text-gray-900 mb-2 flex items-center gap-2">
+                  <h3 className="text-lg font-semibold text-gray-900 mb-2 flex items-center gap-2">
                     <Users className="w-5 h-5 text-primary" /> Corporate Cab Service in Delhi
                   </h3>
                   <p className="text-gray-600 leading-relaxed">
@@ -576,7 +576,7 @@ async function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceL
 
             {/* Section 3: Best Outstation */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">
                 Best Cab Service in Delhi for Outstation Travel
               </h2>
               <DelhiPhoto n={1} />
@@ -589,13 +589,13 @@ async function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceL
 
               <div className="clear-both grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div className="p-5 rounded-xl border border-gray-200 bg-white">
-                  <h3 className="font-bold text-gray-900 mb-2">One-Way Cab from Delhi</h3>
+                  <h3 className="font-semibold text-gray-900 mb-2">One-Way Cab from Delhi</h3>
                   <p className="text-sm text-gray-600 leading-relaxed">
                     Need a drop in another city without booking a return journey? Request a one-way cab for your route. Confirm any driver return, toll, permit or other applicable charges in the quote.
                   </p>
                 </div>
                 <div className="p-5 rounded-xl border border-gray-200 bg-white">
-                  <h3 className="font-bold text-gray-900 mb-2">Round-Trip Taxi from Delhi</h3>
+                  <h3 className="font-semibold text-gray-900 mb-2">Round-Trip Taxi from Delhi</h3>
                   <p className="text-sm text-gray-600 leading-relaxed">
                     For a return journey, share both travel dates, pickup and drop points, approximate kilometres and planned halts. Confirm the included kilometres, driver allowance, overnight charges and extra-kilometre rate before booking.
                   </p>
@@ -605,7 +605,7 @@ async function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceL
 
             {/* Section 4: Popular Routes */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">
                 Popular Routes from Delhi
               </h2>
               <p className="text-gray-600 leading-relaxed mb-6">
@@ -627,7 +627,7 @@ async function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceL
 
             {/* Section 5: Vehicle */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">
                 Choose the Right Cab for Your Trip
               </h2>
               <p className="text-gray-600 leading-relaxed mb-6">
@@ -640,7 +640,7 @@ async function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceL
                   { name: "Tempo Traveller", desc: "For group travel, family functions or tours. Check seating layout, luggage space and route suitability before confirming.", seats: "9 to 26 seater options", link: "/tempo-traveller-on-rent-in-delhi", linkLabel: "Tempo Traveller on Rent in Delhi" },
                 ].map((v) => (
                   <div key={v.name} className="p-5 rounded-xl border border-gray-200 bg-gray-50 flex flex-col gap-2">
-                    <h3 className="font-bold text-gray-900">{v.name}</h3>
+                    <h3 className="font-semibold text-gray-900">{v.name}</h3>
                     <p className="text-sm text-gray-600 leading-relaxed flex-1">{v.desc}</p>
                     <span className="text-xs font-semibold text-primary bg-primary-50 px-3 py-1 rounded-full w-fit">{v.seats}</span>
                     {"link" in v && v.link && (
@@ -659,7 +659,7 @@ async function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceL
 
             {/* Section 6: Areas */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">
                 Areas Served Across Delhi NCR
               </h2>
               <p className="text-gray-600 leading-relaxed mb-4">
@@ -673,7 +673,7 @@ async function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceL
                 ))}
               </div>
               {/* Hub links down to every Delhi locality page */}
-              <h3 className="text-xl font-bold text-gray-900 mt-8 mb-4">Cab Service by Delhi Locality</h3>
+              <h3 className="text-lg font-semibold text-gray-900 mt-8 mb-4">Cab Service by Delhi Locality</h3>
               <ul className="grid grid-cols-2 sm:grid-cols-3 gap-x-4 gap-y-2">
                 {[...Object.keys(locationDocContent), "karol-bagh"]
                   .map((s) => ({ s, href: localityHref(s), name: locationDocContent[s]?.area ?? "Karol Bagh" }))
@@ -691,7 +691,7 @@ async function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceL
 
             {/* Section 7: Why Book */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">
                 Why Book with Go India Cab?
               </h2>
               <p className="text-gray-600 leading-relaxed mb-4">
@@ -715,7 +715,7 @@ async function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceL
 
             {/* Section 8: How to Book */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">
                 How to Book a Taxi in Delhi
               </h2>
               <ol className="space-y-3">
@@ -737,7 +737,7 @@ async function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceL
 
             {/* Section 9: Fare */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">
                 Taxi Fare in Delhi – What Should You Check?
               </h2>
               <p className="text-gray-600 leading-relaxed mb-4">
@@ -757,7 +757,7 @@ async function DelhiCabServicePage({ locality }: { locality: (typeof cabServiceL
 
             {/* Final CTA */}
             <section className="p-6 md:p-8 rounded-2xl bg-primary text-white text-center">
-              <h2 className="text-xl md:text-2xl font-bold mb-3">Book Your Delhi Cab Today</h2>
+              <h2 className="text-lg md:text-xl font-semibold mb-3">Book Your Delhi Cab Today</h2>
               <p className="text-primary-100 mb-6 leading-relaxed">
                 Planning a local ride, airport transfer or outstation journey? Share your travel details and request an available cab option. Review the fare and booking conditions before confirming.
               </p>
@@ -843,7 +843,7 @@ function KarolBaghCabServicePage({ locality }: { locality: (typeof cabServiceLoc
       <div className="bg-gray-50 py-12 md:py-16 border-b border-gray-200">
         <Container>
           <Breadcrumb items={[{ label: "Cab Service in Karol Bagh" }]} />
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mt-4 leading-tight">
+          <h1 className="text-2xl md:text-3xl lg:text-4xl font-semibold text-gray-900 mt-4 leading-tight">
             Cab Service in Karol Bagh
           </h1>
           <p className="text-gray-600 mt-4 max-w-3xl text-lg leading-relaxed">
@@ -868,7 +868,7 @@ function KarolBaghCabServicePage({ locality }: { locality: (typeof cabServiceLoc
 
             {/* Services */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">Cab Services Available in Karol Bagh</h2>
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-6">Cab Services Available in Karol Bagh</h2>
               <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
                 {locality.services.map((service, i) => (
                   <li key={i} className="flex items-center gap-2 text-gray-600">
@@ -894,11 +894,11 @@ function KarolBaghCabServicePage({ locality }: { locality: (typeof cabServiceLoc
 
             {/* Book Local Taxi */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Book a Local Taxi in Karol Bagh</h2>
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">Book a Local Taxi in Karol Bagh</h2>
               <p className="text-gray-600 leading-relaxed mb-4">
                 Whether you are travelling from home, a hotel, office or nearby market, request a cab for a point-to-point ride or a planned hourly/day package. Confirm pickup time, waiting allowance, included kilometres and extra-hour or extra-kilometre charges before booking.
               </p>
-              <h3 className="text-xl font-bold text-gray-900 mb-3">Explore Karol Bagh and Nearby Areas</h3>
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">Explore Karol Bagh and Nearby Areas</h3>
               <p className="text-gray-600 leading-relaxed">
                 Karol Bagh is a busy shopping and commercial neighbourhood in Delhi. Ajmal Khan Road and Ghaffar Market are key local destinations. You can also request trips to Connaught Place, India Gate and the Red Fort. For market pickups, agree on a convenient and accessible meeting point with the driver, as some streets may be congested or subject to traffic restrictions.
               </p>
@@ -907,21 +907,21 @@ function KarolBaghCabServicePage({ locality }: { locality: (typeof cabServiceLoc
             {/* Fare Table */}
             {fareTable.length > 0 && (
               <section>
-                <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-2">Local Taxi Packages and Fare in Karol Bagh</h2>
+                <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-2">Local Taxi Packages and Fare in Karol Bagh</h2>
                 <p className="text-gray-600 mb-4 leading-relaxed">
                   Two local rental options are listed: 80 KM / 8 Hours and 100 KM / 10 Hours. Confirm the package price, included distance and duration, extra kilometre and extra hour charges, tolls, parking, driver allowance and applicable taxes before booking.
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
                   <div className="p-5 rounded-xl border border-gray-200 bg-gray-50">
-                    <h3 className="font-bold text-gray-900 mb-2">80 KM / 8 Hours Package</h3>
+                    <h3 className="font-semibold text-gray-900 mb-2">80 KM / 8 Hours Package</h3>
                     <p className="text-sm text-gray-600 leading-relaxed">Suitable for a full day of local travel within Karol Bagh and nearby Delhi areas. Starts at ₹1,600 for a Wagon-R/Santro. Extra kilometre and extra hour charges apply if limits are exceeded.</p>
                   </div>
                   <div className="p-5 rounded-xl border border-gray-200 bg-gray-50">
-                    <h3 className="font-bold text-gray-900 mb-2">100 KM / 10 Hours Package</h3>
+                    <h3 className="font-semibold text-gray-900 mb-2">100 KM / 10 Hours Package</h3>
                     <p className="text-sm text-gray-600 leading-relaxed">More distance and time for longer city itineraries. Starts at ₹2,000 for a Wagon-R/Santro. Confirm extra kilometre rate, extra hour rate and any other applicable charges before booking.</p>
                   </div>
                 </div>
-                <h2 className="text-2xl font-bold text-gray-900 mb-4">Taxi Fare by Vehicle Type</h2>
+                <h2 className="text-xl font-semibold text-gray-900 mb-4">Taxi Fare by Vehicle Type</h2>
                 <div className="overflow-x-auto rounded-xl border border-gray-200">
                   <table className="w-full text-sm">
                     <thead className="bg-primary text-white">
@@ -954,7 +954,7 @@ function KarolBaghCabServicePage({ locality }: { locality: (typeof cabServiceLoc
 
             {/* Market & Attractions */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Cab Service for Karol Bagh Market and Nearby Attractions</h2>
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">Cab Service for Karol Bagh Market and Nearby Attractions</h2>
               <p className="text-gray-600 leading-relaxed">
                 Karol Bagh is a popular shopping and dining area in Delhi. Travellers may need a cab for Ajmal Khan Road, Ghaffar Market and nearby shopping streets, or for onward visits to Connaught Place, India Gate and the Red Fort. Share the exact destination and preferred drop point when booking. During busy periods, a nearby accessible pickup or drop point may be more practical than stopping directly on a crowded market road.
               </p>
@@ -962,7 +962,7 @@ function KarolBaghCabServicePage({ locality }: { locality: (typeof cabServiceLoc
 
             {/* Transfers */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Airport Pickup and Drop from Karol Bagh</h2>
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">Airport Pickup and Drop from Karol Bagh</h2>
               <p className="text-gray-600 leading-relaxed">
                 Request a pickup or drop between Karol Bagh and Delhi Airport (IGI), or book a hotel or railway-station transfer. Share the exact address, terminal or station, travel time, passenger count and luggage details. For airport pickups, provide your flight number and confirm waiting time, parking charges and the meeting point before the journey.
               </p>
@@ -970,7 +970,7 @@ function KarolBaghCabServicePage({ locality }: { locality: (typeof cabServiceLoc
 
             {/* Outstation */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Outstation Taxi from Karol Bagh</h2>
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">Outstation Taxi from Karol Bagh</h2>
               <p className="text-gray-600 leading-relaxed mb-6">
                 Planning a trip outside Delhi? Request an outstation cab to Agra, Jaipur, Chandigarh or other destinations. Share your exact pickup and drop addresses and whether you need a one-way or return journey to receive the correct quote. Outstation fare rules differ from local hourly packages — confirm minimum daily running, driver allowance, tolls, state taxes and parking separately.
               </p>
@@ -986,7 +986,7 @@ function KarolBaghCabServicePage({ locality }: { locality: (typeof cabServiceLoc
 
             {/* Vehicle Options */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Vehicle Options for Families and Groups</h2>
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">Vehicle Options for Families and Groups</h2>
               <p className="text-gray-600 leading-relaxed mb-4">
                 The page lists hatchbacks, sedans, SUVs, Innova models, Tempo Travellers and Urbania vehicles. Choose according to passenger count and luggage. Confirm the exact vehicle model, seating configuration, luggage capacity and availability before booking.
               </p>
@@ -999,7 +999,7 @@ function KarolBaghCabServicePage({ locality }: { locality: (typeof cabServiceLoc
                   { name: "Urbania", desc: "12, 16 or 20 seater options for larger groups requiring more comfort. Confirm availability and route suitability.", seats: "12–20 Seater" },
                 ].map((v) => (
                   <div key={v.name} className="p-5 rounded-xl border border-gray-200 bg-gray-50 flex flex-col gap-2">
-                    <h3 className="font-bold text-gray-900">{v.name}</h3>
+                    <h3 className="font-semibold text-gray-900">{v.name}</h3>
                     <p className="text-sm text-gray-600 leading-relaxed flex-1">{v.desc}</p>
                     <span className="text-xs font-semibold text-primary bg-primary-50 px-3 py-1 rounded-full w-fit">{v.seats}</span>
                   </div>
@@ -1009,7 +1009,7 @@ function KarolBaghCabServicePage({ locality }: { locality: (typeof cabServiceLoc
 
             {/* Why Book */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Why Choose Go India Cab</h2>
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">Why Choose Go India Cab</h2>
               <ul className="space-y-3">
                 {[
                   "Local hourly packages for 80 KM / 8 Hours and 100 KM / 10 Hours.",
@@ -1028,7 +1028,7 @@ function KarolBaghCabServicePage({ locality }: { locality: (typeof cabServiceLoc
 
             {/* How to Book */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">How to Book a Cab in Karol Bagh</h2>
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">How to Book a Cab in Karol Bagh</h2>
               <ol className="space-y-3">
                 {[
                   "Enter your pickup location in Karol Bagh and your destination.",
@@ -1047,7 +1047,7 @@ function KarolBaghCabServicePage({ locality }: { locality: (typeof cabServiceLoc
 
             {/* Nearby Areas */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Popular Places and Pickup Areas Near Karol Bagh</h2>
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">Popular Places and Pickup Areas Near Karol Bagh</h2>
               <div className="flex flex-wrap gap-2">
                 {locality.nearbyAreas.map((area, idx) => (
                   <span key={idx} className="px-4 py-2 bg-gray-100 rounded-full text-sm font-medium text-gray-700 border border-gray-200">{area}</span>
@@ -1064,7 +1064,7 @@ function KarolBaghCabServicePage({ locality }: { locality: (typeof cabServiceLoc
 
             {/* Final CTA */}
             <section className="p-6 md:p-8 rounded-2xl bg-primary text-white text-center">
-              <h2 className="text-xl md:text-2xl font-bold mb-3">Book a Cab in Karol Bagh</h2>
+              <h2 className="text-lg md:text-xl font-semibold mb-3">Book a Cab in Karol Bagh</h2>
               <p className="text-primary-100 mb-6 leading-relaxed">
                 Need a local taxi, airport transfer or outstation cab from Karol Bagh? Share your travel details and request an available vehicle and fare quote. Review the booking terms before confirming.
               </p>
@@ -1124,7 +1124,7 @@ function GenericLocalityPage({ locality }: { locality: (typeof cabServiceLocalit
           <div className="flex flex-col md:flex-row items-center justify-between gap-8">
             <div className="flex-1">
               <Breadcrumb items={[{ label: `Cab Service in ${locality.area}` }]} />
-              <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mt-4">{locality.title}</h1>
+              <h1 className="text-3xl md:text-4xl font-semibold text-gray-900 mt-4">{locality.title}</h1>
               <p className="text-gray-600 mt-4 max-w-2xl text-lg">{locality.description}</p>
             </div>
             <div className="w-full md:w-1/2 lg:w-2/5 flex justify-end">
@@ -1138,7 +1138,7 @@ function GenericLocalityPage({ locality }: { locality: (typeof cabServiceLocalit
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
           <div className="lg:col-span-2 space-y-12">
             <section>
-              <h2 className="text-3xl font-bold text-gray-900 mb-6">About Our Service in {locality.area}</h2>
+              <h2 className="text-2xl font-semibold text-gray-900 mb-6">About Our Service in {locality.area}</h2>
               <p className="text-gray-600 text-lg leading-relaxed mb-6">
                 Go India Cab offers reliable cab services in <strong>{locality.area}, {locality.city}</strong>. Whether you need a local drop, an airport transfer, or an outstation trip from {locality.area}, we have vehicle options to suit your travel needs.
               </p>
@@ -1156,7 +1156,7 @@ function GenericLocalityPage({ locality }: { locality: (typeof cabServiceLocalit
                   <p className="font-bold text-gray-900">Booking Support</p>
                 </div>
               </div>
-              <h3 className="text-2xl font-bold text-gray-900 mb-4">Services Offered</h3>
+              <h3 className="text-xl font-semibold text-gray-900 mb-4">Services Offered</h3>
               <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {locality.services.map((service, index) => (
                   <li key={index} className="flex items-center text-gray-600">
@@ -1166,7 +1166,7 @@ function GenericLocalityPage({ locality }: { locality: (typeof cabServiceLocalit
               </ul>
               {locality.nearbyAreas && locality.nearbyAreas.length > 0 && (
                 <div className="mt-8">
-                  <h3 className="text-2xl font-bold text-gray-900 mb-4">Nearby Areas We Serve</h3>
+                  <h3 className="text-xl font-semibold text-gray-900 mb-4">Nearby Areas We Serve</h3>
                   <div className="flex flex-wrap gap-2">
                     {locality.nearbyAreas.map((area, idx) => (
                       <span key={idx} className="px-4 py-2 bg-gray-100 rounded-full text-sm font-medium text-gray-700 border border-gray-200">{area}</span>

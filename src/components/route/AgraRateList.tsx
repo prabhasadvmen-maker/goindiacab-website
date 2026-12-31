@@ -44,7 +44,7 @@ const rupees = (n: number) => `₹${n.toLocaleString("en-IN")}`;
 export function AgraRateList({ rates, from = "New Delhi", to = "Agra" }: { rates: AgraRates; from?: string; to?: string }) {
   return (
     <section id="rate-list" className="scroll-mt-28">
-      <h2 className="text-2xl sm:text-3xl font-black text-dark mb-2">{from} to {to} Cab Rate List</h2>
+      <h2 className="text-xl sm:text-2xl font-semibold text-dark mb-2">{from} to {to} Cab Rate List</h2>
       <p className="text-sm text-gray-text mb-5">Estimated fares for about {rates.distanceKm} km from {from} to {to}, including driver allowance and GST.</p>
       <div className="overflow-x-auto rounded-2xl border border-border">
         <table className="w-full text-sm text-left">

@@ -154,7 +154,7 @@ export const nlNL: InternationalPage = {
       blocks: [
         ul(
           "**Visum:** Nederlanders hebben een visum nodig; vraag het e-Visum alleen aan via indianvisaonline.gov.in.",
-          "**Reistijd:** vlakte en Rajasthan oktober–maart; bergen maart–juni en september–november.",
+          "**Reistijd:** vlakte en [Rajasthan](/nl-nl/rondreis-rajasthan-met-chauffeur) oktober–maart; bergen maart–juni en september–november.",
           "**Water:** alleen flessenwater of gefilterd.",
           "**Fooi:** niet verplicht; na een meerdaagse reis is een fooi voor de chauffeur gebruikelijk als je tevreden bent.",
           "**Kleding:** schouders en knieën bedekt in tempels; schoenen uit bij de ingang.",
@@ -179,7 +179,7 @@ export const nlNL: InternationalPage = {
       kind: "other",
       heading: "Zo ziet de weg eruit",
       blocks: [
-        p("De **Yamuna Expressway** naar Agra is breed en snel. De **NH-48** naar Jaipur is druk met vrachtwagens en vaak in onderhoud. Landwegen in Rajasthan gaan door dorpen en zijn trager. Buiten de snelwegen rijd je gemiddeld 50–60 km/u, pauzes inbegrepen."),
+        p("De **Yamuna Expressway** naar [Agra](/nl-nl/taxi-delhi-agra) is breed en snel. De **NH-48** naar Jaipur is druk met vrachtwagens en vaak in onderhoud. Landwegen in Rajasthan gaan door dorpen en zijn trager. Buiten de snelwegen rijd je gemiddeld 50–60 km/u, pauzes inbegrepen."),
         p("Toeteren hoort erbij: het betekent \"let op, ik ben er\", niet dat iemand boos is. We vermijden 's nachts rijden op doorgaande wegen (vrachtverkeer, slechte verlichting, wintermist) en vertrekken liever vroeg uit de grote steden: dat scheelt vaak een uur."),
       ],
     },

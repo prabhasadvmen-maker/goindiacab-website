@@ -15,7 +15,7 @@ export default function PrivacyPolicyPage() {
       <div className="bg-gray-light py-12 md:py-16 border-b border-border">
         <Container>
           <Breadcrumb items={[{ label: "Privacy Policy" }]} />
-          <h1 className="text-4xl md:text-5xl font-bold text-dark mt-4">Privacy <span className="text-primary">Policy</span></h1>
+          <h1 className="text-3xl md:text-4xl font-semibold text-dark mt-4">Privacy <span className="text-primary">Policy</span></h1>
         </Container>
       </div>
 

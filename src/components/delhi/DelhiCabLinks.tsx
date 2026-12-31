@@ -128,7 +128,7 @@ export function DelhiCabLinks() {
     <>
       {GROUPS.map((g) => (
         <section key={g.title}>
-          <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-2">{g.title}</h2>
+          <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-2">{g.title}</h2>
           <p className="text-gray-600 mb-4">{g.note}</p>
           {g.title.includes("International") && (
             <p className="text-gray-600 mb-4">

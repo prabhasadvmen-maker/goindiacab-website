@@ -27,7 +27,7 @@ export const enCA: InternationalPage = {
       kind: "intro",
       heading: "From Canada to India: what most trips look like",
       blocks: [
-        p("Canada is home to one of the largest Indian diasporas in the world, with especially strong roots in **Punjab**. For many Canadian families, a trip to India means landing in Delhi after a very long flight, driving six to eight hours to a village near Ludhiana, Jalandhar, Moga or Amritsar, and spending weeks with relatives, often around a **wedding** or a festival. Others are first-time visitors heading for the **Taj Mahal** and **Rajasthan**, or travellers continuing to the Himalayas."),
+        p("Canada is home to one of the largest Indian diasporas in the world, with especially strong roots in **Punjab**. For many Canadian families, a trip to India means landing in Delhi after a very long flight, driving six to eight hours to a village near [Ludhiana](/en-ca/delhi-to-punjab-nri-taxi), Jalandhar, Moga or Amritsar, and spending weeks with relatives, often around a **wedding** or a festival. Others are first-time visitors heading for the **Taj Mahal** and **Rajasthan**, or travellers continuing to the Himalayas."),
         p("These journeys work best with a **pre-booked car and professional driver**. After a long-haul flight nobody wants to haggle at the kerb or drive on Indian highways themselves. **Go India Cab** is a Delhi-based taxi company: we provide the car, the driver and a written fare in rupees. We are not a travel agency and do not book flights or hotels. Our booking team speaks English and Hindi; ask when booking if you need a driver with good English or one who speaks Punjabi."),
       ],
     },
@@ -97,7 +97,7 @@ export const enCA: InternationalPage = {
       heading: "Sightseeing during your trip",
       blocks: [
         h3("Amritsar"),
-        p("The Golden Temple, Jallianwala Bagh and the evening ceremony at the Attari–Wagah border, about 30 km from the city."),
+        p("The [Golden Temple](/en-ca/golden-temple-amritsar-from-delhi), Jallianwala Bagh and the evening ceremony at the Attari–Wagah border, about 30 km from the city."),
         h3("Agra and the Taj Mahal"),
         p("About 230 km from Delhi. **The Taj Mahal is closed on Fridays.** Foreign passport holders pay ₹1,100 plus ₹200 for the main mausoleum; if you hold an OCI card, check at the counter which fee applies. See the [Delhi to Agra one-day trip guide](/delhi-to-agra-one-day-trip-guide)."),
         h3("Jaipur"),
@@ -151,7 +151,7 @@ export const enCA: InternationalPage = {
       blocks: [
         p("Fares are in **Indian rupees**; your bank converts card payments to Canadian dollars. A small advance confirms the booking and the balance is paid as agreed in your confirmation. The booking page shows the available payment methods; if your card is declined, message us on [WhatsApp](" + WA + ")."),
         ul(
-          "**Visa or OCI:** Canadian citizens need a visa or an OCI card; check current rules on the official portals before travelling.",
+          "**Visa or OCI:** Canadian citizens need a [visa](/en-ca/india-visa-for-canadians) or an OCI card; check current rules on the official portals before travelling.",
           "**Winter in Punjab:** December and January are cold and foggy; nights can approach freezing in rural areas, and fog slows highway driving.",
           "**Driving after dark:** we plan long drives to reach villages in daylight wherever possible.",
           "**Cash:** carry rupees for small purchases in villages.",

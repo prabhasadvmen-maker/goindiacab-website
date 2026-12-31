@@ -23,7 +23,7 @@ export function UttarakhandRouteLinks({ self }: { self?: string }) {
   const items = ROUTES.filter((r) => !self || !r.label.toLowerCase().includes(`delhi to ${self.toLowerCase()}`))
   return (
     <section>
-      <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Other Uttarakhand Cab Routes from Delhi</h2>
+      <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">Other Uttarakhand Cab Routes from Delhi</h2>
       <p className="text-gray-600 mb-4">Planning more than one stop? Combine the hills, the ghats and the parks of Uttarakhand using the same car and driver.</p>
       <ol className="space-y-3">
         {items.map((r, i) => (

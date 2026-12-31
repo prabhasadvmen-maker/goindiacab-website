@@ -18,7 +18,7 @@ export const moreSections: InternationalPage["sections"] = [
     kind: "other",
     heading: "NRI taxi for Canadians: what the words actually mean",
     blocks: [
-      p("People in Brampton, Surrey or Calgary often search for an **NRI taxi** when they plan a visit home. It is not a special category of vehicle. It means a car and driver arranged from abroad, usually to collect a family at Delhi Airport and drive them straight to their town in Punjab, Haryana or Himachal."),
+      p("People in Brampton, Surrey or Calgary often search for an **NRI taxi** when they plan a visit home. It is not a special category of vehicle. It means a car and driver arranged from abroad, usually to collect a family at [Delhi Airport](/en-ca/delhi-airport-taxi-from-canada) and drive them straight to their town in Punjab, Haryana or Himachal."),
       p("What makes such a booking different from hailing a cab is the planning. The flight number is known, the number of suitcases is counted, the village is located on a map and somebody in India is ready to receive the travellers. When those four things are settled in advance, a long journey becomes a quiet one."),
       p("Many of the passengers are not tourists at all. They are grandparents flying for the winter, parents bringing children to meet relatives, or a son coming at short notice because someone is unwell. Tell us the reason if it affects timing, and we will plan around it."),
     ],
@@ -109,7 +109,7 @@ export const moreSections: InternationalPage["sections"] = [
     kind: "other",
     heading: "Agra, Rishikesh and the hills as side trips",
     blocks: [
-      p("A **Delhi to Agra cab** makes the Taj Mahal possible in one long day; a one-way sedan is ₹3,774 and a same-day return starts at ₹5,311. See [Delhi to Agra cab service](/delhi-to-agra-cab-service), and remember the monument is closed on Fridays."),
+      p("A **Delhi to Agra cab** makes the [Taj Mahal](/en-ca/golden-triangle-tour-from-canada) possible in one long day; a one-way sedan is ₹3,774 and a same-day return starts at ₹5,311. See [Delhi to Agra cab service](/delhi-to-agra-cab-service), and remember the monument is closed on Fridays."),
       p("A **Delhi to Rishikesh cab** takes five to seven hours and suits a two or three night break by the Ganges. Haridwar is on the way for families with rites to perform. Shimla and Dharamshala are reachable from Punjab towns more easily than from Delhi, which makes them natural outings during a long stay."),
     ],
   },

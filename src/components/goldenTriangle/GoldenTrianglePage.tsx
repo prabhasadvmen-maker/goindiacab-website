@@ -172,7 +172,7 @@ function ExtensionLinks({ slug, showAll = false }: { slug: string; showAll?: boo
   const picks = showAll ? all : [...exts].sort(() => rnd() - 0.5)
   return (
     <section className="mb-12" aria-label="Golden Triangle add-on trips">
-      <h2 className="text-2xl font-extrabold text-gray-900 mb-4">Make Your Golden Triangle Longer</h2>
+      <h2 className="text-xl font-semibold text-gray-900 mb-4">Make Your Golden Triangle Longer</h2>
       <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
         {picks.map((s) => (
           <li key={s}>
@@ -190,13 +190,13 @@ function ExtensionLinks({ slug, showAll = false }: { slug: string; showAll?: boo
 function ClusterHub() {
   return (
     <section id="golden-triangle-pages" className="mb-12 scroll-mt-24">
-      <h2 className="text-2xl font-extrabold text-gray-900 mb-4">Golden Triangle Pages: Routes, Itineraries, Airports and Cars</h2>
+      <h2 className="text-xl font-semibold text-gray-900 mb-4">Golden Triangle Pages: Routes, Itineraries, Airports and Cars</h2>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
         {GT_GROUPS.map((g) => {
           const Icon = GROUP_ICON[g.group]
           return (
             <div key={g.group} className="rounded-2xl border border-gray-200 p-5">
-              <h3 className="flex items-center gap-2 text-lg font-bold text-gray-900 mb-3">
+              <h3 className="flex items-center gap-2 text-[17px] font-semibold text-gray-900 mb-3">
                 <Icon className="w-5 h-5 text-primary" aria-hidden="true" /> {g.title}
               </h3>
               <ul className="space-y-2 text-sm">
@@ -238,8 +238,8 @@ export function GoldenTrianglePage({ slug }: { slug: string }) {
           <Breadcrumb items={crumbs} />
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mt-6">
             <div className="lg:col-span-7 space-y-4">
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-tight">{p.h1}</h1>
-              {p.intro.map((t, i) => <p key={i} className="text-gray-600 text-base sm:text-lg leading-relaxed">{inline(t, `intro${i}`)}</p>)}
+              <h1 className="text-2xl sm:text-3xl lg:text-4xl font-semibold text-gray-900 leading-tight">{p.h1}</h1>
+              {p.intro.map((t, i) => <p key={i} className="text-gray-600 text-base sm:text-base leading-relaxed">{inline(t, `intro${i}`)}</p>)}
               <div className="flex flex-wrap gap-3 pt-1">
                 <a href="#book" className="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-bold px-5 py-3 rounded-xl transition">
                   <CalendarCheck className="w-4 h-4" aria-hidden="true" /> Book Your Taxi
@@ -264,7 +264,7 @@ export function GoldenTrianglePage({ slug }: { slug: string }) {
             {p.facts.map(([k, v]) => (
               <div key={k} className="rounded-xl border border-primary-100 bg-primary-50 px-4 py-3">
                 <dt className="text-xs font-semibold text-gray-500 uppercase tracking-wide">{k}</dt>
-                <dd className="text-sm sm:text-base font-bold text-gray-900 mt-0.5">{v}</dd>
+                <dd className="text-sm sm:text-base font-semibold text-gray-900 mt-0.5">{v}</dd>
               </div>
             ))}
           </dl>
@@ -287,8 +287,8 @@ export function GoldenTrianglePage({ slug }: { slug: string }) {
                   <section key={s.h2} id={s.id} className={`relative pl-7 sm:pl-9 scroll-mt-24 ${hasNext ? "pb-10" : "mb-12"}`}>
                     {hasNext && <span aria-hidden="true" className="absolute left-[7px] top-6 bottom-0 w-px bg-primary-200" />}
                     <span aria-hidden="true" className="absolute left-0 top-1.5 h-[15px] w-[15px] rounded-full bg-primary-dark ring-4 ring-primary-100" />
-                    <p className="text-xs font-bold uppercase tracking-[0.16em] text-primary-dark">Day {dm[1]} of {total}</p>
-                    <h2 className="mt-1 mb-3 text-xl sm:text-2xl font-extrabold leading-snug text-gray-900">{s.h2}</h2>
+                    <p className="text-xs font-semibold uppercase tracking-[0.16em] text-primary-dark">Day {dm[1]} of {total}</p>
+                    <h2 className="mt-1 mb-3 text-lg sm:text-xl font-semibold leading-snug text-gray-900">{s.h2}</h2>
                     {rowPhotos.length > 0 && (
                       <div className={`mb-4 grid grid-cols-1 gap-4 ${rowPhotos.length > 2 ? "sm:grid-cols-3" : "sm:grid-cols-2"}`}>
                         {rowPhotos.map((m) => (
@@ -317,7 +317,7 @@ export function GoldenTrianglePage({ slug }: { slug: string }) {
               }
               return (
               <section key={s.h2} id={s.id} className={`mb-12 flow-root scroll-mt-24${si === 0 ? " quick-answer" : ""}`}>
-                <h2 className="text-2xl font-extrabold text-gray-900 mb-4">{s.h2}</h2>
+                <h2 className="text-xl font-semibold text-gray-900 mb-4">{s.h2}</h2>
                 {(() => {
                   const ph = p.photos?.filter((f) => f.section === s.h2) ?? []
                   if (ph.length > 1) {
@@ -357,14 +357,14 @@ export function GoldenTrianglePage({ slug }: { slug: string }) {
             {["golden-triangle-with-lucknow-cab", "golden-triangle-with-varanasi-cab", "golden-triangle-with-ayodhya-cab", "golden-triangle-with-fatehpur-sikri-cab", "agra-to-jaipur-taxi", "agra-to-delhi-taxi"].includes(slug) && <div className="mb-12"><UpCityLinks /></div>}
 
             <section className="mb-12">
-              <h2 className="text-2xl font-extrabold text-gray-900 mb-4">Summary</h2>
+              <h2 className="text-xl font-semibold text-gray-900 mb-4">Summary</h2>
               <p>{inline(p.conclusion, "concl")}</p>
               <p className="mt-3">{inline("For a local taxi at the middle stop of the circuit, with Taj Mahal sunrise cabs, airport and station transfers and a live rate list, see our [cab service in Agra](/popular-routes/cab-service-in-agra), for the Pink City see [cab service in Jaipur](/popular-routes/cab-service-in-jaipur), and for the holy city of Kashi see [cab service in Varanasi](/popular-routes/cab-service-in-varanasi).", "agra-hub")}</p>
               <p className="mt-3">{inline("For local rides, airport transfers and other trips from the capital, see our [cab service in Delhi](/cab-service-in-delhi).", "delhi-hub")}</p>
             </section>
 
             <section className="rounded-2xl border border-primary-100 bg-primary-50 p-6 sm:p-8">
-              <h2 className="text-2xl font-extrabold text-gray-900 text-center">Book Your Golden Triangle Taxi</h2>
+              <h2 className="text-xl font-semibold text-gray-900 text-center">Book Your Golden Triangle Taxi</h2>
               <p className="text-gray-600 mt-2 max-w-xl mx-auto text-center">
                 {BOOK_NOTE[Math.max(0, GOLDEN_TRIANGLE_SLUGS.indexOf(slug)) % BOOK_NOTE.length](p.label)}{" "}
                 <Link href="/terms-conditions" className="text-primary font-semibold hover:underline">Terms &amp; Conditions</Link>.
@@ -385,13 +385,13 @@ export function GoldenTrianglePage({ slug }: { slug: string }) {
 
           <aside className="space-y-6 lg:sticky lg:top-24 self-start">
             <div id="book" className="rounded-2xl border border-primary-100 bg-primary-50 p-6 scroll-mt-24">
-              <p className="text-lg font-bold text-gray-900">Book your Golden Triangle taxi</p>
+              <p className="text-base font-semibold text-gray-900">Book your Golden Triangle taxi</p>
               <p className="text-sm text-gray-600 mt-1 mb-4">Tell us the trip; we reply with a written quote.</p>
               <GoldenTriangleEnquiry {...p.form} />
             </div>
 
             <nav aria-label="Related Golden Triangle pages" className="rounded-2xl border border-gray-200 p-6">
-              <p className="text-lg font-bold text-gray-900 mb-3">{isPillar ? "Start with a route" : "More for your trip"}</p>
+              <p className="text-base font-semibold text-gray-900 mb-3">{isPillar ? "Start with a route" : "More for your trip"}</p>
               <ul className="space-y-2 text-sm">
                 {!isPillar && (
                   <li>
@@ -422,7 +422,7 @@ export function GoldenTrianglePage({ slug }: { slug: string }) {
         <section className="bg-gray-light border-t border-border py-10">
           <Container>
             <div className="max-w-5xl mx-auto">
-              <h2 className="text-xl font-bold text-dark">{p.label}: private car with driver for international visitors</h2>
+              <h2 className="text-lg font-semibold text-dark">{p.label}: private car with driver for international visitors</h2>
               <p className="text-gray-text mt-2">
                 Choose the page for your country, or see all on <Link href="/international-cab-service" className="font-semibold text-primary hover:underline">international cab service in India</Link> and{" "}
                 <Link href="/go-india-cab-the-perfect-travel-partner-for-nris-and-international-tourists" className="font-semibold text-primary hover:underline">cabs for NRIs and foreign tourists</Link>.

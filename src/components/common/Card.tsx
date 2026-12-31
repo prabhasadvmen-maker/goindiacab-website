@@ -30,7 +30,7 @@ export function Card({ image, title, description, link, badge, className }: Card
         )}
       </div>
       <div className="p-6 flex flex-col flex-grow">
-        <h3 className="text-xl font-bold text-[#2d3748] mb-2 group-hover:text-primary transition">{title}</h3>
+        <h3 className="text-lg font-semibold text-[#2d3748] mb-2 group-hover:text-primary transition">{title}</h3>
         {description && <p className="text-gray-text font-medium text-sm mb-4 line-clamp-3">{description}</p>}
         {link && (
           <span className="inline-flex items-center text-primary font-bold text-sm transition mt-auto">

@@ -122,13 +122,13 @@ export function EnLkClusterPage({ slug }: { slug: string }) {
           />
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mt-6">
             <div className="lg:col-span-7 space-y-4">
-              <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-gray-900 leading-tight text-balance">
+              <h1 className="text-[22px] sm:text-2xl lg:text-3xl font-semibold text-gray-900 leading-tight text-balance">
                 {page.h1}
                 {page.h1Tagline && (page.h1Stacked
                   ? <>{page.h1Plain ? " " : ": "}<span className="block text-primary mt-1">{page.h1Tagline}</span></>
                   : <> – <span className="text-primary">{page.h1Tagline}</span></>)}
               </h1>
-              <p className="text-gray-600 text-base sm:text-lg leading-relaxed">{inline(page.intro, "intro")}</p>
+              <p className="text-gray-600 text-base sm:text-base leading-relaxed">{inline(page.intro, "intro")}</p>
               <p className="text-sm text-gray-500">Updated December 2026 by the {siteConfig.fullName} team</p>
               <div className="flex flex-wrap gap-3 pt-1">
                 <a href="#book" className="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-bold px-5 py-3 rounded-xl transition">
@@ -154,7 +154,7 @@ export function EnLkClusterPage({ slug }: { slug: string }) {
             {FACTS.map(([k, v]) => (
               <div key={k} className="rounded-xl border border-primary-100 bg-primary-50 px-4 py-3">
                 <dt className="text-xs font-semibold text-gray-500 uppercase tracking-wide">{k}</dt>
-                <dd className="text-sm sm:text-base font-bold text-gray-900 mt-0.5">{v}</dd>
+                <dd className="text-sm sm:text-base font-semibold text-gray-900 mt-0.5">{v}</dd>
               </div>
             ))}
           </dl>
@@ -165,21 +165,21 @@ export function EnLkClusterPage({ slug }: { slug: string }) {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-10 lg:gap-12">
           <article className="lg:col-span-2 text-gray-700 leading-relaxed">
             <section className="mb-12 rounded-2xl border border-primary/30 bg-gray-light p-6 quick-answer">
-              <p className="text-sm font-bold uppercase tracking-wide text-primary">Quick answer</p>
-              <p className="text-xl font-bold text-gray-900 mt-2">{page.quick.q}</p>
-              <p className="mt-2 text-lg">{inline(page.quick.a, "quick")}</p>
+              <p className="text-sm font-semibold uppercase tracking-wide text-primary">Quick answer</p>
+              <p className="text-lg font-semibold text-gray-900 mt-2">{page.quick.q}</p>
+              <p className="mt-2 text-base">{inline(page.quick.a, "quick")}</p>
             </section>
 
             {page.sections.map((s, i) => (
               <section key={s.heading} id={anchor(i)} className="mb-12 flow-root scroll-mt-24">
-                <h2 className="text-2xl font-extrabold text-gray-900 mb-4">{s.heading}</h2>
+                <h2 className="text-xl font-semibold text-gray-900 mb-4">{s.heading}</h2>
                 {s.photo && figure(s.photo)}
                 {s.blocks.map((b, bi) => <BlockView key={bi} b={b} k={`s${i}b${bi}`} />)}
               </section>
             ))}
 
             <section className="mb-12">
-              <h2 className="text-2xl font-extrabold text-gray-900 mb-4">More India guides for Sri Lankans</h2>
+              <h2 className="text-xl font-semibold text-gray-900 mb-4">More India guides for Sri Lankans</h2>
               <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 {[
                   { href: LK_HUB_PATH, title: "Private car in India for Sri Lankan travellers", note: "Main page: rates, routes, airport pickup and booking for travellers from Sri Lanka" },
@@ -196,7 +196,7 @@ export function EnLkClusterPage({ slug }: { slug: string }) {
             </section>
 
             <section className="rounded-2xl border border-primary-100 bg-primary-50 p-6 sm:p-8">
-              <h2 className="text-2xl font-extrabold text-gray-900 text-center">{page.ctaHeading}</h2>
+              <h2 className="text-xl font-semibold text-gray-900 text-center">{page.ctaHeading}</h2>
               <p className="text-gray-600 mt-2 max-w-xl mx-auto text-center">Send your dates and places on WhatsApp, or use the form on this page. We reply with the car, a clear price and your pickup plan. <Link href="/terms-conditions" className="text-primary font-semibold hover:underline">Terms &amp; Conditions</Link>.</p>
               <div className="flex flex-col sm:flex-row gap-3 justify-center mt-5">
                 <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center justify-center gap-2 bg-primary hover:bg-primary-dark text-white font-bold px-6 py-3 rounded-xl transition">
@@ -214,13 +214,13 @@ export function EnLkClusterPage({ slug }: { slug: string }) {
 
           <aside className="space-y-6 lg:sticky lg:top-24 self-start">
             <div id="book" className="rounded-2xl border border-primary-100 bg-primary-50 p-6 scroll-mt-24">
-              <p className="text-lg font-bold text-gray-900">Book your car and driver in India</p>
+              <p className="text-base font-semibold text-gray-900">Book your car and driver in India</p>
               <p className="text-sm text-gray-600 mt-1 mb-4">Tell us the trip; we reply with a written quote.</p>
               <GoldenTriangleEnquiry trip="Custom plan" topic="Sri Lankan travellers" />
             </div>
 
             <nav aria-label="More guides for Sri Lankan travellers" className="rounded-2xl border border-gray-200 p-6">
-              <p className="text-lg font-bold text-gray-900 mb-3">More for your trip</p>
+              <p className="text-base font-semibold text-gray-900 mb-3">More for your trip</p>
               <ul className="space-y-2 text-sm">
                 <li>
                   <Link href={LK_HUB_PATH} className="flex items-start gap-2 font-semibold text-primary hover:underline">
@@ -238,7 +238,7 @@ export function EnLkClusterPage({ slug }: { slug: string }) {
             </nav>
 
             <nav aria-label="In this guide" className="rounded-2xl border border-gray-200 p-6">
-              <p className="text-lg font-bold text-gray-900 mb-3">In this guide</p>
+              <p className="text-base font-semibold text-gray-900 mb-3">In this guide</p>
               <ol className="space-y-2 text-sm">
                 {page.sections.map((s, i) => (
                   <li key={s.heading} className="flex gap-2">

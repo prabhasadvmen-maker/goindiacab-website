@@ -139,7 +139,7 @@ export const gruppo: ItPage = {
         ],
         "Distanze e durate indicative. Il volo interno si compra a parte. Il ritorno a vuoto del minibus verso Delhi viene chiarito nel preventivo."
       ),
-      "Un **tour dell'India del Nord** con Varanasi piace a chi cerca architettura, spiritualità e villaggi. Orchha è la sorpresa del percorso: palazzi silenziosi, un fiume e pochissimi pullman. Khajuraho conserva templi scolpiti di circa mille anni fa.",
+      "Un **tour dell'India del Nord** con [Varanasi](/it-it/varanasi-cosa-vedere) piace a chi cerca architettura, spiritualità e villaggi. Orchha è la sorpresa del percorso: palazzi silenziosi, un fiume e pochissimi pullman. Khajuraho conserva templi scolpiti di circa mille anni fa.",
       "È un itinerario più impegnativo del precedente. Il giorno 8 è lungo e alcune strade sono lente. Se nel gruppo ci sono persone che soffrono l'auto, potete volare direttamente da Delhi a Varanasi e rinunciare a Khajuraho.",
       "Con quindici giorni aggiungete due notti a Jaipur prima di Agra e una giornata senza programma a Varanasi. Altri percorsi sono nella guida al [tour dell'India del Nord](/it-it/tour-india-del-nord)."
     ),
@@ -210,7 +210,7 @@ export const gruppo: ItPage = {
     ) },
     { photo: img("uae/friends-rafting-himalayan-river-india", "Rafting con gli amici sul fiume", "Quattro amici con giubbotti di salvataggio su un gommone in un fiume himalayano"), ...S("Viaggi avventura di gruppo: Rishikesh e Himalaya",
       "Per un **viaggio avventura in India** la meta più facile da Delhi è Rishikesh: circa 240 km, rafting sul Gange, camminate e una giornata di yoga per recuperare. Bastano tre o quattro giorni.",
-      "Le discese in gommone si fermano di norma durante il monsone, da luglio a settembre, quando il fiume è troppo alto. Scegliete un operatore autorizzato, controllate casco e giubbotto e verificate che la vostra assicurazione copra gli sport d'acqua.",
+      "Le discese in gommone si fermano di norma durante il [monsone](/it-it/quando-andare-in-india), da luglio a settembre, quando il fiume è troppo alto. Scegliete un operatore autorizzato, controllate casco e giubbotto e verificate che la vostra assicurazione copra gli sport d'acqua.",
       "Con sette o otto giorni potete salire verso **Shimla e Manali**. Le strade di montagna sono strette e piene di curve: per dieci persone, due Innova sono più pratiche di un minibus. In inverno la neve può chiudere i passi, in estate le frane rallentano il traffico.",
       "Per il **Ladakh** serve un discorso a parte. Si atterra a Leh, a circa 3.500 metri, e si resta fermi almeno due giorni per abituarsi alla quota. Non inseritelo in fondo a un tour già pieno."
     ) },

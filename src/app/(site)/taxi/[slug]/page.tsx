@@ -80,7 +80,7 @@ export default async function OutstationRoutePage({ params }: { params: Promise<
           />
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center mt-4">
             <div>
-              <h1 className="text-4xl md:text-5xl font-bold text-dark mb-6">{h1}</h1>
+              <h1 className="text-3xl md:text-4xl font-semibold text-dark mb-6">{h1}</h1>
               <p className="text-gray-text text-lg leading-relaxed mb-6">{heroText}</p>
 
               <div className="grid grid-cols-2 gap-4 mb-8">
@@ -133,7 +133,7 @@ export default async function OutstationRoutePage({ params }: { params: Promise<
             {/* Hub → destination pages (each destination links back here) */}
             {hubDestinations(route.slug).length > 0 && (
               <section aria-labelledby="hub-destinations">
-                <h2 id="hub-destinations" className="text-3xl font-bold text-dark mb-3">
+                <h2 id="hub-destinations" className="text-2xl font-semibold text-dark mb-3">
                   Delhi to {HUB_DESTINATIONS[route.slug].state} Cab Routes
                 </h2>
                 <p className="text-gray-text mb-6">
@@ -172,7 +172,7 @@ export default async function OutstationRoutePage({ params }: { params: Promise<
               <div className="space-y-12">
                 {route.contentSections.map((section, index) => (
                   <section key={index} className="scroll-mt-20">
-                    <h2 className="text-3xl font-bold text-dark mb-6">{section.title}</h2>
+                    <h2 className="text-2xl font-semibold text-dark mb-6">{section.title}</h2>
 
                     {section.content && (
                       <div className="prose prose-lg max-w-none text-gray-text leading-relaxed">
@@ -186,7 +186,7 @@ export default async function OutstationRoutePage({ params }: { params: Promise<
                       <div className="mt-8 space-y-6">
                         {section.subsections.map((subsection, subIndex) => (
                           <div key={subIndex} className="bg-gray-50 p-6 rounded-xl border border-border">
-                            <h3 className="text-2xl font-bold text-dark mb-4">{subsection.title}</h3>
+                            <h3 className="text-xl font-semibold text-dark mb-4">{subsection.title}</h3>
                             {subsection.content && (
                               <div className="prose prose-lg max-w-none text-gray-text leading-relaxed">
                                 {subsection.content.split("\n").map((paragraph, pIndex) => (
@@ -204,7 +204,7 @@ export default async function OutstationRoutePage({ params }: { params: Promise<
             ) : (
               <>
                 <section>
-                  <h2 className="text-3xl font-bold text-dark mb-6">About the Route</h2>
+                  <h2 className="text-2xl font-semibold text-dark mb-6">About the Route</h2>
                   <p className="text-gray-text text-lg leading-relaxed">
                     Travelling from {route.from} to {route.to} is made convenient with Go India Cab's outstation taxi service. Whether you are travelling for business, leisure or a family holiday, share your itinerary and passenger details to request a suitable vehicle and fare quote.
                   </p>
@@ -214,7 +214,7 @@ export default async function OutstationRoutePage({ params }: { params: Promise<
                 </section>
 
                 <div className="bg-primary/5 p-8 rounded-2xl border border-primary/20">
-                  <h3 className="text-2xl font-bold text-dark mb-6">Why Choose Go India Cab?</h3>
+                  <h3 className="text-xl font-semibold text-dark mb-6">Why Choose Go India Cab?</h3>
                   <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     {[
                       "One-Way & Round-Trip Options",

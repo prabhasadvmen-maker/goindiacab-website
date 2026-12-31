@@ -226,7 +226,7 @@ export async function RouteRichPage({ slug }: { slug: string }) {
           />
           <div className={doc.heroImage ? "grid grid-cols-1 lg:grid-cols-5 gap-8 items-center" : undefined}>
           <div className={doc.heroImage ? "lg:col-span-3 min-w-0" : undefined}>
-          <h1 className={`${doc.heroImage ? "text-3xl md:text-4xl" : "text-3xl md:text-4xl lg:text-5xl"} font-bold text-gray-900 mt-4 leading-tight text-balance`}>{h1}</h1>
+          <h1 className={`${doc.heroImage ? "text-2xl md:text-3xl" : "text-2xl md:text-3xl lg:text-4xl"} font-semibold text-gray-900 mt-4 leading-tight text-balance`}>{h1}</h1>
           <p className="text-lg font-semibold text-primary mt-2">
             {doc.tagline}{fare ? ` – from ${fare}` : ""}
           </p>
@@ -267,7 +267,7 @@ export async function RouteRichPage({ slug }: { slug: string }) {
 
             {/* Quick answer (AEO): a direct, quotable summary */}
             <section className="quick-answer p-6 rounded-2xl border border-primary-100 bg-primary-50">
-              <h2 className="text-xl font-bold text-gray-900 mb-3">Delhi to {dest} cab at a glance</h2>
+              <h2 className="text-lg font-semibold text-gray-900 mb-3">Delhi to {dest} cab at a glance</h2>
               <p className="text-gray-700 leading-relaxed">
                 Delhi to {dest} is about {doc.distance} by road and takes around {doc.travelTime} by cab
                 {doc.roads[0] ? `, usually via ${stops.slice(1, -1).join(", ")}` : ""}. A one-way Go India Cab taxi starts at {fare}
@@ -279,7 +279,7 @@ export async function RouteRichPage({ slug }: { slug: string }) {
 
             {MAP_DEST[dest] && (
               <section className="scroll-mt-20">
-                <h2 className="text-2xl sm:text-3xl font-black text-dark mb-5">Delhi to {dest} Route Map</h2>
+                <h2 className="text-xl sm:text-2xl font-semibold text-dark mb-5">Delhi to {dest} Route Map</h2>
                 <div className="h-[320px] sm:h-[420px] rounded-2xl overflow-hidden border border-border">
                   <iframe
                     title={`Driving route from Delhi to ${dest} on Google Maps`}
@@ -310,7 +310,7 @@ export async function RouteRichPage({ slug }: { slug: string }) {
               return (
                 <Fragment key={si}>
                 <section className={section.level === 3 ? "-mt-4" : undefined}>
-                  <Heading className={section.level === 2 ? "text-2xl md:text-3xl font-bold text-gray-900 mb-4" : "text-xl font-bold text-gray-900 mb-3"}>
+                  <Heading className={section.level === 2 ? "text-xl md:text-2xl font-semibold text-gray-900 mb-4" : "text-lg font-semibold text-gray-900 mb-3"}>
                     {section.title}
                   </Heading>
                   <div className="flow-root">
@@ -334,7 +334,7 @@ export async function RouteRichPage({ slug }: { slug: string }) {
             {/* Internal links: same-state routes */}
             {related.length > 0 && (
               <section>
-                <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">More Cabs from Delhi to {doc.state}</h2>
+                <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">More Cabs from Delhi to {doc.state}</h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {related.map((r) => (
                     <Link key={r.href} href={r.href} className="p-4 rounded-xl border border-gray-200 bg-white hover:border-primary transition-all group">
@@ -367,7 +367,7 @@ export async function RouteRichPage({ slug }: { slug: string }) {
 
             {/* Final CTA */}
             <section className="p-6 md:p-8 rounded-2xl bg-primary text-white text-center">
-              <h2 className="text-xl md:text-2xl font-bold mb-3">Book Your Delhi to {dest} Cab</h2>
+              <h2 className="text-lg md:text-xl font-semibold mb-3">Book Your Delhi to {dest} Cab</h2>
               <p className="text-primary-100 mb-6 leading-relaxed">
                 One-way and round-trip taxis{fare ? ` from ${fare}` : ""}, doorstep pickup anywhere in Delhi NCR, available 24×7.
               </p>

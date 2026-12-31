@@ -148,7 +148,7 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
             className="flex items-center justify-center w-full py-3 bg-primary text-white rounded-xl font-bold text-sm hover:bg-primary-dark transition shadow-md"
           >
             <Phone className="w-4 h-4 mr-2" />
-            Call {siteConfig.phone.booking1}
+            Call <bdi dir="ltr">{siteConfig.phone.booking1}</bdi>
           </a>
           <Link
             href="/paynow"

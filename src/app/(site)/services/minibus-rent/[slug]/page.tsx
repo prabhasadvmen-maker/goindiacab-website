@@ -38,7 +38,7 @@ export default async function GenericServicePage({ params }: { params: Promise<{
             <div className="flex-1">
 
           <Breadcrumb items={[{ label: formattedSlug }]} />
-          <h1 className="text-4xl md:text-5xl font-bold text-dark mt-4">
+          <h1 className="text-3xl md:text-4xl font-semibold text-dark mt-4">
             {formattedSlug}
           </h1>
           <p className="text-gray-text mt-4 max-w-2xl text-lg">

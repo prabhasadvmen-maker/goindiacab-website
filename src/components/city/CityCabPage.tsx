@@ -46,15 +46,15 @@ function Blocks({ blocks, id }: { blocks: Block[]; id: string }) {
   return (
     <>
       {blocks.map((b, i) => {
-        if (b.t === "p") return <p key={i} className="text-gray-text text-lg leading-relaxed mt-4 first:mt-0">{inline(b.text, `${id}p${i}`)}</p>
-        if (b.t === "h3") return <h3 key={i} className="text-xl font-bold text-dark mt-7">{b.text}</h3>
+        if (b.t === "p") return <p key={i} className="text-gray-text text-base leading-relaxed mt-4 first:mt-0">{inline(b.text, `${id}p${i}`)}</p>
+        if (b.t === "h3") return <h3 key={i} className="text-lg font-semibold text-dark mt-7">{b.text}</h3>
         if (b.t === "ol") {
           return (
             <ol key={i} className="space-y-3 mt-5">
               {b.items.map((item, j) => (
                 <li key={j} className="flex gap-3 text-dark">
                   <span className="w-7 h-7 rounded-full bg-primary text-white text-xs font-bold flex items-center justify-center shrink-0">{j + 1}</span>
-                  <span className="pt-0.5 leading-relaxed text-lg">{inline(item, `${id}o${i}-${j}`)}</span>
+                  <span className="pt-0.5 leading-relaxed text-base">{inline(item, `${id}o${i}-${j}`)}</span>
                 </li>
               ))}
             </ol>
@@ -157,7 +157,7 @@ export function CityCabPage({ c, rates }: { c: CityPageData; rates?: AgraRates |
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mt-6">
               <div className="lg:col-span-7 space-y-5">
                 <span className="inline-flex items-center gap-2 bg-primary-50 border border-primary-100 text-primary text-xs font-black uppercase tracking-wider px-3.5 py-1.5 rounded-full">{r.badge}</span>
-                <h1 className="text-3xl sm:text-5xl font-black text-gray-900 leading-tight">{c.h1}</h1>
+                <h1 className="text-2xl sm:text-4xl font-semibold text-gray-900 leading-tight">{c.h1}</h1>
                 <p className="text-gray-600 text-sm sm:text-base leading-relaxed max-w-2xl">{c.intro}</p>
                 <div className="flex flex-wrap gap-3 pt-1">
                   <div className="flex items-center gap-2 bg-primary-50 px-3.5 py-2 rounded-xl border border-primary-100"><Star className="w-4 h-4 text-primary fill-primary" /><span className="text-xs font-bold text-gray-800">4.9 / 5 Rated</span></div>
@@ -178,14 +178,14 @@ export function CityCabPage({ c, rates }: { c: CityPageData; rates?: AgraRates |
 
         <div className="bg-gray-50 border-b border-border py-10">
           <Container>
-            <h2 className="text-xl font-black text-dark mb-6">{c.vehiclesTitle ?? `Vehicle Options for ${c.name}`}</h2>
+            <h2 className="text-lg font-semibold text-dark mb-6">{c.vehiclesTitle ?? `Vehicle Options for ${c.name}`}</h2>
             <div className={`grid grid-cols-1 md:grid-cols-2 gap-5 ${cars.length > 3 ? "lg:grid-cols-4" : "md:grid-cols-3"}`}>
               {cars.map((car) => (
                 <div key={car.title} className="bg-white rounded-2xl border border-border p-5 shadow-sm space-y-3 flex flex-col justify-between">
                   <div>
                     <span className={`${car.badgeColor} text-[10px] font-black px-2.5 py-1 rounded-full uppercase`}>{car.badge}</span>
                     <div className={car.cover ? "relative aspect-[17/10] w-full my-3 rounded-xl overflow-hidden" : "relative h-36 mt-3"}><Image src={car.photo} alt={`${car.title} for a trip with Go India Cab`} fill sizes="(max-width: 768px) 90vw, 30vw" className={`${car.cover ? "object-cover" : "object-contain"} ${car.zoom}`} /></div>
-                    <h3 className="text-base font-black text-dark mt-2">{car.title}</h3>
+                    <h3 className="text-base font-semibold text-dark mt-2">{car.title}</h3>
                     <p className="text-xs text-gray-text font-medium">{car.sub}</p>
                     <ul className="mt-3 space-y-1.5 text-xs text-dark">
                       {car.specs.map((sp, si) => (<li key={sp} className="flex items-center gap-2 font-bold"><NumberBadge n={si + 1} /> {sp}</li>))}
@@ -203,13 +203,13 @@ export function CityCabPage({ c, rates }: { c: CityPageData; rates?: AgraRates |
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
             <div className="lg:col-span-2 space-y-12">
               <aside className="rounded-2xl border border-primary/30 bg-gray-light p-6">
-                <p className="text-sm font-bold uppercase tracking-wide text-primary">Quick answer</p>
-                <p className="text-xl font-bold text-dark mt-2">{c.quick.q}</p>
-                <p className="text-gray-text text-lg leading-relaxed mt-2">{inline(c.quick.a, "quick")}</p>
+                <p className="text-sm font-semibold uppercase tracking-wide text-primary">Quick answer</p>
+                <p className="text-lg font-semibold text-dark mt-2">{c.quick.q}</p>
+                <p className="text-gray-text text-base leading-relaxed mt-2">{inline(c.quick.a, "quick")}</p>
               </aside>
 
               {r.mapTo && <section className="scroll-mt-20">
-                <h2 className="text-2xl sm:text-3xl font-black text-dark mb-5">{r.mapTitle ?? `Delhi to ${c.name} Route Map`}</h2>
+                <h2 className="text-xl sm:text-2xl font-semibold text-dark mb-5">{r.mapTitle ?? `Delhi to ${c.name} Route Map`}</h2>
                 <div className="h-[320px] sm:h-[420px] rounded-2xl overflow-hidden border border-border">
                   <iframe title={`Driving route to ${c.name} on Google Maps`} src={`https://maps.google.com/maps?saddr=${r.mapFrom}&daddr=${r.mapTo}&dirflg=d&output=embed`} className="w-full h-full" loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
                 </div>
@@ -219,7 +219,7 @@ export function CityCabPage({ c, rates }: { c: CityPageData; rates?: AgraRates |
               {rates && r.rates && <AgraRateList rates={rates} from={r.rates.fromLabel} to={r.rates.toLabel} />}
 
               <nav aria-label="In this guide" className="rounded-2xl border border-border p-6">
-                <h2 className="text-lg font-bold text-dark">In this guide</h2>
+                <h2 className="text-lg font-semibold text-dark">In this guide</h2>
                 <ol className="grid sm:grid-cols-2 gap-x-6 gap-y-2 mt-4">
                   {c.sections.map((s, i) => (
                     <li key={s.heading} className="flex gap-3">
@@ -232,7 +232,7 @@ export function CityCabPage({ c, rates }: { c: CityPageData; rates?: AgraRates |
 
               {sections.map((s, i) => (
                 <section key={s.heading} id={anchor(i)} className="flow-root scroll-mt-24">
-                  <h2 className="text-2xl sm:text-3xl font-black text-dark mb-4">{s.heading}</h2>
+                  <h2 className="text-xl sm:text-2xl font-semibold text-dark mb-4">{s.heading}</h2>
                   {c.photos[i] && <GuestPhotoFigure photo={c.photos[i]} />}
                   <Blocks blocks={s.blocks} id={`s${i}`} />
                 </section>
@@ -240,12 +240,12 @@ export function CityCabPage({ c, rates }: { c: CityPageData; rates?: AgraRates |
 
               {c.hub && (
                 <section className="rounded-2xl border border-border p-6 md:p-8">
-                  <h2 className="text-2xl font-black text-dark">{c.hub.heading}</h2>
+                  <h2 className="text-xl font-semibold text-dark">{c.hub.heading}</h2>
                   <p className="text-gray-text mt-2 leading-relaxed">{c.hub.intro}</p>
                   <div className="grid sm:grid-cols-2 gap-6 mt-6">
                     {c.hub.groups.map((g) => (
                       <div key={g.title}>
-                        <h3 className="font-bold text-dark">{g.title}</h3>
+                        <h3 className="font-semibold text-dark">{g.title}</h3>
                         <ol className="mt-3 space-y-2">
                           {g.items.map((it, k) => (
                             <li key={it.href} className="flex gap-3 text-sm"><span className="w-6 h-6 rounded-full bg-primary text-white text-xs font-bold flex items-center justify-center shrink-0">{k + 1}</span><Link href={it.href} className="text-primary hover:underline font-semibold pt-0.5">{it.label}</Link></li>
@@ -259,7 +259,7 @@ export function CityCabPage({ c, rates }: { c: CityPageData; rates?: AgraRates |
 
               {gujarat && (
                 <section className="rounded-2xl border border-border p-6 md:p-8">
-                  <h2 className="text-2xl font-black text-dark">Gujarat cab service near {c.name}</h2>
+                  <h2 className="text-xl font-semibold text-dark">Gujarat cab service near {c.name}</h2>
                   <p className="text-gray-text mt-2 leading-relaxed">The closest cities by road come first. Each page has its own fares, distances and travel advice.</p>
                   <ul className="grid sm:grid-cols-2 gap-3 mt-5">
                     {gujarat.near.map((l) => (
@@ -269,7 +269,7 @@ export function CityCabPage({ c, rates }: { c: CityPageData; rates?: AgraRates |
                       </li>
                     ))}
                   </ul>
-                  <h3 className="font-bold text-dark mt-7">Other cities in Gujarat</h3>
+                  <h3 className="font-semibold text-dark mt-7">Other cities in Gujarat</h3>
                   <ul className="mt-3 space-y-2 text-sm">
                     {gujarat.regions.map((g) => (
                       <li key={g.region} className="leading-7">
@@ -284,7 +284,7 @@ export function CityCabPage({ c, rates }: { c: CityPageData; rates?: AgraRates |
               )}
 
               <div className="bg-primary-50 border border-primary-100 rounded-2xl p-6 space-y-3">
-                <h3 className="font-black text-dark text-base">Related Routes &amp; Services</h3>
+                <h3 className="font-semibold text-dark text-base">Related Routes &amp; Services</h3>
                 <ul className="space-y-2 text-sm">
                   {[...c.related, ...BASE_LINKS].map((l) => (
                     <li key={l.href}><Link href={l.href} className="text-primary hover:underline font-semibold">{l.label} →</Link><span className="text-gray-text ml-2">{l.note}</span></li>
@@ -302,12 +302,12 @@ export function CityCabPage({ c, rates }: { c: CityPageData; rates?: AgraRates |
                 <BookingForm variant="sidebar" />
                 <div className="bg-gradient-to-br from-primary to-primary rounded-2xl p-6 text-white text-center space-y-4">
                   <div className="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center mx-auto"><Phone className="w-6 h-6" /></div>
-                  <p className="font-black text-lg">Need Instant Booking?</p>
+                  <p className="font-semibold text-base">Need Instant Booking?</p>
                   <p className="text-xs text-primary-100 leading-relaxed">Call our team for a fare estimate and quick driver assignment.</p>
                   <a href={`tel:${siteConfig.phone.booking1}`} className="block w-full py-3 bg-white text-primary font-black text-sm uppercase rounded-xl hover:bg-gray-100 transition">Call {siteConfig.phone.booking1}</a>
                 </div>
                 <div className="bg-gray-50 p-5 rounded-2xl border border-border space-y-3">
-                  <h4 className="font-extrabold text-sm text-dark">Why Go India Cab?</h4>
+                  <h4 className="font-semibold text-sm text-dark">Why Go India Cab?</h4>
                   <ul className="space-y-2 text-xs text-dark font-semibold">
                     {["Instant WhatsApp & Call Booking", "Multiple payment options (Cash/UPI/Cards)", "Clean & sanitized AC vehicles", "Doorstep pickup & drop-off"].map((item, i) => (
                       <li key={item} className="flex items-center gap-2"><NumberBadge n={i + 1} /><span>{item}</span></li>
@@ -335,11 +335,11 @@ export function CityCabPage({ c, rates }: { c: CityPageData; rates?: AgraRates |
           <Breadcrumb items={[{ label: "Popular routes", href: "/popular-routes" }, { label: `Cab service in ${c.name}` }]} />
           <div className="grid lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-7">
-              <h1 className="text-3xl md:text-5xl font-bold text-dark leading-tight">
+              <h1 className="text-2xl md:text-4xl font-semibold text-dark leading-tight">
                 {c.h1}
               </h1>
-              <p className="text-primary text-lg md:text-xl font-semibold mt-2">{c.h1Tagline}</p>
-              <p className="text-gray-text text-lg mt-4 leading-relaxed">{c.intro}</p>
+              <p className="text-primary text-base md:text-lg font-semibold mt-2">{c.h1Tagline}</p>
+              <p className="text-gray-text text-base mt-4 leading-relaxed">{c.intro}</p>
               <p className="text-sm text-gray-500 mt-3">Updated December 2026 by the {siteConfig.fullName} team</p>
             </div>
             <figure className="lg:col-span-5 w-full max-w-sm mx-auto lg:ms-auto">
@@ -353,13 +353,13 @@ export function CityCabPage({ c, rates }: { c: CityPageData; rates?: AgraRates |
       <Container className="py-14 md:py-20">
         <div className="max-w-4xl mx-auto space-y-14">
           <aside className="rounded-2xl border border-primary/30 bg-gray-light p-6">
-            <p className="text-sm font-bold uppercase tracking-wide text-primary">Quick answer</p>
-            <p className="text-xl font-bold text-dark mt-2">{c.quick.q}</p>
-            <p className="text-gray-text text-lg leading-relaxed mt-2">{inline(c.quick.a, "quick")}</p>
+            <p className="text-sm font-semibold uppercase tracking-wide text-primary">Quick answer</p>
+            <p className="text-lg font-semibold text-dark mt-2">{c.quick.q}</p>
+            <p className="text-gray-text text-base leading-relaxed mt-2">{inline(c.quick.a, "quick")}</p>
           </aside>
 
           <nav aria-label="In this guide" className="rounded-2xl border border-border p-6">
-            <h2 className="text-lg font-bold text-dark">In this guide</h2>
+            <h2 className="text-lg font-semibold text-dark">In this guide</h2>
             <ol className="grid sm:grid-cols-2 gap-x-6 gap-y-2 mt-4">
               {c.sections.map((s, i) => (
                 <li key={s.heading} className="flex gap-3">
@@ -372,19 +372,19 @@ export function CityCabPage({ c, rates }: { c: CityPageData; rates?: AgraRates |
 
           {c.sections.map((s, i) => (
             <section key={s.heading} id={anchor(i)} className="flow-root scroll-mt-24">
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">{s.heading}</h2>
+              <h2 className="text-xl md:text-2xl font-semibold text-dark mb-4">{s.heading}</h2>
               {c.photos[i] && <GuestPhotoFigure photo={c.photos[i]} />}
               <Blocks blocks={s.blocks} id={`s${i}`} />
             </section>
           ))}
 
           <section className="rounded-2xl bg-gray-light border border-border p-6 md:p-8">
-            <h2 className="text-xl md:text-2xl font-bold text-dark">Other cab services you may need</h2>
+            <h2 className="text-lg md:text-xl font-semibold text-dark">Other cab services you may need</h2>
             <ol className="space-y-3 mt-5">
               {[...c.related, ...BASE_LINKS].map((l, j) => (
                 <li key={l.href} className="flex gap-3">
                   <span className="w-7 h-7 rounded-full bg-primary text-white text-xs font-bold flex items-center justify-center shrink-0">{j + 1}</span>
-                  <span className="text-lg leading-relaxed">
+                  <span className="text-base leading-relaxed">
                     <Link href={l.href} className="font-semibold text-primary hover:underline">{l.label}</Link>
                     <span className="text-gray-text"> – {l.note}</span>
                   </span>
@@ -400,7 +400,7 @@ export function CityCabPage({ c, rates }: { c: CityPageData; rates?: AgraRates |
       <section className="bg-white border-t border-gray-200 py-12 md:py-16">
         <Container>
           <div className="max-w-3xl mx-auto text-center">
-            <h2 className="text-2xl md:text-3xl font-bold text-gray-900">Book your {c.name} cab with a written fare</h2>
+            <h2 className="text-xl md:text-2xl font-semibold text-gray-900">Book your {c.name} cab with a written fare</h2>
             <p className="text-gray-600 mt-3">Enter your pickup and drop in the search box, or send your plan on WhatsApp. We reply with the vehicle, the fare breakup and your driver's details.</p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center mt-6">
               <ScrollLink to="top" className="rounded-xl bg-accent hover:bg-accent-dark text-white font-bold px-6 py-3 transition">Search and book</ScrollLink>

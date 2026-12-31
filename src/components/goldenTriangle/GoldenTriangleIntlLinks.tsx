@@ -241,14 +241,14 @@ export function GoldenTriangleIntlLinks({ locale, lang = "en" }: { locale: strin
   const more = MORE[Object.keys(TEXT).find((k) => TEXT[k] === t) ?? "en"]
   return (
     <section id="golden-triangle" className="rounded-2xl border border-primary-100 bg-primary-50 p-6 md:p-8">
-      <h2 className="text-2xl md:text-3xl font-bold text-dark">{t.heading}</h2>
+      <h2 className="text-xl md:text-2xl font-semibold text-dark">{t.heading}</h2>
       <p className="text-gray-text mt-3 leading-relaxed">{t.intro}</p>
       <p className="mt-4">
         <Link href={PILLAR.href} lang="en" className="inline-flex rounded-xl bg-primary text-white font-bold px-5 py-2.5 hover:opacity-90 transition">
           {t.main}
         </Link>
       </p>
-      <h3 className="text-lg font-bold text-dark mt-6 mb-3">{more}</h3>
+      <h3 className="text-[17px] font-semibold text-dark mt-6 mb-3">{more}</h3>
       <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2" lang="en" dir="ltr">
         {TOP_VISITOR_PLACES.map((p, i) => (
           <li key={p.slug}>
@@ -262,7 +262,7 @@ export function GoldenTriangleIntlLinks({ locale, lang = "en" }: { locale: strin
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-6">
         {GROUPS.map((g) => (
           <div key={g.key}>
-            <h3 className="text-base font-bold text-dark mb-2">{t[g.key]}</h3>
+            <h3 className="text-base font-semibold text-dark mb-2">{t[g.key]}</h3>
             <ul className="flex flex-wrap gap-2" lang="en">
               {g.slugs.map((s) => GT_LINKS[s]).filter(Boolean).map((l) => (
                 <li key={l.slug}>

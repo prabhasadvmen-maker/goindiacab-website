@@ -91,7 +91,7 @@ For a meeting the same day, leave by 5 am and keep a two hour margin. For an imp
 
     h2("Pickup and Drop Points", `We start from any address in Delhi NCR and drop at any address in Lucknow that a car can reach.`),
     h3("In Delhi NCR", `Noida and Greater Noida sit almost on the route. Ghaziabad is a short hop. Gurgaon and Faridabad need to cross towards the expressway, so allow more time and expect the fare to reflect the distance.`),
-    h3("From the airport", `For IGI Airport pickups, give the flight number and terminal, and allow for baggage. After a long international flight, consider resting before an eight hour drive. Visitors may find our page for [NRIs and foreign tourists](/go-india-cab-the-perfect-travel-partner-for-nris-and-international-tourists) useful.`),
+    h3("From the airport", `For IGI Airport pickups, give the flight number and terminal, and allow for baggage. After a long international flight, consider resting before an eight hour drive. Flying home from Riyadh, Jeddah or Dammam? See [Delhi Airport to Punjab and Lucknow taxi fares in riyals](/en-sa/delhi-airport-to-punjab-lucknow-taxi). Visitors may find our page for [NRIs and foreign tourists](/go-india-cab-the-perfect-travel-partner-for-nris-and-international-tourists) useful.`),
     h3("In Lucknow", `Common drops are Gomti Nagar, Hazratganj, Aliganj, Indira Nagar, Alambagh, Charbagh station and Chaudhary Charan Singh airport. If you must catch a flight from Lucknow, leave Delhi the day before or keep a very generous margin.`),
 
     h2("Comfort on the Way", `• Stop every two to three hours and stretch.

@@ -20,7 +20,7 @@ export default function Error({
     <div className="bg-white min-h-[70vh] flex items-center justify-center">
       <Container className="text-center py-20">
         <AlertTriangle className="w-24 h-24 text-accent mx-auto mb-6" />
-        <h1 className="text-4xl md:text-5xl font-bold text-dark mb-4">
+        <h1 className="text-3xl md:text-4xl font-semibold text-dark mb-4">
           Something Went Wrong
         </h1>
         <p className="text-lg text-gray-500 max-w-md mx-auto mb-10">

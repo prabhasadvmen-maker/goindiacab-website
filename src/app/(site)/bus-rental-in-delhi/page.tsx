@@ -139,7 +139,7 @@ export default function BusRentalPage() {
         <Container>
           <Breadcrumb items={[{ label: "Bus Rental in Delhi" }]} />
           <div className="mt-4 max-w-3xl">
-            <h1 className="text-4xl md:text-5xl font-bold text-dark">
+            <h1 className="text-3xl md:text-4xl font-semibold text-dark">
               Bus Rental in Delhi for Local, Event and{" "}
               <span className="text-primary">Outstation Group Travel</span>
             </h1>
@@ -172,7 +172,7 @@ export default function BusRentalPage() {
 
         {/* Hire a Bus */}
         <section>
-          <h2 className="text-3xl font-bold text-dark mb-4">
+          <h2 className="text-2xl font-semibold text-dark mb-4">
             Hire a Bus in Delhi for Your Group
           </h2>
           <p className="text-gray-text text-lg max-w-3xl">
@@ -187,7 +187,7 @@ export default function BusRentalPage() {
 
         {/* Fleet Section */}
         <section id="fleet">
-          <h2 className="text-3xl font-bold text-dark mb-3">
+          <h2 className="text-2xl font-semibold text-dark mb-3">
             Bus and Coach Options Available
           </h2>
           <p className="text-gray-text text-lg mb-8 max-w-3xl">
@@ -203,7 +203,7 @@ export default function BusRentalPage() {
                 className="border border-border rounded-2xl p-6 bg-white shadow-sm hover:shadow-md transition-shadow flex flex-col"
               >
                 <div className="flex items-center justify-between mb-2">
-                  <h3 className="text-xl font-bold text-dark">{v.title}</h3>
+                  <h3 className="text-lg font-semibold text-dark">{v.title}</h3>
                   <span className="bg-primary/10 text-primary font-bold text-sm px-3 py-1 rounded-full">
                     {v.capacity}
                   </span>
@@ -233,7 +233,7 @@ export default function BusRentalPage() {
 
         {/* Pricing Section */}
         <section>
-          <h2 className="text-3xl font-bold text-dark mb-4">
+          <h2 className="text-2xl font-semibold text-dark mb-4">
             Bus Rental Price in Delhi
           </h2>
           <p className="text-gray-text text-lg mb-6 max-w-3xl">
@@ -245,7 +245,7 @@ export default function BusRentalPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
             <div className="bg-primary/5 border border-primary/20 rounded-2xl p-6">
-              <h3 className="text-xl font-bold text-dark mb-3">
+              <h3 className="text-lg font-semibold text-dark mb-3">
                 Local Bus Rental Packages
               </h3>
               <ul className="space-y-2 text-gray-text text-sm">
@@ -257,7 +257,7 @@ export default function BusRentalPage() {
               </ul>
             </div>
             <div className="bg-accent/5 border border-accent/20 rounded-2xl p-6">
-              <h3 className="text-xl font-bold text-dark mb-3">
+              <h3 className="text-lg font-semibold text-dark mb-3">
                 Outstation Bus Rental Rates
               </h3>
               <ul className="space-y-2 text-gray-text text-sm">
@@ -270,7 +270,7 @@ export default function BusRentalPage() {
             </div>
           </div>
 
-          <h3 className="text-xl font-bold text-dark mb-4">
+          <h3 className="text-lg font-semibold text-dark mb-4">
             What Is Included in the Bus Fare?
           </h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -303,7 +303,7 @@ export default function BusRentalPage() {
 
         {/* Use Cases */}
         <section>
-          <h2 className="text-3xl font-bold text-dark mb-4">
+          <h2 className="text-2xl font-semibold text-dark mb-4">
             Bus Rental for Every Occasion
           </h2>
           <p className="text-gray-text text-lg mb-8 max-w-3xl">
@@ -317,7 +317,7 @@ export default function BusRentalPage() {
                 key={u.label}
                 className="border border-border rounded-2xl p-5 bg-white shadow-sm"
               >
-                <h3 className="font-bold text-dark text-lg mb-2">{u.label}</h3>
+                <h3 className="font-semibold text-dark text-[17px] mb-2">{u.label}</h3>
                 <p className="text-gray-text text-sm">{u.desc}</p>
               </div>
             ))}
@@ -326,7 +326,7 @@ export default function BusRentalPage() {
 
         {/* Routes */}
         <section>
-          <h2 className="text-3xl font-bold text-dark mb-4">
+          <h2 className="text-2xl font-semibold text-dark mb-4">
             Popular Routes and Destinations from Delhi
           </h2>
           <p className="text-gray-text text-lg mb-6 max-w-3xl">
@@ -360,7 +360,7 @@ export default function BusRentalPage() {
 
         {/* How to Choose */}
         <section>
-          <h2 className="text-3xl font-bold text-dark mb-6">
+          <h2 className="text-2xl font-semibold text-dark mb-6">
             How to Choose the Right Bus Size
           </h2>
           <div className="space-y-4 max-w-2xl">
@@ -384,7 +384,7 @@ export default function BusRentalPage() {
 
         {/* How to Book */}
         <section>
-          <h2 className="text-3xl font-bold text-dark mb-6">
+          <h2 className="text-2xl font-semibold text-dark mb-6">
             How to Book a Bus on Rent in Delhi
           </h2>
           <div className="space-y-4 max-w-2xl">
@@ -407,7 +407,7 @@ export default function BusRentalPage() {
 
         {/* Why Go India Cab */}
         <section>
-          <h2 className="text-3xl font-bold text-dark mb-4">
+          <h2 className="text-2xl font-semibold text-dark mb-4">
             Why Consider Go India Cab?
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -436,7 +436,7 @@ export default function BusRentalPage() {
 
         {/* Internal Links */}
         <section>
-          <h2 className="text-3xl font-bold text-dark mb-4">
+          <h2 className="text-2xl font-semibold text-dark mb-4">
             Explore Other Group Transport Options
           </h2>
           <p className="text-gray-text text-lg mb-6 max-w-3xl">
@@ -482,7 +482,7 @@ export default function BusRentalPage() {
 
         {/* CTA */}
         <section className="bg-primary-50 border border-primary-100 rounded-2xl p-8 md:p-12 text-center text-gray-900">
-          <h2 className="text-3xl font-bold mb-3">
+          <h2 className="text-2xl font-semibold mb-3">
             Request a Bus Rental Quote in Delhi
           </h2>
           <p className="text-gray-600 text-lg mb-6 max-w-2xl mx-auto">

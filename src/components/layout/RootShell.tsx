@@ -5,6 +5,7 @@ import Footer from "@/src/components/layout/Footer";
 import { FloatingContact } from "@/src/components/common/FloatingContact";
 import { BackToTop } from "@/src/components/common/BackToTop";
 import { NavProgress } from "@/src/components/common/NavProgress";
+import { TranslatedDirection } from "@/src/components/common/TranslatedDirection";
 import { Analytics } from "@/src/components/common/Analytics";
 
 export const rootViewport: Viewport = {
@@ -58,6 +59,7 @@ export function RootShell({ lang = "en", dir = "ltr", children }: Readonly<{ lan
         <Footer />
         <FloatingContact />
         <BackToTop />
+        {dir === "rtl" && <TranslatedDirection />}
         <Analytics />
       </body>
     </html>

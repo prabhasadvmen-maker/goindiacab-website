@@ -186,7 +186,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
                     ))}
                   </ul>
                 )}
-                <h1 className="text-3xl sm:text-5xl font-black text-gray-900 leading-tight">
+                <h1 className="text-2xl sm:text-4xl font-semibold text-gray-900 leading-tight">
                   {cityPage.h1}
                 </h1>
                 <p className="text-gray-600 text-sm sm:text-base leading-relaxed max-w-2xl">
@@ -233,7 +233,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
         {/* Fleet Cards */}
         <div className="bg-gray-50 border-b border-border py-10">
           <Container>
-            <h2 className="text-xl font-black text-dark mb-6">Vehicle Options for {cityPage.city}</h2>
+            <h2 className="text-lg font-semibold text-dark mb-6">Vehicle Options for {cityPage.city}</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
               {[
                 { badge: "Economy / Executive", badgeColor: "bg-primary-100 text-primary", btnColor: "bg-primary hover:bg-primary-dark text-white", photo: "/vehicles/sedan.png", zoom: "", more: { href: "/delhi-to-agra-sedan-taxi", label: "Delhi to Agra sedan taxi" }, title: "Sedan Cab", sub: "Dzire, Etios or equivalent", specs: ["4 Passengers", "2 Luggage Bags", "Full AC"] },
@@ -248,7 +248,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
                         <Image src={car.photo} alt={`${car.title} for Delhi to Agra trip`} fill sizes="(max-width: 768px) 90vw, 30vw" className={`object-contain ${car.zoom}`} />
                       </div>
                     )}
-                    <h3 className="text-base font-black text-dark mt-2">{car.title}</h3>
+                    <h3 className="text-base font-semibold text-dark mt-2">{car.title}</h3>
                     <p className="text-xs text-gray-text font-medium">{car.sub}</p>
                     <ul className="mt-3 space-y-1.5 text-xs text-dark">
                       {car.specs.map((s, si) => (
@@ -279,7 +279,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
             <div className="lg:col-span-2 space-y-12">
               {isAgra && (
                 <section className="scroll-mt-20">
-                  <h2 className="text-2xl sm:text-3xl font-black text-dark mb-5">Delhi to Agra Route Map</h2>
+                  <h2 className="text-xl sm:text-2xl font-semibold text-dark mb-5">Delhi to Agra Route Map</h2>
                   <div className="h-[320px] sm:h-[420px] rounded-2xl overflow-hidden border border-border">
                     <iframe
                       title="Driving route from Delhi to Agra on Google Maps"
@@ -322,7 +322,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
               )}
               {cityPage.contentSections && cityPage.contentSections.map((section, index) => (
                 <section key={index} className="scroll-mt-20">
-                  <h2 className="text-2xl sm:text-3xl font-black text-dark mb-5">{section.title}</h2>
+                  <h2 className="text-xl sm:text-2xl font-semibold text-dark mb-5">{section.title}</h2>
 
                   {section.content && (
                     <div className="text-base max-w-none">
@@ -334,7 +334,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
                     <div className="mt-6 space-y-5">
                       {section.subsections.map((subsection, subIndex) => (
                         <div key={subIndex} className="bg-gray-50 p-6 rounded-xl border border-border">
-                          <h3 className="text-xl font-black text-dark mb-3">{subsection.title}</h3>
+                          <h3 className="text-lg font-semibold text-dark mb-3">{subsection.title}</h3>
                           {subsection.content && (
                             <div className="text-sm">
                               {renderContent(subsection.content, isAgra)}
@@ -350,7 +350,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
               {/* Internal Links — dynamic per city page */}
               {cityPage.slug === "delhi-to-nainital-cab" && (
                 <div className="bg-primary-50 border border-primary-100 rounded-2xl p-6 space-y-3">
-                  <h3 className="font-black text-dark text-base">Related Routes &amp; Services</h3>
+                  <h3 className="font-semibold text-dark text-base">Related Routes &amp; Services</h3>
                   <ul className="space-y-2 text-sm">
                     <li>
                       <Link href="/taxi/uttarakhand-taxi-service-from-delhi" className="text-primary hover:underline font-semibold">
@@ -387,7 +387,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
               )}
               {cityPage.slug === "delhi-to-agra-cab-service" && (
                 <div className="bg-primary-50 border border-primary-100 rounded-2xl p-6 space-y-3">
-                  <h3 className="font-black text-dark text-base">Related Routes &amp; Services</h3>
+                  <h3 className="font-semibold text-dark text-base">Related Routes &amp; Services</h3>
                   <ul className="space-y-2 text-sm">
                     <li>
                       <Link href="/popular-routes/cab-service-in-agra" className="text-primary hover:underline font-semibold">
@@ -418,7 +418,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
               )}
               {cityPage.slug === "cab-service-in-varanasi" && (
                 <div className="bg-primary-50 border border-primary-100 rounded-2xl p-6 space-y-3">
-                  <h3 className="font-black text-dark text-base">Related Routes &amp; Services</h3>
+                  <h3 className="font-semibold text-dark text-base">Related Routes &amp; Services</h3>
                   <ul className="space-y-2 text-sm">
                     <li>
                       <Link href="/popular-routes/cab-service-in-varanasi" className="text-primary hover:underline font-semibold">
@@ -473,14 +473,14 @@ export default async function GenericCityServicePage({ params }: { params: Promi
                   <div className="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center mx-auto">
                     <Phone className="w-6 h-6" />
                   </div>
-                  <p className="font-black text-lg">Need Instant Booking?</p>
+                  <p className="font-semibold text-base">Need Instant Booking?</p>
                   <p className="text-xs text-primary-100 leading-relaxed">Call our team for a fare estimate and quick driver assignment.</p>
                   <a href={`tel:${siteConfig.phone.booking1}`} className="block w-full py-3 bg-white text-primary font-black text-sm uppercase rounded-xl hover:bg-gray-100 transition">
                     Call {siteConfig.phone.booking1}
                   </a>
                 </div>
                 <div className="bg-gray-50 p-5 rounded-2xl border border-border space-y-3">
-                  <h4 className="font-extrabold text-sm text-dark">Why Go India Cab?</h4>
+                  <h4 className="font-semibold text-sm text-dark">Why Go India Cab?</h4>
                   <ul className="space-y-2 text-xs text-dark font-semibold">
                     {["Instant WhatsApp & Call Booking", "Multiple payment options (Cash/UPI/Cards)", "Clean & sanitized AC vehicles", "Doorstep pickup & drop-off"].map((item, i) => (
                       <li key={i} className="flex items-center gap-2">
@@ -544,7 +544,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
                   Go India Cab Premier Service
                 </span>
 
-                <h1 className="text-3xl sm:text-5xl font-black text-gray-900 leading-tight">
+                <h1 className="text-2xl sm:text-4xl font-semibold text-gray-900 leading-tight">
                   {formattedTitle}
                 </h1>
 
@@ -582,7 +582,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
           <div className="lg:col-span-8 space-y-12">
 
             <section className="space-y-4">
-              <h2 className="text-2xl sm:text-3xl font-black text-gray-900">
+              <h2 className="text-xl sm:text-2xl font-semibold text-gray-900">
                 Why Choose Go India Cab for {formattedTitle}?
               </h2>
               <p className="text-gray-600 text-base leading-relaxed">
@@ -600,7 +600,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
                     <div className={`w-10 h-10 rounded-xl ${item.color} text-white flex items-center justify-center`}>
                       {item.icon}
                     </div>
-                    <h3 className="font-extrabold text-base text-gray-900">{item.title}</h3>
+                    <h3 className="font-semibold text-base text-gray-900">{item.title}</h3>
                     <p className="text-xs text-gray-600 leading-relaxed">{item.desc}</p>
                   </div>
                 ))}
@@ -608,7 +608,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
             </section>
 
             <section className="space-y-6 pt-4">
-              <h2 className="text-2xl sm:text-3xl font-black text-gray-900">
+              <h2 className="text-xl sm:text-2xl font-semibold text-gray-900">
                 Available Fleet for {formattedTitle}
               </h2>
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -620,7 +620,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
                   <div key={i} className="bg-white rounded-2xl border border-gray-200 p-5 shadow-sm space-y-3 flex flex-col justify-between">
                     <div>
                       <span className={`${car.badgeColor} text-[10px] font-black px-2.5 py-1 rounded-full uppercase`}>{car.badge}</span>
-                      <h3 className="text-lg font-black text-gray-900 mt-2">{car.title}</h3>
+                      <h3 className="text-[17px] font-semibold text-gray-900 mt-2">{car.title}</h3>
                       <p className="text-xs text-gray-500 font-medium">{car.sub}</p>
                       <ul className="mt-3 space-y-1.5 text-xs text-gray-700">
                         {car.specs.map((s, si) => (
@@ -650,7 +650,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
                 <div className="w-14 h-14 bg-white/20 rounded-full flex items-center justify-center mx-auto">
                   <Phone className="w-7 h-7" />
                 </div>
-                <h3 className="text-xl font-black">Need Instant Booking?</h3>
+                <h3 className="text-lg font-semibold">Need Instant Booking?</h3>
                 <p className="text-xs text-primary-100 font-medium leading-relaxed">
                   Call our team for an instant fare estimate and quick driver assignment.
                 </p>
@@ -660,7 +660,7 @@ export default async function GenericCityServicePage({ params }: { params: Promi
               </div>
 
               <div className="bg-gray-50 p-6 rounded-2xl border border-gray-200 space-y-3">
-                <h4 className="font-extrabold text-sm text-gray-900">Why Go India Cab?</h4>
+                <h4 className="font-semibold text-sm text-gray-900">Why Go India Cab?</h4>
                 <ul className="space-y-2 text-xs text-gray-700 font-semibold">
                   {["Instant WhatsApp & Call Booking", "Multiple payment options (Cash/UPI/Cards)", "Clean & sanitized AC vehicles", "Doorstep pickup & drop-off"].map((item, i) => (
                     <li key={i} className="flex items-center gap-2">

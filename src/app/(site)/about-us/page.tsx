@@ -211,7 +211,7 @@ export default function AboutPage() {
           <div className="mt-8 grid gap-10 lg:grid-cols-[1.15fr_1fr] lg:items-center">
             <div>
               <span className="inline-block rounded-full bg-white px-4 py-1.5 text-xs font-bold uppercase tracking-wide text-primary shadow-sm">Pan India Cab Service</span>
-              <h1 className="mt-4 text-4xl md:text-5xl font-bold text-dark">About <span className="text-primary">Go India Cab</span></h1>
+              <h1 className="mt-4 text-3xl md:text-4xl font-semibold text-dark">About <span className="text-primary">Go India Cab</span></h1>
               <p className="mt-4 max-w-xl text-lg leading-relaxed text-gray-text">
                 A cab and travel brand with roots in Delhi NCR, helping families, business travellers and international guests move across India with comfort and confidence.
               </p>
@@ -241,7 +241,7 @@ export default function AboutPage() {
 
       <Container className="py-20">
         <div className="max-w-3xl mx-auto mb-24">
-          <h2 className="text-3xl font-bold text-dark mb-3">Our Story</h2>
+          <h2 className="text-2xl font-semibold text-dark mb-3">Our Story</h2>
           <p className="text-lg font-bold text-primary mb-4">Driven by Trust. Defined by Excellence. Connecting India, One Journey at a Time.</p>
           <div className="w-16 h-1 bg-accent-bright mb-6 rounded-full"></div>
           {story.map((t) => (
@@ -249,7 +249,7 @@ export default function AboutPage() {
           ))}
           <p className="font-bold text-dark">Go India Cab More Than a Ride, It’s a Better Way to Travel.</p>
 
-          <h2 className="mt-12 text-3xl font-bold text-dark mb-3">Our Mission</h2>
+          <h2 className="mt-12 text-2xl font-semibold text-dark mb-3">Our Mission</h2>
           <div className="w-16 h-1 bg-accent-bright mb-6 rounded-full"></div>
           {mission.map((t) => (
             <p key={t} className="text-gray-text mb-4 leading-relaxed">{t}</p>
@@ -277,7 +277,7 @@ export default function AboutPage() {
                 {f.opening && (
                   <div className="mb-8 flow-root border-b border-border pb-6">
                     <span className="inline-block rounded-full bg-primary/10 px-3 py-1 text-xs font-bold uppercase tracking-wide text-primary">Where it all began, in {f.name}’s words</span>
-                    <h3 className="mb-4 mt-3 text-xl md:text-2xl font-bold text-dark">{f.opening.heading}</h3>
+                    <h3 className="mb-4 mt-3 text-lg md:text-xl font-semibold text-dark">{f.opening.heading}</h3>
                     <figure className="mb-4 w-full max-w-md sm:float-left sm:mr-6">
                       <Image src={f.opening.image.src} alt={f.opening.image.alt} width={f.opening.image.width} height={f.opening.image.height} sizes="(max-width: 640px) 100vw, 448px" className="h-auto w-full rounded-2xl shadow-lg" />
                       <figcaption className="mt-2 text-center text-sm text-gray-500">{f.opening.image.caption}</figcaption>
@@ -299,7 +299,7 @@ export default function AboutPage() {
                   )}
                   <div className={wraps ? "" : "flex-1"}>
                     <span className="inline-block rounded-full bg-primary/10 px-3 py-1 text-xs font-bold uppercase tracking-wide text-primary">{f.role}</span>
-                    <h3 className="mt-3 text-2xl md:text-3xl font-bold text-dark">{f.name}</h3>
+                    <h3 className="mt-3 text-xl md:text-3xl font-semibold text-dark">{f.name}</h3>
                     {f.otherRole && <p className="mt-1 text-sm font-semibold text-gray-text">{f.otherRole}</p>}
                     {f.tagline && (
                       <p className="mt-1 text-lg font-bold text-primary">
@@ -356,13 +356,13 @@ export default function AboutPage() {
           <ol className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
             {whyChooseUs.map((item, index) => (
               <li key={item.title} className="p-6 rounded-2xl bg-gray-50 border border-border">
-                <h3 className="font-bold text-dark">{index + 1}. {item.title}</h3>
+                <h3 className="font-semibold text-dark">{index + 1}. {item.title}</h3>
                 <p className="mt-2 text-gray-text leading-relaxed">{item.text}</p>
               </li>
             ))}
           </ol>
           <div className="max-w-3xl mx-auto mt-12 text-center">
-            <h3 className="text-2xl font-bold text-dark">Travel With Confidence</h3>
+            <h3 className="text-xl font-semibold text-dark">Travel With Confidence</h3>
             <p className="mt-3 text-gray-text leading-relaxed">At Go India Cab, we value the trust our customers place in us. Every booking is an opportunity to serve better, build a lasting relationship and make the journey worth remembering.</p>
             <p className="mt-3 font-bold text-dark">Go India Cab – Your Trusted Partner on Every Journey.</p>
           </div>
@@ -373,7 +373,7 @@ export default function AboutPage() {
       <StatsSection />
       
       <Container className="py-20 text-center">
-        <h2 className="text-3xl font-bold text-dark mb-6">Ready for a comfortable ride?</h2>
+        <h2 className="text-2xl font-semibold text-dark mb-6">Ready for a comfortable ride?</h2>
         <p className="text-gray-text mb-8 max-w-2xl mx-auto text-lg">Book your cab today and experience the difference with Go India Cab. Our drivers are waiting to serve you.</p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Link href="/paynow">

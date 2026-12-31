@@ -49,7 +49,7 @@ export const airport: ClusterPage = {
       heading: "Step by step: from aircraft door to car door",
       blocks: [
         ol(
-          "Follow signs to immigration. Have your passport and visa or OCI card ready, plus the onward address.",
+          "Follow signs to immigration. Have your passport and [visa](/en-gb/india-visa-for-uk-citizens) or OCI card ready, plus the onward address.",
           "Complete any arrival formality currently required; check the rules before you fly.",
           "Collect bags from the belt shown for your flight. Count them before leaving.",
           "Visit an ATM or currency desk if you want rupees; take only what you need for the first day.",
@@ -110,7 +110,7 @@ export const airport: ClusterPage = {
           "Approximate road distances."
         ),
         outstationRatesTable(),
-        p("Delhi to Agra is published at **₹3,774** for a one-way sedan and Delhi to Amritsar at **₹8,896**. For any other address your quote is worked out on distance, with tolls, parking, state tax, driver allowance and GST shown separately where they are not included."),
+        p("[Delhi to Agra](/en-gb/delhi-to-agra-taxi-for-uk-travellers) is published at **₹3,774** for a one-way sedan and Delhi to Amritsar at **₹8,896**. For any other address your quote is worked out on distance, with tolls, parking, state tax, driver allowance and GST shown separately where they are not included."),
       ],
     },
     {

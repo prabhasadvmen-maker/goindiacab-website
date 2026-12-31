@@ -42,7 +42,7 @@ export const pagesA: ClusterPage[] = [
         heading: "From the aircraft to the car, step by step",
         blocks: [
           ol(
-            "Walk to immigration and present your passport and e-Visa. Keep a printed copy or a saved PDF on your phone, because a flat battery is a common problem after a long flight.",
+            "Walk to immigration and present your passport and [e-Visa](/en-us/first-trip-to-india-guide-for-americans). Keep a printed copy or a saved PDF on your phone, because a flat battery is a common problem after a long flight.",
             "Collect your checked bags at the carousel for your flight. Delhi uses trolleys that are free to take.",
             "Pass customs. Most visitors walk through the green channel with nothing to declare.",
             "Turn on airport Wi-Fi or your US roaming plan and send the driver a short WhatsApp message. His number is in your confirmation.",
@@ -97,7 +97,7 @@ export const pagesA: ClusterPage[] = [
         heading: "Going back to the airport for your flight home",
         blocks: [
           p("The transfer home matters as much as the arrival. For an international departure, plan to reach Terminal 3 about three hours before takeoff. Delhi traffic can turn a 40-minute drive into 90 minutes at rush hour, and the security and check-in lines are long on the busiest nights."),
-          p("Tell us your flight time when you book the whole trip, and we will suggest a departure time from your hotel. If you finish a Golden Triangle loop in Jaipur or Agra, the driver can take you directly to the airport, which saves a night in Delhi. See our [Golden Triangle guide for US travelers](/en-us/golden-triangle-private-driver-for-us-travelers) for how a six-day loop ends at the airport."),
+          p("Tell us your flight time when you book the whole trip, and we will suggest a departure time from your hotel. If you finish a Golden Triangle loop in Jaipur or [Agra](/en-us/delhi-to-taj-mahal-day-trip-for-us-travelers), the driver can take you directly to the airport, which saves a night in Delhi. See our [Golden Triangle guide for US travelers](/en-us/golden-triangle-private-driver-for-us-travelers) for how a six-day loop ends at the airport."),
           p("Many guests arrange both ends of the trip with one booking, so the same company handles the first and last ride. It is easier to manage and the written fare shows both."),
         ],
       },
@@ -170,8 +170,8 @@ export const pagesA: ClusterPage[] = [
       {
         heading: "Is a day trip a good idea?",
         blocks: [
-          p("For first-time visitors, a day trip is the most common way to see the Taj Mahal, and it works well if you are realistic. You will spend about eight hours in the car and four to five hours on your feet. That is a full day, particularly if you are still adjusting to the time difference, which is 9.5 to 10.5 hours ahead of US Eastern time."),
-          p("If you have at least two free days before your flight home, consider sleeping in Agra. You see the Taj Mahal in softer light, avoid the heaviest tour-bus crowds and skip the long drive back in the dark. If time is short, a day trip is still worth doing. Thousands of travelers do it every week, and with a private driver you control the pace instead of following a bus schedule."),
+          p("For [first-time visitors](/en-us/first-trip-to-india-guide-for-americans), a day trip is the most common way to see the Taj Mahal, and it works well if you are realistic. You will spend about eight hours in the car and four to five hours on your feet. That is a full day, particularly if you are still adjusting to the time difference, which is 9.5 to 10.5 hours ahead of US Eastern time."),
+          p("If you have at least two free days before your flight home, consider sleeping in Agra. You see the Taj Mahal in softer light, avoid the heaviest tour-bus crowds and skip the long drive back in the dark. If time is short, a day trip is still worth doing. Thousands of travelers do it every week, and with a [private driver](/en-us/private-driver-in-india-cost-for-us-travelers) you control the pace instead of following a bus schedule."),
           p("Our [Delhi to Agra one-day trip guide](/delhi-to-agra-one-day-trip-guide) covers the same plan from a general point of view. This page adds the details Americans usually ask about: tickets, timing, comfort and what to skip."),
         ],
       },
@@ -179,7 +179,7 @@ export const pagesA: ClusterPage[] = [
         heading: "Check the day of the week first",
         blocks: [
           p("**Friday is the weekly closing day for the Taj Mahal.** Worshippers use the mosque beside the mausoleum for Friday prayers, and the gates stay shut to tourists, whether you hire a driver or join a tour. Many first-time visitors lose a day because they plan Friday for Agra and find the gates shut."),
-          p("Open days run from sunrise to sunset, and the monument can close at short notice for security or official events. So confirm your date a day or two before you travel. If your only free day is a Friday, spend it in Delhi or Jaipur and move Agra to Saturday morning."),
+          p("Open days run from sunrise to sunset, and the monument can close at short notice for security or official events. So confirm your date a day or two before you travel. If your only free day is a Friday, spend it in Delhi or [Jaipur](/en-us/rajasthan-road-trip-with-driver-for-us-travelers) and move Agra to Saturday morning."),
           p("The other sights in Agra, including Agra Fort and Fatehpur Sikri, remain open on Fridays, so a Friday drive to Agra can still be useful if you plan to stay overnight and visit the Taj the next morning."),
         ],
       },

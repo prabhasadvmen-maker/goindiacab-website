@@ -25,7 +25,7 @@ const VEHICLES = [
 function Group({ title, links }: { title: string; links: string[][] }) {
   return (
     <div>
-      <h3 className="text-lg font-black text-dark mb-3">{title}</h3>
+      <h3 className="text-[17px] font-semibold text-dark mb-3">{title}</h3>
       <ul className="grid gap-3 sm:grid-cols-2">
         {links.map(([href, label, note]) => (
           <li key={href} className="rounded-xl border border-gray-200 p-4">
@@ -92,7 +92,7 @@ export default function Page() {
       c={config}
       afterMap={
         <section id="choose-trip" className="scroll-mt-28">
-          <h2 className="text-2xl sm:text-3xl font-black text-dark mb-5">Plan Your Yatra from Dehradun by Route or Vehicle</h2>
+          <h2 className="text-xl sm:text-2xl font-semibold text-dark mb-5">Plan Your Yatra from Dehradun by Route or Vehicle</h2>
           <p className="mb-5">Visiting only one or two Dhams, landing with a particular group size or connecting to a helicopter? Open the page that matches your trip.</p>
           <div className="space-y-6">
             <Group title="Dehradun Routes: Airport, Single Dham, Do Dham and Helipad" links={ROUTES} />

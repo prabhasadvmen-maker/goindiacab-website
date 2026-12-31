@@ -20,7 +20,7 @@ export function CharDhamRouteLinks({ routeSlug }: { routeSlug: string }) {
   const pages = slugs.map((s) => CHAR_DHAM[s]).filter(Boolean)
   return (
     <section className="rounded-2xl border border-primary-100 bg-primary-50 p-6">
-      <h2 className="text-2xl font-bold text-gray-900 mb-2">Planning the Char Dham Yatra?</h2>
+      <h2 className="text-xl font-semibold text-gray-900 mb-2">Planning the Char Dham Yatra?</h2>
       <p className="text-gray-600 mb-4">
         For a multi-day yatra with the car waiting during darshan and treks, see our{" "}
         <Link href={PILLAR.href} className="text-primary font-semibold underline underline-offset-2">{PILLAR.label}</Link>.

@@ -88,7 +88,7 @@ function SectionBody({ section, k }: { section: Section; k: string }) {
         <div className="mt-6 space-y-5">
           {cards.map(([head, ...rest], ci) => (
             <div key={ci} className="bg-gray-50 p-6 rounded-xl border border-border">
-              {head.t === "h3" && <h3 className="text-xl font-black text-dark mb-3">{head.text}</h3>}
+              {head.t === "h3" && <h3 className="text-lg font-semibold text-dark mb-3">{head.text}</h3>}
               <div className="text-sm">{rest.map((b, i) => <BlockView key={i} b={b} k={`${k}c${ci}-${i}`} />)}</div>
             </div>
           ))}
@@ -114,7 +114,7 @@ export async function CharDhamLongPage({ c, afterMap, children }: { c: LongPageC
   }
   const from = c.pickup
   const answers = c.answerText ? fillPricesDeep(c.answerText, { zones: await getFareZones(), codes: CHAR_DHAM_CODES }) : []
-  const h2 = "text-2xl sm:text-3xl font-black text-dark mb-5"
+  const h2 = "text-xl sm:text-2xl font-semibold text-dark mb-5"
   const cards = [
     { v: fleet[0], badge: "Economy / Executive", badgeColor: "bg-primary-100 text-primary", btn: "bg-primary hover:bg-primary-dark text-white", zoom: "", title: "Sedan Cab", sub: "Dzire, Etios or equivalent", specs: ["4 Passengers", "2 Luggage Bags", "Full AC"] },
     { v: fleet[1], badge: "Family / Spacious", badgeColor: "bg-accent-100 text-accent-ink", btn: "bg-accent hover:bg-accent-dark text-white", zoom: "scale-150", title: "SUV / Ertiga", sub: "Ertiga, Carens or equivalent", specs: ["6 Passengers", "4 Luggage Bags", "Dual AC"] },
@@ -135,7 +135,7 @@ export async function CharDhamLongPage({ c, afterMap, children }: { c: LongPageC
               <span className="inline-flex items-center gap-2 bg-primary-50 border border-primary-100 text-primary text-xs font-black uppercase tracking-wider px-3.5 py-1.5 rounded-full">
                 <Car className="w-4 h-4" /> Go India Cab – {c.eyebrow}
               </span>
-              <h1 className="text-3xl sm:text-5xl font-black text-gray-900 leading-tight">{c.h1}</h1>
+              <h1 className="text-2xl sm:text-4xl font-semibold text-gray-900 leading-tight">{c.h1}</h1>
               <p className="text-gray-600 text-sm sm:text-base leading-relaxed max-w-2xl">{c.intro}</p>
               <div className="flex flex-wrap gap-3 pt-1">
                 {[{ Icon: Star, text: "4.8 / 5 Rated" }, { Icon: ShieldCheck, text: "Transparent Fares" }, { Icon: Headphones, text: "24/7 Support" }].map(({ Icon, text }) => (
@@ -166,7 +166,7 @@ export async function CharDhamLongPage({ c, afterMap, children }: { c: LongPageC
       {!c.hideCards && (
       <div className="bg-gray-50 border-b border-border py-10">
         <Container>
-          <h2 className="text-xl font-black text-dark mb-6">Vehicle Options for {tripName}</h2>
+          <h2 className="text-lg font-semibold text-dark mb-6">Vehicle Options for {tripName}</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {cards.map((c) => (
               <div key={c.title} className="bg-white rounded-2xl border border-border p-5 shadow-sm space-y-3 flex flex-col justify-between">
@@ -175,9 +175,9 @@ export async function CharDhamLongPage({ c, afterMap, children }: { c: LongPageC
                   <div className="relative h-36 mt-3">
                     <Image src={c.v.photo!} alt={`${c.title} for ${tripName} from ${from}`} fill sizes="(max-width: 768px) 90vw, 30vw" className={`object-contain ${c.zoom}`} />
                   </div>
-                  <h3 className="text-base font-black text-dark mt-2">{c.title}</h3>
+                  <h3 className="text-base font-semibold text-dark mt-2">{c.title}</h3>
                   <p className="text-xs text-gray-text font-medium">{c.sub}</p>
-                  <p className="text-sm font-black text-primary mt-2">{c.v.rate}</p>
+                  <p className="text-sm font-semibold text-primary mt-2">{c.v.rate}</p>
                   <ul className="mt-3 space-y-1.5 text-xs text-dark">
                     {c.specs.map((x, i) => <li key={x} className="flex items-center gap-2 font-bold"><Num n={i + 1} /> {x}</li>)}
                   </ul>
@@ -215,8 +215,8 @@ export async function CharDhamLongPage({ c, afterMap, children }: { c: LongPageC
                   <li key={l.day} className="relative pl-7">
                     <span className="absolute -left-[17px] top-5 w-8 h-8 rounded-full bg-primary text-white text-xs font-black flex items-center justify-center">{i + 1}</span>
                     <div className="bg-gray-50 p-6 rounded-xl border border-border">
-                      <h3 className="text-xl font-black text-dark">{l.day}: {l.from} to {l.to}</h3>
-                      <p className="text-xs font-bold text-primary mt-1 mb-3">{l.km} · {l.time} · Night stay: {l.night}</p>
+                      <h3 className="text-lg font-semibold text-dark">{l.day}: {l.from} to {l.to}</h3>
+                      <p className="text-xs font-semibold text-primary mt-1 mb-3">{l.km} · {l.time} · Night stay: {l.night}</p>
                       <p className="text-sm">{l.text}</p>
                     </div>
                   </li>
@@ -248,8 +248,8 @@ export async function CharDhamLongPage({ c, afterMap, children }: { c: LongPageC
               <div className="space-y-5">
                 {DHAMS.map((d) => (
                   <div key={d.id} className="bg-gray-50 p-6 rounded-xl border border-border">
-                    <h3 className="text-xl font-black text-dark">{d.name} Dham</h3>
-                    <p className="text-xs font-bold text-primary mt-1 mb-3">{d.deity} · {d.height}</p>
+                    <h3 className="text-lg font-semibold text-dark">{d.name} Dham</h3>
+                    <p className="text-xs font-semibold text-primary mt-1 mb-3">{d.deity} · {d.height}</p>
                     <p className="text-sm mb-2"><strong>How to reach:</strong> {d.access}.</p>
                     <p className="text-sm mb-2"><strong>Tip:</strong> {d.tip}</p>
                     <Link href={d.href} className="text-sm font-bold text-primary hover:underline">{d.name} taxi details →</Link>
@@ -269,7 +269,7 @@ export async function CharDhamLongPage({ c, afterMap, children }: { c: LongPageC
             {children}
 
             <div className="bg-primary-50 border border-primary-100 rounded-2xl p-6 space-y-3">
-              <h3 className="font-black text-dark text-base">Related Routes &amp; Services</h3>
+              <h3 className="font-semibold text-dark text-base">Related Routes &amp; Services</h3>
               <ul className="space-y-2 text-sm">
                 {c.related.map(([href, label, note]) => (
                   <li key={href}>
@@ -289,12 +289,12 @@ export async function CharDhamLongPage({ c, afterMap, children }: { c: LongPageC
             <div className="lg:sticky lg:top-28 lg:max-h-[calc(100vh-8rem)] lg:overflow-y-auto lg:[scrollbar-width:thin] space-y-6">
               <BookingForm variant="sidebar" />
               <div className="bg-primary rounded-2xl p-6 text-white text-center space-y-4">
-                <p className="font-black text-lg">Need Instant Booking?</p>
+                <p className="font-semibold text-base">Need Instant Booking?</p>
                 <p className="text-xs text-primary-100 leading-relaxed">Call our team for a fare estimate and quick driver assignment.</p>
                 <a href={`tel:${siteConfig.phone.booking1}`} className="block w-full py-3 bg-white text-primary font-black text-sm uppercase rounded-xl hover:bg-gray-100 transition">Call {siteConfig.phone.booking1}</a>
               </div>
               <div className="bg-gray-50 p-5 rounded-2xl border border-border space-y-3">
-                <h4 className="font-extrabold text-sm text-dark">Why Go India Cab?</h4>
+                <h4 className="font-semibold text-sm text-dark">Why Go India Cab?</h4>
                 <ul className="space-y-2 text-xs text-dark font-semibold">
                   {["Instant WhatsApp & Call Booking", "Multiple payment options (Cash/UPI/Cards)", "Clean & sanitized AC vehicles", "Doorstep pickup & drop-off"].map((item, i) => (
                     <li key={item} className="flex items-center gap-2"><Num n={i + 1} /> <span>{item}</span></li>

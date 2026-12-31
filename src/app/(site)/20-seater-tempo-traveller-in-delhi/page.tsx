@@ -130,7 +130,7 @@ export default function Seater20Page() {
           <Breadcrumb items={[{ label: "Tempo Traveller on Rent in Delhi", href: "/tempo-traveller-on-rent-in-delhi" }, { label: "20 Seater" }]} />
           <div className="mt-6 grid grid-cols-1 lg:grid-cols-12 rounded-2xl overflow-hidden bg-white border border-border">
             <div className="lg:col-span-6 p-6 md:p-10 flex flex-col justify-center">
-              <h1 className="text-3xl md:text-4xl xl:text-5xl font-bold text-dark leading-tight">
+              <h1 className="text-2xl md:text-3xl xl:text-4xl font-semibold text-dark leading-tight">
                 20 Seater Tempo Traveller and Mini Bus on Rent in <span className="text-primary">Delhi</span>
               </h1>
               <p className="text-gray-text text-lg mt-4">
@@ -159,12 +159,12 @@ export default function Seater20Page() {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
           <div className="lg:col-span-2 space-y-12 text-gray-text leading-relaxed min-w-0">
             <section className="rounded-2xl bg-primary-50 border border-primary-200 p-6">
-              <h2 className="text-xl md:text-2xl font-bold text-dark mb-3">How much does a 20 seater cost?</h2>
+              <h2 className="text-lg md:text-xl font-semibold text-dark mb-3">How much does a 20 seater cost?</h2>
               <p className="text-lg">{inline(twentyQuick, "quick")}</p>
             </section>
 
             <section id="vehicles" className="scroll-mt-24">
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-5">Tempo Traveller price list with photos</h2>
+              <h2 className="text-xl md:text-2xl font-semibold text-dark mb-5">Tempo Traveller price list with photos</h2>
               <div className="overflow-x-auto rounded-2xl border border-border">
                 <table className="w-full text-sm">
                   <thead className="bg-primary text-white text-left">
@@ -200,7 +200,7 @@ export default function Seater20Page() {
             </section>
 
             <nav aria-label="What you will find here" className="rounded-2xl border border-border p-6">
-              <h2 className="text-lg font-bold text-dark">What you will find here</h2>
+              <h2 className="text-lg font-semibold text-dark">What you will find here</h2>
               <ol className="grid sm:grid-cols-2 gap-x-6 gap-y-2 mt-4 text-sm">
                 {twentySections.map((s, i) => (
                   <li key={s.heading} className="flex gap-2"><span className="font-bold text-primary">{i + 1}.</span><ScrollLink to={anchor(i)} className="text-dark hover:text-primary">{s.heading}</ScrollLink></li>
@@ -210,7 +210,7 @@ export default function Seater20Page() {
 
             {twentySections.map((s, i) => (
               <section key={s.heading} id={anchor(i)} className="flow-root scroll-mt-24">
-                <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">{s.heading}</h2>
+                <h2 className="text-xl md:text-2xl font-semibold text-dark mb-4">{s.heading}</h2>
                 {PHOTOS[s.heading] && <GuestPhotoFigure photo={PHOTOS[s.heading]} />}
                 {s.blocks.map((b, bi) => <BlockView key={bi} b={b} k={`w${i}b${bi}`} />)}
               </section>

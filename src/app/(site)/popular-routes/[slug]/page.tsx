@@ -125,7 +125,7 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
           />
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center mt-4">
             <div>
-              <h1 className="text-4xl md:text-5xl font-bold text-dark mb-6">
+              <h1 className="text-3xl md:text-4xl font-semibold text-dark mb-6">
                 {h1}
               </h1>
               <p className="text-gray-text text-lg leading-relaxed mb-6">
@@ -184,7 +184,7 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
                 {route.contentSections.map((section, index) => (
                   <Fragment key={index}>
                   <section className="scroll-mt-20">
-                    <h2 className="text-3xl font-bold text-dark mb-6">{section.title}</h2>
+                    <h2 className="text-2xl font-semibold text-dark mb-6">{section.title}</h2>
 
                     <div className="flow-root">
                     {photoFor(slug, section.title) && (
@@ -216,7 +216,7 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
                       <div className="mt-8 space-y-6">
                         {section.subsections.map((subsection, subIndex) => (
                           <div key={subIndex} className="bg-gray-50 p-6 rounded-xl border border-border">
-                            <h3 className="text-2xl font-bold text-dark mb-4">{subsection.title}</h3>
+                            <h3 className="text-xl font-semibold text-dark mb-4">{subsection.title}</h3>
                             {subsection.content && (
                               <div className="prose prose-lg max-w-none text-gray-text leading-relaxed">
                                 {subsection.content.split("\n").map((paragraph, pIndex) => (
@@ -244,7 +244,7 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
             ) : (
               <>
                 <section>
-                  <h2 className="text-3xl font-bold text-dark mb-6">Route Details</h2>
+                  <h2 className="text-2xl font-semibold text-dark mb-6">Route Details</h2>
                   <p className="text-gray-text text-lg leading-relaxed">
                     Booking a cab from {route.from} to {route.to} has never been easier. Go India Cab provides reliable taxi services for this popular route. Our experienced drivers ensure you reach your destination safely and on time.
                   </p>
@@ -266,7 +266,7 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
                 </div>
 
                 <div className="bg-primary/5 p-8 rounded-2xl border border-primary/20">
-                  <h3 className="text-2xl font-bold text-dark mb-6">Why Choose Go India Cab?</h3>
+                  <h3 className="text-xl font-semibold text-dark mb-6">Why Choose Go India Cab?</h3>
                   <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     {[
                       "Verified & Professional Drivers",
@@ -298,7 +298,7 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
 
             {slug === "cab-service-in-noida" && (
               <div className="pt-8 border-t border-border">
-                <h2 className="text-3xl font-bold text-dark mb-6">Related Services & Routes</h2>
+                <h2 className="text-2xl font-semibold text-dark mb-6">Related Services & Routes</h2>
                 <ul className="space-y-3 text-gray-text">
                   <li>
                     <Link href="/popular-routes/best-cab-service-in-noida" className="text-primary hover:underline font-medium">
@@ -326,7 +326,7 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
 
             {slug === "best-cab-service-in-haridwar" && (
               <div className="pt-8 border-t border-border">
-                <h2 className="text-3xl font-bold text-dark mb-6">Related Uttarakhand and Haridwar Services</h2>
+                <h2 className="text-2xl font-semibold text-dark mb-6">Related Uttarakhand and Haridwar Services</h2>
                 <ul className="space-y-3 text-gray-text">
                   <li>
                     <Link href="/delhi-to-haridwar-cab-service" className="text-primary hover:underline font-medium">
@@ -413,7 +413,7 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
             )}
             {slug === "best-cab-service-in-noida" && (
               <div className="pt-8 border-t border-border">
-                <h2 className="text-3xl font-bold text-dark mb-6">Related NCR, Agra and Golden Triangle Services</h2>
+                <h2 className="text-2xl font-semibold text-dark mb-6">Related NCR, Agra and Golden Triangle Services</h2>
                 <ul className="space-y-3 text-gray-text">
                   <li>
                     <Link href="/popular-routes/cab-service-in-noida" className="text-primary hover:underline font-medium">
@@ -521,7 +521,7 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
 
             {slug === "cab-service-in-agra" && (
               <div className="pt-8 border-t border-border">
-                <h2 className="text-3xl font-bold text-dark mb-6">Related Golden Triangle and Agra Services</h2>
+                <h2 className="text-2xl font-semibold text-dark mb-6">Related Golden Triangle and Agra Services</h2>
                 <ul className="space-y-3 text-gray-text">
                   <li>
                     <Link href="/agra-to-fatehpur-sikri-taxi" className="text-primary hover:underline font-medium">
@@ -644,7 +644,7 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
 
             {slug === "cab-service-in-varanasi" && (
               <div className="pt-8 border-t border-border">
-                <h2 className="text-3xl font-bold text-dark mb-6">Related Golden Triangle and Varanasi Services</h2>
+                <h2 className="text-2xl font-semibold text-dark mb-6">Related Golden Triangle and Varanasi Services</h2>
                 <ul className="space-y-3 text-gray-text">
                   <li>
                     <Link href="/delhi-to-varanasi-cab-service" className="text-primary hover:underline font-medium">
@@ -744,7 +744,7 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
 
             {slug === "cab-service-in-jaipur" && (
               <div className="pt-8 border-t border-border">
-                <h2 className="text-3xl font-bold text-dark mb-6">Related Services & Routes</h2>
+                <h2 className="text-2xl font-semibold text-dark mb-6">Related Services & Routes</h2>
                 <ul className="space-y-3 text-gray-text">
                   <li>
                     <Link href="/taxi/rajasthan-taxi-service-from-delhi" className="text-primary hover:underline font-medium">
@@ -782,7 +782,7 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
 
             {slug === "cab-service-in-dehradun" && (
               <div className="pt-8 border-t border-border">
-                <h2 className="text-3xl font-bold text-dark mb-6">Related Services & Routes</h2>
+                <h2 className="text-2xl font-semibold text-dark mb-6">Related Services & Routes</h2>
                 <ul className="space-y-3 text-gray-text">
                   <li>
                     <Link href="/delhi-to-nainital-cab-service" className="text-primary hover:underline font-medium">
@@ -820,7 +820,7 @@ export default async function PopularRouteDetailPage({ params }: { params: Promi
 
             {slug === "cab-service-in-ayodhya" && (
               <div className="pt-8 border-t border-border">
-                <h2 className="text-3xl font-bold text-dark mb-6">Related Services & Routes</h2>
+                <h2 className="text-2xl font-semibold text-dark mb-6">Related Services & Routes</h2>
                 <ul className="space-y-3 text-gray-text">
                   <li>
                     <Link href="/taxi/uttar-pradesh-taxi-service-from-delhi" className="text-primary hover:underline font-medium">

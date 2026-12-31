@@ -21,7 +21,7 @@ const CITIES: { href: string; label: string; note: string }[] = [
 export function RajasthanCityLinks({ current }: { current?: string }) {
   return (
     <section aria-labelledby="rajasthan-city-cabs">
-      <h2 id="rajasthan-city-cabs" className="text-3xl font-bold text-dark mb-3">Rajasthan City Cab Services</h2>
+      <h2 id="rajasthan-city-cabs" className="text-2xl font-semibold text-dark mb-3">Rajasthan City Cab Services</h2>
       <p className="text-gray-text mb-6">
         Already planning your days inside Rajasthan? Each city page below has local sightseeing, a rate list, vehicle options and answers to common questions.
       </p>

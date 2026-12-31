@@ -31,7 +31,7 @@ export const ayodhya: ClusterPage = {
       table(["Véhicule", "Prix au km hors ville", "Places conseillées"], [["Berline", "₹11", "3"], ["Ertiga", "₹14", "5"], ["Innova Crysta", "₹16", "6"]], "Indemnité du chauffeur, péages, stationnement, taxes et GST selon le devis."),
       "Pour un trajet à sens unique, le retour de la voiture est pris en compte ; pour plusieurs jours, un minimum kilométrique quotidien peut s'appliquer. Tout cela figure sur le devis. Comparez le total et non le tarif affiché seul. Pour les groupes, un [Tempo Traveller](/tempo-traveller-on-rent-in-delhi) réunit tout le monde."),
     S("La route depuis Delhi",
-      "Elle suit le Yamuna Expressway jusqu'à Agra, puis l'autoroute Agra–Lucknow, et enfin la nationale vers l'est. La chaussée est bonne sur la majeure partie, mais douze heures en voiture restent longues. Partez à l'aube et dormez à Lucknow.",
+      "Elle suit le Yamuna Expressway jusqu'à [Agra](/fr-mu/taxi-delhi-agra), puis l'autoroute Agra–Lucknow, et enfin la nationale vers l'est. La chaussée est bonne sur la majeure partie, mais douze heures en voiture restent longues. Partez à l'aube et dormez à Lucknow.",
       "Le lendemain, deux à trois heures suffisent pour atteindre Ayodhya et commencer le darshan reposé. Au retour, certains prennent l'avion depuis Lucknow, ce qui évite de refaire toute la route. Voir [Delhi–Ayodhya en taxi](/delhi-to-ayodhya-cab-service) pour les options."),
     S("Le Ram Mandir",
       "Le temple de Ram Janmabhoomi a été consacré le **22 janvier 2024**. Il accueille depuis une foule considérable venue du monde entier. Le bâtiment de grès rose, ses piliers sculptés et l'idole de Ram Lalla sont au centre de la visite.",

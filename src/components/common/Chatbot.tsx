@@ -62,7 +62,7 @@ export function Chatbot() {
               <Bot className="w-5 h-5" />
             </div>
             <div>
-              <h3 className="font-bold text-sm">Go India Cab Support</h3>
+              <h3 className="font-semibold text-sm">Go India Cab Support</h3>
               <p className="text-xs text-white/80">We typically reply in minutes</p>
             </div>
           </div>

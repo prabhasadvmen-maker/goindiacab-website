@@ -15,7 +15,7 @@ export default function TermsConditionsPage() {
       <div className="bg-gray-light py-12 md:py-16 border-b border-border">
         <Container>
           <Breadcrumb items={[{ label: "Terms & Conditions" }]} />
-          <h1 className="text-4xl md:text-5xl font-bold text-dark mt-4">Terms & <span className="text-primary">Conditions</span></h1>
+          <h1 className="text-3xl md:text-4xl font-semibold text-dark mt-4">Terms & <span className="text-primary">Conditions</span></h1>
         </Container>
       </div>
 

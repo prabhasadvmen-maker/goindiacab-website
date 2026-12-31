@@ -72,7 +72,7 @@ export const punjab: ClusterPage = {
         p("Flights from the UK arrive at **Terminal 3 of Indira Gandhi International Airport**, many of them in the early hours or late at night. Before you fly, send us your flight number and arrival date. Remember that an evening departure from Heathrow usually lands the **next morning** in India, and a wrong date is the most common airport mix-up of all."),
         ol(
           "Switch your phone on and connect to airport Wi-Fi or roaming.",
-          "Clear immigration with your visa or OCI card, then collect every case.",
+          "Clear immigration with your [visa](/en-gb/india-visa-for-uk-citizens) or OCI card, then collect every case.",
           "Message the driver on the number in your confirmation as you reach customs.",
           "Walk out to the agreed meeting point in arrivals; do not accept a lift from anyone who approaches you.",
           "Check the car number against your confirmation before loading."

@@ -65,7 +65,7 @@ export const itIT: InternationalPage = {
           ],
           "Confronto generale: le condizioni cambiano da operatore a operatore."
         ),
-        p("La risposta onesta? Se partite da soli e volete conoscere gente, un'agenzia italiana con **viaggi di gruppo con accompagnatore** è la strada giusta. Noi non formiamo gruppi e non abbiniamo viaggiatori. Se invece siete già in quattro, in otto o in venti, un veicolo privato vi restituisce tempo, e di solito anche soldi."),
+        p("La risposta onesta? Se partite da soli e volete conoscere gente, un'agenzia italiana con **viaggi di gruppo con accompagnatore** è la strada giusta. Noi non formiamo [gruppi](/it-it/viaggi-di-gruppo-india) e non abbiniamo viaggiatori. Se invece siete già in quattro, in otto o in venti, un veicolo privato vi restituisce tempo, e di solito anche soldi."),
         p("Un appunto per chi coordina: raccogliere quote e vendere un pacchetto ad altri può avere regole precise in Italia. Se il vostro caso va oltre la semplice divisione delle spese tra amici, chiedete a un'agenzia autorizzata. Può occuparsi lei del pacchetto e usare i nostri mezzi per i trasferimenti."),
       ],
     },
@@ -80,7 +80,7 @@ export const itIT: InternationalPage = {
         h3("Viaggi per single e gruppi di sole donne"),
         p("Molti **viaggi di gruppo per single** nascono online e poi continuano fra amici. Quando il gruppo è fatto, noi pensiamo al trasporto. Ai **viaggi di gruppo per donne** suggeriamo di arrivare in hotel prima del buio e di tenere lo stesso autista fino alla fine: diventa un volto familiare e un aiuto concreto."),
         h3("Viaggi parrocchiali e pellegrinaggi organizzati"),
-        p("Nel nord si raggiungono in pullman o minibus Varanasi, Sarnath, Rishikesh e Amritsar, con il Tempio d'Oro dei sikh. I grandi luoghi cristiani, come la tomba di Madre Teresa a Calcutta o le chiese di Goa, sono lontani da Delhi e richiedono un volo interno. Per i **pellegrinaggi di gruppo** conviene lasciare spazio alla messa e al silenzio, non solo alle visite."),
+        p("Nel nord si raggiungono in pullman o minibus [Varanasi](/it-it/varanasi-cosa-vedere), Sarnath, Rishikesh e Amritsar, con il Tempio d'Oro dei sikh. I grandi luoghi cristiani, come la tomba di Madre Teresa a Calcutta o le chiese di Goa, sono lontani da Delhi e richiedono un volo interno. Per i **pellegrinaggi di gruppo** conviene lasciare spazio alla messa e al silenzio, non solo alle visite."),
         h3("Viaggi yoga, spirituali e fotografici"),
         p("Per un **ritiro yoga** la meta naturale è Rishikesh. I **viaggi spirituali** uniscono spesso il Gange ai luoghi del Buddha. I fotografi, invece, hanno un'esigenza semplice: fermarsi all'improvviso. Con un mezzo privato si può, purché ci sia un posto sicuro dove accostare."),
         h3("Viaggi avventura di gruppo"),
@@ -224,7 +224,7 @@ export const itIT: InternationalPage = {
       kind: "airport",
       heading: "Aeroporto di Delhi: arrivo in gruppo dall'Italia",
       blocks: [
-        p("Per i **voli Roma–Delhi** e **Milano–Delhi** trovate soluzioni con uno scalo e, secondo la stagione, anche collegamenti diretti: controllate sul sito della compagnia. All'**aeroporto di Delhi** i voli internazionali usano il Terminal 3. Un autista vi aspetta e segue l'orario reale del volo."),
+        p("Per i **voli Roma–Delhi** e **Milano–Delhi** trovate soluzioni con uno scalo e, secondo la [stagione](/it-it/quando-andare-in-india), anche collegamenti diretti: controllate sul sito della compagnia. All'**aeroporto di Delhi** i voli internazionali usano il Terminal 3. Un autista vi aspetta e segue l'orario reale del volo."),
         ol(
           "Aspettatevi tutti dopo il controllo passaporti, non prima.",
           "Contate le valigie al nastro, poi uscite insieme.",

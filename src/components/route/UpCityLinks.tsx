@@ -6,7 +6,7 @@ export function UpCityLinks({ self }: { self?: string }) {
   const items = UP_CITY_PAGES.filter((u) => u.href !== self)
   return (
     <section>
-      <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">Cab Services Inside Uttar Pradesh</h2>
+      <h2 className="text-xl md:text-2xl font-semibold text-dark mb-4">Cab Services Inside Uttar Pradesh</h2>
       <p className="text-gray-text mb-4">Already in the state, or planning to move between cities once you arrive? These local cab pages cover airport and station transfers, sightseeing and outstation trips.</p>
       <ol className="space-y-3">
         {items.map((u, i) => (

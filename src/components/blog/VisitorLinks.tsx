@@ -48,7 +48,7 @@ export function VisitorLinks() {
     <div className="border-t border-border bg-gray-light py-12 md:py-16">
       <Container>
         <section aria-label="Cabs for visitors to India">
-          <h2 className="text-2xl md:text-3xl font-bold text-dark">Plan your drive after landing</h2>
+          <h2 className="text-xl md:text-2xl font-semibold text-dark">Plan your drive after landing</h2>
           <ul className="mt-5 grid gap-4 md:grid-cols-3">
             {MAIN.map(([title, note, href]) => (
               <li key={href}>
@@ -63,7 +63,7 @@ export function VisitorLinks() {
           <div className="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
             {GROUPS.map((g) => (
               <div key={g.title}>
-                <h3 className="text-lg font-bold text-dark">{g.title}</h3>
+                <h3 className="text-[17px] font-semibold text-dark">{g.title}</h3>
                 <ul className="mt-3 space-y-2.5 text-sm">
                   {g.links.map(([label, href]) => (
                     <li key={href}>

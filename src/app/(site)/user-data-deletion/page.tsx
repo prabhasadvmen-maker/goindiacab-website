@@ -23,7 +23,7 @@ export default function UserDataDeletionPage() {
       <div className="bg-gray-50 py-12 md:py-16 border-b border-gray-200">
         <Container>
           <Breadcrumb items={[{ label: "User Data Deletion" }]} />
-          <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mt-4">
+          <h1 className="text-3xl md:text-4xl font-semibold text-gray-900 mt-4">
             User Data <span className="text-primary">Deletion Request</span>
           </h1>
           <p className="text-gray-500 mt-3 text-base max-w-2xl">
@@ -40,7 +40,7 @@ export default function UserDataDeletionPage() {
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
               </svg>
             </div>
-            <h2 className="text-2xl font-bold text-gray-900 mb-2">Request Submitted</h2>
+            <h2 className="text-xl font-semibold text-gray-900 mb-2">Request Submitted</h2>
             <p className="text-gray-500">We have received your data deletion request. Our team will process it within <strong>7 business days</strong> and notify you at <strong>{form.email}</strong>.</p>
           </div>
         ) : (

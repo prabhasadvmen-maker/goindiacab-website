@@ -63,10 +63,10 @@ export default function NriPage() {
           <Breadcrumb items={[{ label: "International", href: "/international-cab-service" }, { label: "NRI & Tourist Cabs" }]} />
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mt-6">
             <div className="lg:col-span-7 space-y-4">
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-tight">
+              <h1 className="text-2xl sm:text-3xl lg:text-4xl font-semibold text-gray-900 leading-tight">
                 Cabs in India for NRIs and Foreign Tourists – <span className="text-primary">Starting at Delhi Airport</span>
               </h1>
-              <p className="text-gray-600 text-base sm:text-lg leading-relaxed">
+              <p className="text-gray-600 text-base sm:text-base leading-relaxed">
                 Book from your own country, see the fare in rupees with a dollar guide, and have a driver waiting when you land.
               </p>
               <div className="flex flex-wrap gap-3 pt-1">
@@ -89,7 +89,7 @@ export default function NriPage() {
             {FACTS.map(([k, v]) => (
               <div key={k} className="rounded-xl border border-primary-100 bg-primary-50 px-4 py-3">
                 <dt className="text-xs font-semibold text-gray-500 uppercase tracking-wide">{k}</dt>
-                <dd className="text-sm sm:text-base font-bold text-gray-900 mt-0.5">{v}</dd>
+                <dd className="text-sm sm:text-base font-semibold text-gray-900 mt-0.5">{v}</dd>
               </div>
             ))}
           </dl>
@@ -104,7 +104,7 @@ export default function NriPage() {
             <div className="mt-12"><GoldenTriangleIntlLinks locale="en" /></div>
 
             <section className="mt-12 rounded-2xl border border-primary-100 bg-primary-50 p-6 sm:p-8 text-center">
-              <h2 className="text-2xl font-extrabold text-gray-900">Ready when you are</h2>
+              <h2 className="text-xl font-semibold text-gray-900">Ready when you are</h2>
               <p className="text-gray-600 mt-2 max-w-xl mx-auto">
                 Send your flight number, dates and bags. We reply with car options and a written fare you can read before you board.
               </p>
@@ -119,7 +119,7 @@ export default function NriPage() {
 
           <aside className="space-y-6 lg:sticky lg:top-24 self-start">
             <div id="book" className="rounded-2xl border border-primary-100 bg-primary-50 p-6 scroll-mt-24">
-              <p className="text-lg font-bold text-gray-900">{form.title}</p>
+              <p className="text-base font-semibold text-gray-900">{form.title}</p>
               <p className="text-sm text-gray-600 mt-1 mb-4">{form.sub}</p>
               <GoldenTriangleEnquiry trip="Custom plan" topic="NRI and foreign travellers" />
             </div>
@@ -149,7 +149,7 @@ export default function NriPage() {
       <section className="bg-gray-light border-t border-border py-10">
         <Container>
           <div className="max-w-5xl mx-auto">
-            <h2 className="text-lg font-bold text-dark mb-4">Cab service pages for travellers from your country</h2>
+            <h2 className="text-lg font-semibold text-dark mb-4">Cab service pages for travellers from your country</h2>
             <div className="flex flex-wrap gap-2">
               {internationalPages.map((p) => (
                 <Link key={p.locale} href={internationalHref(p.locale)} className="rounded-full bg-white border border-border px-3.5 py-1.5 text-sm font-medium text-dark hover:border-primary hover:text-primary transition">

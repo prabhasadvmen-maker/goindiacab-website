@@ -242,7 +242,7 @@ export const visto: ItPage = {
       "Per la foto di un neonato stendete un lenzuolo bianco sul letto e fotografate dall'alto. Nell'immagine non devono comparire mani o ciuccio, e il bambino deve avere gli occhi aperti.",
       "La Polizia di Stato ricorda che un italiano **sotto i 14 anni** può andare all'estero con un genitore o con chi ne fa le veci. Se parte con i nonni, con gli zii o con un gruppo, serve la **dichiarazione di accompagnamento** firmata da chi ha la responsabilità genitoriale.",
       "Se sul passaporto del bambino non compaiono i nomi dei genitori, portate un documento che dimostri il rapporto, per esempio un estratto di nascita. Il cognome diverso tra madre e figlio, normale in Italia, può far nascere una domanda allo sportello.",
-      "Con i bambini scegliete giornate in auto brevi. Delhi, Agra e Jaipur hanno distanze gestibili e hotel con piscina a ogni tappa."
+      "Con i bambini scegliete giornate in auto brevi. [Delhi](/it-it/delhi-cosa-vedere), Agra e Jaipur hanno distanze gestibili e hotel con piscina a ogni tappa."
     ) },
     { photo: img("jp/group-india-gate", "Un gruppo all'India Gate di Delhi", "Sette viaggiatori stranieri in piedi davanti all'India Gate di Nuova Delhi"), ...S("Visto per l'India per chi viaggia in gruppo",
       "Per l'e-Visa **ogni partecipante presenta la propria domanda**, anche quando il gruppo viaggia con lo stesso volo e lo stesso programma. Per evitare ritardi, conviene organizzarsi così:",
@@ -289,7 +289,7 @@ export const visto: ItPage = {
         "Difterite, tetano e polio, compresi i richiami.",
         "Epatite A ed epatite B.",
         "Tifo.",
-        "Meningite ed encefalite giapponese, soprattutto per soggiorni lunghi in campagna nella stagione calda.",
+        "Meningite ed encefalite giapponese, soprattutto per soggiorni lunghi in campagna nella [stagione](/it-it/quando-andare-in-india) calda.",
         "La profilassi contro la malaria, secondo zona e mese."
       ),
       "Prenotate la visita sei o otto settimane prima, perché alcuni vaccini richiedono più dosi. Portate un repellente contro le zanzare e bevete solo acqua in bottiglia sigillata.",
@@ -348,9 +348,9 @@ export const visto: ItPage = {
       "Con il visto di 30 giorni potete visitare con calma una o più regioni. Ecco quattro itinerari con partenza da Delhi:",
       ol(
         "**2–3 giorni:** Delhi e Taj Mahal. L'andata e ritorno in giornata per Agra in berlina costa ₹6.048, circa 61 €. Il Taj Mahal è chiuso il venerdì.",
-        "**5–6 giorni:** il Triangolo d'Oro, con Delhi, Agra e Jaipur.",
-        "**10–14 giorni:** il Rajasthan, con Jaipur, Pushkar, Jodhpur, Jaisalmer e Udaipur.",
-        "**12–15 giorni:** l'India del Nord fino a Varanasi, con l'alba in barca sul Gange."
+        "**5–6 giorni:** il [Triangolo d'Oro](/it-it/triangolo-d-oro-india), con Delhi, Agra e Jaipur.",
+        "**10–14 giorni:** il [Rajasthan](/it-it/tour-rajasthan-con-autista), con Jaipur, Pushkar, Jodhpur, Jaisalmer e Udaipur.",
+        "**12–15 giorni:** l'[India del Nord](/it-it/tour-india-del-nord) fino a [Varanasi](/it-it/varanasi-cosa-vedere), con l'alba in barca sul Gange."
       ),
       "Per i viaggi di più giorni, la berlina con autista costa ₹11 al chilometro con un minimo di 250 km al giorno, più ₹500 al giorno per l'autista: in pratica da ₹3.250, circa 33 € per l'auto intera. Pedaggi e parcheggi si contano a parte e li scriviamo nel preventivo.",
       "Lasciate un giorno libero prima della scadenza del visto. A gennaio la nebbia ferma treni e voli, e un ritardo sul calendario può diventare un problema alla frontiera. Le tappe, i mesi migliori e i prezzi sono nella guida al [viaggio in India in gruppo o in famiglia](" + HUB + ")."

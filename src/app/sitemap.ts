@@ -19,6 +19,9 @@ import { EN_CA_CLUSTER_SLUGS, enCaClusterHref } from '@/src/data/enCaCluster';
 import { EN_AU_CLUSTER_SLUGS, enAuClusterHref } from '@/src/data/enAuCluster';
 import { EN_AE_CLUSTER_SLUGS, enAeClusterHref } from '@/src/data/enAeCluster';
 import { EN_LK_CLUSTER_SLUGS, enLkClusterHref } from '@/src/data/enLkCluster';
+import { SV_SE_CLUSTER_SLUGS, svSeClusterHref } from '@/src/data/svSeCluster';
+import { VI_VN_CLUSTER_SLUGS, viVnClusterHref } from '@/src/data/viVnCluster';
+import { EN_IE_CLUSTER_SLUGS, enIeClusterHref } from '@/src/data/enIeCluster';
 import { JA_JP_CLUSTER_SLUGS, jaJpClusterHref } from '@/src/data/jaJpCluster';
 import { EN_MY_CLUSTER_SLUGS, enMyClusterHref } from '@/src/data/enMyCluster';
 import { IT_IT_CLUSTER_SLUGS, itItClusterHref } from '@/src/data/itItCluster';
@@ -26,6 +29,8 @@ import { CH_CLUSTER_PATHS } from '@/src/data/chCluster';
 import { EN_NP_CLUSTER_SLUGS, enNpClusterHref } from '@/src/data/enNpCluster';
 import { TH_CLUSTER_PATHS } from '@/src/data/thThCluster';
 import { RU_CLUSTER_PATHS } from '@/src/data/ruRuCluster';
+import { EN_SA_CLUSTER_PATHS } from '@/src/data/enSaCluster';
+import { SA_CLUSTER_PATHS } from '@/src/data/arSaCluster';
 import { FR_FR_CLUSTER_SLUGS, frFrClusterHref } from '@/src/data/frFrCluster';
 import { EN_NZ_CLUSTER_SLUGS, enNzClusterHref } from '@/src/data/enNzCluster';
 import { NL_NL_CLUSTER_SLUGS, nlNlClusterHref } from '@/src/data/nlNlCluster';
@@ -98,12 +103,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...EN_AE_CLUSTER_SLUGS.map(enAeClusterHref),
     ...EN_MY_CLUSTER_SLUGS.map(enMyClusterHref),
     ...EN_LK_CLUSTER_SLUGS.map(enLkClusterHref),
+    ...EN_IE_CLUSTER_SLUGS.map(enIeClusterHref),
+    ...SV_SE_CLUSTER_SLUGS.map(svSeClusterHref),
+    ...VI_VN_CLUSTER_SLUGS.map(viVnClusterHref),
     ...JA_JP_CLUSTER_SLUGS.map(jaJpClusterHref),
     ...IT_IT_CLUSTER_SLUGS.map(itItClusterHref),
     ...CH_CLUSTER_PATHS,
     ...EN_NP_CLUSTER_SLUGS.map(enNpClusterHref),
     ...TH_CLUSTER_PATHS,
     ...RU_CLUSTER_PATHS,
+    ...SA_CLUSTER_PATHS,
+    ...EN_SA_CLUSTER_PATHS,
     ...FR_FR_CLUSTER_SLUGS.map(frFrClusterHref),
     ...EN_NZ_CLUSTER_SLUGS.map(enNzClusterHref),
     ...NL_NL_CLUSTER_SLUGS.map(nlNlClusterHref),

@@ -142,7 +142,7 @@ export const delhiTaxi: ClusterPage = {
     {
       heading: "Leaving Delhi for the day or longer",
       blocks: [
-        p("A local package does not cover trips beyond the NCR. Agra, Jaipur, Haridwar, Rishikesh or Punjab are outstation journeys charged differently."),
+        p("A local package does not cover trips beyond the NCR. [Agra](/en-gb/delhi-to-agra-taxi-for-uk-travellers), Jaipur, Haridwar, [Rishikesh](/en-gb/delhi-to-himachal-uttarakhand-taxi) or Punjab are outstation journeys charged differently."),
         outstationRatesTable(),
         table(
           ["Popular trip", "Approx. one-way distance", "Read more"],

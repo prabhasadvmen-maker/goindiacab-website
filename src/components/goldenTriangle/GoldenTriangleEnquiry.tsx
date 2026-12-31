@@ -110,7 +110,7 @@ export function GoldenTriangleEnquiry({ trip = GT_TRIPS[0], pickup = "Delhi", dr
           : L.hint}
       </p>
       <a href={`tel:${siteConfig.phone.booking1}`} className="flex items-center justify-center gap-2 w-full border border-primary text-primary hover:bg-primary hover:text-white font-bold py-2.5 rounded-xl transition text-sm">
-        <Phone className="w-4 h-4" aria-hidden="true" /> {L.call} {siteConfig.phone.booking1}
+        <Phone className="w-4 h-4" aria-hidden="true" /> {L.call} <bdi dir="ltr">{siteConfig.phone.booking1}</bdi>
       </a>
     </form>
   )

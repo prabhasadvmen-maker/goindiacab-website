@@ -26,7 +26,7 @@ export const enAU: InternationalPage = {
       kind: "intro",
       heading: "North India by car for Australians",
       blocks: [
-        p("Australians tend to travel India independently and for longer than many visitors: three or four weeks, a mix of monuments, mountains and spiritual towns, often with a few days in Rishikesh or the Himalaya. Many Indian-Australian families also return to Delhi, Punjab or Gujarat to visit relatives. Whatever the plan, distances are long and roads are busy, and driving yourself is not something we recommend."),
+        p("Australians tend to travel India independently and for longer than many visitors: three or four weeks, a mix of monuments, mountains and spiritual towns, often with a few days in Rishikesh or the Himalaya. Many Indian-Australian families also return to Delhi, [Punjab](/en-au/delhi-airport-to-punjab-chandigarh-taxi) or Gujarat to visit relatives. Whatever the plan, distances are long and roads are busy, and driving yourself is not something we recommend."),
         p("Traffic keeps to the left, as in Australia, but highway behaviour is very different: overtaking on any side, slow tractors, livestock and constant horn use. A **private driver** handles all of that while you look out of the window."),
         p("**Go India Cab** is a Delhi taxi company. We provide the car, a professional driver and a written fare. We do not sell tours or hotels; you plan the route. Our team works in English and Hindi, and drivers' English varies, so tell us if you need a driver with good English."),
       ],
@@ -98,7 +98,7 @@ export const enAU: InternationalPage = {
       kind: "other",
       heading: "Seasons for Australians",
       blocks: [
-        p("India's seasons line up neatly with Australian holidays. The **Australian summer holidays (December–January)** fall in North India's winter: perfect for the Taj Mahal and Rajasthan, though Delhi can be cold and foggy in the mornings, and hill towns may see snow. The **June–July school holidays** are monsoon time on the plains; this is better for mountain destinations, but landslides can close hill roads, so keep a few flexible days."),
+        p("India's seasons line up neatly with Australian holidays. The **Australian summer holidays (December–January)** fall in North India's winter: perfect for the [Taj Mahal](/en-au/golden-triangle-tour-from-australia) and Rajasthan, though Delhi can be cold and foggy in the mornings, and hill towns may see snow. The **June–July school holidays** are monsoon time on the plains; this is better for mountain destinations, but landslides can close hill roads, so keep a few flexible days."),
         ul(
           "**October–November:** clear skies, Diwali lights, busy hotels around the festival.",
           "**December–January:** cool days, cold nights near 5–8°C, morning fog.",
@@ -142,7 +142,7 @@ export const enAU: InternationalPage = {
       heading: "Practical tips",
       blocks: [
         ul(
-          "**Visa:** Australians need a visa; use only the official e-Visa portal, indianvisaonline.gov.in, and check current rules.",
+          "**Visa:** Australians need a [visa](/en-au/india-visa-for-australians); use only the official e-Visa portal, indianvisaonline.gov.in, and check current rules.",
           "**Tipping:** not compulsory; a tip for the driver after a multi-day trip is common if you are happy.",
           "**Water:** bottled or filtered only.",
           "**Dress:** cover shoulders and knees at temples, mosques and gurdwaras.",

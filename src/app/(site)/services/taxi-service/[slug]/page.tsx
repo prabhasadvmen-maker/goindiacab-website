@@ -155,7 +155,7 @@ export default async function TaxiServiceLocalityPage({ params }: { params: Prom
           <div className="flex flex-col md:flex-row items-center justify-between gap-8">
             <div className="flex-1">
               <Breadcrumb items={[{ label: `Taxi Service in ${locality.area}` }]} />
-              <h1 className="text-4xl md:text-5xl font-bold text-dark mt-4">{displayH1}</h1>
+              <h1 className="text-3xl md:text-4xl font-semibold text-dark mt-4">{displayH1}</h1>
               <p className="text-gray-text mt-4 max-w-2xl text-lg">{locality.description}</p>
               <div className="flex flex-wrap gap-3 mt-6">
                 <a href={`tel:${siteConfig.phone.booking1.replace(/-/g, "")}`}>
@@ -191,7 +191,7 @@ export default async function TaxiServiceLocalityPage({ params }: { params: Prom
 
             {/* Services & Trust Signals */}
             <section>
-              <h2 className="text-3xl font-bold text-dark mb-6">About Our Taxi Service in {locality.area}</h2>
+              <h2 className="text-2xl font-semibold text-dark mb-6">About Our Taxi Service in {locality.area}</h2>
 
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
                 <div className="bg-gray-50 p-6 rounded-2xl border border-border text-center">
@@ -208,7 +208,7 @@ export default async function TaxiServiceLocalityPage({ params }: { params: Prom
                 </div>
               </div>
 
-              <h3 className="text-2xl font-bold text-dark mb-4">Services Offered</h3>
+              <h3 className="text-xl font-semibold text-dark mb-4">Services Offered</h3>
               <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
                 {locality.services.map((service, index) => (
                   <li key={index} className="flex items-center text-gray-text">
@@ -219,7 +219,7 @@ export default async function TaxiServiceLocalityPage({ params }: { params: Prom
 
               {locality.nearbyAreas && locality.nearbyAreas.length > 0 && (
                 <div>
-                  <h3 className="text-2xl font-bold text-dark mb-4">Nearby Areas We Serve</h3>
+                  <h3 className="text-xl font-semibold text-dark mb-4">Nearby Areas We Serve</h3>
                   <div className="flex flex-wrap gap-2">
                     {locality.nearbyAreas.map((area, idx) => (
                       <span key={idx} className="px-4 py-2 bg-gray-100 rounded-full text-sm font-medium text-gray-700 border border-gray-200">
@@ -234,7 +234,7 @@ export default async function TaxiServiceLocalityPage({ params }: { params: Prom
             {/* Fare Table */}
             {locality.fareTable && locality.fareTable.length > 0 && (
               <section>
-                <h2 className="text-3xl font-bold text-dark mb-2">Taxi Fare by Vehicle Type</h2>
+                <h2 className="text-2xl font-semibold text-dark mb-2">Taxi Fare by Vehicle Type</h2>
                 <p className="text-gray-text mb-6">
                   Local hourly package fares for {locality.area}. Confirm all charges — GST, tolls, parking, driver allowance and extra-km/hour rates — before booking.
                 </p>

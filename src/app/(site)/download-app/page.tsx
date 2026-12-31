@@ -57,7 +57,7 @@ export default function DownloadAppPage() {
               One-Way Outstation Cab Service
             </span>
 
-            <h1 className="text-3xl sm:text-4xl xl:text-5xl font-black leading-tight text-gray-900">
+            <h1 className="text-2xl sm:text-3xl xl:text-4xl font-semibold leading-tight text-gray-900">
               Book One-Way Outstation Cabs & Travel Your Way with <span className="text-primary">GoIndiaCab</span>
             </h1>
 
@@ -108,7 +108,7 @@ export default function DownloadAppPage() {
         {/* Install: store buttons and QR code */}
         <div className="bg-white border border-primary-100 rounded-3xl p-6 sm:p-10 mb-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <div className="lg:col-span-7 space-y-5">
-            <h2 className="text-2xl sm:text-3xl font-black text-gray-900">Get the GoIndiaCab App</h2>
+            <h2 className="text-xl sm:text-2xl font-semibold text-gray-900">Get the GoIndiaCab App</h2>
 
             <div className="flex flex-wrap gap-4">
               <a
@@ -161,7 +161,7 @@ export default function DownloadAppPage() {
                 <div className="w-16 h-16 bg-primary text-white rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg">
                   <QrCode className="w-9 h-9" />
                 </div>
-                <h3 className="text-xl font-black text-gray-900 mb-1">Scan to Install</h3>
+                <h3 className="text-lg font-semibold text-gray-900 mb-1">Scan to Install</h3>
                 <p className="text-xs text-gray-600 mb-4">Point your phone camera at the QR code to install GoIndiaCab from Google Play.</p>
                 
                 <div className="bg-white p-4 rounded-2xl inline-block shadow-inner mb-4">
@@ -211,7 +211,7 @@ export default function DownloadAppPage() {
             <div className="w-12 h-12 rounded-xl bg-primary-50 text-primary flex items-center justify-center font-black">
               <CheckCircle2 className="w-6 h-6" />
             </div>
-            <h3 className="text-lg font-black text-gray-900">Instant Cab Booking</h3>
+            <h3 className="text-[17px] font-semibold text-gray-900">Instant Cab Booking</h3>
             <p className="text-xs text-gray-600 font-medium leading-relaxed">
               Book One-Way, Round-Trip, Airport Transfers & Hourly Rentals in just 3 easy steps.
             </p>
@@ -221,7 +221,7 @@ export default function DownloadAppPage() {
             <div className="w-12 h-12 rounded-xl bg-accent-50 text-accent-ink flex items-center justify-center font-black">
               <ShieldCheck className="w-6 h-6" />
             </div>
-            <h3 className="text-lg font-black text-gray-900">Live GPS Driver Tracking</h3>
+            <h3 className="text-[17px] font-semibold text-gray-900">Live GPS Driver Tracking</h3>
             <p className="text-xs text-gray-600 font-medium leading-relaxed">
               Track driver status, ETA, route navigation and share your trip details live with your family.
             </p>
@@ -231,7 +231,7 @@ export default function DownloadAppPage() {
             <div className="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center font-black">
               <Star className="w-6 h-6" />
             </div>
-            <h3 className="text-lg font-black text-gray-900">Exclusive App Discounts</h3>
+            <h3 className="text-[17px] font-semibold text-gray-900">Exclusive App Discounts</h3>
             <p className="text-xs text-gray-600 font-medium leading-relaxed">
               Enjoy FLAT ₹500 OFF on your first outstation ride when you book through our mobile app.
             </p>

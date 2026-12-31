@@ -59,7 +59,7 @@ export default function Header() {
               24x7
             </span>
             <span className="px-3.5 py-1.5 tracking-wide text-primary font-black">
-              {siteConfig.phone.booking1}
+              <bdi dir="ltr">{siteConfig.phone.booking1}</bdi>
             </span>
           </a>
         </div>
@@ -122,7 +122,7 @@ export default function Header() {
             className="lg:hidden inline-flex items-center gap-1.5 rounded-lg bg-accent hover:bg-accent-dark text-white px-2.5 py-2 text-[11px] sm:text-sm font-bold whitespace-nowrap shadow-sm active:scale-[0.98] transition"
           >
             <Phone className="w-3.5 h-3.5 fill-current shrink-0" />
-            {siteConfig.phone.booking1}
+            <bdi dir="ltr">{siteConfig.phone.booking1}</bdi>
           </a>
 
           {/* Mobile Menu Button */}

@@ -241,7 +241,7 @@ export function LocalityRichPage({ slug, kind }: { slug: string; kind: LocalityK
       <div className="bg-gray-50 py-12 md:py-16 border-b border-gray-200">
         <Container>
           <Breadcrumb items={[{ label: "Cab Service in Delhi", href: "/cab-service-in-delhi" }, { label: `${label} in ${area}` }]} />
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mt-4 leading-tight">{h1}</h1>
+          <h1 className="text-2xl md:text-3xl lg:text-4xl font-semibold text-gray-900 mt-4 leading-tight">{h1}</h1>
           {docSubtitle && <p className="text-lg font-semibold text-primary mt-2">{docSubtitle} – 24×7, from {fare}</p>}
           <div className="text-gray-600 mt-4 max-w-3xl text-lg leading-relaxed">
             <RichText content={doc.intro} linker={linker} keyBase="intro" />
@@ -263,7 +263,7 @@ export function LocalityRichPage({ slug, kind }: { slug: string; kind: LocalityK
 
             {/* Quick answer (AEO): a direct, quotable summary */}
             <section className="quick-answer p-6 rounded-2xl border border-primary-100 bg-primary-50">
-              <h2 className="text-xl font-bold text-gray-900 mb-3">{label} in {area} at a glance</h2>
+              <h2 className="text-lg font-semibold text-gray-900 mb-3">{label} in {area} at a glance</h2>
               <p className="text-gray-700 leading-relaxed">
                 Go India Cab runs a 24×7 {label.toLowerCase()} in {area}, Delhi{geo ? ` (PIN ${geo.pincode})` : ""}. Local taxi
                 packages start at {fare} for 80 km / 8 hours in a Wagon-R or Santro, and {doc.fareTable[1]?.pkg80km ?? "₹2,000"} in a
@@ -275,7 +275,7 @@ export function LocalityRichPage({ slug, kind }: { slug: string; kind: LocalityK
             {/* Key facts (GEO) */}
             {geo && (
               <section>
-                <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">About {area} and Pickup Points</h2>
+                <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">About {area} and Pickup Points</h2>
                 <p className="text-gray-600 leading-relaxed mb-5">{geo.about}</p>
                 <dl className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {[
@@ -304,7 +304,7 @@ export function LocalityRichPage({ slug, kind }: { slug: string; kind: LocalityK
               const isRates = /rate/i.test(section.title) && doc.fareTable.length > 0
               return (
                 <section key={si}>
-                  <Heading className={section.level === 2 ? "text-2xl md:text-3xl font-bold text-gray-900 mb-4" : "text-xl md:text-2xl font-bold text-gray-900 mb-3"}>
+                  <Heading className={section.level === 2 ? "text-xl md:text-2xl font-semibold text-gray-900 mb-4" : "text-lg md:text-xl font-semibold text-gray-900 mb-3"}>
                     {section.title}
                   </Heading>
                   <RichText content={section.content} linker={linker} keyBase={`s${si}`} />
@@ -345,7 +345,7 @@ export function LocalityRichPage({ slug, kind }: { slug: string; kind: LocalityK
             {/* Internal links: neighbouring areas */}
             {nearby.length > 0 && (
               <section>
-                <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Cab Service Near {area}</h2>
+                <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">Cab Service Near {area}</h2>
                 <p className="text-gray-600 leading-relaxed mb-4">
                   Travelling from a neighbouring area? The same fares and 24×7 booking apply in these localities near {area}:
                 </p>
@@ -361,7 +361,7 @@ export function LocalityRichPage({ slug, kind }: { slug: string; kind: LocalityK
 
             {/* Internal links: outstation routes */}
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Popular Outstation Cabs from {area}</h2>
+              <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">Popular Outstation Cabs from {area}</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 {OUTSTATION_LINKS.map((r) => (
                   <Link key={r.href} href={r.href} className="p-4 rounded-xl border border-gray-200 bg-white hover:border-primary hover:shadow-sm transition-all text-sm font-bold text-gray-800 hover:text-primary">
@@ -386,7 +386,7 @@ export function LocalityRichPage({ slug, kind }: { slug: string; kind: LocalityK
 
             {/* Final CTA */}
             <section className="p-6 md:p-8 rounded-2xl bg-primary text-white text-center">
-              <h2 className="text-xl md:text-2xl font-bold mb-3">Book a {label} in {area}</h2>
+              <h2 className="text-lg md:text-xl font-semibold mb-3">Book a {label} in {area}</h2>
               <p className="text-primary-100 mb-6 leading-relaxed">
                 Local taxi from {fare}, airport transfers and outstation cabs – available 24×7.
               </p>

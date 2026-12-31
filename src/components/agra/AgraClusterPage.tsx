@@ -42,7 +42,7 @@ export function BlockView({ b, k, fx = false }: { b: Block; k: string; fx?: bool
     case "p":
       return <p className="mb-4">{inline(b.text, k)}</p>
     case "h3":
-      return <h3 className="text-lg font-bold text-gray-900 mt-6 mb-2">{b.text}</h3>
+      return <h3 className="text-[17px] font-semibold text-gray-900 mt-6 mb-2">{b.text}</h3>
     case "ul":
       return (
         <ul className="space-y-2 mb-4">
@@ -70,9 +70,9 @@ export function BlockView({ b, k, fx = false }: { b: Block; k: string; fx?: bool
         <>
         <div className="overflow-x-auto rounded-2xl border border-gray-200 mb-4">
           <table className="w-full text-sm">
-            {b.caption && <caption className="text-left text-xs text-gray-500 px-4 pt-3">{b.caption}</caption>}
+            {b.caption && <caption className="text-start text-xs text-gray-500 px-4 pt-3">{b.caption}</caption>}
             <thead className="bg-primary text-white">
-              <tr>{b.head.map((h) => <th key={h} scope="col" className="px-4 py-3 text-left font-semibold">{h}{fx && <FxAmount text={h} className="text-white/80" />}</th>)}</tr>
+              <tr>{b.head.map((h) => <th key={h} scope="col" className="px-4 py-3 text-start font-semibold">{h}{fx && <FxAmount text={h} className="text-white/80" />}</th>)}</tr>
             </thead>
             <tbody className="divide-y divide-gray-100">
               {b.rows.map((r, i) => (
@@ -208,8 +208,8 @@ export function AgraClusterPage({ slug }: { slug: string }) {
                   <li key={tag} className="text-sm font-semibold text-primary bg-primary/10 px-3 py-1 rounded-full">{tag}</li>
                 ))}
               </ul>
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-tight">{p.h1}</h1>
-              {p.intro.map((t, i) => <p key={i} className="text-gray-600 text-base sm:text-lg leading-relaxed">{inline(t, `intro${i}`)}</p>)}
+              <h1 className="text-2xl sm:text-3xl lg:text-4xl font-semibold text-gray-900 leading-tight">{p.h1}</h1>
+              {p.intro.map((t, i) => <p key={i} className="text-gray-600 text-base sm:text-base leading-relaxed">{inline(t, `intro${i}`)}</p>)}
               <div className="flex flex-wrap gap-3 pt-1">
                 <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-bold px-6 py-3 rounded-xl transition">
                   <Phone className="w-4 h-4" aria-hidden="true" /> Call {siteConfig.phone.booking1}
@@ -227,7 +227,7 @@ export function AgraClusterPage({ slug }: { slug: string }) {
             {p.facts.map(([k, v]) => (
               <div key={k} className="rounded-xl border border-primary-100 bg-primary-50 px-4 py-3">
                 <dt className="text-xs font-semibold text-gray-500 uppercase tracking-wide">{k}</dt>
-                <dd className="text-sm sm:text-base font-bold text-gray-900 mt-0.5">{v}</dd>
+                <dd className="text-sm sm:text-base font-semibold text-gray-900 mt-0.5">{v}</dd>
               </div>
             ))}
           </dl>
@@ -239,19 +239,19 @@ export function AgraClusterPage({ slug }: { slug: string }) {
           <article className="lg:col-span-2 text-gray-700 leading-relaxed">
             {p.sections.map((s, si) => (
               <section key={s.h2} id={s.id} className="mb-12 scroll-mt-24">
-                <h2 className="text-2xl font-extrabold text-gray-900 mb-4">{s.h2}</h2>
+                <h2 className="text-xl font-semibold text-gray-900 mb-4">{s.h2}</h2>
                 {s.blocks.map((b, bi) => <BlockView key={bi} b={b} k={`s${si}b${bi}`} />)}
               </section>
             ))}
 
             <section className="mb-12">
-              <h2 className="text-2xl font-extrabold text-gray-900 mb-4">Conclusion</h2>
+              <h2 className="text-xl font-semibold text-gray-900 mb-4">Conclusion</h2>
               <p>{inline(p.conclusion, "concl")}</p>
               <p className="mt-3">{inline("For local rides, airport transfers and other trips from the capital, see our [cab service in Delhi](/cab-service-in-delhi).", "delhi-hub")}</p>
             </section>
 
             <section className="rounded-2xl border border-primary-100 bg-primary-50 p-6 sm:p-8 text-center">
-              <h2 className="text-2xl font-extrabold text-gray-900">Ready to book?</h2>
+              <h2 className="text-xl font-semibold text-gray-900">Ready to book?</h2>
               <p className="text-gray-600 mt-2 max-w-xl mx-auto">
                 Share your pickup point, travel date and group size. You will get a written fare with tolls, parking and driver
                 allowance listed before you confirm.
@@ -269,7 +269,7 @@ export function AgraClusterPage({ slug }: { slug: string }) {
 
           <aside className="space-y-6 lg:sticky lg:top-24 self-start">
             <div className="rounded-2xl border border-primary-100 bg-primary-50 p-6">
-              <p className="text-lg font-bold text-gray-900">Book your Agra cab</p>
+              <p className="text-base font-semibold text-gray-900">Book your Agra cab</p>
               <p className="text-sm text-gray-600 mt-1">24x7 booking support</p>
               <div className="mt-4 space-y-2">
                 {[siteConfig.phone.booking1, siteConfig.phone.booking2].map((ph) => (
@@ -290,7 +290,7 @@ export function AgraClusterPage({ slug }: { slug: string }) {
 
             {related.length > 0 && (
               <nav aria-label="Related Delhi to Agra pages" className="rounded-2xl border border-gray-200 p-6">
-                <p className="text-lg font-bold text-gray-900 mb-3">Related pages</p>
+                <p className="text-base font-semibold text-gray-900 mb-3">Related pages</p>
                 <ul className="space-y-2 text-sm">
                   {related.map((r) => (
                     <li key={r.slug}>
@@ -319,7 +319,7 @@ export function AgraClusterLinks() {
     <>
       {CLUSTER_GROUPS.map((g) => (
         <section key={g.title}>
-          <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">{g.title}</h2>
+          <h2 className="text-xl md:text-2xl font-semibold text-dark mb-4">{g.title}</h2>
           <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             {g.slugs.map((s) => CLUSTER[s]).filter(Boolean).map((c) => (
               <li key={c.slug}>

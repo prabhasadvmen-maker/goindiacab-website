@@ -21,7 +21,7 @@ export default function DelhiJaipurSameDayTour() {
         <div className="absolute inset-0 opacity-10 bg-cover bg-center" style={{ backgroundImage: `url('https://www.goindiacab.com/popular-outstation/delhi.jpg.webp')` }}></div>
         <Container className="relative z-10">
           <Breadcrumb items={[{ label: "Delhi Jaipur Same Day Tour" }]} />
-          <h1 className="text-4xl md:text-5xl font-bold text-dark mt-4">
+          <h1 className="text-3xl md:text-4xl font-semibold text-dark mt-4">
             Delhi Jaipur Same Day Tour
           </h1>
           <p className="text-gray-text mt-4 max-w-2xl text-lg">
@@ -33,12 +33,12 @@ export default function DelhiJaipurSameDayTour() {
       <Container className="py-20">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
           <div className="lg:col-span-2 space-y-8">
-            <h2 className="text-3xl font-bold text-dark">Tour Overview</h2>
+            <h2 className="text-2xl font-semibold text-dark">Tour Overview</h2>
             <p className="text-gray-text text-lg leading-relaxed">
               Our Delhi to Jaipur same day tour is perfect for travelers short on time who want to experience the vibrant culture and majestic architecture of Rajasthan's capital. Enjoy a comfortable ride in our AC cabs with experienced drivers who know the best routes and local attractions.
             </p>
             <div className="p-6 bg-gray-50 rounded-2xl border border-border">
-              <h3 className="text-xl font-bold mb-4">Highlights</h3>
+              <h3 className="text-lg font-semibold mb-4">Highlights</h3>
               <ul className="list-disc pl-5 space-y-2 text-gray-text">
                 <li>Visit the iconic Amer Fort</li>
                 <li>Photo stop at Hawa Mahal (Palace of Winds)</li>

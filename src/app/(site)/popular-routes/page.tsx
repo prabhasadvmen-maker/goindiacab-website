@@ -21,7 +21,7 @@ export default function PopularRoutesPage() {
       <div className="bg-gray-light py-12 md:py-16 border-b border-border">
         <Container>
           <Breadcrumb items={[{ label: "Popular Routes" }]} />
-          <h1 className="text-4xl md:text-5xl font-bold text-dark mt-4">Popular <span className="text-primary">Routes</span></h1>
+          <h1 className="text-3xl md:text-4xl font-semibold text-dark mt-4">Popular <span className="text-primary">Routes</span></h1>
           <p className="text-gray-text mt-4 max-w-2xl text-lg">Book one-way or round-trip cabs on the most frequently traveled routes from Delhi NCR.</p>
         </Container>
       </div>

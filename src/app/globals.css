@@ -275,10 +275,10 @@
 }
 
 /* Article text in the style of the international pages. */
-.blog-content.intl-content h2 { font-size: 1.5rem; font-weight: 800; color: #111827; border-bottom: 0; padding-bottom: 0; margin: 3rem 0 1rem; }
+.blog-content.intl-content h2 { font-size: 1.25rem; font-weight: 600; color: #111827; border-bottom: 0; padding-bottom: 0; margin: 3rem 0 1rem; }
 .blog-content.intl-content > h2:first-child { margin-top: 0; }
-.blog-content.intl-content h3 { font-size: 1.125rem; font-weight: 700; margin: 1.75rem 0 0.75rem; }
-.blog-content.intl-content p, .blog-content.intl-content li { font-size: 1.125rem; line-height: 1.625; color: #6B7280; }
+.blog-content.intl-content h3 { font-size: 1.0625rem; font-weight: 600; margin: 1.75rem 0 0.75rem; }
+.blog-content.intl-content p, .blog-content.intl-content li { font-size: 1rem; line-height: 1.625; color: #6B7280; }
 .blog-content.intl-content strong { color: #1A1A2E; }
 @media (min-width: 640px) {
   .blog-content.intl-content table { display: table; border-collapse: separate; border-spacing: 0; border: 1px solid #E5E7EB; border-radius: 1rem; overflow: hidden; font-size: 0.875rem; }
@@ -296,4 +296,19 @@
   .blog-content .nri-photo { float: right; margin-left: 1.5rem; }
   .blog-content .nri-photo.wide { width: 20rem; }
   .blog-content .nri-photo.tall { width: 14rem; }
+}
+
+/* Chrome marks <html> with "translated-ltr" when a visitor translates an Arabic or Hebrew page into English, Hindi, etc.
+   The text then reads left to right, so the layout follows it. The original Arabic page stays right to left.
+   Edge leaves no such mark, so TranslatedDirection adds "page-ltr" there. */
+html.translated-ltr[dir="rtl"],
+html.translated-ltr [dir="rtl"],
+html.page-ltr[dir="rtl"],
+html.page-ltr [dir="rtl"] {
+  direction: ltr;
+}
+/* The hero photo stays on the right in both directions. */
+html.translated-ltr .sa-hero-photo,
+html.page-ltr .sa-hero-photo {
+  order: 0;
 }

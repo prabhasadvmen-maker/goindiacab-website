@@ -122,7 +122,7 @@ export default function Seater26Page() {
               <Image src={COVER.src} alt={COVER.alt} title={COVER.caption} fill sizes="(max-width: 1024px) 100vw, 600px" className="object-cover" priority />
             </div>
             <div className="p-6 md:p-10">
-              <h1 className="text-3xl md:text-4xl font-bold leading-tight">
+              <h1 className="text-2xl md:text-3xl font-semibold leading-tight">
                 26 Seater Tempo Traveller Price and Hire in Delhi
               </h1>
               <p className="text-white/80 text-lg mt-4">
@@ -153,12 +153,12 @@ export default function Seater26Page() {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
           <div className="lg:col-span-2 space-y-12 text-gray-text leading-relaxed min-w-0">
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">What does a 26 seater cost?</h2>
+              <h2 className="text-xl md:text-2xl font-semibold text-dark mb-4">What does a 26 seater cost?</h2>
               <p className="text-lg rounded-2xl bg-primary-50 p-6">{inline(twentySixQuick, "quick")}</p>
             </section>
 
             <section id="vehicles" className="scroll-mt-24">
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-5">Our Tempo Travellers from 9 to 26 seats</h2>
+              <h2 className="text-xl md:text-2xl font-semibold text-dark mb-5">Our Tempo Travellers from 9 to 26 seats</h2>
               <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
                 {[...tempoFleet].reverse().map((v) => {
                   const own = v.seats === TWENTYSIX.seats;
@@ -169,7 +169,7 @@ export default function Seater26Page() {
                         <span className="absolute left-3 bottom-3 rounded-lg bg-primary text-white font-bold px-3 py-1">₹{v.perKm} per km</span>
                       </div>
                       <div className="p-4 text-sm">
-                        <h3 className="text-base font-bold text-dark">
+                        <h3 className="text-base font-semibold text-dark">
                           {own ? "26 Seater Tempo Traveller" : <Link href={v.href} className="group-hover:text-primary after:absolute after:inset-0 after:z-10">{v.seats} Seater Tempo Traveller</Link>}
                         </h3>
                         <p className="mt-1">{v.group}</p>
@@ -185,7 +185,7 @@ export default function Seater26Page() {
             </section>
 
             <nav aria-label="Jump to a topic" className="rounded-2xl border border-border p-6">
-              <h2 className="text-lg font-bold text-dark">Jump to a topic</h2>
+              <h2 className="text-lg font-semibold text-dark">Jump to a topic</h2>
               <ol className="grid sm:grid-cols-2 gap-x-6 gap-y-2 mt-4 text-sm">
                 {twentySixSections.map((s, i) => (
                   <li key={s.heading} className="flex gap-2"><span className="font-bold text-primary">{i + 1}.</span><ScrollLink to={anchor(i)} className="text-dark hover:text-primary">{s.heading}</ScrollLink></li>
@@ -195,7 +195,7 @@ export default function Seater26Page() {
 
             {twentySixSections.map((s, i) => (
               <section key={s.heading} id={anchor(i)} className="flow-root scroll-mt-24">
-                <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">{s.heading}</h2>
+                <h2 className="text-xl md:text-2xl font-semibold text-dark mb-4">{s.heading}</h2>
                 {PHOTOS[s.heading] && <GuestPhotoFigure photo={PHOTOS[s.heading]} />}
                 {s.blocks.map((b, bi) => <BlockView key={bi} b={b} k={`x${i}b${bi}`} />)}
               </section>

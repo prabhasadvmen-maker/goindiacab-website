@@ -26,7 +26,7 @@ export const rajasthan: ItPage = {
   hero: img("uae/travellers-amber-fort-maota-lake-jaipur", "Il Forte Amber a Jaipur, in Rajasthan", "Due viaggiatrici sorridenti davanti al lago Maota e al Forte Amber a Jaipur"),
   sections: [
     S("Rajasthan, India: dove si trova e mappa del tour",
-      "Il **Rajasthan** si trova nel nord-ovest dell'India, tra Delhi e il confine con il Pakistan. È lo Stato più esteso del Paese, poco più grande dell'Italia. Questo spiega perché le distanze contano più dei chilometri scritti sulla **mappa**.",
+      "Il **Rajasthan** si trova nel nord-ovest dell'India, tra [Delhi](/it-it/delhi-cosa-vedere) e il confine con il Pakistan. È lo Stato più esteso del Paese, poco più grande dell'Italia. Questo spiega perché le distanze contano più dei chilometri scritti sulla **mappa**.",
       table(
         ["Tratta", "Distanza", "Tempo in auto"],
         [

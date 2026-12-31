@@ -113,7 +113,7 @@ export default function Seater16Page() {
       <div className="bg-gray-light py-10 md:py-14 border-b border-border">
         <Container>
           <Breadcrumb items={[{ label: "Tempo Traveller on Rent in Delhi", href: "/tempo-traveller-on-rent-in-delhi" }, { label: "16 Seater" }]} />
-          <h1 className="text-3xl md:text-5xl font-bold text-dark leading-tight mt-4 max-w-4xl">
+          <h1 className="text-2xl md:text-4xl font-semibold text-dark leading-tight mt-4 max-w-4xl">
             16 Seater Tempo Traveller in <span className="text-primary">Delhi</span>: Rent per Km and Trip Price
           </h1>
           <p className="text-gray-text text-lg mt-4 max-w-3xl">
@@ -147,12 +147,12 @@ export default function Seater16Page() {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
           <div className="lg:col-span-2 space-y-12 text-gray-text leading-relaxed min-w-0">
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">16 seater price in short</h2>
+              <h2 className="text-xl md:text-2xl font-semibold text-dark mb-4">16 seater price in short</h2>
               <p className="text-lg">{inline(sixteenQuick, "quick")}</p>
             </section>
 
             <section id="vehicles" className="scroll-mt-24">
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-5">Compare every Tempo Traveller by photo and price</h2>
+              <h2 className="text-xl md:text-2xl font-semibold text-dark mb-5">Compare every Tempo Traveller by photo and price</h2>
               <ul className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4">
                 {tempoFleet.map((v) => {
                   const own = v.seats === SIXTEEN.seats;
@@ -163,7 +163,7 @@ export default function Seater16Page() {
                         <span className="absolute left-3 bottom-3 rounded-lg bg-primary text-white font-bold px-3 py-1">₹{v.perKm}/km</span>
                       </div>
                       <div className="p-4 text-sm">
-                        <h3 className="text-base font-bold text-dark">
+                        <h3 className="text-base font-semibold text-dark">
                           {own ? "16 Seater Tempo Traveller" : <Link href={v.href} className="group-hover:text-primary after:absolute after:inset-0 after:z-10">{v.seats} Seater Tempo Traveller</Link>}
                         </h3>
                         <p className="mt-1">{v.group}</p>
@@ -179,7 +179,7 @@ export default function Seater16Page() {
             </section>
 
             <nav aria-label="Plan your trip" className="rounded-2xl border border-border p-6">
-              <h2 className="text-lg font-bold text-dark">Plan your trip</h2>
+              <h2 className="text-lg font-semibold text-dark">Plan your trip</h2>
               <ol className="grid sm:grid-cols-2 gap-x-6 gap-y-2 mt-4 text-sm">
                 {sixteenSections.map((s, i) => (
                   <li key={s.heading} className="flex gap-2"><span className="font-bold text-primary">{i + 1}.</span><ScrollLink to={anchor(i)} className="text-dark hover:text-primary">{s.heading}</ScrollLink></li>
@@ -189,7 +189,7 @@ export default function Seater16Page() {
 
             {sixteenSections.map((s, i) => (
               <section key={s.heading} id={anchor(i)} className="flow-root scroll-mt-24">
-                <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">{s.heading}</h2>
+                <h2 className="text-xl md:text-2xl font-semibold text-dark mb-4">{s.heading}</h2>
                 {PHOTOS[s.heading] && <GuestPhotoFigure photo={PHOTOS[s.heading]} />}
                 {s.blocks.map((b, bi) => <BlockView key={bi} b={b} k={`s${i}b${bi}`} />)}
               </section>

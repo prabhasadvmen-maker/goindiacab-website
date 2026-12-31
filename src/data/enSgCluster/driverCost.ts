@@ -60,7 +60,7 @@ export const driverCost: ClusterPage = {
       heading: "Outstation per-kilometre rates",
       blocks: [
         outstationRatesTable(),
-        p("Kilometres are counted for the whole journey, including the car's return leg where it applies. That is why a one-way drop is not simply half the price of a round trip. Operators also commonly apply a **minimum distance per day** on multi-day outstation hire, so a quiet rest day in Jaipur is not free. Ask what the minimum is and how days are counted."),
+        p("Kilometres are counted for the whole journey, including the car's return leg where it applies. That is why a one-way drop is not simply half the price of a round trip. Operators also commonly apply a **minimum distance per day** on multi-day outstation hire, so a quiet rest day in [Jaipur](/en-sg/jaipur-rajasthan-road-trip) is not free. Ask what the minimum is and how days are counted."),
       ],
     },
     {

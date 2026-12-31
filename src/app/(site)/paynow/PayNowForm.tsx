@@ -100,7 +100,7 @@ export default function PayNowForm() {
     return (
       <div className="bg-white p-12 rounded-2xl shadow-lg border border-border text-center">
         <CheckCircle className="w-20 h-20 text-green-500 mx-auto mb-6" />
-        <h2 className="text-3xl font-bold text-dark mb-4">Payment Successful!</h2>
+        <h2 className="text-2xl font-semibold text-dark mb-4">Payment Successful!</h2>
         <p className="text-gray-text mb-8 text-lg">
           Thank you for your payment. Your booking is confirmed.
         </p>
@@ -116,7 +116,7 @@ export default function PayNowForm() {
       <div className="flex items-center space-x-4 mb-8 pb-8 border-b border-border">
         <Shield className="w-10 h-10 text-green-500" />
         <div>
-          <h3 className="font-bold text-dark text-lg">Secure 256-bit SSL Encryption</h3>
+          <h3 className="font-semibold text-dark text-[17px]">Secure 256-bit SSL Encryption</h3>
           <p className="text-sm text-gray-text">Your payment details are completely safe.</p>
         </div>
       </div>

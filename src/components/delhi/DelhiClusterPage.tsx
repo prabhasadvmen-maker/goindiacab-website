@@ -77,7 +77,9 @@ export function DelhiClusterPage({ slug }: { slug: string }) {
   const p = DELHI_CLUSTER[slug]
   if (!p) notFound()
   const main = mainOf(p)
-  const related = p.related.map((s) => DELHI_CLUSTER[s]).filter(Boolean)
+  const picked = p.related.map((s) => DELHI_CLUSTER[s]).filter(Boolean)
+  // hand-picked pages first, then the rest of the cluster, so every page links every sister page
+  const related = [...picked, ...Object.values(DELHI_CLUSTER).filter((x) => x.slug !== p.slug && !picked.includes(x))]
 
   return (
     <div className="bg-white min-h-screen">
@@ -91,8 +93,8 @@ export function DelhiClusterPage({ slug }: { slug: string }) {
           <Breadcrumb items={[{ label: main.label, href: main.href }, { label: p.label }]} />
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mt-6">
             <div className="lg:col-span-7 space-y-4">
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-tight">{p.h1}</h1>
-              {p.intro.map((t, i) => <p key={i} className="text-gray-600 text-base sm:text-lg leading-relaxed">{inline(t, `intro${i}`)}</p>)}
+              <h1 className="text-2xl sm:text-3xl lg:text-4xl font-semibold text-gray-900 leading-tight">{p.h1}</h1>
+              {p.intro.map((t, i) => <p key={i} className="text-gray-600 text-base sm:text-base leading-relaxed">{inline(t, `intro${i}`)}</p>)}
               <div className="flex flex-wrap gap-3 pt-1">
                 <a href={`tel:${siteConfig.phone.booking1}`} className="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-bold px-5 py-3 rounded-xl transition">
                   <Phone className="w-4 h-4" aria-hidden="true" /> Call Now
@@ -119,7 +121,7 @@ export function DelhiClusterPage({ slug }: { slug: string }) {
             {p.facts.map(([k, v]) => (
               <div key={k} className="rounded-xl border border-primary-100 bg-primary-50 px-4 py-3">
                 <dt className="text-xs font-semibold text-gray-500 uppercase tracking-wide">{k}</dt>
-                <dd className="text-sm sm:text-base font-bold text-gray-900 mt-0.5">{v}</dd>
+                <dd className="text-sm sm:text-base font-semibold text-gray-900 mt-0.5">{v}</dd>
               </div>
             ))}
           </dl>
@@ -131,20 +133,20 @@ export function DelhiClusterPage({ slug }: { slug: string }) {
           <article className="lg:col-span-2 text-gray-700 leading-relaxed">
             {p.sections.map((s, si) => (
               <section key={s.h2} id={s.id} className="mb-12 scroll-mt-24 flow-root">
-                <h2 className="text-2xl font-extrabold text-gray-900 mb-4">{s.h2}</h2>
+                <h2 className="text-xl font-semibold text-gray-900 mb-4">{s.h2}</h2>
                 {s.photo && <GuestPhotoFigure photo={s.photo} />}
                 {s.blocks.map((b, bi) => <BlockView key={bi} b={b} k={`s${si}b${bi}`} />)}
               </section>
             ))}
 
             <section className="mb-12">
-              <h2 className="text-2xl font-extrabold text-gray-900 mb-4">Summary</h2>
+              <h2 className="text-xl font-semibold text-gray-900 mb-4">Summary</h2>
               <p>{inline(p.conclusion, "concl")}</p>
               <p className="mt-3">{inline("For local rides, airport transfers and other trips from the capital, see our [cab service in Delhi](/cab-service-in-delhi).", "delhi-hub")}</p>
             </section>
 
             <section className="rounded-2xl border border-primary-100 bg-primary-50 p-6 sm:p-8 text-center">
-              <h2 className="text-2xl font-extrabold text-gray-900">Get a written quote</h2>
+              <h2 className="text-xl font-semibold text-gray-900">Get a written quote</h2>
               <p className="text-gray-600 mt-2 max-w-xl mx-auto">
                 Send your pickup point, date, number of passengers and luggage. The quote lists the fare, driver allowance,
                 tolls, parking and taxes separately before you confirm.
@@ -162,7 +164,7 @@ export function DelhiClusterPage({ slug }: { slug: string }) {
 
           <aside className="space-y-6 lg:sticky lg:top-24 self-start">
             <div className="rounded-2xl border border-primary-100 bg-primary-50 p-6">
-              <p className="text-lg font-bold text-gray-900">Book {/^([AEIOU]|XUV)/.test(p.label) ? "an" : "a"} {p.label.replace(/ in Delhi$/, "")}</p>
+              <p className="text-base font-semibold text-gray-900">Book {/^([AEIOU]|XUV)/.test(p.label) ? "an" : "a"} {p.label.replace(/ in Delhi$/, "")}</p>
               <p className="text-sm text-gray-600 mt-1">Call or WhatsApp with your trip details.</p>
               <div className="mt-4 space-y-2">
                 {[siteConfig.phone.booking1, siteConfig.phone.booking2].map((ph) => (
@@ -181,7 +183,7 @@ export function DelhiClusterPage({ slug }: { slug: string }) {
 
             {related.length > 0 && (
               <nav aria-label="Related pages" className="rounded-2xl border border-gray-200 p-6">
-                <p className="text-lg font-bold text-gray-900 mb-3">Compare options</p>
+                <p className="text-base font-semibold text-gray-900 mb-3">Compare options</p>
                 <ul className="space-y-2 text-sm">
                   {related.map((r) => (
                     <li key={r.slug}>
@@ -209,7 +211,7 @@ export function DelhiClusterLinks({ group, title }: { group: "tempo" | "car"; ti
   const slugs = group === "tempo" ? TEMPO_SLUGS : CAR_SLUGS
   return (
     <section>
-      <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">{title}</h2>
+      <h2 className="text-xl md:text-2xl font-semibold text-dark mb-4">{title}</h2>
       <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
         {slugs.map((s) => DELHI_CLUSTER[s]).filter(Boolean).map((c) => (
           <li key={c.slug}>

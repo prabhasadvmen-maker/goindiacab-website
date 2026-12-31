@@ -25,7 +25,7 @@ export const enGB: InternationalPage = {
       kind: "intro",
       heading: "India by road, the British way",
       blocks: [
-        p("The UK has one of the oldest links with India of any country, and British visitors arrive with very different plans. Some are on a first holiday: the **Taj Mahal**, the forts of **Rajasthan** and a few days of yoga in **Rishikesh**. Many British Indians return to **Punjab**, Haryana, Gujarat or Uttar Pradesh for family, weddings and festivals. Others trace history: the hill station of **Shimla**, once the British summer capital, or the old cantonments and colonial buildings of New Delhi."),
+        p("The UK has one of the oldest links with India of any country, and British visitors arrive with very different plans. Some are on a first holiday: the **Taj Mahal**, the forts of **Rajasthan** and a few days of yoga in **Rishikesh**. Many British Indians return to **Punjab**, Haryana, Gujarat or Uttar Pradesh for family, weddings and festivals. Others trace history: the hill station of **Shimla**, once the British summer capital, or the old cantonments and colonial buildings of [New Delhi](/en-gb/delhi-taxi-service-for-uk-visitors)."),
         p("India drives on the left, as in Britain, but that is where the similarity ends. Roundabouts, lane discipline and motorway habits do not translate, and highways carry everything from tractors to cattle. A **car with a professional driver** is how most UK visitors travel between cities."),
         p("**Go India Cab** is a taxi company based in Delhi. We provide the car, the driver and a written quote in rupees. We do not sell package holidays or hotels; you set the route, and we do the driving. Our team speaks English and Hindi; if you need a driver with good English or one who speaks Punjabi, ask when booking."),
       ],
@@ -48,7 +48,7 @@ export const enGB: InternationalPage = {
       kind: "airport",
       heading: "Arriving in Delhi from the UK",
       blocks: [
-        p("Nonstop flights from London and connections via the Gulf land at **Terminal 3, Indira Gandhi International Airport**. Many overnight flights arrive in the early morning, which is ideal for a straight transfer to your hotel or onwards to Agra or Punjab."),
+        p("Nonstop flights from London and connections via the Gulf land at **Terminal 3, Indira Gandhi International Airport**. Many overnight flights arrive in the early morning, which is ideal for a straight transfer to your hotel or onwards to [Agra](/en-gb/delhi-to-agra-taxi-for-uk-travellers) or [Punjab](/en-gb/delhi-to-punjab-taxi-from-uk)."),
         ol(
           "Clear immigration with your e-Visa and collect your bags.",
           "WhatsApp the driver on the number in your confirmation.",
@@ -88,7 +88,7 @@ export const enGB: InternationalPage = {
         h3("Jaipur and Rajasthan"),
         p("Jaipur, about 280 km from Delhi, then [Udaipur](/delhi-to-udaipur-cab-service), [Jodhpur](/delhi-to-jodhpur-cab-service) and [Jaisalmer](/delhi-to-jaisalmer-cab-service) for a longer tour. See [Delhi to Jaipur cab](/delhi-to-jaipur-cab)."),
         h3("Shimla"),
-        p("The old summer capital of British India, about 350 km from Delhi. Many visitors drive to Kalka and ride the **Kalka–Shimla railway**, part of the UNESCO-listed Mountain Railways of India, then meet the car in Shimla. See [Delhi to Shimla](/delhi-to-shimla-cab)."),
+        p("The old summer capital of British India, about 350 km from Delhi. Many visitors drive to Kalka and ride the **Kalka–Shimla railway**, part of the UNESCO-listed Mountain Railways of India, then meet the car in [Shimla](/en-gb/delhi-to-himachal-uttarakhand-taxi). See [Delhi to Shimla](/delhi-to-shimla-cab)."),
         h3("Rishikesh"),
         p("Yoga, ashrams and the Ganges, about 240 km north of Delhi; see [Delhi to Rishikesh](/delhi-to-rishikesh-cab)."),
       ],
@@ -154,7 +154,7 @@ export const enGB: InternationalPage = {
       heading: "Practical tips for UK visitors",
       blocks: [
         ul(
-          "**Visa:** British passport holders need a visa; check the current e-Visa rules on the official portal, indianvisaonline.gov.in.",
+          "**Visa:** British passport holders need a [visa](/en-gb/india-visa-for-uk-citizens); check the current e-Visa rules on the official portal, indianvisaonline.gov.in.",
           "**Season:** October to March is the most comfortable. North Indian winters are colder than many expect; Delhi nights drop to around 5–8°C, and Punjab is colder still. Fog can delay early drives and flights in December and January.",
           "**Tipping:** not compulsory; many travellers tip the driver at the end of a multi-day trip.",
           "**Gurdwaras:** cover your head and remove shoes; head scarves are usually available at the entrance.",

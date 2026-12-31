@@ -21,7 +21,7 @@ export function GoldenTriangleRouteLinks({ routeSlug }: { routeSlug: string }) {
   const pages = cfg.slugs.map((s) => GT_LINKS[s]).filter(Boolean)
   return (
     <section className="rounded-2xl border border-primary-100 bg-primary-50 p-6">
-      <h2 className="text-2xl font-bold text-gray-900 mb-2">Doing the Golden Triangle?</h2>
+      <h2 className="text-xl font-semibold text-gray-900 mb-2">Doing the Golden Triangle?</h2>
       <p className="text-gray-600 mb-4">
         {cfg.intro} One car and driver can cover Delhi, Agra and Jaipur in a single booking: see our{" "}
         <Link href={PILLAR.href} className="text-primary font-semibold underline underline-offset-2">Golden Triangle taxi service</Link>.

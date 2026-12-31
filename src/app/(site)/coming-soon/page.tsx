@@ -61,7 +61,7 @@ export default function ComingSoonPage() {
           Something Exciting is Coming
         </span>
 
-        <h1 className="text-4xl sm:text-5xl md:text-6xl font-black text-gray-900 mb-4 leading-tight">
+        <h1 className="text-3xl sm:text-4xl md:text-5xl font-semibold text-gray-900 mb-4 leading-tight">
           Coming <span className="text-primary-200">Soon</span>
         </h1>
 

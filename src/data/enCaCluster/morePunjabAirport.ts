@@ -74,7 +74,7 @@ export const moreAirport: More = {
       "Travellers from these cities usually connect at a Canadian or European airport first. Bags checked through should be confirmed at the first desk, especially if two airlines are involved.",
       "A tight first connection is the most common reason a suitcase arrives a day late. Put medicines, one change of clothes and the address of your host in the cabin bag."),
     S("What happens at immigration",
-      "Join the queue that matches your document, which may be a separate one for e-Visa holders or OCI cardholders. Have the passport, printed approval and e-Arrival confirmation in your hand before you reach the desk.",
+      "Join the queue that matches your document, which may be a separate one for [e-Visa](/en-ca/india-visa-for-canadians) holders or OCI cardholders. Have the passport, printed approval and e-Arrival confirmation in your hand before you reach the desk.",
       "Fingerprints and a photograph may be taken. Do not use your phone at the counter. Check the stamp before walking away, then head to the baggage belts, where your flight number is shown on the screens."),
     S("Baggage, trolleys and customs",
       "Large families do well to send one adult for trolleys while another watches the belt. Count every bag against your tags before leaving the hall.",

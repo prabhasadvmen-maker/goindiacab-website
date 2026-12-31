@@ -124,7 +124,7 @@ export default function Seater12Page() {
               <Image src={COVER.src} alt={COVER.alt} title={COVER.caption} fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" priority />
             </div>
             <div className="order-1 lg:order-2">
-              <h1 className="text-3xl md:text-5xl font-bold text-dark leading-tight">
+              <h1 className="text-2xl md:text-4xl font-semibold text-dark leading-tight">
                 Hire a 12 Seater Tempo Traveller in <span className="text-primary">Delhi</span> with Driver
               </h1>
               <p className="text-gray-text text-lg mt-4">
@@ -156,12 +156,12 @@ export default function Seater12Page() {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
           <div className="lg:col-span-2 space-y-12 text-gray-text leading-relaxed min-w-0">
             <section>
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">What does a 12 seater cost in Delhi?</h2>
+              <h2 className="text-xl md:text-2xl font-semibold text-dark mb-4">What does a 12 seater cost in Delhi?</h2>
               <p className="text-lg border-l-4 border-primary pl-5">{inline(twelveQuick, "quick")}</p>
             </section>
 
             <section id="vehicles" className="scroll-mt-24">
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-5">All Tempo Travellers with photo and rate</h2>
+              <h2 className="text-xl md:text-2xl font-semibold text-dark mb-5">All Tempo Travellers with photo and rate</h2>
               <ul className="divide-y divide-border border border-border rounded-2xl overflow-hidden">
                 {tempoFleet.map((v) => {
                   const own = v.seats === TWELVE.seats;
@@ -171,7 +171,7 @@ export default function Seater12Page() {
                         <Image src={v.photo} alt={v.alt} title={`${v.seats} Seater Tempo Traveller`} fill sizes="(max-width: 640px) 90vw, 208px" className={`object-cover ${v.top ? "object-[50%_62%]" : ""}`} />
                       </div>
                       <div className="flex-1 min-w-0">
-                        <h3 className="text-lg font-bold text-dark">
+                        <h3 className="text-[17px] font-semibold text-dark">
                           {own ? "12 Seater Tempo Traveller" : <Link href={v.href} className="group-hover:text-primary after:absolute after:inset-0 after:z-10">{v.seats} Seater Tempo Traveller</Link>}
                         </h3>
                         <p className="text-sm mt-1">{v.group}. {v.use}.</p>
@@ -190,7 +190,7 @@ export default function Seater12Page() {
             </section>
 
             <nav aria-label="On this page" className="rounded-2xl border border-border p-6">
-              <h2 className="text-lg font-bold text-dark">On this page</h2>
+              <h2 className="text-lg font-semibold text-dark">On this page</h2>
               <ol className="grid sm:grid-cols-2 gap-x-6 gap-y-2 mt-4 text-sm">
                 {twelveSections.map((s, i) => (
                   <li key={s.heading} className="flex gap-2"><span className="font-bold text-primary">{i + 1}.</span><ScrollLink to={anchor(i)} className="text-dark hover:text-primary">{s.heading}</ScrollLink></li>
@@ -200,7 +200,7 @@ export default function Seater12Page() {
 
             {twelveSections.map((s, i) => (
               <section key={s.heading} id={anchor(i)} className="flow-root scroll-mt-24">
-                <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">{s.heading}</h2>
+                <h2 className="text-xl md:text-2xl font-semibold text-dark mb-4">{s.heading}</h2>
                 {PHOTOS[s.heading] && <GuestPhotoFigure photo={PHOTOS[s.heading]} />}
                 {s.blocks.map((b, bi) => <BlockView key={bi} b={b} k={`t${i}b${bi}`} />)}
               </section>

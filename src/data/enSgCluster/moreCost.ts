@@ -14,7 +14,7 @@ export const moreCost: Pick<ClusterPage, "sections" | "faqs"> = {
     {
       heading: "Worked example 4: Haridwar and Rishikesh over two days",
       blocks: [
-        p("A Singapore family wants to see the evening aarti on the Ganges and spend a night by the river. Delhi to Haridwar is about 220 km and Rishikesh a little further, so a round trip with local running comes to roughly 500 billable km."),
+        p("A Singapore family wants to see the evening aarti on the Ganges and spend a night by the river. Delhi to [Haridwar](/en-sg/char-dham-yatra-from-singapore) is about 220 km and Rishikesh a little further, so a round trip with local running comes to roughly 500 billable km."),
         table(
           ["Vehicle", "Rate per km", "Distance charge for 500 km"],
           [
@@ -30,7 +30,7 @@ export const moreCost: Pick<ClusterPage, "sections" | "faqs"> = {
     {
       heading: "Worked example 5: Amritsar with the Golden Temple",
       blocks: [
-        p("Amritsar is about 450 km from Delhi. By road that is a full day each way, so a three-day plan is realistic: drive there, spend a day with the Golden Temple and the border ceremony, drive back."),
+        p("[Amritsar](/en-sg/golden-temple-amritsar-trip) is about 450 km from Delhi. By road that is a full day each way, so a three-day plan is realistic: drive there, spend a day with the Golden Temple and the border ceremony, drive back."),
         p("At roughly 1,000 billable km, distance charges are about ₹11,000 in a sedan, ₹14,000 in an Ertiga and ₹16,000 in an Innova Crysta, plus three days of driver allowance, tolls, parking and taxes."),
         p("Compare that with flying or taking a fast train to Amritsar and hiring a local car there. For one or two people the train is often cheaper and quicker. For a family of five with elders and luggage, keeping one car door to door may be worth the difference. We are happy to quote the local-only version too."),
       ],

@@ -258,7 +258,7 @@ function SectionBody({ section, k }: { section: Section; k: string }) {
         <div className="mt-6 space-y-5">
           {cards.map(([head, ...rest], ci) => (
             <div key={ci} className="bg-gray-50 p-6 rounded-xl border border-border">
-              {head.t === "h3" && <h3 className="text-xl font-black text-dark mb-3">{head.text}</h3>}
+              {head.t === "h3" && <h3 className="text-lg font-semibold text-dark mb-3">{head.text}</h3>}
               <div className="text-sm">{rest.map((b, i) => <BlockView key={i} b={b} k={`${k}c${ci}-${i}`} />)}</div>
             </div>
           ))}
@@ -291,7 +291,7 @@ export default async function AgraToFatehpurSikriTaxiPage() {
               <span className="inline-flex items-center gap-2 bg-primary-50 border border-primary-100 text-primary text-xs font-black uppercase tracking-wider px-3.5 py-1.5 rounded-full">
                 <CarIcon className="w-4 h-4" /> Go India Cab – Agra
               </span>
-              <h1 className="text-3xl sm:text-5xl font-black text-gray-900 leading-tight">Agra to Fatehpur Sikri Taxi: Fare, Distance and Same-Day Cab Booking</h1>
+              <h1 className="text-2xl sm:text-4xl font-semibold text-gray-900 leading-tight">Agra to Fatehpur Sikri Taxi: Fare, Distance and Same-Day Cab Booking</h1>
               <p className="text-gray-600 text-sm sm:text-base leading-relaxed max-w-2xl">{inline(`Book an **Agra to Fatehpur Sikri taxi** with a driver for the 36 km, 55 minute drive to Akbar's red sandstone city. A sedan for the visit and return starts at **${rs(f.day.sedan)}** on an 8 hour / 80 km package, with pickup from your hotel, Agra Cantt or the airport.`, "intro")}</p>
               <div className="flex flex-wrap gap-3 pt-1">
                 {[{ Icon: Star, text: "4.8 / 5 Rated" }, { Icon: ShieldCheck, text: "Transparent Fares" }, { Icon: Headphones, text: "24/7 Support" }].map(({ Icon, text }) => (
@@ -321,7 +321,7 @@ export default async function AgraToFatehpurSikriTaxiPage() {
       {/* Fleet cards */}
       <div className="bg-gray-50 border-b border-border py-10">
         <Container>
-          <h2 className="text-xl font-black text-dark mb-6">Vehicle Options for Agra to Fatehpur Sikri</h2>
+          <h2 className="text-lg font-semibold text-dark mb-6">Vehicle Options for Agra to Fatehpur Sikri</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {FLEET.map((c) => (
               <div key={c.car} className="bg-white rounded-2xl border border-border p-5 shadow-sm space-y-3 flex flex-col justify-between">
@@ -330,9 +330,9 @@ export default async function AgraToFatehpurSikriTaxiPage() {
                   <div className="relative h-36 mt-3">
                     <Image src={c.photo} alt={`${c.title} for Agra to Fatehpur Sikri trip`} fill sizes="(max-width: 768px) 90vw, 30vw" className={`object-contain ${c.zoom}`} />
                   </div>
-                  <h3 className="text-base font-black text-dark mt-2">{c.title}</h3>
+                  <h3 className="text-base font-semibold text-dark mt-2">{c.title}</h3>
                   <p className="text-xs text-gray-text font-medium">{c.sub}</p>
-                  <p className="text-sm font-black text-primary mt-2">{rs(f.day[c.car])} <span className="text-xs font-semibold text-gray-text">/ 8 h, 80 km</span></p>
+                  <p className="text-sm font-semibold text-primary mt-2">{rs(f.day[c.car])} <span className="text-xs font-semibold text-gray-text">/ 8 h, 80 km</span></p>
                   <ul className="mt-3 space-y-1.5 text-xs text-dark">
                     {c.specs.map((x, i) => <li key={x} className="flex items-center gap-2 font-bold"><Num n={i + 1} /> {x}</li>)}
                   </ul>
@@ -348,7 +348,7 @@ export default async function AgraToFatehpurSikriTaxiPage() {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
           <div className="lg:col-span-2 space-y-12 min-w-0 text-gray-text leading-relaxed">
             <section className="scroll-mt-20">
-              <h2 className="text-2xl sm:text-3xl font-black text-dark mb-5">Agra to Fatehpur Sikri Route Map</h2>
+              <h2 className="text-xl sm:text-2xl font-semibold text-dark mb-5">Agra to Fatehpur Sikri Route Map</h2>
               <div className="h-[320px] sm:h-[420px] rounded-2xl overflow-hidden border border-border">
                 <iframe title="Driving route from Agra to Fatehpur Sikri on Google Maps" src="https://maps.google.com/maps?saddr=Agra,+Uttar+Pradesh&daddr=Fatehpur+Sikri,+Uttar+Pradesh&dirflg=d&output=embed" className="w-full h-full" loading="lazy" referrerPolicy="no-referrer-when-downgrade" />
               </div>
@@ -359,13 +359,13 @@ export default async function AgraToFatehpurSikriTaxiPage() {
 
             {list.map((s, si) => (
               <section key={s.id} id={s.id} className="scroll-mt-20">
-                <h2 className="text-2xl sm:text-3xl font-black text-dark mb-5">{s.h2}</h2>
+                <h2 className="text-xl sm:text-2xl font-semibold text-dark mb-5">{s.h2}</h2>
                 <SectionBody section={s} k={`s${si}`} />
               </section>
             ))}
 
             <div className="bg-primary-50 border border-primary-100 rounded-2xl p-6 space-y-3">
-              <h3 className="font-black text-dark text-base">Related Routes &amp; Services</h3>
+              <h3 className="font-semibold text-dark text-base">Related Routes &amp; Services</h3>
               <ul className="space-y-2 text-sm">
                 {[
                   ["/popular-routes/cab-service-in-agra", "Cab Service in Agra", "Local taxi, sightseeing and transfers"],
@@ -393,7 +393,7 @@ export default async function AgraToFatehpurSikriTaxiPage() {
                 <div className="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center mx-auto">
                   <Phone className="w-6 h-6" />
                 </div>
-                <p className="font-black text-lg">Need Instant Booking?</p>
+                <p className="font-semibold text-base">Need Instant Booking?</p>
                 <p className="text-xs text-primary-100 leading-relaxed">Call our team for a fare estimate and quick driver assignment.</p>
                 <a href={`tel:${siteConfig.phone.booking1}`} className="block w-full py-3 bg-white text-primary font-black text-sm uppercase rounded-xl hover:bg-gray-100 transition">Call {siteConfig.phone.booking1}</a>
               </div>

@@ -24,7 +24,7 @@ export const jaipur: ClusterPage = {
       heading: "Why Rajasthan works for a trip from Singapore",
       blocks: [
         p("Singapore is compact, green and modern. Rajasthan is nearly the opposite: huge distances, dry hills, forts that took generations to build and old cities painted in one colour. That contrast is why it rewards even a short visit."),
-        p("It also works practically. The flight to Delhi is under six hours, Jaipur is a comfortable drive from there and the time difference of two and a half hours causes little jet lag. A three-night extension to a business trip is enough to see the capital of the state."),
+        p("It also works practically. The flight to Delhi is under six hours, Jaipur is a comfortable drive from there and the time difference of two and a half hours causes little jet lag. A three-night extension to a [business trip](/en-sg/delhi-business-travel-airport-transfer) is enough to see the capital of the state."),
         p("Travellers with more leave can string together **Jaipur, Pushkar, Jodhpur, Jaisalmer and Udaipur**, keeping one driver throughout and sleeping somewhere different every night or two."),
       ],
     },
@@ -273,7 +273,7 @@ export const jaipur: ClusterPage = {
       blocks: [
         p("Apply for your e-Visa in good time using our [India visa guide for Singaporeans](/en-sg/india-visa-first-trip-guide-for-singaporeans). Carry some rupees in small notes for tips and entry counters that prefer cash."),
         p("Decide early whether you return to Delhi by road or fly out of Jaipur or Udaipur. An open-jaw plan saves a long drive, but check baggage allowances on domestic connections, which are often lower than on your international ticket."),
-        p("If time allows only one extra stop, add the Taj Mahal: the [Golden Triangle guide](/en-sg/golden-triangle-tour-with-driver-from-singapore) joins Delhi, Agra and Jaipur."),
+        p("If time allows only one extra stop, add the [Taj Mahal](/en-sg/taj-mahal-day-trip-from-delhi): the [Golden Triangle guide](/en-sg/golden-triangle-tour-with-driver-from-singapore) joins Delhi, Agra and Jaipur."),
       ],
     },
     {

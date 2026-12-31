@@ -133,7 +133,7 @@ export default function Seater9Page() {
           <Breadcrumb items={[{ label: "Tempo Traveller on Rent in Delhi", href: "/tempo-traveller-on-rent-in-delhi" }, { label: "9 Seater" }]} />
           <div className="mt-4 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-7">
-              <h1 className="text-3xl md:text-5xl font-bold text-dark leading-tight">
+              <h1 className="text-2xl md:text-4xl font-semibold text-dark leading-tight">
                 9 Seater Tempo Traveller in <span className="text-primary">Delhi</span>: Cab and Taxi on Rent
               </h1>
               <p className="text-gray-text text-lg mt-4 max-w-2xl">
@@ -165,14 +165,14 @@ export default function Seater9Page() {
             </aside>
 
             <section id="vehicles" className="scroll-mt-24">
-              <h2 className="text-2xl md:text-3xl font-bold text-dark mb-5">Tempo Traveller photos and rates, 9 to 26 seater</h2>
+              <h2 className="text-xl md:text-2xl font-semibold text-dark mb-5">Tempo Traveller photos and rates, 9 to 26 seater</h2>
               <ul className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 {nineFleet.map((v) => (
                   <li key={v.seats} className={`relative group transition hover:border-primary hover:shadow-md rounded-2xl border bg-white p-5 ${v.seats === 9 ? "border-primary ring-1 ring-primary" : "border-border"}`}>
                     <div className="relative aspect-[16/10] rounded-xl overflow-hidden">
                       <Image src={v.photo} alt={v.alt} title={`${v.seats} Seater Tempo Traveller`} fill sizes="(max-width: 640px) 90vw, 30vw" className={`object-cover ${v.top ? "object-[50%_62%]" : ""}`} />
                     </div>
-                    <h3 className="text-lg font-bold text-dark mt-4">
+                    <h3 className="text-[17px] font-semibold text-dark mt-4">
                       {v.seats === 9 ? "9 Seater Tempo Traveller" : <Link href={v.href} className="group-hover:text-primary after:absolute after:inset-0 after:z-10">{v.seats} Seater Tempo Traveller</Link>}
                     </h3>
                     <p className="text-sm mt-1 space-y-1">
@@ -192,7 +192,7 @@ export default function Seater9Page() {
             </section>
 
             <nav aria-label="In this guide" className="rounded-2xl border border-border p-6">
-              <h2 className="text-lg font-bold text-dark">In this guide</h2>
+              <h2 className="text-lg font-semibold text-dark">In this guide</h2>
               <ol className="grid sm:grid-cols-2 gap-x-6 gap-y-2 mt-4 text-sm">
                 {nineSections.map((s, i) => (
                   <li key={s.heading} className="flex gap-2"><span className="font-bold text-primary">{i + 1}.</span><ScrollLink to={anchor(i)} className="text-dark hover:text-primary">{s.heading}</ScrollLink></li>
@@ -202,7 +202,7 @@ export default function Seater9Page() {
 
             {nineSections.map((s, i) => (
               <section key={s.heading} id={anchor(i)} className="flow-root scroll-mt-24">
-                <h2 className="text-2xl md:text-3xl font-bold text-dark mb-4">{s.heading}</h2>
+                <h2 className="text-xl md:text-2xl font-semibold text-dark mb-4">{s.heading}</h2>
                 {PHOTOS[s.heading] && <GuestPhotoFigure photo={PHOTOS[s.heading]} />}
                 {s.blocks.map((b, bi) => <BlockView key={bi} b={b} k={`n${i}b${bi}`} />)}
               </section>

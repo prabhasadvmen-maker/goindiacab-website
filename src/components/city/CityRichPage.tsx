@@ -161,7 +161,7 @@ export function CityRichPage({ slug }: { slug: string }) {
       <div className="bg-gray-50 py-12 md:py-16 border-b border-gray-200">
         <Container>
           <Breadcrumb items={[{ label: `Cab Service in ${city}` }]} />
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mt-4 leading-tight">{h1Main}</h1>
+          <h1 className="text-2xl md:text-3xl lg:text-4xl font-semibold text-gray-900 mt-4 leading-tight">{h1Main}</h1>
           {h1Sub && <p className="text-lg font-semibold text-primary mt-2">{h1Sub}</p>}
           {keyFacts.length > 0 && (
             <dl className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mt-6 max-w-5xl">
@@ -193,7 +193,7 @@ export function CityRichPage({ slug }: { slug: string }) {
 
             {/* Quick answer (AEO) */}
             <section className="quick-answer p-6 rounded-2xl border border-primary-100 bg-primary-50">
-              <h2 className="text-xl font-bold text-gray-900 mb-3">Cab service in {city} at a glance</h2>
+              <h2 className="text-lg font-semibold text-gray-900 mb-3">Cab service in {city} at a glance</h2>
               <p className="text-gray-700 leading-relaxed">
                 Go India Cab offers cab service in {city}{facts ? `, ${facts.state}` : ""} for local city rides,
                 {facts ? ` ${facts.airport} (${facts.airportCode}) pickup and drop, ${facts.station} transfers,` : " airport transfers,"} sightseeing,
@@ -209,13 +209,13 @@ export function CityRichPage({ slug }: { slug: string }) {
 
             {groupSections(doc.sections).map((g, gi) => (
               <section key={gi}>
-                <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">{g.head.title}</h2>
+                <h2 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">{g.head.title}</h2>
                 {g.head.content && <RichText content={g.head.content} linker={linker} keyBase={`g${gi}`} />}
                 {isCardList(g.children) ? (
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
                     {g.children.map((c, ci) => (
                       <div key={ci} className="p-5 rounded-xl border border-gray-200 bg-white">
-                        <h3 className="font-bold text-gray-900 mb-2 flex items-start gap-2">
+                        <h3 className="font-semibold text-gray-900 mb-2 flex items-start gap-2">
                           <MapPin className="w-4 h-4 text-primary shrink-0 mt-1" aria-hidden /> {c.title}
                         </h3>
                         <div className="text-sm [&_p]:mb-2 [&_p:last-child]:mb-0">
@@ -227,7 +227,7 @@ export function CityRichPage({ slug }: { slug: string }) {
                 ) : (
                   g.children.map((c, ci) => (
                     <div key={ci} className="mt-6">
-                      <h3 className="text-xl font-bold text-gray-900 mb-3">{c.title}</h3>
+                      <h3 className="text-lg font-semibold text-gray-900 mb-3">{c.title}</h3>
                       <RichText content={c.content} linker={linker} keyBase={`g${gi}c${ci}`} />
                     </div>
                   ))
@@ -246,7 +246,7 @@ export function CityRichPage({ slug }: { slug: string }) {
 
             {/* Final CTA */}
             <section className="p-6 md:p-8 rounded-2xl bg-primary text-white text-center">
-              <h2 className="text-xl md:text-2xl font-bold mb-3">Book a Cab in {city}</h2>
+              <h2 className="text-lg md:text-xl font-semibold mb-3">Book a Cab in {city}</h2>
               <p className="text-primary-100 mb-6 leading-relaxed">
                 Local taxi, airport cab, outstation, one-way and round-trip travel. Share your pickup, destination and date.
               </p>

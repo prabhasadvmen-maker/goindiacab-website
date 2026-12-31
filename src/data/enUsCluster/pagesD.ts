@@ -82,7 +82,7 @@ export const pagesD: ClusterPage[] = [
         heading: "Yoga, ashrams and what to expect in Rishikesh",
         blocks: [
           p("Rishikesh has hundreds of yoga schools and ashrams, from simple dormitories to comfortable boutique stays. If this is your first time, a short drop-in class is a good way to test the atmosphere before booking a week. Look for teachers with clear credentials, and read recent reviews before you pay in advance."),
-          p("The town is vegetarian, and alcohol is not sold in the main area. Most visitors find the food fresh and light after the richer meals of Delhi and Rajasthan. Shoes are left outside ashrams and temples, so wear footwear that is easy to take off."),
+          p("The town is vegetarian, and alcohol is not sold in the main area. Most visitors find the food fresh and light after the richer meals of Delhi and [Rajasthan](/en-us/rajasthan-road-trip-with-driver-for-us-travelers). Shoes are left outside ashrams and temples, so wear footwear that is easy to take off."),
           p("In winter, mornings are cold and nights can drop to near freezing. In summer, temperatures rise, but the river keeps the evenings cooler than the plains. The best months are February to April and September to November. Avoid the monsoon from late June to mid-September, when landslides can close roads for hours."),
         ],
       },
@@ -121,7 +121,7 @@ export const pagesD: ClusterPage[] = [
       {
         heading: "Cost and booking",
         blocks: [
-          p("Outstation trips are priced by the kilometer, and a Delhi to Haridwar and Rishikesh round trip over three days is roughly 560 to 620 km including local driving. At the sedan rate of ₹11 per km that is about ₹6,200 to ₹6,800 before the driver allowance, tolls, parking and taxes. It is a ballpark; your written fare shows the exact figure."),
+          p("Outstation trips are priced by the kilometer, and a Delhi to Haridwar and Rishikesh round trip over three days is roughly 560 to 620 km including local driving. At the sedan rate of ₹11 per km that is about ₹6,200 to ₹6,800 before the [driver allowance](/en-us/private-driver-in-india-cost-for-us-travelers), tolls, parking and taxes. It is a ballpark; your written fare shows the exact figure."),
           outstationRatesTable(),
           ol(
             "Send your dates, the number of travelers and the places you want to visit.",
@@ -253,13 +253,13 @@ export const pagesD: ClusterPage[] = [
         heading: "Changes, delays and cancellations",
         blocks: [
           p("Plans change, especially when you cross many time zones. A late flight, a missed connection or a closed monument can all move the schedule. Tell us as soon as you know, and we will adjust the pickup. Flight tracking is used for airport rides, so a delayed arrival is handled without a second booking."),
-          p("Ask for the cancellation and change terms in writing before you pay the advance, and keep the message. If you have to cancel for a reason such as illness or a visa problem, tell us at once, because the earlier we know, the more options there are."),
+          p("Ask for the cancellation and change terms in writing before you pay the advance, and keep the message. If you have to cancel for a reason such as illness or a [visa](/en-us/first-trip-to-india-guide-for-americans) problem, tell us at once, because the earlier we know, the more options there are."),
         ],
       },
       {
         heading: "Costs outside the fare",
         blocks: [
-          p("Plan for a few expenses that sit outside the booking. Monument tickets for foreign visitors are higher than for residents; the Taj Mahal alone costs about ₹1,100 plus ₹200 for the main mausoleum at the time of writing, and prices change. Licensed guides charge by the group, and your hotel or the ticket counter can give the current rate."),
+          p("Plan for a few expenses that sit outside the booking. Monument tickets for foreign visitors are higher than for residents; the [Taj Mahal](/en-us/delhi-to-taj-mahal-day-trip-for-us-travelers) alone costs about ₹1,100 plus ₹200 for the main mausoleum at the time of writing, and prices change. Licensed guides charge by the group, and your hotel or the ticket counter can give the current rate."),
           p("Meals are cheap compared with the US. A good restaurant meal for two in most cities costs a fraction of an American dinner. Tips are not required but appreciated. Many travelers tip the driver at the end of a multi-day trip if they were happy, an amount that feels right for the days and the service."),
           p("Keep some cash in rupees for small things such as chai, shoe-keepers and rickshaws. ATMs are common, but your bank may charge for each withdrawal."),
         ],

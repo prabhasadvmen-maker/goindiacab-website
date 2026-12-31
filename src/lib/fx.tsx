@@ -9,14 +9,14 @@ const money = (n: number) => (n < 10 ? n.toFixed(2) : Math.round(n).toLocaleStri
 
 export const hasRupees = (text: string) => text.search(RUPEES) !== -1
 
-/** The dollar and euro lines under a table cell; nothing when the cell has no rupee amount. */
+/** The dollar and euro lines under a table cell; nothing when the cell has no rupee amount, no euro line when the cell already gives euro. */
 export function FxAmount({ text, className = "text-gray-500" }: { text: string; className?: string }) {
   const amounts = [...text.matchAll(RUPEES)].map((m) => Number(m[1].replace(/\D/g, "")))
   if (!amounts.length) return null
   return (
     <span className={`block text-xs font-normal ${className}`}>
       <bdi dir="ltr" className="block">≈ {amounts.map((n) => `US$${money(n / FX.usd)}`).join(" / ")}</bdi>
-      <bdi dir="ltr" className="block">≈ {amounts.map((n) => `€${money(n / FX.eur)}`).join(" / ")}</bdi>
+      {!text.includes("€") && <bdi dir="ltr" className="block">≈ {amounts.map((n) => `€${money(n / FX.eur)}`).join(" / ")}</bdi>}
     </span>
   )
 }

@@ -35,7 +35,7 @@ export const airport: ClusterPage = {
       "International flights use **Terminal 3** of Indira Gandhi International Airport. After immigration, baggage and customs you come out to the arrivals area. The pickup spot and method, whether a name sign or a phone call, are confirmed with your driver details.",
       "Do not leave the arrivals area with anyone who approaches you claiming to be your driver without knowing your name, the company and the car number. A genuine driver has all three."),
     S("Check your terminal",
-      "Delhi has more than one passenger terminal, and domestic flights may use a different one from your international arrival. If you connect onward to Amritsar or Chandigarh by air, look at both tickets.",
+      "Delhi has more than one passenger terminal, and domestic flights may use a different one from your international arrival. If you connect onward to [Amritsar](/en-ca/golden-temple-amritsar-from-delhi) or Chandigarh by air, look at both tickets.",
       "If someone else in the family arrives on a domestic flight, give us that terminal too. Meeting points and walking distances differ."),
     S("How long it takes to get out",
       "Plan on roughly an hour from landing to the kerb, and more when several long-haul flights arrive together or bags are slow. Complete India's [e-Arrival Card](/blog/india-e-arrival-card) online before you fly to avoid doing it in a queue.",
@@ -79,7 +79,7 @@ export const airport: ClusterPage = {
       "If you are leaving again in a few hours, book the second pickup at the same time."),
     S("Airport to Agra, Jaipur or the hills",
       "A morning arrival can continue to Agra, about 230 km, where a one-way sedan is published at ₹3,774. See [Delhi Airport to Agra taxi](/delhi-airport-to-agra-taxi) and [Delhi Airport to Jaipur taxi](/delhi-airport-to-jaipur-taxi).",
-      "After a night without sleep, think twice. The Taj Mahal is closed on Fridays, and it deserves open eyes."),
+      "After a night without sleep, think twice. The [Taj Mahal](/en-ca/golden-triangle-tour-from-canada) is closed on Fridays, and it deserves open eyes."),
     S("Choosing a car for arrival",
       table(
         ["Vehicle", "Arrival use"],

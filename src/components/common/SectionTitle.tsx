@@ -10,7 +10,7 @@ interface SectionTitleProps {
 export function SectionTitle({ title, subtitle, centered = true, className }: SectionTitleProps) {
   return (
     <div className={clsx("mb-12", centered ? "text-center" : "text-left", className)}>
-      <h2 className="text-3xl md:text-4xl font-extrabold text-dark mb-4 tracking-tight">{title}</h2>
+      <h2 className="text-2xl md:text-[26px] font-semibold text-dark mb-4 tracking-tight">{title}</h2>
       {subtitle && (
         <p className="text-gray-text font-medium max-w-2xl text-lg" style={{ marginLeft: centered ? 'auto' : '0', marginRight: centered ? 'auto' : '0' }}>
           {subtitle}
