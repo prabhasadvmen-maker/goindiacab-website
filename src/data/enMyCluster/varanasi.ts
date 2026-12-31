@@ -11,7 +11,7 @@ export const varanasi: MyPage = {
   metaTitle: "Varanasi Ayodhya Taxi 2027: Kashi Yatra from Malaysia",
   metaDescription: "Varanasi and Ayodhya by taxi in 2027: Kashi yatra plan from Malaysia, darshan tips, temple hours and cab fares in ringgit for families and groups.",
   h1: "Varanasi & Ayodhya Taxi",
-  h1Tagline: "Kashi Yatra 2027, Malaysia",
+  h1Tagline: "Kashi Yatra from Malaysia",
   h1Stacked: true,
   primaryKeyword: "varanasi",
   ctaHeading: "Plan your family yatra with us",

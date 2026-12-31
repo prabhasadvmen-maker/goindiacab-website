@@ -10,7 +10,7 @@ export const goldenTriangle: JpPage = {
   metaTitle: "ゴールデントライアングル2027｜専用車・タクシーで5日間",
   metaDescription: "2027年のゴールデントライアングルを専用車・タクシーで。デリー、アグラ、ジャイプール5日間の日程、距離、車種別の料金表を円の目安つきで掲載。",
   h1: "ゴールデントライアングル",
-  h1Tagline: "2027年タクシー5日間",
+  h1Tagline: "ジャイプールへタクシーで",
   h1Stacked: true,
   h1Plain: true,
   primaryKeyword: "ジャイプール",

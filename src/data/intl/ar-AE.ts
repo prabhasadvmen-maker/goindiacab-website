@@ -16,7 +16,7 @@ export const arAE: InternationalPage = {
   lang: "en",
   inlineLinks: true,
   related: ["ar", "ar-SA", "ar-QA", "ar-OM", "en-GB", "en-SG"],
-  h1: "Car Rental in Delhi 2027",
+  h1: "Car Rental in Delhi",
   h1Tagline: "Taxi with Driver for UAE",
   h1Stacked: true,
   metaTitle: "Car Rental in Delhi 2027: Taxi with Driver for UAE Guests",

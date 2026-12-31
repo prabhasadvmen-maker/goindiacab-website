@@ -8,7 +8,7 @@ export const ayodhya: NpPage = {
   navNote: "Ram Mandir and Kashi Vishwanath by cab: distance, 2027 fares, darshan tips and plans",
   metaTitle: "Ayodhya to Varanasi Taxi 2027: Distance, Fare from Nepal",
   metaDescription: "Ayodhya to Varanasi is 220 km. Taxi fares for 2027 from Delhi, Ram Mandir and Kashi Vishwanath darshan tips, and 4-day plans for pilgrims from Nepal.",
-  h1: "Ayodhya Varanasi Taxi 2027",
+  h1: "Ayodhya to Varanasi Taxi",
   h1Tagline: "Cab for Nepal Pilgrims",
   h1Stacked: true,
   h1Plain: true,

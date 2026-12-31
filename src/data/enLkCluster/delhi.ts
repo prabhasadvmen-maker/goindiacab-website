@@ -11,7 +11,7 @@ export const delhi: LkPage = {
   metaTitle: "Delhi Trip from Sri Lanka 2027: Taxi, 3-Day Plan, Shops",
   metaDescription: "Delhi trip from Sri Lanka in 2027: 3-day plan with a taxi and driver, shopping markets, Colombo flights and a car rate list in rupees and LKR.",
   h1: "Delhi Trip from Sri Lanka",
-  h1Tagline: "Taxi, Tour, Shopping 2027",
+  h1Tagline: "Taxi, Sights and Shopping",
   h1Stacked: true,
   primaryKeyword: "delhi trip",
   ctaHeading: "Book a car for your Delhi days",

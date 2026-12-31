@@ -25,7 +25,7 @@ export const thTH: InternationalPage = {
   inlineLinks: true,
   related: ["vi-VN", "en-LK", "ko-KR", "en-MY"],
   h1: "เช่ารถพร้อมคนขับ อินเดีย",
-  h1Tagline: "แท็กซี่จากสนามบินเดลี ปี 2570",
+  h1Tagline: "แท็กซี่จากสนามบินเดลี",
   h1Stacked: true,
   metaTitle: "เช่ารถพร้อมคนขับ อินเดีย ปี 2570: แท็กซี่เดลี อักรา",
   metaDescription:

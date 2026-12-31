@@ -13,7 +13,7 @@ export const rajasthan: ItPage = {
   navNote: "Itinerari di 7, 10 e 15 giorni, prezzi dell'auto e cosa vedere città per città",
   metaTitle: "Tour Rajasthan 2027 in taxi con autista: rotta e prezzi",
   metaDescription: "Tour Rajasthan 2027 in taxi da Delhi: itinerari di 7, 10 e 15 giorni tra Jaipur, Jodhpur, Udaipur e Jaisalmer, elenco veicoli e prezzi da 33 € al giorno.",
-  h1: "Tour Rajasthan 2027",
+  h1: "Tour Rajasthan",
   h1Tagline: "Taxi e autista personale",
   h1Stacked: true,
   primaryKeyword: "tour rajasthan con autista",

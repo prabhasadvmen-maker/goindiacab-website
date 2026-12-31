@@ -9,7 +9,7 @@ export const gruppeCh: ChPage = {
   navNote: "Delhi, Agra und Jaipur mit 6 bis 26 Personen: Programm, Kleinbus und Kosten pro Kopf",
   metaTitle: "Gruppenreise Indien 2027: Kleinbus und Taxi, Preise",
   metaDescription: "Gruppenreise Indien 2027 für 6 bis 26 Personen: Preisliste für Taxi und Kleinbus ab 51 Franken pro Tag, Route Delhi, Agra, Jaipur und Kosten pro Kopf.",
-  h1: "Gruppenreise Indien 2027",
+  h1: "Gruppenreise Indien",
   h1Tagline: "Kleinbus und Taxi ab Delhi",
   h1Stacked: true,
   primaryKeyword: "gruppenreise indien",

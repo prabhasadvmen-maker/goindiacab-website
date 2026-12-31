@@ -11,7 +11,7 @@ export const delhiPlaces: AePage = {
   metaTitle: "15 Places to Visit in Delhi 2027: Day Cab Plan and Prices",
   metaDescription: "15 places to visit in Delhi in 2027 with a day cab: a 2-day plan for UAE visitors, opening days, tickets, and taxi rates for every group size in AED.",
   h1: "15 Places to Visit in Delhi",
-  h1Tagline: "Day Cab and 2027 Prices",
+  h1Tagline: "Sightseeing by Private Cab",
   h1Plain: true,
   h1Stacked: true,
   primaryKeyword: "places to visit in delhi",

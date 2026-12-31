@@ -9,7 +9,7 @@ export const rajasthan: NpPage = {
   navNote: "Delhi to Jaipur cab fares, Udaipur, Jodhpur, Jaisalmer and Khatu Shyam, 6 to 11-day plans",
   metaTitle: "Delhi to Jaipur Taxi 2027: Agra Rajasthan Tour, Nepal",
   metaDescription: "Delhi to Jaipur taxi from ₹3,500 (NPR 5,600) in 2027. Agra Rajasthan tour from Nepal by cab: Udaipur, Jodhpur, Jaisalmer fares and day plans.",
-  h1: "Delhi to Jaipur Taxi 2027",
+  h1: "Delhi to Jaipur Taxi",
   h1Tagline: "Agra Rajasthan Tour Cab",
   h1Stacked: true,
   h1Plain: true,

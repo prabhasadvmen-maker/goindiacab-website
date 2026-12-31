@@ -13,7 +13,7 @@ export const frCH: InternationalPage = {
   inlineLinks: true,
   related: ["de-CH", "it-CH", "fr-FR", "fr-BE"],
   h1: "Chauffeur privé en Inde",
-  h1Tagline: "Taxi Delhi–Dharamsala 2027",
+  h1Tagline: "Taxi de Delhi à Dharamsala",
   h1Stacked: true,
   metaTitle: "Taxi avec chauffeur en Inde 2027 : Delhi et Dharamsala",
   metaDescription: "Taxi avec chauffeur en Inde 2027 pour la Suisse romande : de Delhi à Dharamsala, Rishikesh et Agra. Liste des véhicules, prix par jour en francs.",

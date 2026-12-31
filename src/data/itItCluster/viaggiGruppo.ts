@@ -11,7 +11,7 @@ export const gruppo: ItPage = {
   metaTitle: "Viaggi di gruppo India 2027: minibus, taxi e prezzi",
   metaDescription: "Viaggi di gruppo in India 2027 con minibus, taxi e autista: listino dei veicoli da 9 a 26 posti, tour di India del Nord e Rajasthan, costi a persona.",
   h1: "Viaggi di gruppo in India",
-  h1Tagline: "Minibus e taxi, tariffe 2027",
+  h1Tagline: "Noleggio minibus e taxi",
   h1Stacked: true,
   primaryKeyword: "viaggi di gruppo India",
   ctaHeading: "Chiedete un preventivo per il vostro gruppo",

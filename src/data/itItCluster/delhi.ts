@@ -17,7 +17,7 @@ export const delhi: ItPage = {
   navNote: "Forte Rosso, Qutub Minar, Old Delhi, templi, mercati e giorni di chiusura",
   metaTitle: "Cosa vedere a Delhi nel 2027: luoghi e taxi con autista",
   metaDescription: "Cosa vedere a Delhi nel 2027: 12 luoghi, orari e biglietti, itinerario di 2 giorni in taxi con autista e listino dei veicoli in rupie e in euro.",
-  h1: "Cosa vedere a Delhi 2027",
+  h1: "Cosa vedere a Delhi",
   h1Tagline: "Tour in taxi con autista",
   h1Stacked: true,
   primaryKeyword: "cosa vedere a delhi",

@@ -9,7 +9,7 @@ export const hospital: NpPage = {
   navNote: "Airport to hospital cabs, full-day car fares in NPR and tips for patients from Nepal",
   metaTitle: "Delhi Hospital Taxi 2027 for Nepal: AIIMS, Medanta Cab",
   metaDescription: "Taxi for patients from Nepal in Delhi: cab from the airport to AIIMS, Medanta, Max and Apollo. Full-day car with driver from ₹2,000 (NPR 3,200) in 2027.",
-  h1: "Delhi Hospital Taxi 2027",
+  h1: "Delhi Hospital Taxi",
   h1Tagline: "AIIMS and Medanta Cabs",
   h1Stacked: true,
   h1Plain: true,

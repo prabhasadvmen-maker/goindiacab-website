@@ -14,7 +14,7 @@ export const enLK: InternationalPage = {
   inlineLinks: true,
   related: ["en-NP", "en-MV", "th-TH", "vi-VN"],
   h1: "Car with Driver in India",
-  h1Tagline: "2027 Taxi Rates in LKR",
+  h1Tagline: "Delhi Taxi for Sri Lankans",
   h1Stacked: true,
   metaTitle: "Car with Driver in India 2027 from Sri Lanka: Taxi Rates",
   metaDescription: "Car with driver in India 2027 for Sri Lankans: taxi service from Delhi for Dambadiva, Taj Mahal and Shimla, SAARC tickets, visa and rates in LKR.",

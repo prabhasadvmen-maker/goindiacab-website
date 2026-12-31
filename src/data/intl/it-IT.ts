@@ -14,7 +14,7 @@ export const itIT: InternationalPage = {
   lang: "it",
   inlineLinks: true,
   related: ["it-CH", "es-ES", "fr-FR", "de-DE"],
-  h1: "Viaggio in India 2027",
+  h1: "Viaggio in India",
   h1Tagline: "Taxi e minibus con autista",
   h1Stacked: true,
   metaTitle: "Viaggio in India 2027: taxi, auto e minibus con autista",

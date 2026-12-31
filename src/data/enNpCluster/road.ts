@@ -8,7 +8,7 @@ export const road: NpPage = {
   navNote: "Distance, travel time, border choice and 2027 cab fares between Delhi and the Nepal border",
   metaTitle: "Kathmandu to Delhi by Road 2027: Distance, Bus & Taxi Fare",
   metaDescription: "Kathmandu to Delhi by road is about 1,150 km. Compare bus, train, flight and taxi, pick the right border and see 2027 cab fares in INR and NPR.",
-  h1: "Kathmandu to Delhi 2027",
+  h1: "Kathmandu to Delhi",
   h1Tagline: "by Road, Bus and Taxi",
   h1Stacked: true,
   h1Plain: true,

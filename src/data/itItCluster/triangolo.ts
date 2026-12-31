@@ -16,7 +16,7 @@ export const triangolo: ItPage = {
   metaTitle: "Triangolo d'Oro India 2027: taxi Delhi, Agra, Jaipur",
   metaDescription: "Triangolo d'Oro in India 2027: itinerario di 5 o 7 giorni tra Delhi, Agra e Jaipur, biglietto del Taj Mahal, veicoli e prezzi del taxi con autista.",
   h1: "Triangolo d'Oro India",
-  h1Tagline: "Taxi Delhi–Agra–Jaipur 2027",
+  h1Tagline: "Delhi, Agra e Jaipur in taxi",
   h1Stacked: true,
   primaryKeyword: "triangolo d oro india",
   ctaHeading: "Prenotate l'auto per il Triangolo d'Oro",

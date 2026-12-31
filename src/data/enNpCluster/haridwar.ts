@@ -8,7 +8,7 @@ export const haridwar: NpPage = {
   navNote: "Delhi to Haridwar and Vrindavan cab fares, Ardh Kumbh 2027 dates and temple timings",
   metaTitle: "Delhi to Haridwar Taxi 2027: Rishikesh & Vrindavan Fare",
   metaDescription: "Delhi to Haridwar taxi from ₹4,500 (NPR 7,200) in 2027. Rishikesh, Vrindavan and Mathura cab fares, Ardh Kumbh dates and plans for Nepal pilgrims.",
-  h1: "Delhi to Haridwar Taxi 2027",
+  h1: "Delhi to Haridwar Taxi",
   h1Tagline: "Rishikesh, Vrindavan Cabs",
   h1Stacked: true,
   h1Plain: true,

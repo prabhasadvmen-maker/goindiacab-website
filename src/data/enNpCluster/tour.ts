@@ -8,7 +8,7 @@ export const tour: NpPage = {
   navNote: "Group tours in a Tempo Traveller, Delhi–Agra–Jaipur plans and cost per person in NPR",
   metaTitle: "India Tour Package from Nepal 2027: Group Taxi & Price",
   metaDescription: "India tour package from Nepal for 2027: Delhi, Agra, Jaipur by taxi or Tempo Traveller. Group of 10 pays about NPR 4,800 each for a 5-day vehicle.",
-  h1: "India Tour Package 2027",
+  h1: "India Tour Package",
   h1Tagline: "from Nepal by Taxi or Van",
   h1Stacked: true,
   h1Plain: true,

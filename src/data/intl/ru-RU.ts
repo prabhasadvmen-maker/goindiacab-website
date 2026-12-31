@@ -19,7 +19,7 @@ export const ruRU: InternationalPage = {
   lang: "ru",
   inlineLinks: true,
   related: ["ru-KZ", "uk-UA", "tr-TR", "de-DE"],
-  h1: "Такси в Индии 2027",
+  h1: "Такси в Индии",
   h1Tagline: "Авто с водителем из Дели",
   h1Stacked: true,
   metaTitle: "Такси в Индии 2027: цены из Дели, Агра, авто с водителем",

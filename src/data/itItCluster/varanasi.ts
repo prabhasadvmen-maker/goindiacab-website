@@ -15,7 +15,7 @@ export const varanasi: ItPage = {
   navNote: "Ghat, Ganga Aarti, alba sul Gange, cremazioni, Sarnath e dove dormire",
   metaTitle: "Varanasi cosa vedere nel 2027: Gange, Sarnath e taxi",
   metaDescription: "Varanasi, India: cosa vedere nel 2027 in 2 o 3 giorni a Benares. Ghat sul Gange, Ganga Aarti, alba in barca, Sarnath, come arrivare e prezzi del taxi.",
-  h1: "Varanasi cosa vedere 2027",
+  h1: "Varanasi cosa vedere",
   h1Tagline: "Gange e Sarnath in taxi",
   h1Stacked: true,
   primaryKeyword: "varanasi cosa vedere",

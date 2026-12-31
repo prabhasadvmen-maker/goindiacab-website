@@ -9,7 +9,7 @@ export const rajasthan: DePage = {
   metaTitle: "Rajasthan-Rundreise 2027: Taxi mit Fahrer, Route, Kosten",
   metaDescription: "Rajasthan-Rundreise 2027 mit Taxi und Fahrer ab Delhi: Routen für 10, 14 und 16 Tage. Jaipur, Jodhpur, Udaipur, dazu Fahrzeuge und Preise ab ₹11/km.",
   h1: "Rajasthan-Rundreise",
-  h1Tagline: "Taxi, Fahrer, Kosten 2027",
+  h1Tagline: "Taxi mit Fahrer ab Delhi",
   h1Stacked: true,
   primaryKeyword: "rajasthan rundreise",
   ctaHeading: "Ihre Rajasthan-Rundreise anfragen",

@@ -11,7 +11,7 @@ export const delhi: MyPage = {
   metaTitle: "Delhi Trip from Malaysia 2027: City Cab, Weather, Food",
   metaDescription: "Delhi trip from Malaysia in 2027: KL flights, weather by month, halal food, sights by city cab, and taxi rates in ringgit for couples and groups.",
   h1: "Delhi Trip from Malaysia",
-  h1Tagline: "City Cab and Weather 2027",
+  h1Tagline: "Places to Visit by City Cab",
   h1Stacked: true,
   primaryKeyword: "delhi india",
   ctaHeading: "Book a car for your days in Delhi",

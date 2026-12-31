@@ -13,7 +13,7 @@ export const tajMahal: AePage = {
   metaTitle: "Taj Mahal Tour from Dubai 2027: Delhi Agra Taxi Fare",
   metaDescription: "Taj Mahal tour from Dubai in 2027: Delhi to Agra taxi and back the same day from ₹6,048 (AED 239) per car. Tickets, timings, weekend plan and car list.",
   h1: "Taj Mahal Tour from Dubai",
-  h1Tagline: "Delhi Agra Taxi Fare 2027",
+  h1Tagline: "Same Day Delhi Agra Taxi",
   h1Stacked: true,
   primaryKeyword: "taj mahal tour",
   ctaHeading: "Book your car for the Taj Mahal",

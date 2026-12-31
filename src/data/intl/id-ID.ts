@@ -19,7 +19,7 @@ export const idID: InternationalPage = {
   lang: "id",
   inlineLinks: true,
   related: ["en-MY", "en-SG", "th-TH", "vi-VN"],
-  h1: "Sewa Mobil di India 2027",
+  h1: "Sewa Mobil di India",
   h1Tagline: "Taksi Delhi dengan Sopir",
   h1Stacked: true,
   metaTitle: "Sewa Mobil di India 2027 dengan Sopir: Harga Taksi Delhi",

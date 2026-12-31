@@ -11,7 +11,7 @@ export const triangle: FrPage = {
   metaTitle: "Triangle d'or Inde 2027 : taxi Delhi, Agra, Jaipur, prix",
   metaDescription: "Triangle d'or en Inde 2027 : Delhi, Agra et Jaipur en taxi privé, 3 à 6 jours. Programme, billets du Taj Mahal, liste des véhicules et prix en euros.",
   h1: "Triangle d'or en Inde",
-  h1Tagline: "Taxi privé, tarifs 2027",
+  h1Tagline: "Delhi, Agra, Jaipur en taxi",
   h1Stacked: true,
   primaryKeyword: "triangle d'or inde",
   ctaHeading: "Réservez votre voiture pour le Triangle d'or",

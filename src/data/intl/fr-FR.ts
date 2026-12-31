@@ -13,7 +13,7 @@ export const frFR: InternationalPage = {
   inlineLinks: true,
   related: ["fr-BE", "fr-CH", "it-IT", "es-ES"],
   h1: "Voiture avec chauffeur",
-  h1Tagline: "Taxi en Inde, prix 2027",
+  h1Tagline: "Taxi privé en Inde du Nord",
   h1Stacked: true,
   metaTitle: "Voiture avec chauffeur en Inde 2027 : taxi, prix, circuits",
   metaDescription: "Voiture avec chauffeur en Inde 2027 : taxi privé depuis Delhi vers Agra, Jaipur et le Rajasthan. Liste des véhicules, prix par jour dès 33 €, visa, saison.",

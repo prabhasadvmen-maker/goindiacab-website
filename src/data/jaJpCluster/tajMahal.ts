@@ -10,7 +10,7 @@ export const tajMahal: JpPage = {
   metaTitle: "タージ・マハルへの行き方2027｜デリー発タクシー料金と時間",
   metaDescription: "2027年のタージ・マハルへの行き方。デリーから約230km、専用タクシーの日帰りは6,048ルピー（約10,520円）から。入場料、金曜休館、車種別料金。",
   h1: "タージマハルへの行き方",
-  h1Tagline: "2027年のタクシー料金",
+  h1Tagline: "デリーからタクシー日帰り",
   h1Stacked: true,
   h1Plain: true,
   primaryKeyword: "タージマハル",

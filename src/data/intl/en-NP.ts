@@ -17,7 +17,7 @@ export const enNP: InternationalPage = {
   lang: "en",
   inlineLinks: true,
   related: ["en-LK", "en-MV", "en-MY", "th-TH"],
-  h1: "Taxi Service in Delhi 2027",
+  h1: "Taxi Service in Delhi",
   h1Tagline: "Cabs for Nepal Travellers",
   h1Stacked: true,
   metaTitle: "Delhi Taxi Service for Nepal Travellers 2027: Cab Fares",

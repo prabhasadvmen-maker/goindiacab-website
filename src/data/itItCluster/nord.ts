@@ -18,7 +18,7 @@ export const nord: ItPage = {
   navNote: "Delhi, Agra, Khajuraho, Varanasi e Rishikesh in 10, 12 o 15 giorni",
   metaTitle: "Tour India del Nord 2027 in taxi privato: rotta e prezzi",
   metaDescription: "Tour India del Nord 2027 da Delhi: itinerari di 10, 12 o 15 giorni con Agra, Jaipur, Khajuraho e Varanasi, elenco dei veicoli e prezzi del taxi in euro.",
-  h1: "Tour India del Nord 2027",
+  h1: "Tour India del Nord",
   h1Tagline: "In taxi privato da Delhi",
   h1Stacked: true,
   primaryKeyword: "tour india del nord",

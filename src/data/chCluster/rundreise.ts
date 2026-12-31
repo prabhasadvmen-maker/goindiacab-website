@@ -9,7 +9,7 @@ export const rundreiseCh: ChPage = {
   navNote: "Reiserouten für 10 Tage, 2 und 3 Wochen durch Delhi, Agra und Rajasthan mit Preisen in Franken",
   metaTitle: "Indien Rundreise 2027: Taxi mit Fahrer, Route und Preise",
   metaDescription: "Indien Rundreise 2027 im Taxi: Routen für 10 Tage, 2 und 3 Wochen durch Rajasthan, Agra und Delhi. Mit Fahrzeugliste, Karte und Preisen in Franken.",
-  h1: "Indien Rundreise 2027",
+  h1: "Indien Rundreise",
   h1Tagline: "Privates Taxi mit Fahrer",
   h1Stacked: true,
   primaryKeyword: "indien rundreise",

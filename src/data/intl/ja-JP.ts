@@ -26,7 +26,7 @@ export const jaJP: InternationalPage = {
   inlineLinks: true,
   related: ["ko-KR", "en-SG", "th-TH", "vi-VN"],
   h1: "インドの専用車とタクシー",
-  h1Tagline: "運転手付き・2027年料金",
+  h1Tagline: "運転手付き・空港送迎",
   h1Stacked: true,
   metaTitle: "インドの専用車・タクシー2027｜運転手付きデリー発の料金",
   metaDescription: "2027年のインド専用車・タクシー手配。デリー空港送迎、グルガオンやニムラナへの出張、タージ・マハル、仏跡巡礼に運転手付きで。車種一覧と1日料金を円の目安つきで掲載。",
