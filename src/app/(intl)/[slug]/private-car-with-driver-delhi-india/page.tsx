@@ -25,6 +25,10 @@ import { enMyClusterPages, enMyClusterHref } from "@/src/data/enMyCluster";
 import { jaJpClusterPages, jaJpClusterHref } from "@/src/data/jaJpCluster";
 import { enLkClusterPages, enLkClusterHref } from "@/src/data/enLkCluster";
 import { enIeClusterPages, enIeClusterHref } from "@/src/data/enIeCluster";
+import { zhHkClusterPages, zhHkClusterHref } from "@/src/data/zhHkCluster";
+import { enHkClusterPages, enHkClusterHref } from "@/src/data/enHkCluster";
+import { enZaClusterPages, enZaClusterHref } from "@/src/data/enZaCluster";
+import { ptBrClusterPages, ptBrClusterHref } from "@/src/data/ptBrCluster";
 import { svSeClusterPages, svSeClusterHref } from "@/src/data/svSeCluster";
 import { viVnClusterPages, viVnClusterHref } from "@/src/data/viVnCluster";
 import { itItClusterPages, itItClusterHref } from "@/src/data/itItCluster"
@@ -240,6 +244,15 @@ const PAGE_PHOTOS: Record<string, { hero?: GuestPhoto & { pos?: string }; airpor
   "sv-SE": {
     hero: { src: "/guest-photos/couple-with-driver-go-india-cab-innova-rear.jpg", width: 960, height: 1280, caption: "Resenärer med chaufför och taxi", pos: "50% 45%", alt: "Kvinna och man bredvid en chaufför i ljusblå skjorta bakom en vit Toyota Innova med texten Go India Cab" },
   },
+  "pt-BR": {
+    hero: { src: "/guest-photos/couple-with-flower-bouquet-beside-white-innova-crysta.jpg", width: 1086, height: 1310, caption: "Casal ao lado do cab na Índia", pos: "50% 28%", alt: "Homem e mulher com um buquê de flores ao lado de um cab Innova Crysta branco em um estacionamento coberto" },
+  },
+  "ko-KR": {
+    hero: { src: "/guest-photos/guests-with-flower-bouquet-beside-toyota-innova-taxi.jpg", width: 960, height: 1280, caption: "택시 앞에서 기사와 인사하는 여행객", pos: "50% 15%", alt: "나무 그늘 아래 노란 번호판의 도요타 이노바 택시 옆에서 꽃다발을 건네받는 여행객들" },
+  },
+  "en-ZA": {
+    hero: { src: "/guest-photos/guests-with-driver-in-white-uniform-innova-crysta.jpg", width: 1200, height: 1500, caption: "Two guests with their driver and cab", pos: "50% 45%", alt: "Woman in a striped dress and man in a striped shirt with a driver in white in front of a white Innova Crysta taxi" },
+  },
   "en-IE": {
     hero: { src: "/guest-photos/go-india-cab-guests-with-backpacks-and-suitcases.jpg", width: 960, height: 960, caption: "Two guests beside their taxi", pos: "50% 5%", alt: "Woman and man with backpacks and suitcases holding a GoIndiaCab sign beside a white taxi in a car park" },
   },
@@ -283,7 +296,7 @@ const PAGE_PHOTOS: Record<string, { hero?: GuestPhoto & { pos?: string }; airpor
     hero: { src: "/guest-photos/fatehpur-sikri-buland-darwaza-guests-selfie.jpg", width: 1024, height: 792, caption: "A group selfie at Fatehpur Sikri", alt: "Travellers taking a selfie before the Buland Darwaza at Fatehpur Sikri" },
   },
   "en-HK": {
-    hero: { src: "/guest-photos/agra-taj-mahal-family-group-tour.jpg", width: 1280, height: 960, caption: "A group at the Taj Mahal, Agra", alt: "Large family group in front of the Taj Mahal in Agra" },
+    hero: { src: "/guest-photos/delhi-airport-guests-goindiacab-sign-agra-transfer.jpg", width: 946, height: 946, caption: "Guests meeting their cab at Delhi airport", pos: "50% 20%", alt: "Four smiling women with bags holding a car-shaped GoIndiaCab sign outside Delhi airport" },
   },
   "es-AD": {
     hero: { src: "/guest-photos/fatehpur-sikri-jama-masjid-tour-group.jpg", width: 1200, height: 900, caption: "Viajeros en Fatehpur Sikri, cerca de Agra", alt: "Grupo de viajeros en el patio de la mezquita de Fatehpur Sikri" },
@@ -526,6 +539,42 @@ const SECTION_PHOTOS: Record<string, Record<string, GuestPhoto>> = {
     "Yogaresa till": { src: "/tour-photos/evening-aarti-fire-lamps-at-the-river-rishikesh.jpg", width: 719, height: 479, caption: "Kvällsceremoni vid floden i Rishikesh", alt: "Människor håller upp brinnande lampor vid Ganges strand i skymningen i Rishikesh" },
     "Varanasi och": { src: "/tour-photos/varanasi-ghats-at-sunset-from-the-ganga.jpg", width: 1310, height: 874, caption: "Floden och trapporna i Varanasi", alt: "Båtar på Ganges och tempel längs stranden i Varanasi i orange kvällsljus" },
   },
+  "pt-BR": {
+    "Cab no aeroporto": { src: "/guest-photos/delhi-airport-welcome-guest-with-flowers-and-sign.jpg", width: 960, height: 1280, caption: "Recepção no aeroporto de Délhi", alt: "Motorista com flores e viajante segurando a placa da GoIndiaCab no aeroporto de Délhi" },
+    "Taj Mahal: cab": { src: "/tour-photos/taj-mahal-agra-reflection-across-the-yamuna.jpg", width: 1400, height: 1000, caption: "Taj Mahal visto do outro lado do rio Yamuna", alt: "Taj Mahal e seu reflexo no rio Yamuna com o céu do fim da tarde" },
+    "Rio Ganges": { src: "/tour-photos/varanasi-guests-on-a-boat-on-the-ganga.jpg", width: 1400, height: 934, caption: "Passeio de barco no Rio Ganges, Varanasi", alt: "Grupo de jovens viajantes em um barco no Rio Ganges com os prédios de Varanasi ao fundo" },
+    "Rishikesh: cab": { src: "/guest-photos/rishikesh-laxman-jhula-bridge-over-the-ganga.jpg", width: 1250, height: 834, caption: "Ponte sobre o Ganges em Rishikesh", alt: "Ponte suspensa sobre o Rio Ganges verde em Rishikesh, com templos e montanhas ao fundo" },
+    "Vrindavan e Mathura": { src: "/vrindavan-prem-mandir-at-sunset.jpg", width: 547, height: 365, caption: "Templo Prem Mandir em Vrindavan", alt: "Templo de mármore Prem Mandir em Vrindavan ao pôr do sol" },
+    "Jaipur e Rajast": { src: "/tour-photos/amber-fort-jaipur-guests-golden-hour.jpg", width: 1100, height: 800, caption: "Duas viajantes no Forte Amber, Jaipur", alt: "Duas mulheres de óculos escuros com o Forte Amber ao fundo em Jaipur" },
+    "Viagem em grupo": { src: "/guest-photos/family-group-with-force-urbania-at-highway-dhaba.jpg", width: 1400, height: 946, caption: "Grupo ao lado da van em uma parada na estrada", alt: "Sete viajantes em pé ao lado de uma van branca em uma parada de estrada na Índia" },
+    "Himalaia: cab": { src: "/tour-photos/manali-snow-valley-with-visitors-and-mountains.jpg", width: 738, height: 414, caption: "Neve e montanhas perto de Manali", alt: "Visitantes em um vale coberto de neve com montanhas ao fundo perto de Manali" },
+    "Nova Délhi: cab": { src: "/tour-photos/lotus-temple-delhi-couple-in-the-grounds.jpg", width: 1400, height: 1050, caption: "Casal no Templo de Lótus, Délhi", alt: "Casal de óculos escuros nos jardins com o Templo de Lótus branco ao fundo em Délhi" },
+  },
+  "ko-KR": {
+    "델리 공항 택시": { src: "/guest-photos/three-guests-with-rose-bouquet-at-airport-night-pickup.jpg", width: 1200, height: 1600, caption: "밤에 도착한 여행객 공항 픽업", alt: "불이 켜진 공항 승차장에서 장미 꽃다발을 들고 서 있는 여행객 세 명" },
+    "타지마할 택시 투어": { src: "/tour-photos/taj-mahal-agra-four-friends-on-the-lawn.jpg", width: 1400, height: 1050, caption: "아그라 타지마할 정원에서", alt: "푸른 잔디와 타지마할을 배경으로 나란히 선 여행객 네 명" },
+    "바라나시와 갠지스강": { src: "/guest-photos/varanasi-ghats-boats-on-the-ganges.jpg", width: 720, height: 479, caption: "바라나시 가트와 갠지스강의 배", alt: "노을빛 하늘 아래 갠지스강 가트에 늘어선 배와 옛 건물들" },
+    "인도 단체여행 미니버스": { src: "/guest-photos/eight-guests-with-marigold-garlands-beside-group-van.jpg", width: 1200, height: 900, caption: "단체 승합차 앞의 여행객", alt: "금잔화 꽃목걸이를 걸고 흰색 승합차 앞에 나란히 선 여덟 명" },
+    "자이푸르와 라자스탄": { src: "/tour-photos/amber-fort-jaipur-two-travellers-by-maota-lake.jpg", width: 1400, height: 788, caption: "자이푸르 암베르 성과 마오타 호수", alt: "호수 난간에 기대어 선 여성 두 명과 언덕 위의 암베르 성" },
+    "델리 여행 하루": { src: "/tour-photos/humayuns-tomb-delhi-friends-by-the-fountain.jpg", width: 1400, height: 788, caption: "델리 후마윤 묘", alt: "연못 옆에 선 여행객 여섯 명과 붉은 사암으로 지은 후마윤 묘" },
+  },
+  "en-HK": {
+    "Taj Mahal by cab": { src: "/tour-photos/taj-mahal-agra-reflection-across-the-yamuna.jpg", width: 1400, height: 1000, caption: "The Taj Mahal from across the river, Agra", alt: "White marble Taj Mahal reflected in the Yamuna river in Agra" },
+    "Jaipur and Rajasthan": { src: "/tour-photos/jal-mahal-jaipur-man-sagar-lake.jpg", width: 1400, height: 931, caption: "Jal Mahal, the water palace in Jaipur", alt: "Golden sandstone Jal Mahal palace standing in Man Sagar Lake with hills behind it in Jaipur" },
+    "Varanasi and the Ganges": { src: "/tour-photos/varanasi-guests-on-a-boat-on-the-ganga.jpg", width: 1400, height: 934, caption: "On the Ganges in Varanasi", alt: "Travellers in a boat on the Ganges River in Varanasi" },
+    "Rishikesh yoga": { src: "/guest-photos/rishikesh-laxman-jhula-bridge-over-the-ganga.jpg", width: 1250, height: 834, caption: "The upper Ganges at Rishikesh", alt: "Long footbridge over the green Ganges with temples and forested hills at Rishikesh" },
+    "India group tour": { src: "/guest-photos/golden-triangle-group-van-sunset-private-driver.jpg", width: 1280, height: 960, caption: "A Tempo Traveller for group tours", alt: "White Tempo Traveller minibus with a yellow number plate parked at sunset" },
+    "Delhi sightseeing": { src: "/guest-photos/india-gate-delhi-international-guests.jpg", width: 1200, height: 900, caption: "A small group at India Gate, New Delhi", alt: "Seven travellers standing on the avenue in front of India Gate in New Delhi" },
+  },
+  "en-ZA": {
+    "Delhi airport taxi": { src: "/guest-photos/nri-family-welcome-delhi-t3.jpg", width: 1000, height: 1333, caption: "Guests arriving at Delhi airport", alt: "Four travellers with marigold garlands and suitcases in the arrivals hall at Delhi airport" },
+    "Taj Mahal by taxi": { src: "/guest-photos/taj-mahal-agra-guests-in-sarees-namaste.jpg", width: 1200, height: 900, caption: "A group at the Taj Mahal, Agra", alt: "Large group of women in bright saris standing in a row in front of the Taj Mahal" },
+    "Golden Triangle India": { src: "/tour-photos/hawa-mahal-jaipur-pink-facade.jpg", width: 1400, height: 1000, caption: "Hawa Mahal in Jaipur", alt: "Pink sandstone front of Hawa Mahal in Jaipur with its many small windows" },
+    "Varanasi, Ayodhya": { src: "/guest-photos/varanasi-ganga-aarti-priests-with-brass-lamps.jpg", width: 1100, height: 800, caption: "Evening Ganga Aarti in Varanasi", alt: "Priests lifting tall brass lamps with flames during the evening Ganga Aarti in Varanasi" },
+    "Haridwar, Rishikesh": { src: "/tour-photos/har-ki-pauri-haridwar-clock-tower-by-day.jpg", width: 1400, height: 1000, caption: "Har Ki Pauri in Haridwar", alt: "Large crowds of pilgrims, a bridge and the clock tower beside the Ganges at Har Ki Pauri in Haridwar" },
+    "India group tours": { src: "/guest-photos/tour-group-with-garlands-beside-white-van.jpg", width: 1400, height: 1050, caption: "A group with their minibus and garlands", alt: "Eight travellers wearing marigold garlands in front of a white Tempo Traveller minibus" },
+    "Cab hire in Delhi": { src: "/tour-photos/old-delhi-cycle-rickshaw-ride-guests.jpg", width: 1400, height: 1050, caption: "A cycle rickshaw ride where cars cannot go", alt: "Two women riding in a red cycle rickshaw on a street with trees and a parking sign" },
+  },
   "en-IE": {
     "Dublin to Delhi flights": { src: "/ie/airport-welcome-sign-flowers.webp", width: 1200, height: 1600, caption: "Flowers and a name sign at the airport", alt: "Driver with a bouquet standing beside a guest with a suitcase and a GoIndiaCab sign in the airport hall" },
     "Delhi to Jaipur taxi": { src: "/guest-photos/amber-fort-jaipur-guests-with-go-india-cab-driver.jpg", width: 720, height: 960, caption: "Below Amber Fort, Jaipur", alt: "Man in a striped shirt beside another man holding a baby, with Amber Fort on the hill behind them in Jaipur" },
@@ -566,7 +615,7 @@ const SECTION_PHOTOS: Record<string, Record<string, GuestPhoto>> = {
 };
 
 // Pages that show only their hand-picked photos; no automatic ones are added.
-const OWN_PHOTOS_ONLY = new Set(["de-DE", "de-CH", "fr-FR", "ar-AE", "en-MY", "ja-JP", "en-LK", "es-ES", "it-IT", "th-TH", "id-ID", "en-NP", "ru-RU", "ar-SA", "en-IE", "sv-SE", "vi-VN"]);
+const OWN_PHOTOS_ONLY = new Set(["de-DE", "de-CH", "fr-FR", "ar-AE", "en-MY", "ja-JP", "en-LK", "es-ES", "it-IT", "th-TH", "id-ID", "en-NP", "ru-RU", "ar-SA", "en-IE", "en-ZA", "sv-SE", "vi-VN", "ko-KR", "pt-BR", "en-HK"]);
 
 const photosFor = (page: { locale: string; lang?: string; h1: string }) => {
   if (OWN_PHOTOS_ONLY.has(page.locale)) return [PAGE_PHOTOS[page.locale]?.hero, ...Object.values(SECTION_PHOTOS[page.locale] ?? {})].filter((x): x is GuestPhoto => Boolean(x));
@@ -692,7 +741,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
 
   const isEn = !page.lang || page.lang.toLowerCase().startsWith("en");
   const WA = "https://wa.me/919792000555";
-  const formText = enquiryText(page.lang);
+  const formText = enquiryText(page.locale === "pt-BR" ? "pt-BR" : page.lang);
   const FACTS: [string, string][] = [
     ["Google rating", "4.9, 500+ reviews"],
     ["Booking advance", "15% to confirm"],
@@ -700,7 +749,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
     ["Quote", "Written, on WhatsApp"],
   ];
   return (
-    <div className="bg-white min-h-screen" lang={page.lang || "en"} dir={page.dir || "ltr"}>
+    <div className={`bg-white min-h-screen${page.lang === "ko" ? " break-keep" : ""}`} lang={page.lang || "en"} dir={page.dir || "ltr"}>
       <JsonLd data={serviceSchema} />
       <JsonLd data={webPageSchema} />
       
@@ -720,7 +769,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
           />
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mt-6">
             <div className="lg:col-span-7 space-y-4">
-              <h1 className={`${["th-TH", "id-ID", "en-NP", "ru-RU", "en-IE", "sv-SE", "vi-VN"].includes(page.locale) ? "text-[22px]" : "text-2xl"} sm:text-3xl lg:text-4xl font-semibold text-gray-900 leading-tight${ownOnly ? " text-balance" : ""}`}>
+              <h1 className={`${["th-TH", "id-ID", "en-NP", "ru-RU", "en-IE", "en-ZA", "sv-SE", "vi-VN", "ko-KR", "pt-BR", "en-HK"].includes(page.locale) ? "text-[22px]" : "text-2xl"} sm:text-3xl ${["ko-KR", "pt-BR", "en-HK"].includes(page.locale) ? "" : "lg:text-4xl "}font-semibold text-gray-900 leading-tight${ownOnly ? " text-balance" : ""}`}>
                 {page.h1}
                 {page.h1Tagline && (page.h1Stacked
                   ? <> <span className="block text-primary">{page.h1Tagline}</span></>
@@ -975,6 +1024,67 @@ export default async function InternationalCountryPage({ params }: { params: Pro
                 </ul>
               </section>
             )}
+            {page.locale === "pt-BR" && (
+              <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
+                <h2 className="text-xl font-semibold text-gray-900 mb-2">Páginas de cab na Índia para brasileiros</h2>
+                <p className="text-gray-600 mb-4">Taj Mahal, Jaipur, Rio Ganges, yoga, Krishna, grupos, visto e roteiros com preço: uma página completa para cada assunto.</p>
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  {ptBrClusterPages.map((g) => (
+                    <li key={g.slug}>
+                      <Link href={ptBrClusterHref(g.slug)} className="block h-full rounded-xl border border-gray-200 bg-white p-4 hover:border-primary transition">
+                        <span className="block font-semibold text-primary">{g.navTitle}</span>
+                        <span className="block text-sm text-gray-600 mt-1">{g.navNote}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+            {page.locale === "en-HK" && (
+              <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
+                <h2 className="text-xl font-semibold text-gray-900 mb-2">India cab guides for Hong Kong travellers</h2>
+                <p className="text-gray-600 mb-4">India visa and the Consulate, Delhi airport cab, Taj Mahal tour and Rajasthan trip: one detailed page for each, with fares in HK$.</p>
+                <ul className={`grid grid-cols-1 gap-3 ${enHkClusterPages.length > 1 ? "sm:grid-cols-2" : ""}`}>
+                  {enHkClusterPages.map((g) => (
+                    <li key={g.slug}>
+                      <Link href={enHkClusterHref(g.slug)} className="block h-full rounded-xl border border-gray-200 bg-white p-4 hover:border-primary transition">
+                        <span className="block font-semibold text-primary">{g.navTitle}</span>
+                        <span className="block text-sm text-gray-600 mt-1">{g.navNote}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+                <div lang="zh-HK">
+                  <h3 className="text-base font-semibold text-gray-900 mt-6 mb-3">中文版印度 Cab 指南（繁體）</h3>
+                  <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                    {zhHkClusterPages.map((g) => (
+                      <li key={g.slug}>
+                        <Link href={zhHkClusterHref(g.slug)} hrefLang="zh-HK" className="block h-full rounded-xl border border-gray-200 bg-white p-4 hover:border-primary transition">
+                          <span className="block font-semibold text-primary">{g.navTitle}</span>
+                          <span className="block text-sm text-gray-600 mt-1">{g.navNote}</span>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </section>
+            )}
+            {page.locale === "en-ZA" && (
+              <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
+                <h2 className="text-xl font-semibold text-gray-900 mb-2">India taxi guides for South African travellers</h2>
+                <p className="text-gray-600 mb-4">Visa, Delhi airport taxi, India tours, Taj Mahal, Golden Triangle, Rajasthan, Varanasi and Ayodhya, Vrindavan to Rishikesh, and a minibus for your group: one detailed page for each.</p>
+                <ul className={`grid grid-cols-1 gap-3 ${enZaClusterPages.length > 1 ? "sm:grid-cols-2" : ""}`}>
+                  {enZaClusterPages.map((g) => (
+                    <li key={g.slug}>
+                      <Link href={enZaClusterHref(g.slug)} className="block h-full rounded-xl border border-gray-200 bg-white p-4 hover:border-primary transition">
+                        <span className="block font-semibold text-primary">{g.navTitle}</span>
+                        <span className="block text-sm text-gray-600 mt-1">{g.navNote}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
             {page.locale === "sv-SE" && (
               <section className="mb-12 rounded-2xl border border-primary-100 bg-primary-50 p-6">
                 <h2 className="text-xl font-semibold text-gray-900 mb-2">Reseguider om Indien för svenskar</h2>
@@ -1212,7 +1322,7 @@ export default async function InternationalCountryPage({ params }: { params: Pro
             <div id="book" className="rounded-2xl border border-primary-100 bg-primary-50 p-6 scroll-mt-24">
               <p className="text-base font-semibold text-gray-900">{formText.title}</p>
               <p className="text-sm text-gray-600 mt-1 mb-4">{formText.sub}</p>
-              <GoldenTriangleEnquiry trip="Custom plan" topic={`${page.short} travellers`} lang={page.lang} />
+              <GoldenTriangleEnquiry trip="Custom plan" topic={`${page.short} travellers`} lang={page.locale === "pt-BR" ? "pt-BR" : page.lang} />
             </div>
 
             <nav aria-label={ui.hub} className="rounded-2xl border border-gray-200 p-6">

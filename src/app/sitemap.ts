@@ -22,6 +22,11 @@ import { EN_LK_CLUSTER_SLUGS, enLkClusterHref } from '@/src/data/enLkCluster';
 import { SV_SE_CLUSTER_SLUGS, svSeClusterHref } from '@/src/data/svSeCluster';
 import { VI_VN_CLUSTER_SLUGS, viVnClusterHref } from '@/src/data/viVnCluster';
 import { EN_IE_CLUSTER_SLUGS, enIeClusterHref } from '@/src/data/enIeCluster';
+import { EN_ZA_CLUSTER_SLUGS, enZaClusterHref } from '@/src/data/enZaCluster';
+import { ZH_HK_CLUSTER_SLUGS, zhHkClusterHref } from '@/src/data/zhHkCluster';
+import { EN_HK_CLUSTER_SLUGS, enHkClusterHref } from '@/src/data/enHkCluster';
+import { KO_KR_CLUSTER_SLUGS, koKrClusterHref } from '@/src/data/koKrCluster';
+import { PT_BR_CLUSTER_SLUGS, ptBrClusterHref } from '@/src/data/ptBrCluster';
 import { JA_JP_CLUSTER_SLUGS, jaJpClusterHref } from '@/src/data/jaJpCluster';
 import { EN_MY_CLUSTER_SLUGS, enMyClusterHref } from '@/src/data/enMyCluster';
 import { IT_IT_CLUSTER_SLUGS, itItClusterHref } from '@/src/data/itItCluster';
@@ -104,8 +109,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...EN_MY_CLUSTER_SLUGS.map(enMyClusterHref),
     ...EN_LK_CLUSTER_SLUGS.map(enLkClusterHref),
     ...EN_IE_CLUSTER_SLUGS.map(enIeClusterHref),
+    ...EN_ZA_CLUSTER_SLUGS.map(enZaClusterHref),
+    ...EN_HK_CLUSTER_SLUGS.map(enHkClusterHref),
+    ...ZH_HK_CLUSTER_SLUGS.map(zhHkClusterHref),
     ...SV_SE_CLUSTER_SLUGS.map(svSeClusterHref),
     ...VI_VN_CLUSTER_SLUGS.map(viVnClusterHref),
+    ...KO_KR_CLUSTER_SLUGS.map(koKrClusterHref),
+    ...PT_BR_CLUSTER_SLUGS.map(ptBrClusterHref),
     ...JA_JP_CLUSTER_SLUGS.map(jaJpClusterHref),
     ...IT_IT_CLUSTER_SLUGS.map(itItClusterHref),
     ...CH_CLUSTER_PATHS,

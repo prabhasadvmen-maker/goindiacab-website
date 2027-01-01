@@ -56,6 +56,12 @@ const TEXT: Record<string, EnquiryText> = {
     "Mais alguma coisa (opcional)", "Número de dias, hotéis, paragens que deseja…", "Reservar o meu táxi",
     "Abre o WhatsApp com estes dados. Nada fica reservado até aceitar um orçamento por escrito.",
     "O WhatsApp abriu com os seus dados. Envie a mensagem e respondemos com um orçamento por escrito.", "Ligar"]),
+  "pt-br": T(["Reserve seu cab com motorista", "Conte sobre a viagem e respondemos com o preço por escrito.", "Seu nome", "Nome", "Tipo de viagem",
+    "Triângulo Dourado ida e volta (Délhi – Agra – Jaipur – Délhi)", "Transfer só de ida", "Busca e transfer do aeroporto", "Roteiro personalizado",
+    "Local da busca", "Destino", "Cidade ou hotel", "Data da busca", "Passageiros", "Veículo", "Não sei, me ajudem a escolher",
+    "Mais alguma coisa (opcional)", "Número de dias, hotéis, paradas que você quer…", "Reservar meu cab",
+    "Abre o WhatsApp com estes dados. Nada fica reservado até você aceitar o preço por escrito.",
+    "O WhatsApp abriu com seus dados. Envie a mensagem e respondemos com o preço por escrito.", "Ligar"]),
   nl: T(["Boek uw privéchauffeur", "Vertel ons over de reis; wij reageren met een schriftelijke offerte.", "Uw naam", "Naam", "Soort reis",
     "Gouden Driehoek heen en terug (Delhi – Agra – Jaipur – Delhi)", "Enkele reis", "Ophalen en transfer luchthaven", "Reis op maat",
     "Ophaalplaats", "Bestemming", "Stad of hotel", "Ophaaldatum", "Passagiers", "Voertuig", "Niet zeker, geef advies",
@@ -176,6 +182,12 @@ const TEXT: Record<string, EnquiryText> = {
     "Něco dalšího (nepovinné)", "Počet dní, hotely, požadované zastávky…", "Objednat taxi",
     "Otevře WhatsApp s těmito údaji. Nic není objednáno, dokud nepřijmete písemnou nabídku.",
     "WhatsApp se otevřel s vašimi údaji. Odešlete zprávu a odpovíme písemnou nabídkou.", "Zavolat"]),
+  "zh-hk": T(["預訂印度 Cab 連司機", "告訴我們行程，我們以書面報價回覆。", "你的姓名", "姓名", "行程類型",
+    "金三角來回（德里 – 阿格拉 – 齋浦爾 – 德里）", "單程接送", "機場接機及接送", "自訂行程",
+    "上車地點", "目的地", "城市或酒店", "上車日期", "人數", "車款", "未決定，請建議",
+    "其他要求（可不填）", "日數、酒店、想停的地方……", "索取免費行程建議",
+    "會開啟 WhatsApp 並填好以上資料。你接受書面報價之前，不會作出任何預訂。",
+    "WhatsApp 已開啟並填好資料。請發送訊息，我們會以書面報價回覆。", "致電"]),
 }
 
-export const enquiryText = (lang?: string): EnquiryText => TEXT[(lang ?? "en").split("-")[0].toLowerCase()] ?? TEXT.en
+export const enquiryText = (lang?: string): EnquiryText => TEXT[(lang ?? "en").toLowerCase()] ?? TEXT[(lang ?? "en").split("-")[0].toLowerCase()] ?? TEXT.en

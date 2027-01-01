@@ -7,7 +7,7 @@ export function ClusterTripLinks({ path }: { path: string }) {
   if (!text) return null
   return (
     <section className="mb-12">
-      <h2 className="text-xl font-semibold text-gray-900 mb-4">{TRIP_LINK_HEADINGS[path.slice(1, 3)] ?? TRIP_LINK_HEADINGS.en}</h2>
+      <h2 className="text-xl font-semibold text-gray-900 mb-4">{TRIP_LINK_HEADINGS[path.slice(1, 6)] ?? TRIP_LINK_HEADINGS[path.slice(1, 3)] ?? TRIP_LINK_HEADINGS.en}</h2>
       <p className="mb-4">{inline(text, "trip")}</p>
     </section>
   )
